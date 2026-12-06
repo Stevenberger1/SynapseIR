@@ -1,0 +1,479 @@
+{
+  "configuration": {
+    "mode": "challenge",
+    "model": "qwen-reranker-4b",
+    "method": "pair",
+    "presentation": "consolidated",
+    "dataset": "expanded",
+    "supervision": "ordinary",
+    "lr": 3e-05,
+    "epochs": 1,
+    "groups": 36,
+    "tag": "specialized-challenge",
+    "seed": 42,
+    "offset": 0,
+    "limit": null,
+    "teacher": null
+  },
+  "model": [
+    "Qwen/Qwen3-Reranker-4B",
+    "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "predictions": [
+    {
+      "case": "read-scalar",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_extract",
+        "jsonb_extract"
+      ],
+      "ranking": [
+        "json_extract",
+        "json_type",
+        "json_quote",
+        "json_remove",
+        "jsonb_extract",
+        "json_array_length",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": 4.625,
+        "jsonb_extract": -3.125,
+        "json_array_length": -3.8125,
+        "json_type": 0.625,
+        "json_valid": -7.34375,
+        "json_remove": -1.9375,
+        "json_quote": -1.3125
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "old-scalar",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_extract"
+      ],
+      "ranking": [
+        "json_extract",
+        "jsonb_extract",
+        "json_type",
+        "json_array_length",
+        "json_quote",
+        "json_valid",
+        "json_remove"
+      ],
+      "scores": {
+        "json_extract": 4.875,
+        "jsonb_extract": 2.0,
+        "json_array_length": -2.375,
+        "json_type": -0.5,
+        "json_valid": -4.75,
+        "json_remove": -5.9375,
+        "json_quote": -3.0625
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "count-array",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_array_length"
+      ],
+      "ranking": [
+        "json_array_length",
+        "json_extract",
+        "json_type",
+        "jsonb_extract",
+        "json_quote",
+        "json_remove",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": -1.8125,
+        "jsonb_extract": -4.4375,
+        "json_array_length": 5.625,
+        "json_type": -3.5625,
+        "json_valid": -9.5625,
+        "json_remove": -5.6875,
+        "json_quote": -4.5
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "check-type",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_type"
+      ],
+      "ranking": [
+        "json_type",
+        "json_extract",
+        "json_quote",
+        "json_array_length",
+        "jsonb_extract",
+        "json_remove",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": 1.5,
+        "jsonb_extract": -4.5625,
+        "json_array_length": -4.375,
+        "json_type": 6.375,
+        "json_valid": -6.40625,
+        "json_remove": -6.1875,
+        "json_quote": -2.875
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "validate",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_valid"
+      ],
+      "ranking": [
+        "json_valid",
+        "json_type",
+        "json_extract",
+        "json_array_length",
+        "json_quote",
+        "json_remove",
+        "jsonb_extract"
+      ],
+      "scores": {
+        "json_extract": -3.0,
+        "jsonb_extract": -5.125,
+        "json_array_length": -3.875,
+        "json_type": -2.5,
+        "json_valid": 5.25,
+        "json_remove": -4.875,
+        "json_quote": -4.5625
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "remove",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_remove"
+      ],
+      "ranking": [
+        "json_remove",
+        "json_extract",
+        "jsonb_extract",
+        "json_type",
+        "json_array_length",
+        "json_quote",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": 0.875,
+        "jsonb_extract": -1.6875,
+        "json_array_length": -4.8125,
+        "json_type": -4.3125,
+        "json_valid": -7.71875,
+        "json_remove": 3.625,
+        "json_quote": -7.625
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "quote",
+      "suite": "heldout_sqlite",
+      "gold": [
+        "json_quote"
+      ],
+      "ranking": [
+        "json_quote",
+        "json_extract",
+        "json_valid",
+        "json_type",
+        "jsonb_extract",
+        "json_remove",
+        "json_array_length"
+      ],
+      "scores": {
+        "json_extract": -3.875,
+        "jsonb_extract": -6.96875,
+        "json_array_length": -8.46875,
+        "json_type": -5.6875,
+        "json_valid": -4.875,
+        "json_remove": -7.03125,
+        "json_quote": 3.75
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "impossible",
+      "suite": "heldout_sqlite",
+      "gold": [],
+      "ranking": [
+        "json_type",
+        "json_extract",
+        "json_array_length",
+        "jsonb_extract",
+        "json_quote",
+        "json_remove",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": 1.0,
+        "jsonb_extract": -5.125,
+        "json_array_length": -4.875,
+        "json_type": 1.875,
+        "json_valid": -7.71875,
+        "json_remove": -6.8125,
+        "json_quote": -6.0
+      },
+      "correct_at_one": false,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-flip-0-0",
+      "suite": "wikipedia_challenge",
+      "gold": [
+        "wiki:approval voting"
+      ],
+      "ranking": [
+        "wiki:approval voting",
+        "wiki:single transferable vote",
+        "wiki:tactical voting"
+      ],
+      "scores": {
+        "wiki:approval voting": 2.0625,
+        "wiki:single transferable vote": 1.5,
+        "wiki:tactical voting": -1.6875
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-flip-0-1",
+      "suite": "wikipedia_challenge",
+      "gold": [
+        "wiki:single transferable vote"
+      ],
+      "ranking": [
+        "wiki:single transferable vote",
+        "wiki:approval voting",
+        "wiki:tactical voting"
+      ],
+      "scores": {
+        "wiki:approval voting": -4.75,
+        "wiki:single transferable vote": 4.3125,
+        "wiki:tactical voting": -5.8125
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-combined-0",
+      "suite": "wikipedia_challenge",
+      "gold": [],
+      "ranking": [
+        "wiki:single transferable vote",
+        "wiki:approval voting",
+        "wiki:tactical voting"
+      ],
+      "scores": {
+        "wiki:approval voting": -1.8125,
+        "wiki:single transferable vote": 3.75,
+        "wiki:tactical voting": -2.0625
+      },
+      "correct_at_one": false,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-flip-1-0",
+      "suite": "wikipedia_challenge",
+      "gold": [
+        "wiki:standard deviation"
+      ],
+      "ranking": [
+        "wiki:standard deviation",
+        "wiki:statistics",
+        "wiki:algorithms for calculating variance",
+        "wiki:arithmetic mean"
+      ],
+      "scores": {
+        "wiki:standard deviation": 4.875,
+        "wiki:algorithms for calculating variance": -1.8125,
+        "wiki:arithmetic mean": -4.5625,
+        "wiki:statistics": -1.5
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-flip-1-1",
+      "suite": "wikipedia_challenge",
+      "gold": [
+        "wiki:algorithms for calculating variance"
+      ],
+      "ranking": [
+        "wiki:algorithms for calculating variance",
+        "wiki:standard deviation",
+        "wiki:statistics",
+        "wiki:arithmetic mean"
+      ],
+      "scores": {
+        "wiki:standard deviation": 0.875,
+        "wiki:algorithms for calculating variance": 5.375,
+        "wiki:arithmetic mean": -4.125,
+        "wiki:statistics": -1.625
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-flip-2-0",
+      "suite": "wikipedia_challenge",
+      "gold": [
+        "wiki:ada (programming language)"
+      ],
+      "ranking": [
+        "wiki:ada (programming language)",
+        "wiki:java (programming language)",
+        "wiki:python (programming language)",
+        "wiki:logo (programming language)"
+      ],
+      "scores": {
+        "wiki:ada (programming language)": 4.875,
+        "wiki:java (programming language)": -0.375,
+        "wiki:logo (programming language)": -5.5625,
+        "wiki:python (programming language)": -1.5
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "wiki-flip-2-1",
+      "suite": "wikipedia_challenge",
+      "gold": [
+        "wiki:java (programming language)"
+      ],
+      "ranking": [
+        "wiki:java (programming language)",
+        "wiki:python (programming language)",
+        "wiki:ada (programming language)",
+        "wiki:logo (programming language)"
+      ],
+      "scores": {
+        "wiki:ada (programming language)": -0.75,
+        "wiki:java (programming language)": 5.875,
+        "wiki:logo (programming language)": -5.6875,
+        "wiki:python (programming language)": 2.375
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "so-columns",
+      "suite": "real_question_prototypes",
+      "gold": [
+        "numpy-join:column_stack",
+        "numpy-join:stack"
+      ],
+      "ranking": [
+        "numpy-join:column_stack",
+        "numpy-join:stack",
+        "numpy-join:hstack",
+        "numpy-join:vstack",
+        "numpy-join:concatenate"
+      ],
+      "scores": {
+        "numpy-join:column_stack": 2.875,
+        "numpy-join:stack": -0.375,
+        "numpy-join:concatenate": -4.5,
+        "numpy-join:hstack": -2.3125,
+        "numpy-join:vstack": -3.125
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "so-extra-axis",
+      "suite": "real_question_prototypes",
+      "gold": [
+        "numpy-join:stack"
+      ],
+      "ranking": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:dstack",
+        "numpy-join:vstack",
+        "numpy-join:hstack"
+      ],
+      "scores": {
+        "numpy-join:stack": 3.25,
+        "numpy-join:concatenate": 1.75,
+        "numpy-join:vstack": 0.25,
+        "numpy-join:hstack": -0.25,
+        "numpy-join:dstack": 0.5
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "controlled-0",
+      "suite": "artificial_controls",
+      "gold": [
+        "probe-axis-added"
+      ],
+      "ranking": [
+        "probe-axis-added",
+        "probe-axis-reused"
+      ],
+      "scores": {
+        "probe-axis-added": 1.875,
+        "probe-axis-reused": 0.125
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "controlled-1",
+      "suite": "artificial_controls",
+      "gold": [
+        "probe-axis-reused"
+      ],
+      "ranking": [
+        "probe-axis-reused",
+        "probe-axis-added"
+      ],
+      "scores": {
+        "probe-axis-added": 0.875,
+        "probe-axis-reused": 3.3125
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    },
+    {
+      "case": "controlled-2",
+      "suite": "artificial_controls",
+      "gold": [
+        "probe-axis-added"
+      ],
+      "ranking": [
+        "probe-axis-added",
+        "probe-axis-reused"
+      ],
+      "scores": {
+        "probe-axis-added": 3.0625,
+        "probe-axis-reused": -0.125
+      },
+      "correct_at_one": true,
+      "accepted_at_zero": true
+    }
+  ],
+  "runtime_seconds": 30.857702020090073,
+  "peak_mib": 7873.6953125
+}

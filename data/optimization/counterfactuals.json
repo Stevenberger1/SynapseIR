@@ -1,0 +1,4103 @@
+{
+  "train": [
+    {
+      "id": "3ac13260a494--9724e7f5c712",
+      "domain": "ml",
+      "source_cases": [
+        "3ac13260a494",
+        "9724e7f5c712"
+      ],
+      "changed_requirement": [
+        "fit_parallel",
+        "multinomial"
+      ],
+      "queries": [
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Optimize a native multinomial multiclass loss."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ],
+        [
+          "LogisticRegression"
+        ]
+      ],
+      "reversing_docs": [
+        "ExtraTreesClassifier",
+        "LogisticRegression"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3ac13260a494--a53d6479a191",
+      "domain": "ml",
+      "source_cases": [
+        "3ac13260a494",
+        "a53d6479a191"
+      ],
+      "changed_requirement": [
+        "fit_parallel",
+        "sparse_input"
+      ],
+      "queries": [
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Accept sparse feature input for fitting."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ],
+        [
+          "LinearSVC",
+          "LogisticRegression"
+        ]
+      ],
+      "reversing_docs": [
+        "ExtraTreesClassifier",
+        "LinearSVC"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3efb7cc3cf76--9724e7f5c712",
+      "domain": "ml",
+      "source_cases": [
+        "3efb7cc3cf76",
+        "9724e7f5c712"
+      ],
+      "changed_requirement": [
+        "pruning",
+        "multinomial"
+      ],
+      "queries": [
+        "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: We need this capability. Predict discrete class labels with a classifier.\nNoa: For my part, this is essential. Accept user-specified weights per class.\nDana: Please include this. Expose minimal cost-complexity pruning.",
+        "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: We need this capability. Predict discrete class labels with a classifier.\nNoa: For my part, this is essential. Accept user-specified weights per class.\nDana: Please include this. Optimize a native multinomial multiclass loss."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "DecisionTreeClassifier",
+          "ExtraTreeClassifier",
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ],
+        [
+          "LogisticRegression"
+        ]
+      ],
+      "reversing_docs": [
+        "DecisionTreeClassifier",
+        "LogisticRegression"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3efb7cc3cf76--a53d6479a191",
+      "domain": "ml",
+      "source_cases": [
+        "3efb7cc3cf76",
+        "a53d6479a191"
+      ],
+      "changed_requirement": [
+        "pruning",
+        "sparse_input"
+      ],
+      "queries": [
+        "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: We need this capability. Predict discrete class labels with a classifier.\nNoa: For my part, this is essential. Accept user-specified weights per class.\nDana: Please include this. Expose minimal cost-complexity pruning.",
+        "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: We need this capability. Predict discrete class labels with a classifier.\nNoa: For my part, this is essential. Accept user-specified weights per class.\nDana: Please include this. Accept sparse feature input for fitting."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "DecisionTreeClassifier",
+          "ExtraTreeClassifier",
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ],
+        [
+          "LinearSVC",
+          "LogisticRegression"
+        ]
+      ],
+      "reversing_docs": [
+        "DecisionTreeClassifier",
+        "LinearSVC"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "65369c1f3ce1--9724e7f5c712",
+      "domain": "ml",
+      "source_cases": [
+        "65369c1f3ce1",
+        "9724e7f5c712"
+      ],
+      "changed_requirement": [
+        "oob_accuracy",
+        "multinomial"
+      ],
+      "queries": [
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Estimate a generalization score from out-of-bag samples.\nNoa: Please include this. Predict discrete class labels with a classifier.\nDana: Please include this. Accept user-specified weights per class.",
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Optimize a native multinomial multiclass loss.\nNoa: Please include this. Predict discrete class labels with a classifier.\nDana: Please include this. Accept user-specified weights per class."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ],
+        [
+          "LogisticRegression"
+        ]
+      ],
+      "reversing_docs": [
+        "ExtraTreesClassifier",
+        "LogisticRegression"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "65369c1f3ce1--a53d6479a191",
+      "domain": "ml",
+      "source_cases": [
+        "65369c1f3ce1",
+        "a53d6479a191"
+      ],
+      "changed_requirement": [
+        "oob_accuracy",
+        "sparse_input"
+      ],
+      "queries": [
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Estimate a generalization score from out-of-bag samples.\nNoa: Please include this. Predict discrete class labels with a classifier.\nDana: Please include this. Accept user-specified weights per class.",
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Accept sparse feature input for fitting.\nNoa: Please include this. Predict discrete class labels with a classifier.\nDana: Please include this. Accept user-specified weights per class."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ],
+        [
+          "LinearSVC",
+          "LogisticRegression"
+        ]
+      ],
+      "reversing_docs": [
+        "ExtraTreesClassifier",
+        "LinearSVC"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "9724e7f5c712--b7f1d8790ccb",
+      "domain": "ml",
+      "source_cases": [
+        "9724e7f5c712",
+        "b7f1d8790ccb"
+      ],
+      "changed_requirement": [
+        "multinomial",
+        "importance"
+      ],
+      "queries": [
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: Please include this. Optimize a native multinomial multiclass loss.\nMaya: Please include this. Accept user-specified weights per class.\nAmir: For my part, this is essential. Predict discrete class labels with a classifier.",
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: Please include this. Expose impurity-based feature importances on the fitted classifier.\nMaya: Please include this. Accept user-specified weights per class.\nAmir: For my part, this is essential. Predict discrete class labels with a classifier."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "LogisticRegression"
+        ],
+        [
+          "DecisionTreeClassifier",
+          "ExtraTreeClassifier",
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ]
+      ],
+      "reversing_docs": [
+        "LogisticRegression",
+        "DecisionTreeClassifier"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "9724e7f5c712--d052f889eb83",
+      "domain": "ml",
+      "source_cases": [
+        "9724e7f5c712",
+        "d052f889eb83"
+      ],
+      "changed_requirement": [
+        "multinomial",
+        "monotone"
+      ],
+      "queries": [
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: Please include this. Optimize a native multinomial multiclass loss.\nMaya: Please include this. Accept user-specified weights per class.\nAmir: For my part, this is essential. Predict discrete class labels with a classifier.",
+        "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: Please include this. Constrain the binary positive-class probability monotonically for a feature.\nMaya: Please include this. Accept user-specified weights per class.\nAmir: For my part, this is essential. Predict discrete class labels with a classifier."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "LogisticRegression"
+        ],
+        [
+          "DecisionTreeClassifier",
+          "ExtraTreeClassifier",
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ]
+      ],
+      "reversing_docs": [
+        "LogisticRegression",
+        "DecisionTreeClassifier"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "a53d6479a191--b7f1d8790ccb",
+      "domain": "ml",
+      "source_cases": [
+        "a53d6479a191",
+        "b7f1d8790ccb"
+      ],
+      "changed_requirement": [
+        "sparse_input",
+        "importance"
+      ],
+      "queries": [
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: We need this capability. Accept sparse feature input for fitting.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: We need this capability. Accept user-specified weights per class.",
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: We need this capability. Accept user-specified weights per class."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "LinearSVC",
+          "LogisticRegression"
+        ],
+        [
+          "DecisionTreeClassifier",
+          "ExtraTreeClassifier",
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ]
+      ],
+      "reversing_docs": [
+        "LinearSVC",
+        "DecisionTreeClassifier"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "a53d6479a191--d052f889eb83",
+      "domain": "ml",
+      "source_cases": [
+        "a53d6479a191",
+        "d052f889eb83"
+      ],
+      "changed_requirement": [
+        "sparse_input",
+        "monotone"
+      ],
+      "queries": [
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: We need this capability. Accept sparse feature input for fitting.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: We need this capability. Accept user-specified weights per class.",
+        "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: We need this capability. Constrain the binary positive-class probability monotonically for a feature.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: We need this capability. Accept user-specified weights per class."
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "positive_ids": [
+        [
+          "LinearSVC",
+          "LogisticRegression"
+        ],
+        [
+          "DecisionTreeClassifier",
+          "ExtraTreeClassifier",
+          "ExtraTreesClassifier",
+          "RandomForestClassifier"
+        ]
+      ],
+      "reversing_docs": [
+        "LinearSVC",
+        "DecisionTreeClassifier"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "0bd757839b29--805dc1193595",
+      "domain": "vector",
+      "source_cases": [
+        "0bd757839b29",
+        "805dc1193595"
+      ],
+      "changed_requirement": [
+        "empty_index",
+        "faster_build"
+      ],
+      "queries": [
+        "Lior: We are choosing how to index embeddings in pgvector.\nNoa: Please include this. Provide approximate indexing for half-precision vectors.\nDana: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nAmir: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "Lior: We are choosing how to index embeddings in pgvector.\nNoa: Please include this. Provide approximate indexing for half-precision vectors.\nDana: For my part, this is essential. Document faster approximate-index builds than HNSW.\nAmir: We need this capability. Offer an approximate Hamming index over bit signatures."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "0cf1b95cb855--58f8d2feee61",
+      "domain": "vector",
+      "source_cases": [
+        "0cf1b95cb855",
+        "58f8d2feee61"
+      ],
+      "changed_requirement": [
+        "strict_hnsw",
+        "ip_similarity"
+      ],
+      "queries": [
+        "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Explain how to recover a positive inner product from the distance operator.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-filtering"
+        ],
+        [
+          "pg-querying"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-filtering",
+        "pg-querying"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "0cf1b95cb855--91c8054f3414",
+      "domain": "vector",
+      "source_cases": [
+        "0cf1b95cb855",
+        "91c8054f3414"
+      ],
+      "changed_requirement": [
+        "strict_hnsw",
+        "cosine_query"
+      ],
+      "queries": [
+        "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Explain how to derive cosine similarity from cosine distance.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-filtering"
+        ],
+        [
+          "pg-querying"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-filtering",
+        "pg-querying"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "1d7db809e4bb--d92feede4dd8",
+      "domain": "vector",
+      "source_cases": [
+        "1d7db809e4bb",
+        "d92feede4dd8"
+      ],
+      "changed_requirement": [
+        "ann_jaccard",
+        "faster_build"
+      ],
+      "queries": [
+        "Dana: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide approximate indexing for half-precision vectors.\nMaya: Please include this. Offer an approximate Jaccard index over bit signatures.",
+        "Dana: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide approximate indexing for half-precision vectors.\nMaya: Please include this. Document faster approximate-index builds than HNSW."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "414da0e2dccc--d7659fd5b675",
+      "domain": "vector",
+      "source_cases": [
+        "414da0e2dccc",
+        "d7659fd5b675"
+      ],
+      "changed_requirement": [
+        "empty_index",
+        "faster_build"
+      ],
+      "queries": [
+        "Maya: We are choosing how to index embeddings in pgvector.\nDana: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nAmir: Please include this. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Provide an approximate index for cosine distance.",
+        "Maya: We are choosing how to index embeddings in pgvector.\nDana: For my part, this is essential. Document faster approximate-index builds than HNSW.\nAmir: Please include this. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Provide an approximate index for cosine distance."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "4d0e402897e0--54641901d2db",
+      "domain": "vector",
+      "source_cases": [
+        "4d0e402897e0",
+        "54641901d2db"
+      ],
+      "changed_requirement": [
+        "empty_index",
+        "faster_build"
+      ],
+      "queries": [
+        "Noa: We are choosing how to index embeddings in pgvector.\nAmir: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nMaya: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "Noa: We are choosing how to index embeddings in pgvector.\nAmir: For my part, this is essential. Document faster approximate-index builds than HNSW.\nMaya: We need this capability. Offer an approximate Hamming index over bit signatures."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "51b0cb5776d4--d7659fd5b675",
+      "domain": "vector",
+      "source_cases": [
+        "51b0cb5776d4",
+        "d7659fd5b675"
+      ],
+      "changed_requirement": [
+        "ann_jaccard",
+        "faster_build"
+      ],
+      "queries": [
+        "Amir: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide an approximate index for cosine distance.\nMaya: Please include this. Offer an approximate Jaccard index over bit signatures.\nLior: Please include this. Offer an approximate Hamming index over bit signatures.",
+        "Amir: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide an approximate index for cosine distance.\nMaya: Please include this. Document faster approximate-index builds than HNSW.\nLior: Please include this. Offer an approximate Hamming index over bit signatures."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "544828082ab1--805dc1193595",
+      "domain": "vector",
+      "source_cases": [
+        "544828082ab1",
+        "805dc1193595"
+      ],
+      "changed_requirement": [
+        "ann_jaccard",
+        "faster_build"
+      ],
+      "queries": [
+        "Maya: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: For my part, this is essential. Offer an approximate Jaccard index over bit signatures.\nDana: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "Maya: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: For my part, this is essential. Document faster approximate-index builds than HNSW.\nDana: We need this capability. Offer an approximate Hamming index over bit signatures."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "58f8d2feee61--c5b78b727992",
+      "domain": "vector",
+      "source_cases": [
+        "58f8d2feee61",
+        "c5b78b727992"
+      ],
+      "changed_requirement": [
+        "ip_similarity",
+        "post_filter"
+      ],
+      "queries": [
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Explain how to recover a positive inner product from the distance operator.\nDana: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Document that filtering is applied after the approximate index scan.\nDana: Please include this. Provide a limited nearest-neighbor query over floating-point vectors."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-querying"
+        ],
+        [
+          "pg-filtering"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-querying",
+        "pg-filtering"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "58f8d2feee61--cd1533bd32a4",
+      "domain": "vector",
+      "source_cases": [
+        "58f8d2feee61",
+        "cd1533bd32a4"
+      ],
+      "changed_requirement": [
+        "ip_similarity",
+        "auto_scan"
+      ],
+      "queries": [
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Explain how to recover a positive inner product from the distance operator.\nDana: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Automatically continue approximate index scanning for additional filtered hits.\nDana: Please include this. Provide a limited nearest-neighbor query over floating-point vectors."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-querying"
+        ],
+        [
+          "pg-filtering"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-querying",
+        "pg-filtering"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "7d2ccbe0eb9e--d92feede4dd8",
+      "domain": "vector",
+      "source_cases": [
+        "7d2ccbe0eb9e",
+        "d92feede4dd8"
+      ],
+      "changed_requirement": [
+        "empty_index",
+        "faster_build"
+      ],
+      "queries": [
+        "Lior: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: Please include this. Recommend building a usable approximate index before loading rows.",
+        "Lior: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: Please include this. Document faster approximate-index builds than HNSW."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-hnsw"
+        ],
+        [
+          "pg-ivfflat"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-hnsw",
+        "pg-ivfflat"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "91c8054f3414--c5b78b727992",
+      "domain": "vector",
+      "source_cases": [
+        "91c8054f3414",
+        "c5b78b727992"
+      ],
+      "changed_requirement": [
+        "cosine_query",
+        "post_filter"
+      ],
+      "queries": [
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: Please include this. Explain how to derive cosine similarity from cosine distance.",
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: Please include this. Document that filtering is applied after the approximate index scan."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-querying"
+        ],
+        [
+          "pg-filtering"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-querying",
+        "pg-filtering"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "91c8054f3414--cd1533bd32a4",
+      "domain": "vector",
+      "source_cases": [
+        "91c8054f3414",
+        "cd1533bd32a4"
+      ],
+      "changed_requirement": [
+        "cosine_query",
+        "auto_scan"
+      ],
+      "queries": [
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: Please include this. Explain how to derive cosine similarity from cosine distance.",
+        "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: Please include this. Automatically continue approximate index scanning for additional filtered hits."
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ],
+      "positive_ids": [
+        [
+          "pg-querying"
+        ],
+        [
+          "pg-filtering"
+        ]
+      ],
+      "reversing_docs": [
+        "pg-querying",
+        "pg-filtering"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-11fa02bdcd--redis-a5e1c344b0",
+      "domain": "redis",
+      "source_cases": [
+        "redis-11fa02bdcd",
+        "redis-a5e1c344b0"
+      ],
+      "changed_requirement": [
+        "redis_pending",
+        "redis_multiple_streams"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Wait for work when no new stream items are available.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Wait for work when no new stream items are available.\nNoa: We need this capability. Read more than one stream in a single command."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xread"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xread"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-11fa02bdcd--redis-ba7c03b27a",
+      "domain": "redis",
+      "source_cases": [
+        "redis-11fa02bdcd",
+        "redis-ba7c03b27a"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Wait for work when no new stream items are available.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-15196f471b--redis-3822c1bb42",
+      "domain": "redis",
+      "source_cases": [
+        "redis-15196f471b",
+        "redis-3822c1bb42"
+      ],
+      "changed_requirement": [
+        "redis_bounded_id",
+        "redis_block"
+      ],
+      "queries": [
+        "Dana: The troubleshooting UI needs to bound an inspection to an interval and limit its size.\nNoa: Please include this. Query stream entries or pending records within an ID range.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.",
+        "Dana: The troubleshooting UI needs to bound an inspection to an interval and limit its size.\nNoa: Please include this. Wait for work when no new stream items are available.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xpending",
+          "redis-xrange",
+          "redis-xrevrange"
+        ],
+        [
+          "redis-xread",
+          "redis-xreadgroup"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-25643cc037--redis-bf86542489",
+      "domain": "redis",
+      "source_cases": [
+        "redis-25643cc037",
+        "redis-bf86542489"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nNoa: We need this capability. Read stream events in the context of a named consumer group.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nNoa: We need this capability. Query stream entries or pending records within an ID range.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-3d1c3181f6--redis-9eb20910c5",
+      "domain": "redis",
+      "source_cases": [
+        "redis-3d1c3181f6",
+        "redis-9eb20910c5"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Bound the number of returned or claimed entries for an operation.\nAmir: We need this capability. Read stream events in the context of a named consumer group.\nNoa: For my part, this is essential. Document explicit acknowledgment that removes a pending entry.",
+        "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Bound the number of returned or claimed entries for an operation.\nAmir: We need this capability. Query stream entries or pending records within an ID range.\nNoa: For my part, this is essential. Document explicit acknowledgment that removes a pending entry."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-3e61ba02e2--redis-bf86542489",
+      "domain": "redis",
+      "source_cases": [
+        "redis-3e61ba02e2",
+        "redis-bf86542489"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nLior: Please include this. Wait for work when no new stream items are available.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nAmir: We need this capability. Document explicit acknowledgment that removes a pending entry.",
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nLior: Please include this. Query stream entries or pending records within an ID range.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nAmir: We need this capability. Document explicit acknowledgment that removes a pending entry."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-68c40cf495--redis-a5e1c344b0",
+      "domain": "redis",
+      "source_cases": [
+        "redis-68c40cf495",
+        "redis-a5e1c344b0"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_multiple_streams"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Bound the number of returned or claimed entries for an operation.\nNoa: Please include this. Read stream events in the context of a named consumer group.\nAmir: Please include this. Wait for work when no new stream items are available.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Bound the number of returned or claimed entries for an operation.\nNoa: Please include this. Read more than one stream in a single command.\nAmir: Please include this. Wait for work when no new stream items are available."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xread"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xread"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-69a0227fbc--redis-c9234ee899",
+      "domain": "redis",
+      "source_cases": [
+        "redis-69a0227fbc",
+        "redis-c9234ee899"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nAmir: We need this capability. Wait for work when no new stream items are available.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nAmir: We need this capability. Query stream entries or pending records within an ID range.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-6d5fbe5df1--redis-9eb20910c5",
+      "domain": "redis",
+      "source_cases": [
+        "redis-6d5fbe5df1",
+        "redis-9eb20910c5"
+      ],
+      "changed_requirement": [
+        "redis_reverse",
+        "redis_ack"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Read the ID range starting at the highest ID.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xrevrange"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xrevrange",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-6d5fbe5df1--redis-ba7c03b27a",
+      "domain": "redis",
+      "source_cases": [
+        "redis-6d5fbe5df1",
+        "redis-ba7c03b27a"
+      ],
+      "changed_requirement": [
+        "redis_reverse",
+        "redis_pending"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Read the ID range starting at the highest ID.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xrevrange"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xrevrange",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-838ad2bf8a--redis-9eb20910c5",
+      "domain": "redis",
+      "source_cases": [
+        "redis-838ad2bf8a",
+        "redis-9eb20910c5"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nNoa: Please include this. Wait for work when no new stream items are available.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nNoa: Please include this. Query stream entries or pending records within an ID range."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-838ad2bf8a--redis-a5e1c344b0",
+      "domain": "redis",
+      "source_cases": [
+        "redis-838ad2bf8a",
+        "redis-a5e1c344b0"
+      ],
+      "changed_requirement": [
+        "redis_ack",
+        "redis_multiple_streams"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nNoa: Please include this. Wait for work when no new stream items are available.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Read more than one stream in a single command.\nNoa: Please include this. Wait for work when no new stream items are available."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xread"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xread"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-acce6a41f1--redis-f49fc9eb1d",
+      "domain": "redis",
+      "source_cases": [
+        "redis-acce6a41f1",
+        "redis-f49fc9eb1d"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nNoa: For my part, this is essential. Wait for work when no new stream items are available.\nLior: Please include this. Document explicit acknowledgment that removes a pending entry.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nNoa: For my part, this is essential. Query stream entries or pending records within an ID range.\nLior: Please include this. Document explicit acknowledgment that removes a pending entry."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "redis-b215cd2992--redis-ba7c03b27a",
+      "domain": "redis",
+      "source_cases": [
+        "redis-b215cd2992",
+        "redis-ba7c03b27a"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Read stream events in the context of a named consumer group.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Query stream entries or pending records within an ID range."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "postgresql-03f19a87e0--postgresql-9bc3b925b4",
+      "domain": "postgresql",
+      "source_cases": [
+        "postgresql-03f19a87e0",
+        "postgresql-9bc3b925b4"
+      ],
+      "changed_requirement": [
+        "pg_null",
+        "pg_brin_summary"
+      ],
+      "queries": [
+        "Maya: We are choosing a PostgreSQL index strategy for the reporting database.\nLior: We need this capability. Index simple equality comparisons on scalar data.\nAmir: We need this capability. Use an index for ordinary less-than and greater-than range comparisons.\nDana: Please include this. Use the index to search for null indexed column values.",
+        "Maya: We are choosing a PostgreSQL index strategy for the reporting database.\nLior: We need this capability. Index simple equality comparisons on scalar data.\nAmir: We need this capability. Use an index for ordinary less-than and greater-than range comparisons.\nDana: Please include this. Summarize consecutive physical block ranges when values follow row order."
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ],
+      "positive_ids": [
+        [
+          "pg17-btree"
+        ],
+        [
+          "pg17-brin"
+        ]
+      ],
+      "reversing_docs": [
+        "pg17-btree",
+        "pg17-brin"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "postgresql-2fff5aa8bf--postgresql-9bc3b925b4",
+      "domain": "postgresql",
+      "source_cases": [
+        "postgresql-2fff5aa8bf",
+        "postgresql-9bc3b925b4"
+      ],
+      "changed_requirement": [
+        "pg_sorted",
+        "pg_brin_summary"
+      ],
+      "queries": [
+        "Noa: We are choosing a PostgreSQL index strategy for the reporting database.\nMaya: We need this capability. Retrieve rows in sorted order via the index.\nAmir: We need this capability. Index simple equality comparisons on scalar data.\nLior: Please include this. Use an index for ordinary less-than and greater-than range comparisons.",
+        "Noa: We are choosing a PostgreSQL index strategy for the reporting database.\nMaya: We need this capability. Summarize consecutive physical block ranges when values follow row order.\nAmir: We need this capability. Index simple equality comparisons on scalar data.\nLior: Please include this. Use an index for ordinary less-than and greater-than range comparisons."
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ],
+      "positive_ids": [
+        [
+          "pg17-btree"
+        ],
+        [
+          "pg17-brin"
+        ]
+      ],
+      "reversing_docs": [
+        "pg17-btree",
+        "pg17-brin"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "postgresql-9bc3b925b4--postgresql-e9a4dba521",
+      "domain": "postgresql",
+      "source_cases": [
+        "postgresql-9bc3b925b4",
+        "postgresql-e9a4dba521"
+      ],
+      "changed_requirement": [
+        "pg_brin_summary",
+        "pg_left_prefix"
+      ],
+      "queries": [
+        "Dana: We are choosing a PostgreSQL index strategy for the reporting database.\nMaya: For my part, this is essential. Summarize consecutive physical block ranges when values follow row order.\nNoa: For my part, this is essential. Use an index for ordinary less-than and greater-than range comparisons.\nLior: Please include this. Index simple equality comparisons on scalar data.",
+        "Dana: We are choosing a PostgreSQL index strategy for the reporting database.\nMaya: For my part, this is essential. Use an index for a text pattern anchored at the beginning.\nNoa: For my part, this is essential. Use an index for ordinary less-than and greater-than range comparisons.\nLior: Please include this. Index simple equality comparisons on scalar data."
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ],
+      "positive_ids": [
+        [
+          "pg17-brin"
+        ],
+        [
+          "pg17-btree"
+        ]
+      ],
+      "reversing_docs": [
+        "pg17-brin",
+        "pg17-btree"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy--numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Return a rearranged copy of the array values.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy--numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Return a rearranged copy of the array values.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Return indices for use when accessing associated arrays."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:argsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:argpartition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place--numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_in_place",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Amir: We need to arrange NumPy array data for downstream processing.\nDana: Please include this. Rearrange the existing array in place.\nLior: Please include this. Choose the array axis to order.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.",
+        "Amir: We need to arrange NumPy array data for downstream processing.\nDana: Please include this. Return indices for use when accessing associated arrays.\nLior: Please include this. Choose the array axis to order.\nMaya: We need this capability. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:argsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:argpartition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth--numpy-array-ordering:numpy_axis+numpy_stable+numpy_fields",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_fields"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Noa: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: We need this capability. Choose the array axis to order.\nLior: For my part, this is essential. Specify the precedence of named fields in a structured array.",
+        "Noa: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Keep the relative order of elements that compare equal.\nAmir: We need this capability. Choose the array axis to order.\nLior: For my part, this is essential. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth--numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_copy"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return a rearranged copy of the array values.\nAmir: For my part, this is essential. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth--numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Rearrange the existing array in place.\nAmir: For my part, this is essential. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth--numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Keep the relative order of elements that compare equal.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:lexsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy--numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Rearrange the existing array in place.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy--numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place--numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: For my part, this is essential. Rearrange the existing array in place.\nNoa: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Choose the array axis to order.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: For my part, this is essential. Rearrange the existing array in place.\nNoa: We need this capability. Keep the relative order of elements that compare equal.\nAmir: Please include this. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy--numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Amir: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nMaya: We need this capability. Choose the array axis to order.",
+        "Amir: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Rearrange the existing array in place.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nMaya: We need this capability. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy--numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Amir: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nMaya: We need this capability. Choose the array axis to order.",
+        "Amir: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return indices for use when accessing associated arrays.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nMaya: We need this capability. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:lexsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place--numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+        "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_in_place",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nDana: We need this capability. Choose the array axis to order.\nNoa: We need this capability. Rearrange the existing array in place.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nDana: We need this capability. Choose the array axis to order.\nNoa: We need this capability. Return indices for use when accessing associated arrays."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:lexsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth--numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_copy"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Return a rearranged copy of the array values."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition"
+        ],
+        [
+          "numpy-array-ordering:partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth--numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth--numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Keep the relative order of elements that compare equal.\nMaya: For my part, this is essential. Return indices for use when accessing associated arrays."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition"
+        ],
+        [
+          "numpy-array-ordering:argsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth--numpy-array-ordering:numpy_stable+numpy_fields",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_kth",
+        "numpy-array-ordering:numpy_stable+numpy_fields"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Specify the precedence of named fields in a structured array.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Specify the precedence of named fields in a structured array.\nNoa: For my part, this is essential. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy--numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: Please include this. Specify the precedence of named fields in a structured array.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Rearrange the existing array in place.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: Please include this. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy--numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: Please include this. Specify the precedence of named fields in a structured array.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nLior: Please include this. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place--numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Specify the precedence of named fields in a structured array.\nMaya: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nNoa: For my part, this is essential. Rearrange the existing array in place.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Specify the precedence of named fields in a structured array.\nMaya: Please include this. Keep the relative order of elements that compare equal.\nNoa: For my part, this is essential. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_indices+numpy_kth--numpy-array-ordering:numpy_kth+numpy_copy",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_kth+numpy_copy"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_copy"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Return a rearranged copy of the array values."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_indices+numpy_kth--numpy-array-ordering:numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_indices+numpy_kth--numpy-array-ordering:numpy_stable+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_stable+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Keep the relative order of elements that compare equal.\nAmir: Please include this. Return indices for use when accessing associated arrays."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:lexsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_kth+numpy_copy--numpy-array-ordering:numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Rearrange the existing array in place.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_kth+numpy_copy--numpy-array-ordering:numpy_stable+numpy_copy",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_stable+numpy_copy"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_kth+numpy_in_place--numpy-array-ordering:numpy_stable+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_kth+numpy_in_place",
+        "numpy-array-ordering:numpy_stable+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_kth",
+        "numpy_stable"
+      ],
+      "queries": [
+        "Noa: We need to arrange NumPy array data for downstream processing.\nDana: For my part, this is essential. Rearrange the existing array in place.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Noa: We need to arrange NumPy array data for downstream processing.\nDana: For my part, this is essential. Rearrange the existing array in place.\nLior: Please include this. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_copy--numpy-array-ordering:numpy_stable+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_stable+numpy_copy",
+        "numpy-array-ordering:numpy_stable+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Keep the relative order of elements that compare equal.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: Please include this. Rearrange the existing array in place.\nMaya: We need this capability. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_copy--numpy-array-ordering:numpy_stable+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_stable+numpy_copy",
+        "numpy-array-ordering:numpy_stable+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Keep the relative order of elements that compare equal.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: Please include this. Return indices for use when accessing associated arrays.\nMaya: We need this capability. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:lexsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy--numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Lior: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Specify the precedence of named fields in a structured array.",
+        "Lior: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nAmir: Please include this. Rearrange the existing array in place.\nDana: Please include this. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy--numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Lior: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Specify the precedence of named fields in a structured array.",
+        "Lior: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nAmir: Please include this. Return indices for use when accessing associated arrays.\nDana: Please include this. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:argsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place--numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+        "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_in_place",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Noa: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Rearrange the existing array in place.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nMaya: Please include this. Keep the relative order of elements that compare equal.",
+        "Noa: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Return indices for use when accessing associated arrays.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nMaya: Please include this. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        [
+          "numpy-array-ordering:argsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_in_place--numpy-array-ordering:numpy_stable+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_stable+numpy_in_place",
+        "numpy-array-ordering:numpy_stable+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_in_place",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Noa: We need to arrange NumPy array data for downstream processing.\nMaya: Please include this. Rearrange the existing array in place.\nDana: We need this capability. Keep the relative order of elements that compare equal.",
+        "Noa: We need to arrange NumPy array data for downstream processing.\nMaya: Please include this. Return indices for use when accessing associated arrays.\nDana: We need this capability. Keep the relative order of elements that compare equal."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:lexsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:argsort"
+      ],
+      "contains_explicit_contradiction": false
+    }
+  ],
+  "development": [
+    {
+      "id": "10c21c4b1277--3b099f1558b9",
+      "domain": "kubernetes",
+      "source_cases": [
+        "10c21c4b1277",
+        "3b099f1558b9"
+      ],
+      "changed_requirement": [
+        "surge",
+        "every_node"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Run one pod on each eligible node."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "10c21c4b1277--a334aa0770fd",
+      "domain": "kubernetes",
+      "source_cases": [
+        "10c21c4b1277",
+        "a334aa0770fd"
+      ],
+      "changed_requirement": [
+        "surge",
+        "leave_node"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Clean up the pod when its node leaves the cluster."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "10c21c4b1277--cb880982c2b1",
+      "domain": "kubernetes",
+      "source_cases": [
+        "10c21c4b1277",
+        "cb880982c2b1"
+      ],
+      "changed_requirement": [
+        "surge",
+        "identity"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Maintain a stable, unique network identity per replica."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "10c21c4b1277--e3254ef43c87",
+      "domain": "kubernetes",
+      "source_cases": [
+        "10c21c4b1277",
+        "e3254ef43c87"
+      ],
+      "changed_requirement": [
+        "surge",
+        "persistent"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Keep persistent storage attached to each replica across replacement."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "10c21c4b1277--e5c76e70f1b7",
+      "domain": "kubernetes",
+      "source_cases": [
+        "10c21c4b1277",
+        "e5c76e70f1b7"
+      ],
+      "changed_requirement": [
+        "surge",
+        "join_node"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Automatically start a pod when an eligible node joins."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "10c21c4b1277--e986c498d587",
+      "domain": "kubernetes",
+      "source_cases": [
+        "10c21c4b1277",
+        "e986c498d587"
+      ],
+      "changed_requirement": [
+        "surge",
+        "ordered"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Deploy and scale replicas in a defined order."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3b099f1558b9--3dc99afdd2ed",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3b099f1558b9",
+        "3dc99afdd2ed"
+      ],
+      "changed_requirement": [
+        "every_node",
+        "rollback"
+      ],
+      "queries": [
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Run one pod on each eligible node.",
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Return the workload to a specified earlier revision."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-deployment"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-deployment"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3b099f1558b9--b3eb1e6b80b9",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3b099f1558b9",
+        "b3eb1e6b80b9"
+      ],
+      "changed_requirement": [
+        "every_node",
+        "replicas"
+      ],
+      "queries": [
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Run one pod on each eligible node.",
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Keep a specified number of interchangeable service pods running."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-deployment"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-deployment"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3b099f1558b9--cb880982c2b1",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3b099f1558b9",
+        "cb880982c2b1"
+      ],
+      "changed_requirement": [
+        "every_node",
+        "identity"
+      ],
+      "queries": [
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Run one pod on each eligible node.",
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Maintain a stable, unique network identity per replica."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3b099f1558b9--e3254ef43c87",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3b099f1558b9",
+        "e3254ef43c87"
+      ],
+      "changed_requirement": [
+        "every_node",
+        "persistent"
+      ],
+      "queries": [
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Run one pod on each eligible node.",
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Keep persistent storage attached to each replica across replacement."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3b099f1558b9--e986c498d587",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3b099f1558b9",
+        "e986c498d587"
+      ],
+      "changed_requirement": [
+        "every_node",
+        "ordered"
+      ],
+      "queries": [
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Run one pod on each eligible node.",
+        "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Deploy and scale replicas in a defined order."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3dc99afdd2ed--a334aa0770fd",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3dc99afdd2ed",
+        "a334aa0770fd"
+      ],
+      "changed_requirement": [
+        "rollback",
+        "leave_node"
+      ],
+      "queries": [
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Clean up the pod when its node leaves the cluster.\nAmir: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3dc99afdd2ed--cb880982c2b1",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3dc99afdd2ed",
+        "cb880982c2b1"
+      ],
+      "changed_requirement": [
+        "rollback",
+        "identity"
+      ],
+      "queries": [
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Maintain a stable, unique network identity per replica.\nAmir: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3dc99afdd2ed--e3254ef43c87",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3dc99afdd2ed",
+        "e3254ef43c87"
+      ],
+      "changed_requirement": [
+        "rollback",
+        "persistent"
+      ],
+      "queries": [
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Keep persistent storage attached to each replica across replacement.\nAmir: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3dc99afdd2ed--e5c76e70f1b7",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3dc99afdd2ed",
+        "e5c76e70f1b7"
+      ],
+      "changed_requirement": [
+        "rollback",
+        "join_node"
+      ],
+      "queries": [
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Automatically start a pod when an eligible node joins.\nAmir: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "3dc99afdd2ed--e986c498d587",
+      "domain": "kubernetes",
+      "source_cases": [
+        "3dc99afdd2ed",
+        "e986c498d587"
+      ],
+      "changed_requirement": [
+        "rollback",
+        "ordered"
+      ],
+      "queries": [
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Deploy and scale replicas in a defined order.\nAmir: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "a334aa0770fd--b3eb1e6b80b9",
+      "domain": "kubernetes",
+      "source_cases": [
+        "a334aa0770fd",
+        "b3eb1e6b80b9"
+      ],
+      "changed_requirement": [
+        "leave_node",
+        "replicas"
+      ],
+      "queries": [
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: For my part, this is essential. Roll out workload updates gradually.",
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Keep a specified number of interchangeable service pods running.\nMaya: For my part, this is essential. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-deployment"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-deployment"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "a334aa0770fd--cb880982c2b1",
+      "domain": "kubernetes",
+      "source_cases": [
+        "a334aa0770fd",
+        "cb880982c2b1"
+      ],
+      "changed_requirement": [
+        "leave_node",
+        "identity"
+      ],
+      "queries": [
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: For my part, this is essential. Roll out workload updates gradually.",
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Maintain a stable, unique network identity per replica.\nMaya: For my part, this is essential. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "a334aa0770fd--e3254ef43c87",
+      "domain": "kubernetes",
+      "source_cases": [
+        "a334aa0770fd",
+        "e3254ef43c87"
+      ],
+      "changed_requirement": [
+        "leave_node",
+        "persistent"
+      ],
+      "queries": [
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: For my part, this is essential. Roll out workload updates gradually.",
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Keep persistent storage attached to each replica across replacement.\nMaya: For my part, this is essential. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "a334aa0770fd--e986c498d587",
+      "domain": "kubernetes",
+      "source_cases": [
+        "a334aa0770fd",
+        "e986c498d587"
+      ],
+      "changed_requirement": [
+        "leave_node",
+        "ordered"
+      ],
+      "queries": [
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: For my part, this is essential. Roll out workload updates gradually.",
+        "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Deploy and scale replicas in a defined order.\nMaya: For my part, this is essential. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "b3eb1e6b80b9--cb880982c2b1",
+      "domain": "kubernetes",
+      "source_cases": [
+        "b3eb1e6b80b9",
+        "cb880982c2b1"
+      ],
+      "changed_requirement": [
+        "replicas",
+        "identity"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Maintain a stable, unique network identity per replica.\nDana: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "b3eb1e6b80b9--e3254ef43c87",
+      "domain": "kubernetes",
+      "source_cases": [
+        "b3eb1e6b80b9",
+        "e3254ef43c87"
+      ],
+      "changed_requirement": [
+        "replicas",
+        "persistent"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep persistent storage attached to each replica across replacement.\nDana: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "b3eb1e6b80b9--e5c76e70f1b7",
+      "domain": "kubernetes",
+      "source_cases": [
+        "b3eb1e6b80b9",
+        "e5c76e70f1b7"
+      ],
+      "changed_requirement": [
+        "replicas",
+        "join_node"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Automatically start a pod when an eligible node joins.\nDana: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "b3eb1e6b80b9--e986c498d587",
+      "domain": "kubernetes",
+      "source_cases": [
+        "b3eb1e6b80b9",
+        "e986c498d587"
+      ],
+      "changed_requirement": [
+        "replicas",
+        "ordered"
+      ],
+      "queries": [
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+        "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Deploy and scale replicas in a defined order.\nDana: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-deployment"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "cb880982c2b1--e5c76e70f1b7",
+      "domain": "kubernetes",
+      "source_cases": [
+        "cb880982c2b1",
+        "e5c76e70f1b7"
+      ],
+      "changed_requirement": [
+        "identity",
+        "join_node"
+      ],
+      "queries": [
+        "Noa: We need to host database replicas as a Kubernetes workload.\nAmir: Please include this. Maintain a stable, unique network identity per replica.\nDana: We need this capability. Roll out workload updates gradually.",
+        "Noa: We need to host database replicas as a Kubernetes workload.\nAmir: Please include this. Automatically start a pod when an eligible node joins.\nDana: We need this capability. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-statefulset"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-statefulset",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "e3254ef43c87--e5c76e70f1b7",
+      "domain": "kubernetes",
+      "source_cases": [
+        "e3254ef43c87",
+        "e5c76e70f1b7"
+      ],
+      "changed_requirement": [
+        "persistent",
+        "join_node"
+      ],
+      "queries": [
+        "Noa: We need to host database replicas as a Kubernetes workload.\nAmir: Please include this. Keep persistent storage attached to each replica across replacement.\nLior: Please include this. Roll out workload updates gradually.",
+        "Noa: We need to host database replicas as a Kubernetes workload.\nAmir: Please include this. Automatically start a pod when an eligible node joins.\nLior: Please include this. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-statefulset"
+        ],
+        [
+          "kube-daemonset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-statefulset",
+        "kube-daemonset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "e5c76e70f1b7--e986c498d587",
+      "domain": "kubernetes",
+      "source_cases": [
+        "e5c76e70f1b7",
+        "e986c498d587"
+      ],
+      "changed_requirement": [
+        "join_node",
+        "ordered"
+      ],
+      "queries": [
+        "Dana: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Automatically start a pod when an eligible node joins.\nMaya: We need this capability. Roll out workload updates gradually.",
+        "Dana: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Deploy and scale replicas in a defined order.\nMaya: We need this capability. Roll out workload updates gradually."
+      ],
+      "candidate_ids": [
+        "kube-cron-jobs",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "positive_ids": [
+        [
+          "kube-daemonset"
+        ],
+        [
+          "kube-statefulset"
+        ]
+      ],
+      "reversing_docs": [
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "within-ml-03--within-ml-08",
+      "domain": "kubernetes",
+      "source_cases": [
+        "within-ml-03",
+        "within-ml-08"
+      ],
+      "changed_requirement": [
+        "missing",
+        "layers"
+      ],
+      "queries": [
+        "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nMaya: Please include this. Support missing feature values natively.",
+        "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nMaya: Please include this. Specify the widths of the hidden layers."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        [
+          "HistGradientBoostingClassifier"
+        ],
+        [
+          "MLPClassifier"
+        ]
+      ],
+      "reversing_docs": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier"
+      ],
+      "contains_explicit_contradiction": false
+    },
+    {
+      "id": "within-ml-07--within-ml-09",
+      "domain": "kubernetes",
+      "source_cases": [
+        "within-ml-07",
+        "within-ml-09"
+      ],
+      "changed_requirement": [
+        "weights",
+        "layers"
+      ],
+      "queries": [
+        "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nLior: For my part, this is essential. Stop training early based on held-out validation performance.\nAmir: For my part, this is essential. Permit user-specified weights for classes.\nMaya: We need this capability. Predict discrete labels with a classifier.",
+        "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nLior: For my part, this is essential. Stop training early based on held-out validation performance.\nAmir: For my part, this is essential. Specify the widths of the hidden layers.\nMaya: We need this capability. Predict discrete labels with a classifier."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        [
+          "HistGradientBoostingClassifier"
+        ],
+        [
+          "MLPClassifier"
+        ]
+      ],
+      "reversing_docs": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier"
+      ],
+      "contains_explicit_contradiction": false
+    }
+  ]
+}

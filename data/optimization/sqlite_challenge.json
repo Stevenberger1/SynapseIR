@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "id": "read-scalar",
+      "queries": [
+        "Dana: The payload has a JSON number at a path.\nNoa: We need the actual SQL integer so we can compare it to a numeric limit, not the property's type name."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_extract",
+        "jsonb_extract"
+      ]
+    },
+    {
+      "id": "old-scalar",
+      "queries": [
+        "Dana: Our deployed SQLite is 3.40 and we cannot upgrade this month.\nNoa: Read a JSON integer at a path as an SQL integer. A newer JSONB-only function won't ship."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_extract"
+      ]
+    },
+    {
+      "id": "count-array",
+      "queries": [
+        "Lee: One property contains an array of bookings.\nJo: We need only the array's length at that path, without flattening it into rows."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_array_length"
+      ]
+    },
+    {
+      "id": "check-type",
+      "queries": [
+        "Dana: Our path might end in an array or a number.\nNoa: Return the name of the JSON value's type. We don't need the value itself."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_type"
+      ]
+    },
+    {
+      "id": "validate",
+      "queries": [
+        "Lee: Half the inputs are plain strings that might not be valid JSON.\nJo: I just want a yes-or-no indicator for well-formed JSON."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_valid"
+      ]
+    },
+    {
+      "id": "remove",
+      "queries": [
+        "Ari: Find the field at a supplied JSON path.\nLee: I originally wanted the value, but now I need the whole JSON object back with that field removed."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_remove"
+      ]
+    },
+    {
+      "id": "quote",
+      "queries": [
+        "Dana: Our input is ordinary SQL text.\nAmir: Turn it into a JSON string literal, with quotes and escapes."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": [
+        "json_quote"
+      ]
+    },
+    {
+      "id": "impossible",
+      "queries": [
+        "Lee: For one fixed document and path, this one scalar expression must return both the numeric field as an SQL integer and the name of its type as SQL text.\nDana: The integration accepts only one scalar result, with no wrapping or second column."
+      ],
+      "candidate_ids": [
+        "json_extract",
+        "jsonb_extract",
+        "json_array_length",
+        "json_type",
+        "json_valid",
+        "json_remove",
+        "json_quote"
+      ],
+      "positive_ids": []
+    }
+  ],
+  "sqlite_runtime": "3.45.1",
+  "source_fingerprint": "65fbdb92d54585f3a0c8645f477e2e8bebc8900933e47a05163e8f32c5e9cb8d",
+  "notes": "Source-backed challenge; independent review pending."
+}

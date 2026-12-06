@@ -1,0 +1,219 @@
+{
+  "configuration": {
+    "mode": "annotation",
+    "model": "qwen-reranker-4b",
+    "method": "pair",
+    "presentation": "consolidated",
+    "dataset": "expanded",
+    "supervision": "ordinary",
+    "lr": 3e-05,
+    "epochs": 1,
+    "groups": 36,
+    "tag": "annotation-4b",
+    "seed": 42,
+    "offset": 0,
+    "limit": null
+  },
+  "model": [
+    "Qwen/Qwen3-Reranker-4B",
+    "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "predictions": [
+    {
+      "document": "pg17-brin",
+      "requirement": "pg_brin_summary",
+      "source_profile": "supported",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 4.75
+    },
+    {
+      "document": "pg17-brin",
+      "requirement": "pg_equality",
+      "source_profile": "supported",
+      "nli": "unknown",
+      "supports_at_zero": false,
+      "logit_margin": -1.6875
+    },
+    {
+      "document": "pg17-brin",
+      "requirement": "pg_range",
+      "source_profile": "supported",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 0.625
+    },
+    {
+      "document": "pg17-btree",
+      "requirement": "pg_equality",
+      "source_profile": "supported",
+      "nli": "unknown",
+      "supports_at_zero": true,
+      "logit_margin": 1.375
+    },
+    {
+      "document": "pg17-btree",
+      "requirement": "pg_left_prefix",
+      "source_profile": "supported",
+      "nli": "unknown",
+      "supports_at_zero": true,
+      "logit_margin": 3.8125
+    },
+    {
+      "document": "pg17-btree",
+      "requirement": "pg_null",
+      "source_profile": "supported",
+      "nli": "unknown",
+      "supports_at_zero": true,
+      "logit_margin": 3.4375
+    },
+    {
+      "document": "pg17-btree",
+      "requirement": "pg_range",
+      "source_profile": "supported",
+      "nli": "unknown",
+      "supports_at_zero": true,
+      "logit_margin": 1.6875
+    },
+    {
+      "document": "pg17-btree",
+      "requirement": "pg_sorted",
+      "source_profile": "supported",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 1.875
+    },
+    {
+      "document": "pg17-hash",
+      "requirement": "pg_equality",
+      "source_profile": "supported",
+      "nli": "unknown",
+      "supports_at_zero": true,
+      "logit_margin": 2.4375
+    },
+    {
+      "document": "pg17-hash",
+      "requirement": "pg_range",
+      "source_profile": "contradicted",
+      "nli": "unknown",
+      "supports_at_zero": false,
+      "logit_margin": -1.3125
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_ack",
+      "source_profile": "supported",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 4.0625
+    },
+    {
+      "document": "redis-xautoclaim",
+      "requirement": "redis_count",
+      "source_profile": "supported",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 2.9375
+    },
+    {
+      "document": "pg17-brin",
+      "requirement": "pg_sorted",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -1.25
+    },
+    {
+      "document": "pg17-spgist",
+      "requirement": "pg_range",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 0.5
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -6.78125
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -5.0625
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -2.125
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -4.3125
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_multiple_streams",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -3.4375
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": true,
+      "logit_margin": 2.4375
+    },
+    {
+      "document": "redis-xadd",
+      "requirement": "redis_ack",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -3.75
+    },
+    {
+      "document": "redis-xadd",
+      "requirement": "redis_bounded_id",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -2.375
+    },
+    {
+      "document": "redis-xadd",
+      "requirement": "redis_count",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -3.375
+    },
+    {
+      "document": "redis-xadd",
+      "requirement": "redis_multiple_streams",
+      "source_profile": "unknown",
+      "nli": "supported",
+      "supports_at_zero": false,
+      "logit_margin": -4.0625
+    }
+  ],
+  "status": "Deterministic stratified binary ranker screen; unknown remains unresolved.",
+  "runtime_seconds": 22.371054501272738,
+  "peak_mib": 7807.6611328125
+}

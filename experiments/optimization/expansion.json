@@ -1,0 +1,196 @@
+{
+  "new_scenarios": {
+    "numpy-join": 10,
+    "numpy-split": 2,
+    "python-future-control": 1
+  },
+  "new_candidates": 23,
+  "scenarios_total": 135,
+  "examined": 175,
+  "sources": [
+    {
+      "id": "numpy-join:stack",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.stack.html",
+      "title": "stack",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:concatenate",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.concatenate.html",
+      "title": "concatenate",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:vstack",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.vstack.html",
+      "title": "vstack",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:hstack",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.hstack.html",
+      "title": "hstack",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:dstack",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.dstack.html",
+      "title": "dstack",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:column_stack",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.column_stack.html",
+      "title": "column_stack",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:block",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.block.html",
+      "title": "block",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-join:append",
+      "family": "numpy-join",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.append.html",
+      "title": "append",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:split",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.split.html",
+      "title": "split",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:array_split",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.array_split.html",
+      "title": "array_split",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:hsplit",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.hsplit.html",
+      "title": "hsplit",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:vsplit",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.vsplit.html",
+      "title": "vsplit",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:dsplit",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.dsplit.html",
+      "title": "dsplit",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:unstack",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.unstack.html",
+      "title": "unstack",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:take",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.take.html",
+      "title": "take",
+      "version": "2.4.6"
+    },
+    {
+      "id": "numpy-split:compress",
+      "family": "numpy-split",
+      "domain": "numpy",
+      "url": "https://numpy.org/doc/2.4/reference/generated/numpy.compress.html",
+      "title": "compress",
+      "version": "2.4.6"
+    },
+    {
+      "id": "python-future-control:wait",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.wait",
+      "title": "wait",
+      "version": "3.11"
+    },
+    {
+      "id": "python-future-control:as_completed",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.as_completed",
+      "title": "as_completed",
+      "version": "3.11"
+    },
+    {
+      "id": "python-future-control:Executor.map",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.Executor.map",
+      "title": "Executor.map",
+      "version": "3.11"
+    },
+    {
+      "id": "python-future-control:Executor.shutdown",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.Executor.shutdown",
+      "title": "Executor.shutdown",
+      "version": "3.11"
+    },
+    {
+      "id": "python-future-control:Future.result",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.Future.result",
+      "title": "Future.result",
+      "version": "3.11"
+    },
+    {
+      "id": "python-future-control:Future.exception",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.Future.exception",
+      "title": "Future.exception",
+      "version": "3.11"
+    },
+    {
+      "id": "python-future-control:Future.cancel",
+      "family": "python-future-control",
+      "domain": "python",
+      "url": "https://docs.python.org/3.11/library/concurrent.futures.html#concurrent.futures.Future.cancel",
+      "title": "Future.cancel",
+      "version": "3.11"
+    }
+  ]
+}

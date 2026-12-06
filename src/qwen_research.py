@@ -36,12 +36,15 @@ def representation(query, mode):
 
 
 def data_sources(dataset="first"):
-    expanded = dataset == "expanded"
-    data = load("data/raw/scaling_dataset.json" if expanded else DATASET / "judged_cases.json")
+    expanded = dataset in {"expanded", "diverse"}
+    path = {"expanded": "data/raw/scaling_dataset.json", "diverse": "data/raw/optimization_dataset.json"}
+    data = load(path.get(dataset, DATASET / "judged_cases.json"))
     docs = {d["id"]: d for d in [*load("data/processed/documents.json"), *load(DATA / "source_documents.json"),
                                 *load(DOC_PATH), *load(DATASET / "source_documents.json")]}
     if expanded:
         docs.update({d["id"]: d for d in load("data/raw/scaling_source_documents.json")})
+    if dataset == "diverse":
+        docs.update({d["id"]: d for d in load("data/raw/optimization_source_documents.json")})
     return data, docs
 
 

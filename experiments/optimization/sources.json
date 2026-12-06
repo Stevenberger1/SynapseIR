@@ -1,0 +1,246 @@
+{
+  "dev_knowledge": {
+    "source": "https://huggingface.co/datasets/nuhmanpk/dev-knowledge-base",
+    "dataset_license": "mit",
+    "upstream_document_terms_apply": true,
+    "features": [
+      {
+        "name": "title",
+        "dtype": "string"
+      },
+      {
+        "name": "source",
+        "dtype": "string"
+      },
+      {
+        "name": "url",
+        "dtype": "string"
+      },
+      {
+        "name": "category",
+        "dtype": "string"
+      },
+      {
+        "name": "language",
+        "dtype": "string"
+      },
+      {
+        "name": "content",
+        "dtype": "string"
+      },
+      {
+        "name": "chunk_id",
+        "dtype": "int64"
+      },
+      {
+        "name": "chunk_length",
+        "dtype": "int64"
+      },
+      {
+        "name": "last_updated",
+        "dtype": "string"
+      }
+    ],
+    "splits": [
+      {
+        "name": "train",
+        "num_bytes": 401051216,
+        "num_examples": 426107
+      },
+      {
+        "name": "test",
+        "num_bytes": 941198,
+        "num_examples": 1000
+      }
+    ]
+  },
+  "freshstack": {
+    "source": "https://github.com/fresh-stack/freshstack",
+    "license": "CC-BY-SA-4.0 for published datasets",
+    "query_splits": [
+      {
+        "dataset": "freshstack/queries-oct-2024",
+        "config": "angular",
+        "split": "test"
+      },
+      {
+        "dataset": "freshstack/queries-oct-2024",
+        "config": "godot",
+        "split": "test"
+      },
+      {
+        "dataset": "freshstack/queries-oct-2024",
+        "config": "langchain",
+        "split": "test"
+      },
+      {
+        "dataset": "freshstack/queries-oct-2024",
+        "config": "laravel",
+        "split": "test"
+      },
+      {
+        "dataset": "freshstack/queries-oct-2024",
+        "config": "yolo",
+        "split": "test"
+      }
+    ],
+    "corpus_fields": [
+      "_id",
+      "text",
+      "metadata"
+    ],
+    "sample_query_fields": {
+      "angular": [
+        "query_id",
+        "query_title",
+        "query_text",
+        "nuggets",
+        "answer_id",
+        "answer_text",
+        "metadata"
+      ],
+      "godot": [
+        "query_id",
+        "query_title",
+        "query_text",
+        "nuggets",
+        "answer_id",
+        "answer_text",
+        "metadata"
+      ],
+      "langchain": [
+        "query_id",
+        "query_title",
+        "query_text",
+        "nuggets",
+        "answer_id",
+        "answer_text",
+        "metadata"
+      ],
+      "laravel": [
+        "query_id",
+        "query_title",
+        "query_text",
+        "nuggets",
+        "answer_id",
+        "answer_text",
+        "metadata"
+      ],
+      "yolo": [
+        "query_id",
+        "query_title",
+        "query_text",
+        "nuggets",
+        "answer_id",
+        "answer_text",
+        "metadata"
+      ]
+    },
+    "use": "Methodology and reserved benchmark audit only."
+  },
+  "multiconir": {
+    "source": "https://huggingface.co/datasets/Lux1997/MultiConIR_v2",
+    "license_metadata": null,
+    "domains": [
+      "Books",
+      "Legal Document",
+      "Medical Case",
+      "Movies",
+      "People"
+    ],
+    "fields": {
+      "corpus": [
+        "document_id",
+        "content"
+      ],
+      "queries": [
+        "query_id",
+        "query_content"
+      ],
+      "qrels": [
+        "query_id",
+        "document_id",
+        "label"
+      ]
+    },
+    "use": "Preserve benchmark separation; reproduce the perturbation methodology on original probes."
+  },
+  "quest": {
+    "source": "https://github.com/google-research/language/blob/master/language/quest/README.md",
+    "official_split_sampled": "https://storage.googleapis.com/gresearch/quest/train.jsonl",
+    "rows_inspected": 8,
+    "schema": {
+      "query": "str",
+      "docs": "list",
+      "original_query": "str",
+      "scores": "NoneType",
+      "metadata": "dict"
+    },
+    "metadata_schema": {
+      "template": "str",
+      "domain": "str",
+      "fluency": "list",
+      "meaning": "list",
+      "naturalness": "list",
+      "relevance_ratings": "dict",
+      "evidence_ratings": "dict",
+      "attributions": "dict"
+    },
+    "documents_per_sample": [
+      18,
+      15,
+      19,
+      2,
+      9,
+      19,
+      3,
+      17
+    ],
+    "license_note": "Repository Apache-2.0 statement covers code and models. Training-data reuse was not assumed.",
+    "inspection_only": true
+  },
+  "procis": {
+    "source": "https://github.com/algoprog/ProCIS",
+    "archive": "https://archive.org/details/procis",
+    "archive_license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "fields_by_split": {
+      "test.jsonl": [
+        "post",
+        "thread",
+        "wiki_links",
+        "annotations"
+      ],
+      "dev.jsonl": [
+        "post",
+        "thread",
+        "wiki_links"
+      ],
+      "future_dev.jsonl": [
+        "post",
+        "thread",
+        "wiki_links"
+      ],
+      "train.jsonl": [
+        "post",
+        "thread",
+        "wiki_links"
+      ],
+      "collection.jsonl": [
+        "id",
+        "contents",
+        "wiki"
+      ]
+    },
+    "historical_training_and_evaluation_protocol": "Distinct official splits; Wikipedia probes are kept separate; raw dialogue stays local."
+  },
+  "community_sources": {
+    "stack_overflow": "Use revision-specific Creative Commons terms and attribution; the prototypes publish task paraphrases and provenance.",
+    "github_discussions": "Check the discussion's contribution terms before importing text; public visibility alone supplies no dataset reuse decision.",
+    "github_example": {
+      "url": "https://github.com/pandas-dev/pandas/issues/39122",
+      "role": "Version-sensitive requirement about whether empty inputs affect the concatenated dtype. Use release documentation and executable examples to label it; no discussion text imported."
+    },
+    "ms_marco": "Separate noncommercial research terms; generic retrieval supervision, no requirement-cell judgments.",
+    "coder": "Constraint polarity and topical/compatibility separation motivate probes; no outside training labels consumed."
+  }
+}

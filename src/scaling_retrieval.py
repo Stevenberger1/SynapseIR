@@ -69,7 +69,7 @@ def metrics(rows):
     for row in rows:
         counts["exact_available"] += row["exact_available"]
         counts["alias_available"] += row["alias_available"]
-        for k in (cutoff for cutoff in (1, 10, 20, 40, 50) if cutoff <= limit):
+        for k in (cutoff for cutoff in (1, 10, 20, 40, 50, 100) if cutoff <= limit):
             hits = row["states"][:k]
             counts[f"exact_hit_at_{k}"] += "positive" in hits
             counts[f"known_or_version_alias_hit_at_{k}"] += any(x in {"positive", "version_alias"} for x in hits)

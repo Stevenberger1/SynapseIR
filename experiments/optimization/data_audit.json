@@ -1,0 +1,82 @@
+{
+  "scenarios": 122,
+  "requirements": 48,
+  "docs": 53,
+  "families": 7,
+  "documents_per_family": {
+    "redis-streams": 8,
+    "scikit-learn/scikit-learn": 12,
+    "pgvector/pgvector": 12,
+    "postgresql-17-index-types": 6,
+    "numpy-array-ordering": 10,
+    "cpython-subprocess-apis": 4,
+    "sklearn/sklearn/ensemble/_bagging.py": 1
+  },
+  "candidate_pools": 6,
+  "pool_sizes_by_reuse": [
+    35,
+    26,
+    22,
+    22,
+    13,
+    4
+  ],
+  "most_reused_docs": [
+    [
+      "DecisionTreeClassifier",
+      35
+    ],
+    [
+      "GaussianNB",
+      35
+    ],
+    [
+      "KNeighborsClassifier",
+      35
+    ],
+    [
+      "ExtraTreesClassifier",
+      35
+    ],
+    [
+      "LinearSVC",
+      35
+    ],
+    [
+      "ExtraTreeClassifier",
+      35
+    ],
+    [
+      "RandomForestRegressor",
+      35
+    ],
+    [
+      "LogisticRegression",
+      35
+    ],
+    [
+      "MultinomialNB",
+      35
+    ],
+    [
+      "BaggingClassifier",
+      35
+    ]
+  ],
+  "domains": {
+    "ml": 35,
+    "vector": 22,
+    "redis": 22,
+    "postgresql": 4,
+    "numpy": 26,
+    "python": 13
+  },
+  "eligible_flips": {
+    "train": 72,
+    "development": 29
+  },
+  "flips_with_contradiction": {
+    "train": 4,
+    "development": 0
+  }
+}

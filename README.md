@@ -1,10 +1,40 @@
 # SynapseIR
 
-SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest milestone repairs Qwen's training coverage, adds source families, and measures open retrieval and reranking with versioned documentation. [Scaling results](reports/scaling_milestone.md) · [First Qwen research results](reports/qwen_research.md) · [Data and evidence milestone](reports/next_milestone.md)
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest experiments compare independent dense retrieval, the specialized Qwen 4B reranker, and compact ranking objectives. [Optimization results](reports/optimization_milestone.md) · [Scaling results](reports/scaling_milestone.md) · [First Qwen research results](reports/qwen_research.md)
 
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.
+
+## Reproduce the optimization experiments
+
+These commands use the local scaling artifacts and reserve external benchmark partitions. Prepare the expanded profiles on Python 3.11 with NumPy 2.4.6. Use the SQLite and ProCIS references from the resulting local data. Rebuild fixed-name retrieval outputs in a disposable checkout to preserve the published predictions.
+
+```text
+python -m scripts.audit_optimization_sources
+python -m scripts.build_optimization_expansion
+python -m src.optimization_data
+python -m src.optimization_retrieval lexical
+```
+
+Use a single visible GPU and a per-task wall-clock limit for model work. The dense commands index every parent independently of lexical ranking. Their default layout uses two bounded views where possible. Store the binary indexes under `data/raw/optimization_indexes/` and use `--read-index` to reuse them.
+
+```text
+python -m src.optimization_retrieval dense --model bge
+python -m src.optimization_retrieval dense --model qwen-embedding
+python -m src.optimization_retrieval rerank --pool qwen-embedding-hybrid
+python -m src.optimization_rank baseline --tag reproduced-compact
+python -m src.optimization_rank baseline --model qwen-reranker-4b --limit 25 --tag reproduced-4b-a
+python -m src.optimization_rank baseline --model qwen-reranker-4b --offset 25 --limit 25 --tag reproduced-4b-b
+python -m src.optimization_rank train --method list --tag reproduced-list
+python -m src.optimization_rank train --method list --supervision flip --tag reproduced-flip
+python -m src.optimization_embedding flip
+python -m src.optimization_retrieval dense --model bge --adapter data/raw/optimization_adapters/bge-flip --tag adapt-flip
+python -m scripts.summarize_optimization
+python -m unittest discover -s tests -v
+```
+
+Use fresh tags for training repeats. The analysis command reads the committed experimental tags.
 
 ## Reproduce the scaling milestone
 

@@ -1,0 +1,165 @@
+{
+  "cases": [
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xack",
+      "source_url": "https://redis.io/docs/latest/commands/xack/",
+      "requirement": "Wait for work when no new stream items are available.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "3ac13260a494",
+      "document": "LogisticRegression",
+      "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/linear_model/_logistic.py#L829",
+      "requirement": "Allow fitting across multiple workers.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xack",
+      "source_url": "https://redis.io/docs/latest/commands/xack/",
+      "requirement": "Inspect or track entries pending acknowledgment in a consumer group.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "source_url": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+      "requirement": "Return indices for use when accessing associated arrays.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xack",
+      "source_url": "https://redis.io/docs/latest/commands/xack/",
+      "requirement": "Bound the number of returned or claimed entries for an operation.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "3ac13260a494",
+      "document": "SVC",
+      "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L614",
+      "requirement": "Allow fitting across multiple workers.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xack",
+      "source_url": "https://redis.io/docs/latest/commands/xack/",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "0cf1b95cb855",
+      "document": "pg-querying",
+      "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#querying",
+      "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xpending",
+      "source_url": "https://redis.io/docs/latest/commands/xpending/",
+      "requirement": "Wait for work when no new stream items are available.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xautoclaim",
+      "source_url": "https://redis.io/docs/latest/commands/xautoclaim/",
+      "requirement": "Wait for work when no new stream items are available.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "3ac13260a494",
+      "document": "DecisionTreeClassifier",
+      "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L704",
+      "requirement": "Allow fitting across multiple workers.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xrange",
+      "source_url": "https://redis.io/docs/latest/commands/xrange/",
+      "requirement": "Read the ID range starting at the highest ID.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xack",
+      "source_url": "https://redis.io/docs/latest/commands/xack/",
+      "requirement": "Query stream entries or pending records within an ID range.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "0cf1b95cb855",
+      "document": "pg-hnsw",
+      "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+      "requirement": "Provide a limited nearest-neighbor query over floating-point vectors.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "54641901d2db",
+      "document": "pg-hnsw",
+      "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+      "requirement": "Document faster approximate-index builds than HNSW.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "0cf1b95cb855",
+      "document": "pg-indexing-subvectors",
+      "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#indexing-subvectors",
+      "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xpending",
+      "source_url": "https://redis.io/docs/latest/commands/xpending/",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "source_url": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+      "requirement": "Rearrange the existing array in place.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "source_url": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+      "requirement": "Read the completed child's standard output as returned data.",
+      "label": null,
+      "evidence": null
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:sort",
+      "source_url": "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+      "requirement": "Return indices for use when accessing associated arrays.",
+      "label": null,
+      "evidence": null
+    }
+  ],
+  "status": "High-ranked training candidates with uncertain source labels. Independent review pending."
+}

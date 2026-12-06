@@ -1,0 +1,91 @@
+{
+  "real_question_prototypes": [
+    {
+      "id": "so-columns",
+      "source": "https://stackoverflow.com/questions/42909716",
+      "queries": [
+        "Dana: I have two equally long NumPy vectors.\nLee: Use one vector per output column. The rows should pair up by their positions."
+      ],
+      "candidate_ids": [
+        "numpy-join:column_stack",
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:hstack",
+        "numpy-join:vstack"
+      ],
+      "positive_ids": [
+        "numpy-join:column_stack",
+        "numpy-join:stack"
+      ]
+    },
+    {
+      "id": "so-extra-axis",
+      "source": "https://stackoverflow.com/questions/43673093",
+      "queries": [
+        "Lee: Each API response is already represented by an array of the same shape.\nDana: Build one result with a separate dimension for the response number. We need to choose where that dimension appears."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack"
+      ],
+      "positive_ids": [
+        "numpy-join:stack"
+      ]
+    }
+  ],
+  "artificial_documents": {
+    "probe-axis-added": {
+      "title": "Joining equal-sized inputs",
+      "text": "Given two arrays of the same shape, the operation creates a new axis whose position the caller chooses."
+    },
+    "probe-axis-reused": {
+      "title": "Joining equal-sized inputs",
+      "text": "Given two arrays of the same shape, the operation joins along an existing axis whose position the caller chooses."
+    }
+  },
+  "artificial_controls": [
+    {
+      "id": "controlled-0",
+      "queries": [
+        "Group arrays along a new dimension at a chosen position."
+      ],
+      "candidate_ids": [
+        "probe-axis-added",
+        "probe-axis-reused"
+      ],
+      "positive_ids": [
+        "probe-axis-added"
+      ]
+    },
+    {
+      "id": "controlled-1",
+      "queries": [
+        "Group arrays along a dimension that already exists at a chosen position."
+      ],
+      "candidate_ids": [
+        "probe-axis-added",
+        "probe-axis-reused"
+      ],
+      "positive_ids": [
+        "probe-axis-reused"
+      ]
+    },
+    {
+      "id": "controlled-2",
+      "queries": [
+        "Add a dimension to group the arrays. The caller specifies its position."
+      ],
+      "candidate_ids": [
+        "probe-axis-added",
+        "probe-axis-reused"
+      ],
+      "positive_ids": [
+        "probe-axis-added"
+      ]
+    }
+  ],
+  "scope": "Prototype factual paraphrases and artificial documents for diagnostics only. Their families also appear in the training survey."
+}

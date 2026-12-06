@@ -1,0 +1,105 @@
+{
+  "cases": [
+    {
+      "id": "wiki-flip-0-0",
+      "queries": [
+        "Amir: We need an electoral system described in a reference article.\nDana: The procedure should use ballots and a definite method for allocating seats.\nNoa: Choose exactly one winner while allowing a voter to support several people."
+      ],
+      "candidate_ids": [
+        "wiki:approval voting",
+        "wiki:single transferable vote",
+        "wiki:tactical voting"
+      ],
+      "positive_ids": [
+        "wiki:approval voting"
+      ]
+    },
+    {
+      "id": "wiki-flip-0-1",
+      "queries": [
+        "Amir: We need an electoral system described in a reference article.\nDana: The procedure should use ballots and a definite method for allocating seats.\nNoa: Choose representatives for a multi-seat district proportionally using ranked ballots."
+      ],
+      "candidate_ids": [
+        "wiki:approval voting",
+        "wiki:single transferable vote",
+        "wiki:tactical voting"
+      ],
+      "positive_ids": [
+        "wiki:single transferable vote"
+      ]
+    },
+    {
+      "id": "wiki-combined-0",
+      "queries": [
+        "Amir: We need an electoral system described in a reference article.\nDana: The procedure should use ballots and a definite method for allocating seats.\nNoa: Choose exactly one winner while allowing a voter to support several people. Choose representatives for a multi-seat district proportionally using ranked ballots. Both constraints must be shown in the same article."
+      ],
+      "candidate_ids": [
+        "wiki:approval voting",
+        "wiki:single transferable vote",
+        "wiki:tactical voting"
+      ],
+      "positive_ids": []
+    },
+    {
+      "id": "wiki-flip-1-0",
+      "queries": [
+        "Dana: We are checking a Wikipedia reference for our statistics application.\nLee: Our data has a lot of variation and we need a clear distinction between the candidate articles.\nNoa: Define the dispersion measure where a low value indicates that observations cluster around the mean."
+      ],
+      "candidate_ids": [
+        "wiki:standard deviation",
+        "wiki:algorithms for calculating variance",
+        "wiki:arithmetic mean",
+        "wiki:statistics"
+      ],
+      "positive_ids": [
+        "wiki:standard deviation"
+      ]
+    },
+    {
+      "id": "wiki-flip-1-1",
+      "queries": [
+        "Dana: We are checking a Wikipedia reference for our statistics application.\nLee: Our data has a lot of variation and we need a clear distinction between the candidate articles.\nNoa: Explain why a method for computing dispersion can have numerical error and arithmetic overflow at large values."
+      ],
+      "candidate_ids": [
+        "wiki:standard deviation",
+        "wiki:algorithms for calculating variance",
+        "wiki:arithmetic mean",
+        "wiki:statistics"
+      ],
+      "positive_ids": [
+        "wiki:algorithms for calculating variance"
+      ]
+    },
+    {
+      "id": "wiki-flip-2-0",
+      "queries": [
+        "Dana: We need a programming language reference for a comparative technical discussion.\nLee: Consider languages that can support an object-oriented program.\nNoa: The deciding criterion is support for contracts as part of the language together with synchronous task communication."
+      ],
+      "candidate_ids": [
+        "wiki:ada (programming language)",
+        "wiki:java (programming language)",
+        "wiki:logo (programming language)",
+        "wiki:python (programming language)"
+      ],
+      "positive_ids": [
+        "wiki:ada (programming language)"
+      ]
+    },
+    {
+      "id": "wiki-flip-2-1",
+      "queries": [
+        "Dana: We need a programming language reference for a comparative technical discussion.\nLee: Consider languages that can support an object-oriented program.\nNoa: The deciding criterion is an explicit aim to reduce implementation dependencies and let application code run across platforms."
+      ],
+      "candidate_ids": [
+        "wiki:ada (programming language)",
+        "wiki:java (programming language)",
+        "wiki:logo (programming language)",
+        "wiki:python (programming language)"
+      ],
+      "positive_ids": [
+        "wiki:java (programming language)"
+      ]
+    }
+  ],
+  "scope": "Paired Wikipedia requirement changes and combined constraints. Source verified positive anchors; no-answer provisional within the listed pool."
+}

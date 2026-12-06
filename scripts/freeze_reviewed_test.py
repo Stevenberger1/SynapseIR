@@ -70,19 +70,29 @@ def main():
     cases = payload["cases"]
     if not cases or not payload["annotated_source_families_reviewed"]:
         parser.error("Provide a nonempty independently adjudicated set and confirm source-family review")
-    dataset, source_documents = data_sources("expanded" if (ROOT / "data/raw/scaling_dataset.json").is_file() else "first")
+    available = (("diverse", "data/raw/optimization_dataset.json"), ("expanded", "data/raw/scaling_dataset.json"))
+    cohort = next((tag for tag, path in available if (ROOT / path).is_file()), "first")
+    dataset, source_documents = data_sources(cohort)
     old = list(source_documents.values())
     text = {normalized(row["text"]).casefold() for row in old}
     if (ROOT / "experiments/scaling/training_expansion.json").is_file():
         old.extend(load("experiments/scaling/training_expansion.json")["documents"])
     if (ROOT / "experiments/scaling/official_source_manifest.json").is_file():
         old.extend(load("experiments/scaling/official_source_manifest.json")["sources"])
+    if (ROOT / "experiments/optimization/expansion.json").is_file():
+        old.extend(load("experiments/optimization/expansion.json")["sources"])
+    if (ROOT / "data/optimization/sqlite_challenge.json").is_file():
+        old.append({"url": "https://www.sqlite.org/json1.html"})
     docs = {source_key(row[k]) for row in old for k in ("url", "source_url") if k in row}
     cohorts = [*dataset["train"], *(row for rows in dataset["evaluation"].values() for row in rows)]
     queries = {normalized(q).casefold() for row in cohorts for q in row["queries"]}
     for packet in ("data/scaling/blind_api_review.json", "data/scaling/blind_task_first_development.json"):
         if (ROOT / packet).is_file():
             queries.update(normalized(row["conversation"]).casefold() for row in load(packet)["cases"])
+    for packet in ("data/optimization/sqlite_challenge.json", "data/optimization/wikipedia_challenge.json",
+                   "data/optimization/blind_expanded_review.json", "data/optimization/blind_counterfactual_review.json"):
+        if (ROOT / packet).is_file():
+            queries.update(normalized(q).casefold() for row in load(packet)["cases"] for q in row["queries"])
     ids = set()
     for case in cases:
         if not case["id"] or case["id"] in ids:

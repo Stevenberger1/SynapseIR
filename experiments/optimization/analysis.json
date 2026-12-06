@@ -1,0 +1,1552 @@
+{
+  "nli_disagreements_by_domain": {
+    "pg17": {
+      "supported->unknown": 6,
+      "unknown->supported": 2,
+      "unknown->contradicted": 1,
+      "contradicted->unknown": 1
+    },
+    "redis": {
+      "unknown->supported": 32,
+      "unknown->contradicted": 3,
+      "supported->unknown": 1
+    }
+  },
+  "retrieval": {
+    "bge-adapt-flip": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 1,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 4,
+      "known_or_version_alias_hit_at_10": 20,
+      "known_positive_macro_recall_at_10": 0.08,
+      "exact_hit_at_20": 7,
+      "known_or_version_alias_hit_at_20": 25,
+      "known_positive_macro_recall_at_20": 0.14,
+      "exact_hit_at_40": 18,
+      "known_or_version_alias_hit_at_40": 35,
+      "known_positive_macro_recall_at_40": 0.36000000000000004,
+      "exact_hit_at_50": 25,
+      "known_or_version_alias_hit_at_50": 39,
+      "known_positive_macro_recall_at_50": 0.48000000000000015,
+      "exact_hit_at_100": 37,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7400000000000003,
+      "unjudged_top_one": 49
+    },
+    "bge-adapt-lexical": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 1,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 4,
+      "known_or_version_alias_hit_at_10": 20,
+      "known_positive_macro_recall_at_10": 0.08,
+      "exact_hit_at_20": 7,
+      "known_or_version_alias_hit_at_20": 25,
+      "known_positive_macro_recall_at_20": 0.14,
+      "exact_hit_at_40": 19,
+      "known_or_version_alias_hit_at_40": 36,
+      "known_positive_macro_recall_at_40": 0.37000000000000005,
+      "exact_hit_at_50": 25,
+      "known_or_version_alias_hit_at_50": 39,
+      "known_positive_macro_recall_at_50": 0.48000000000000015,
+      "exact_hit_at_100": 38,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7600000000000003,
+      "unjudged_top_one": 49
+    },
+    "bge-hybrid-adapt-flip": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 10,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 10,
+      "known_or_version_alias_hit_at_10": 32,
+      "known_positive_macro_recall_at_10": 0.19999999999999998,
+      "exact_hit_at_20": 19,
+      "known_or_version_alias_hit_at_20": 38,
+      "known_positive_macro_recall_at_20": 0.37000000000000005,
+      "exact_hit_at_40": 40,
+      "known_or_version_alias_hit_at_40": 46,
+      "known_positive_macro_recall_at_40": 0.7800000000000004,
+      "exact_hit_at_50": 45,
+      "known_or_version_alias_hit_at_50": 49,
+      "known_positive_macro_recall_at_50": 0.8900000000000005,
+      "exact_hit_at_100": 49,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.9800000000000005,
+      "unjudged_top_one": 40
+    },
+    "bge-hybrid-adapt-lexical": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 11,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 10,
+      "known_or_version_alias_hit_at_10": 32,
+      "known_positive_macro_recall_at_10": 0.19999999999999998,
+      "exact_hit_at_20": 20,
+      "known_or_version_alias_hit_at_20": 38,
+      "known_positive_macro_recall_at_20": 0.39000000000000007,
+      "exact_hit_at_40": 40,
+      "known_or_version_alias_hit_at_40": 46,
+      "known_positive_macro_recall_at_40": 0.7800000000000004,
+      "exact_hit_at_50": 45,
+      "known_or_version_alias_hit_at_50": 49,
+      "known_positive_macro_recall_at_50": 0.8900000000000005,
+      "exact_hit_at_100": 49,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.9800000000000005,
+      "unjudged_top_one": 39
+    },
+    "bge-hybrid": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 11,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 10,
+      "known_or_version_alias_hit_at_10": 32,
+      "known_positive_macro_recall_at_10": 0.19999999999999998,
+      "exact_hit_at_20": 19,
+      "known_or_version_alias_hit_at_20": 38,
+      "known_positive_macro_recall_at_20": 0.37000000000000005,
+      "exact_hit_at_40": 41,
+      "known_or_version_alias_hit_at_40": 46,
+      "known_positive_macro_recall_at_40": 0.8000000000000004,
+      "exact_hit_at_50": 45,
+      "known_or_version_alias_hit_at_50": 49,
+      "known_positive_macro_recall_at_50": 0.8900000000000005,
+      "exact_hit_at_100": 49,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.9800000000000005,
+      "unjudged_top_one": 39
+    },
+    "bge-requirements-adapt-flip": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 0,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 4,
+      "known_or_version_alias_hit_at_10": 19,
+      "known_positive_macro_recall_at_10": 0.08,
+      "exact_hit_at_20": 4,
+      "known_or_version_alias_hit_at_20": 24,
+      "known_positive_macro_recall_at_20": 0.08,
+      "exact_hit_at_40": 12,
+      "known_or_version_alias_hit_at_40": 35,
+      "known_positive_macro_recall_at_40": 0.23999999999999996,
+      "exact_hit_at_50": 18,
+      "known_or_version_alias_hit_at_50": 38,
+      "known_positive_macro_recall_at_50": 0.34,
+      "exact_hit_at_100": 36,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7200000000000003,
+      "unjudged_top_one": 50
+    },
+    "bge-requirements-adapt-lexical": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 0,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 4,
+      "known_or_version_alias_hit_at_10": 19,
+      "known_positive_macro_recall_at_10": 0.08,
+      "exact_hit_at_20": 4,
+      "known_or_version_alias_hit_at_20": 24,
+      "known_positive_macro_recall_at_20": 0.08,
+      "exact_hit_at_40": 11,
+      "known_or_version_alias_hit_at_40": 35,
+      "known_positive_macro_recall_at_40": 0.21999999999999997,
+      "exact_hit_at_50": 18,
+      "known_or_version_alias_hit_at_50": 38,
+      "known_positive_macro_recall_at_50": 0.34,
+      "exact_hit_at_100": 36,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7200000000000003,
+      "unjudged_top_one": 50
+    },
+    "bge-requirements": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 0,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 4,
+      "known_or_version_alias_hit_at_10": 19,
+      "known_positive_macro_recall_at_10": 0.08,
+      "exact_hit_at_20": 4,
+      "known_or_version_alias_hit_at_20": 24,
+      "known_positive_macro_recall_at_20": 0.08,
+      "exact_hit_at_40": 12,
+      "known_or_version_alias_hit_at_40": 35,
+      "known_positive_macro_recall_at_40": 0.23999999999999996,
+      "exact_hit_at_50": 19,
+      "known_or_version_alias_hit_at_50": 38,
+      "known_positive_macro_recall_at_50": 0.36000000000000004,
+      "exact_hit_at_100": 36,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7200000000000003,
+      "unjudged_top_one": 50
+    },
+    "bge": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 1,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 4,
+      "known_or_version_alias_hit_at_10": 20,
+      "known_positive_macro_recall_at_10": 0.08,
+      "exact_hit_at_20": 7,
+      "known_or_version_alias_hit_at_20": 25,
+      "known_positive_macro_recall_at_20": 0.14,
+      "exact_hit_at_40": 19,
+      "known_or_version_alias_hit_at_40": 36,
+      "known_positive_macro_recall_at_40": 0.37000000000000005,
+      "exact_hit_at_50": 25,
+      "known_or_version_alias_hit_at_50": 39,
+      "known_positive_macro_recall_at_50": 0.48000000000000015,
+      "exact_hit_at_100": 38,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7600000000000003,
+      "unjudged_top_one": 49
+    },
+    "lexical": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 1,
+      "known_or_version_alias_hit_at_1": 15,
+      "known_positive_macro_recall_at_1": 0.02,
+      "exact_hit_at_10": 21,
+      "known_or_version_alias_hit_at_10": 33,
+      "known_positive_macro_recall_at_10": 0.4200000000000001,
+      "exact_hit_at_20": 28,
+      "known_or_version_alias_hit_at_20": 38,
+      "known_positive_macro_recall_at_20": 0.5400000000000001,
+      "exact_hit_at_40": 38,
+      "known_or_version_alias_hit_at_40": 48,
+      "known_positive_macro_recall_at_40": 0.7600000000000003,
+      "exact_hit_at_50": 41,
+      "known_or_version_alias_hit_at_50": 49,
+      "known_positive_macro_recall_at_50": 0.8200000000000004,
+      "exact_hit_at_100": 48,
+      "known_or_version_alias_hit_at_100": 49,
+      "known_positive_macro_recall_at_100": 0.9600000000000005,
+      "unjudged_top_one": 35
+    },
+    "open-rerank-qwen-embedding-hybrid-10": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 12,
+      "known_or_version_alias_hit_at_1": 29,
+      "known_positive_macro_recall_at_1": 0.22999999999999998,
+      "exact_hit_at_10": 22,
+      "known_or_version_alias_hit_at_10": 37,
+      "known_positive_macro_recall_at_10": 0.4300000000000001,
+      "unjudged_top_one": 19
+    },
+    "qwen-embedding-hybrid": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 1,
+      "known_or_version_alias_hit_at_1": 17,
+      "known_positive_macro_recall_at_1": 0.02,
+      "exact_hit_at_10": 22,
+      "known_or_version_alias_hit_at_10": 37,
+      "known_positive_macro_recall_at_10": 0.4300000000000001,
+      "exact_hit_at_20": 36,
+      "known_or_version_alias_hit_at_20": 46,
+      "known_positive_macro_recall_at_20": 0.7000000000000003,
+      "exact_hit_at_40": 42,
+      "known_or_version_alias_hit_at_40": 49,
+      "known_positive_macro_recall_at_40": 0.8400000000000004,
+      "exact_hit_at_50": 43,
+      "known_or_version_alias_hit_at_50": 49,
+      "known_positive_macro_recall_at_50": 0.8600000000000004,
+      "exact_hit_at_100": 49,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.9800000000000005,
+      "unjudged_top_one": 33
+    },
+    "qwen-embedding-requirements": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 0,
+      "known_or_version_alias_hit_at_1": 5,
+      "known_positive_macro_recall_at_1": 0.0,
+      "exact_hit_at_10": 7,
+      "known_or_version_alias_hit_at_10": 23,
+      "known_positive_macro_recall_at_10": 0.14,
+      "exact_hit_at_20": 13,
+      "known_or_version_alias_hit_at_20": 31,
+      "known_positive_macro_recall_at_20": 0.25999999999999995,
+      "exact_hit_at_40": 22,
+      "known_or_version_alias_hit_at_40": 41,
+      "known_positive_macro_recall_at_40": 0.4400000000000001,
+      "exact_hit_at_50": 24,
+      "known_or_version_alias_hit_at_50": 41,
+      "known_positive_macro_recall_at_50": 0.48000000000000015,
+      "exact_hit_at_100": 35,
+      "known_or_version_alias_hit_at_100": 48,
+      "known_positive_macro_recall_at_100": 0.7000000000000003,
+      "unjudged_top_one": 45
+    },
+    "qwen-embedding": {
+      "cases": 50,
+      "exact_available": 50,
+      "alias_available": 50,
+      "exact_hit_at_1": 1,
+      "known_or_version_alias_hit_at_1": 7,
+      "known_positive_macro_recall_at_1": 0.02,
+      "exact_hit_at_10": 14,
+      "known_or_version_alias_hit_at_10": 25,
+      "known_positive_macro_recall_at_10": 0.27999999999999997,
+      "exact_hit_at_20": 17,
+      "known_or_version_alias_hit_at_20": 36,
+      "known_positive_macro_recall_at_20": 0.33,
+      "exact_hit_at_40": 29,
+      "known_or_version_alias_hit_at_40": 45,
+      "known_positive_macro_recall_at_40": 0.5800000000000002,
+      "exact_hit_at_50": 30,
+      "known_or_version_alias_hit_at_50": 46,
+      "known_positive_macro_recall_at_50": 0.6000000000000002,
+      "exact_hit_at_100": 39,
+      "known_or_version_alias_hit_at_100": 50,
+      "known_positive_macro_recall_at_100": 0.7800000000000004,
+      "unjudged_top_one": 39
+    }
+  },
+  "runs": {
+    "specialized-4b": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.98,
+        "partial_accuracy": 0.9848484848484849,
+        "ndcg_at_10": 0.9898250444825432,
+        "coverage_at_1": 0.99,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [
+          "3727e82ee113",
+          "3dc99afdd2ed",
+          "f589eae8a7ff",
+          "a1e47d2d63d0",
+          "e57463bf206b"
+        ],
+        "regressions": [
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": 0.08,
+        "descriptive_cluster_bootstrap_95": [
+          -0.047619047619047616,
+          0.26785714285714285
+        ]
+      },
+      "runtime_seconds": 95.30564743466675,
+      "peak_mib": 7891.50439453125,
+      "scope_corrected_full_at_one": 0.98
+    },
+    "aggregate-06-mean": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.78,
+        "partial_accuracy": 0.8282828282828283,
+        "ndcg_at_10": 0.917490068830699,
+        "coverage_at_1": 0.85,
+        "contradiction_at_1": 0.04
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "47f028997e6a",
+          "10c21c4b1277",
+          "14aff233cfdc",
+          "876082430e81",
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.12,
+        "descriptive_cluster_bootstrap_95": [
+          -0.2833333333333333,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.8,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 35,
+        "zero_correct_accepts": 37,
+        "calibrated_wrong_full_pool_accepts": 11,
+        "calibrated_withheld_false_accepts": 19,
+        "zero_withheld_false_accepts": 23,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 12,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 0.46875,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 0.03125,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 0.46875,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 0.46875,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 0.46875,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 0.46875
+        }
+      },
+      "counterfactual": {},
+      "runtime_seconds": 35.10284817405045,
+      "peak_mib": 1319.49853515625,
+      "candidate_exposures_per_epoch": null,
+      "training_loss": null
+    },
+    "aggregate-06-min": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.7,
+        "partial_accuracy": 0.807070707070707,
+        "ndcg_at_10": 0.8895380564687281,
+        "coverage_at_1": 0.8066666666666666,
+        "contradiction_at_1": 0.08
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "47f028997e6a",
+          "14aff233cfdc",
+          "876082430e81",
+          "e986c498d587",
+          "within-ml-02",
+          "within-ml-08",
+          "within-ml-09",
+          "within-ml-10",
+          "within-ml-12"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.2,
+        "descriptive_cluster_bootstrap_95": [
+          -0.34615384615384615,
+          -0.023809523809523808
+        ]
+      },
+      "scope_corrected_full_at_one": 0.72,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 24,
+        "zero_correct_accepts": 24,
+        "calibrated_wrong_full_pool_accepts": 10,
+        "calibrated_withheld_false_accepts": 19,
+        "zero_withheld_false_accepts": 7,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": -1.75,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": -2.125,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 1.0,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 1.0,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 1.0,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 1.0
+        }
+      },
+      "counterfactual": {},
+      "runtime_seconds": 35.10284817405045,
+      "peak_mib": 1319.49853515625,
+      "candidate_exposures_per_epoch": null,
+      "training_loss": null
+    },
+    "aggregate-06-softmin": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.76,
+        "partial_accuracy": 0.8282828282828283,
+        "ndcg_at_10": 0.904212571354143,
+        "coverage_at_1": 0.8333333333333334,
+        "contradiction_at_1": 0.06
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "47f028997e6a",
+          "14aff233cfdc",
+          "876082430e81",
+          "e986c498d587",
+          "within-ml-08",
+          "within-ml-10"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.14,
+        "descriptive_cluster_bootstrap_95": [
+          -0.25806451612903225,
+          -0.023809523809523808
+        ]
+      },
+      "scope_corrected_full_at_one": 0.78,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 29,
+        "zero_correct_accepts": 29,
+        "calibrated_wrong_full_pool_accepts": 8,
+        "calibrated_withheld_false_accepts": 9,
+        "zero_withheld_false_accepts": 9,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 5,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": -0.07997608184814453,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 0.13482671976089478,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 0.13482671976089478,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 0.13482671976089478,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 0.13482671976089478,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 0.13482671976089478
+        }
+      },
+      "counterfactual": {},
+      "runtime_seconds": 35.10284817405045,
+      "peak_mib": 1319.49853515625,
+      "candidate_exposures_per_epoch": null,
+      "training_loss": null
+    },
+    "diverse-list-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.9,
+        "partial_accuracy": 0.9747474747474747,
+        "ndcg_at_10": 0.9644192785105772,
+        "coverage_at_1": 0.9166666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 39,
+        "zero_correct_accepts": 45,
+        "calibrated_wrong_full_pool_accepts": 5,
+        "calibrated_withheld_false_accepts": 15,
+        "zero_withheld_false_accepts": 39,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.375,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.0,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.4375,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.375,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.375,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.375
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 16,
+        "cases": 29
+      },
+      "runtime_seconds": 43.72378454403952,
+      "peak_mib": 8423.58251953125,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.8423332290937348
+    },
+    "exposure-3-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.9,
+        "partial_accuracy": 0.9747474747474747,
+        "ndcg_at_10": 0.964382270481827,
+        "coverage_at_1": 0.9166666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 40,
+        "zero_correct_accepts": 45,
+        "calibrated_wrong_full_pool_accepts": 5,
+        "calibrated_withheld_false_accepts": 14,
+        "zero_withheld_false_accepts": 42,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.5625,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.375,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.3125,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 4.3125,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 4.3125,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.5625
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 15,
+        "cases": 29
+      },
+      "runtime_seconds": 109.37834992120042,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.8125457125004485
+    },
+    "exposure-3-epoch-2": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.86,
+        "partial_accuracy": 0.9494949494949495,
+        "ndcg_at_10": 0.9539018315958215,
+        "coverage_at_1": 0.8966666666666666,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.04,
+        "descriptive_cluster_bootstrap_95": [
+          -0.08333333333333333,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.88,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 38,
+        "zero_correct_accepts": 43,
+        "calibrated_wrong_full_pool_accepts": 7,
+        "calibrated_withheld_false_accepts": 13,
+        "zero_withheld_false_accepts": 38,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 9,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 2.875,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 4.25,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.25,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 4.25,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 4.25,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 4.25
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 16,
+        "cases": 29
+      },
+      "runtime_seconds": 109.37834992120042,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.6559041403557381
+    },
+    "exposure-3-epoch-3": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.88,
+        "partial_accuracy": 0.9595959595959596,
+        "ndcg_at_10": 0.9589126126051991,
+        "coverage_at_1": 0.9066666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.02,
+        "descriptive_cluster_bootstrap_95": [
+          -0.06,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.9,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 39,
+        "zero_correct_accepts": 44,
+        "calibrated_wrong_full_pool_accepts": 6,
+        "calibrated_withheld_false_accepts": 16,
+        "zero_withheld_false_accepts": 33,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 12,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 2.5,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 2.6875,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.3125,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 2.6875,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 2.6875,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 2.6875
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 16,
+        "cases": 29
+      },
+      "runtime_seconds": 109.37834992120042,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.5336645321092672
+    },
+    "flip-control-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.88,
+        "partial_accuracy": 0.9646464646464646,
+        "ndcg_at_10": 0.9591920322059926,
+        "coverage_at_1": 0.9066666666666666,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.02,
+        "descriptive_cluster_bootstrap_95": [
+          -0.05555555555555555,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.9,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 39,
+        "zero_correct_accepts": 44,
+        "calibrated_wrong_full_pool_accepts": 6,
+        "calibrated_withheld_false_accepts": 15,
+        "zero_withheld_false_accepts": 39,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.0625,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.0625,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.25,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.4375,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.4375,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.4375
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 15,
+        "cases": 29
+      },
+      "runtime_seconds": 43.16652301698923,
+      "peak_mib": 8424.02197265625,
+      "candidate_exposures_per_epoch": 121,
+      "training_loss": 0.728416005192331
+    },
+    "flip-training-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.9,
+        "partial_accuracy": 0.9747474747474747,
+        "ndcg_at_10": 0.964310070376073,
+        "coverage_at_1": 0.9166666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 40,
+        "zero_correct_accepts": 45,
+        "calibrated_wrong_full_pool_accepts": 5,
+        "calibrated_withheld_false_accepts": 15,
+        "zero_withheld_false_accepts": 40,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.0,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.0,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.125,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.0,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.0,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.0
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 15,
+        "cases": 29
+      },
+      "runtime_seconds": 43.15394289698452,
+      "peak_mib": 8424.06298828125,
+      "candidate_exposures_per_epoch": 121,
+      "training_loss": 0.7625686971651804
+    },
+    "graded-seed-13-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.92,
+        "partial_accuracy": 0.9797979797979798,
+        "ndcg_at_10": 0.9718915371228666,
+        "coverage_at_1": 0.9366666666666666,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [
+          "3727e82ee113",
+          "3dc99afdd2ed"
+        ],
+        "regressions": [
+          "b3eb1e6b80b9"
+        ],
+        "group_count": 6,
+        "rank_one_delta": 0.02,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0.05555555555555555
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 43,
+        "zero_correct_accepts": 46,
+        "calibrated_wrong_full_pool_accepts": 4,
+        "calibrated_withheld_false_accepts": 13,
+        "zero_withheld_false_accepts": 48,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 10,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.75,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.5,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.75,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.75
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 15,
+        "cases": 29
+      },
+      "runtime_seconds": 43.29594904370606,
+      "peak_mib": 8424.03955078125,
+      "candidate_exposures_per_epoch": 117,
+      "training_loss": 1.2018131608945422
+    },
+    "graded-seed-7-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.94,
+        "partial_accuracy": 0.98989898989899,
+        "ndcg_at_10": 0.977961576044247,
+        "coverage_at_1": 0.95,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [
+          "3dc99afdd2ed",
+          "a1e47d2d63d0",
+          "e57463bf206b"
+        ],
+        "regressions": [
+          "b3eb1e6b80b9"
+        ],
+        "group_count": 6,
+        "rank_one_delta": 0.04,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0.1111111111111111
+        ]
+      },
+      "scope_corrected_full_at_one": 0.94,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 44,
+        "zero_correct_accepts": 47,
+        "calibrated_wrong_full_pool_accepts": 3,
+        "calibrated_withheld_false_accepts": 13,
+        "zero_withheld_false_accepts": 48,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 10,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.6875,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.6875,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.6875,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.6875,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.6875
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 17,
+        "cases": 29
+      },
+      "runtime_seconds": 43.213271820917726,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 117,
+      "training_loss": 1.0826869000059862
+    },
+    "lr-high-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.88,
+        "partial_accuracy": 0.9595959595959596,
+        "ndcg_at_10": 0.9590377348128486,
+        "coverage_at_1": 0.9066666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.02,
+        "descriptive_cluster_bootstrap_95": [
+          -0.06,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.9,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 37,
+        "zero_correct_accepts": 44,
+        "calibrated_wrong_full_pool_accepts": 6,
+        "calibrated_withheld_false_accepts": 17,
+        "zero_withheld_false_accepts": 29,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 13,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 2.5,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 2.5,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.0625,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.0,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.0,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 2.375
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 16,
+        "cases": 29
+      },
+      "runtime_seconds": 43.78913821419701,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.801223620339038
+    },
+    "lr-low-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.88,
+        "partial_accuracy": 0.9595959595959596,
+        "ndcg_at_10": 0.9588275669046176,
+        "coverage_at_1": 0.9066666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.02,
+        "descriptive_cluster_bootstrap_95": [
+          -0.06,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.9,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 39,
+        "zero_correct_accepts": 44,
+        "calibrated_wrong_full_pool_accepts": 6,
+        "calibrated_withheld_false_accepts": 14,
+        "zero_withheld_false_accepts": 42,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.75,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.6875,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.4375,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.75,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.75
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 14,
+        "cases": 29
+      },
+      "runtime_seconds": 43.63423285912722,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.8201187524569428
+    },
+    "objective-graded-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.92,
+        "partial_accuracy": 0.9797979797979798,
+        "ndcg_at_10": 0.9719804516431554,
+        "coverage_at_1": 0.9366666666666666,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [
+          "3dc99afdd2ed",
+          "e57463bf206b"
+        ],
+        "regressions": [
+          "b3eb1e6b80b9"
+        ],
+        "group_count": 6,
+        "rank_one_delta": 0.02,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0.05555555555555555
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 43,
+        "zero_correct_accepts": 46,
+        "calibrated_wrong_full_pool_accepts": 4,
+        "calibrated_withheld_false_accepts": 13,
+        "zero_withheld_false_accepts": 48,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 10,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.75,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.75,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.75,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.6875
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 17,
+        "cases": 29
+      },
+      "runtime_seconds": 43.65598905598745,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 1.2283928838248055
+    },
+    "objective-joint-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.9343434343434344,
+        "ndcg_at_10": 0.9473721380196979,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "876082430e81",
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.06,
+        "descriptive_cluster_bootstrap_95": [
+          -0.12903225806451613,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.86,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 34,
+        "zero_correct_accepts": 34,
+        "calibrated_wrong_full_pool_accepts": 8,
+        "calibrated_withheld_false_accepts": 15,
+        "zero_withheld_false_accepts": 11,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 12,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": -0.9375,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": -1.0625,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 0.125,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 0.375,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": -1.0625,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": -1.0625
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 14,
+        "cases": 29
+      },
+      "runtime_seconds": 43.774418860673904,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.7358435850797428
+    },
+    "objective-list-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.9,
+        "partial_accuracy": 0.9747474747474747,
+        "ndcg_at_10": 0.9644192785105772,
+        "coverage_at_1": 0.9166666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 40,
+        "zero_correct_accepts": 45,
+        "calibrated_wrong_full_pool_accepts": 5,
+        "calibrated_withheld_false_accepts": 14,
+        "zero_withheld_false_accepts": 42,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 10,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.375,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.625,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.375,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.625,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.625,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.625
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 15,
+        "cases": 29
+      },
+      "runtime_seconds": 43.7071588402614,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.8130353791445183
+    },
+    "objective-pair-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.88,
+        "partial_accuracy": 0.9595959595959596,
+        "ndcg_at_10": 0.9588645749333677,
+        "coverage_at_1": 0.9066666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.02,
+        "descriptive_cluster_bootstrap_95": [
+          -0.06,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.9,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 38,
+        "zero_correct_accepts": 44,
+        "calibrated_wrong_full_pool_accepts": 6,
+        "calibrated_withheld_false_accepts": 14,
+        "zero_withheld_false_accepts": 42,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 11,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.875,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.6875,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.5625,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.875,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.875,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.875
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 15,
+        "cases": 29
+      },
+      "runtime_seconds": 43.76478141406551,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 0.32436945392206934
+    },
+    "objective-point-epoch-1": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.9343434343434344,
+        "ndcg_at_10": 0.9474953864813651,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "876082430e81",
+          "e986c498d587"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.06,
+        "descriptive_cluster_bootstrap_95": [
+          -0.12903225806451613,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.86,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 35,
+        "zero_correct_accepts": 21,
+        "calibrated_wrong_full_pool_accepts": 8,
+        "calibrated_withheld_false_accepts": 16,
+        "zero_withheld_false_accepts": 5,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 13,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": -1.8125,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": -2.0,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": -0.8125,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": -0.9375,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": -2.0,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": -2.0625
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 13,
+        "cases": 29
+      },
+      "runtime_seconds": 43.74578492715955,
+      "peak_mib": 8423.47900390625,
+      "candidate_exposures_per_epoch": 120,
+      "training_loss": 1.00887514402469
+    },
+    "pretrained-06": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.9,
+        "partial_accuracy": 0.9747474747474747,
+        "ndcg_at_10": 0.9644351925837225,
+        "coverage_at_1": 0.9166666666666666,
+        "contradiction_at_1": 0
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0
+        ]
+      },
+      "scope_corrected_full_at_one": 0.92,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 40,
+        "zero_correct_accepts": 45,
+        "calibrated_wrong_full_pool_accepts": 5,
+        "calibrated_withheld_false_accepts": 13,
+        "zero_withheld_false_accepts": 42,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 10,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.75,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.75,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 4.5,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.75,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.75,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.75
+        }
+      },
+      "counterfactual": {
+        "reversals_correct": 14,
+        "cases": 29
+      },
+      "runtime_seconds": 19.111812125891447,
+      "peak_mib": 1319.6083984375,
+      "candidate_exposures_per_epoch": null,
+      "training_loss": null
+    },
+    "scoped-06-scoped": {
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.78,
+        "partial_accuracy": 0.8434343434343434,
+        "ndcg_at_10": 0.9250587739543954,
+        "coverage_at_1": 0.84,
+        "contradiction_at_1": 0.02
+      },
+      "paired": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9",
+          "47f028997e6a",
+          "10c21c4b1277",
+          "876082430e81",
+          "e986c498d587",
+          "2ee01b37e287"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.12,
+        "descriptive_cluster_bootstrap_95": [
+          -0.23214285714285715,
+          -0.021739130434782608
+        ]
+      },
+      "scope_corrected_full_at_one": 0.8,
+      "abstention": {
+        "paired_cases": 50,
+        "calibrated_correct_accepts": 36,
+        "zero_correct_accepts": 39,
+        "calibrated_wrong_full_pool_accepts": 8,
+        "calibrated_withheld_false_accepts": 12,
+        "zero_withheld_false_accepts": 41,
+        "withheld_pools_with_explicit_contradiction": 30,
+        "calibrated_accepts_in_withheld_pools_with_contradiction": 10,
+        "thresholds_by_held_out_topic": {
+          "unseen_kubernetes / We need a Kubernetes controller for an HTTP service whose releases must stay available.": 3.5625,
+          "unseen_kubernetes / We need to host database replicas as a Kubernetes workload.": 3.5625,
+          "unseen_kubernetes / We need to deliver a node-local monitoring agent across our Kubernetes cluster.": 3.5625,
+          "unseen_kubernetes / We need Kubernetes to run a bounded data export workload.": 3.5625,
+          "unseen_kubernetes / We need Kubernetes to run a daily billing report.": 3.5625,
+          "within_scikit_learn / We need a documented scikit-learn estimator for a new tabular prediction workflow.": 3.8125
+        }
+      },
+      "counterfactual": {},
+      "runtime_seconds": 19.22729599289596,
+      "peak_mib": 1319.4296875,
+      "candidate_exposures_per_epoch": null,
+      "training_loss": null
+    }
+  },
+  "probes": {
+    "provisional-challenge": {
+      "heldout_sqlite": {
+        "answerable": 7,
+        "correct_rank_one": 6,
+        "unanswerable": 1,
+        "false_accepts": 0
+      },
+      "artificial_controls": {
+        "answerable": 3,
+        "correct_rank_one": 3,
+        "unanswerable": 0,
+        "false_accepts": 0
+      },
+      "wikipedia_challenge": {
+        "answerable": 6,
+        "correct_rank_one": 6,
+        "unanswerable": 1,
+        "false_accepts": 1
+      },
+      "real_question_prototypes": {
+        "answerable": 2,
+        "correct_rank_one": 1,
+        "unanswerable": 0,
+        "false_accepts": 0
+      }
+    },
+    "specialized-challenge": {
+      "heldout_sqlite": {
+        "answerable": 7,
+        "correct_rank_one": 7,
+        "unanswerable": 1,
+        "false_accepts": 1
+      },
+      "artificial_controls": {
+        "answerable": 3,
+        "correct_rank_one": 3,
+        "unanswerable": 0,
+        "false_accepts": 0
+      },
+      "wikipedia_challenge": {
+        "answerable": 6,
+        "correct_rank_one": 6,
+        "unanswerable": 1,
+        "false_accepts": 1
+      },
+      "real_question_prototypes": {
+        "answerable": 2,
+        "correct_rank_one": 2,
+        "unanswerable": 0,
+        "false_accepts": 0
+      }
+    }
+  }
+}

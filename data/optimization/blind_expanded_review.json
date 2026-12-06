@@ -1,0 +1,224 @@
+{
+  "cases": [
+    {
+      "id": "numpy-join:out+numpy-join:flatten",
+      "queries": [
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nLior: Please include this. Write into a preallocated result array.\nDana: Please include this. Flatten the inputs before joining when no axis is given.",
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nNoa: I will put the remaining agenda items in the meeting notes.\nAmir: For my part, this is essential. Write into a preallocated result array.\nLior: For my part, this is essential. Flatten the inputs before joining when no axis is given."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:dtype+numpy-join:flatten",
+      "queries": [
+        "Dana: We need to join arrays in a NumPy preprocessing pipeline.\nMaya: Please include this. Flatten the inputs before joining when no axis is given.\nAmir: For my part, this is essential. Set the result dtype in the call.",
+        "Amir: We need to join arrays in a NumPy preprocessing pipeline.\nAmir: I will put the remaining agenda items in the meeting notes.\nDana: For my part, this is essential. Set the result dtype in the call.\nNoa: We need this capability. Flatten the inputs before joining when no axis is given."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:casting+numpy-join:flatten",
+      "queries": [
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nAmir: For my part, this is essential. Specify the input casting rule.\nMaya: Please include this. Flatten the inputs before joining when no axis is given.",
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nNoa: I will put the remaining agenda items in the meeting notes.\nAmir: Please include this. Flatten the inputs before joining when no axis is given.\nLior: For my part, this is essential. Specify the input casting rule."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:new_axis+numpy-join:out+numpy-join:casting",
+      "queries": [
+        "Dana: We need to join arrays in a NumPy preprocessing pipeline.\nLior: For my part, this is essential. Write into a preallocated result array.\nNoa: We need this capability. Create a new dimension for the inputs.\nAmir: For my part, this is essential. Specify the input casting rule.",
+        "Maya: We need to join arrays in a NumPy preprocessing pipeline.\nMaya: I will put the remaining agenda items in the meeting notes.\nDana: We need this capability. Specify the input casting rule.\nLior: We need this capability. Create a new dimension for the inputs.\nNoa: Please include this. Write into a preallocated result array."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:existing_axis+numpy-join:out+numpy-join:casting",
+      "queries": [
+        "Maya: We need to join arrays in a NumPy preprocessing pipeline.\nNoa: For my part, this is essential. Write into a preallocated result array.\nAmir: Please include this. Join along an existing axis.\nDana: We need this capability. Specify the input casting rule.",
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nNoa: I will put the remaining agenda items in the meeting notes.\nLior: Please include this. Specify the input casting rule.\nMaya: Please include this. Join along an existing axis.\nAmir: For my part, this is essential. Write into a preallocated result array."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:existing_axis+numpy-join:out+numpy-join:flatten",
+      "queries": [
+        "Lior: We need to join arrays in a NumPy preprocessing pipeline.\nDana: We need this capability. Flatten the inputs before joining when no axis is given.\nMaya: Please include this. Write into a preallocated result array.\nNoa: Please include this. Join along an existing axis.",
+        "Lior: We need to join arrays in a NumPy preprocessing pipeline.\nLior: I will put the remaining agenda items in the meeting notes.\nMaya: We need this capability. Write into a preallocated result array.\nNoa: For my part, this is essential. Flatten the inputs before joining when no axis is given.\nAmir: For my part, this is essential. Join along an existing axis."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:existing_axis+numpy-join:dtype+numpy-join:flatten",
+      "queries": [
+        "Maya: We need to join arrays in a NumPy preprocessing pipeline.\nDana: Please include this. Flatten the inputs before joining when no axis is given.\nNoa: Please include this. Join along an existing axis.\nLior: Please include this. Set the result dtype in the call.",
+        "Lior: We need to join arrays in a NumPy preprocessing pipeline.\nLior: I will put the remaining agenda items in the meeting notes.\nAmir: We need this capability. Join along an existing axis.\nNoa: We need this capability. Set the result dtype in the call.\nMaya: We need this capability. Flatten the inputs before joining when no axis is given."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:existing_axis+numpy-join:casting+numpy-join:flatten",
+      "queries": [
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nAmir: We need this capability. Join along an existing axis.\nDana: For my part, this is essential. Flatten the inputs before joining when no axis is given.\nLior: We need this capability. Specify the input casting rule.",
+        "Dana: We need to join arrays in a NumPy preprocessing pipeline.\nNoa: For my part, this is essential. Flatten the inputs before joining when no axis is given.\nDana: I will put the remaining agenda items in the meeting notes.\nAmir: For my part, this is essential. Specify the input casting rule.\nLior: We need this capability. Join along an existing axis."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:out+numpy-join:casting+numpy-join:flatten",
+      "queries": [
+        "Noa: We need to join arrays in a NumPy preprocessing pipeline.\nDana: We need this capability. Flatten the inputs before joining when no axis is given.\nAmir: We need this capability. Write into a preallocated result array.\nLior: Please include this. Specify the input casting rule.",
+        "Dana: We need to join arrays in a NumPy preprocessing pipeline.\nDana: I will put the remaining agenda items in the meeting notes.\nLior: For my part, this is essential. Flatten the inputs before joining when no axis is given.\nMaya: Please include this. Specify the input casting rule.\nNoa: For my part, this is essential. Write into a preallocated result array."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-join:dtype+numpy-join:casting+numpy-join:flatten",
+      "queries": [
+        "Lior: We need to join arrays in a NumPy preprocessing pipeline.\nDana: Please include this. Flatten the inputs before joining when no axis is given.\nNoa: Please include this. Specify the input casting rule.\nAmir: We need this capability. Set the result dtype in the call.",
+        "Lior: We need to join arrays in a NumPy preprocessing pipeline.\nAmir: Please include this. Flatten the inputs before joining when no axis is given.\nLior: I will put the remaining agenda items in the meeting notes.\nNoa: For my part, this is essential. Set the result dtype in the call.\nMaya: For my part, this is essential. Specify the input casting rule."
+      ],
+      "candidate_ids": [
+        "numpy-join:stack",
+        "numpy-join:concatenate",
+        "numpy-join:vstack",
+        "numpy-join:hstack",
+        "numpy-join:dstack",
+        "numpy-join:column_stack",
+        "numpy-join:block",
+        "numpy-join:append"
+      ]
+    },
+    {
+      "id": "numpy-split:axis+numpy-split:split",
+      "queries": [
+        "Noa: We need to split or select slices from a NumPy array.\nAmir: We need this capability. Return the result as multiple subarrays.\nLior: We need this capability. Choose the axis to operate along.",
+        "Lior: We need to split or select slices from a NumPy array.\nAmir: We need this capability. Return the result as multiple subarrays.\nLior: I will put the remaining agenda items in the meeting notes.\nDana: For my part, this is essential. Choose the axis to operate along."
+      ],
+      "candidate_ids": [
+        "numpy-split:split",
+        "numpy-split:array_split",
+        "numpy-split:hsplit",
+        "numpy-split:vsplit",
+        "numpy-split:dsplit",
+        "numpy-split:unstack",
+        "numpy-split:take",
+        "numpy-split:compress"
+      ]
+    },
+    {
+      "id": "numpy-split:axis+numpy-split:split+numpy-split:views",
+      "queries": [
+        "Noa: We need to split or select slices from a NumPy array.\nDana: We need this capability. Return views into the original array.\nMaya: For my part, this is essential. Return the result as multiple subarrays.\nLior: We need this capability. Choose the axis to operate along.",
+        "Maya: We need to split or select slices from a NumPy array.\nAmir: We need this capability. Return the result as multiple subarrays.\nMaya: I will put the remaining agenda items in the meeting notes.\nNoa: We need this capability. Choose the axis to operate along.\nDana: Please include this. Return views into the original array."
+      ],
+      "candidate_ids": [
+        "numpy-split:split",
+        "numpy-split:array_split",
+        "numpy-split:hsplit",
+        "numpy-split:vsplit",
+        "numpy-split:dsplit",
+        "numpy-split:unstack",
+        "numpy-split:take",
+        "numpy-split:compress"
+      ]
+    },
+    {
+      "id": "python-future-control:timeout+python-future-control:many+python-future-control:finished_order",
+      "queries": [
+        "Noa: We need to handle concurrent jobs in a Python batch worker.\nMaya: Please include this. Work with a collection of existing futures.\nLior: Please include this. Set how long to wait for a result.\nAmir: We need this capability. Yield items as their futures finish.",
+        "Dana: We need to handle concurrent jobs in a Python batch worker.\nAmir: For my part, this is essential. Set how long to wait for a result.\nNoa: Please include this. Yield items as their futures finish.\nDana: I will put the remaining agenda items in the meeting notes.\nMaya: Please include this. Work with a collection of existing futures."
+      ],
+      "candidate_ids": [
+        "python-future-control:wait",
+        "python-future-control:as_completed",
+        "python-future-control:Executor.map",
+        "python-future-control:Executor.shutdown",
+        "python-future-control:Future.result",
+        "python-future-control:Future.exception",
+        "python-future-control:Future.cancel"
+      ]
+    }
+  ]
+}
