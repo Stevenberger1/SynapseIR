@@ -1,0 +1,6069 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 42,
+  "max_input": 1024,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "dataset_sha256": "39202497a1cb37421c2d1e2e40c21111d743cb741c27979a46b71fc2b22b75fd",
+  "runtime_seconds": 82.25908729666844,
+  "summary": {
+    "denominators": {
+      "full_at_1": 50,
+      "partial_accuracy": 33,
+      "ndcg_at_10": 50,
+      "coverage_at_1": 50,
+      "contradiction_at_1": 50
+    },
+    "full_at_1": 0.82,
+    "partial_accuracy": 0.9242424242424242,
+    "ndcg_at_10": 0.9400987315362563,
+    "coverage_at_1": 0.87,
+    "contradiction_at_1": 0.02
+  },
+  "predictions": [
+    {
+      "scenario": "b3eb1e6b80b9",
+      "ranking": [
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 6.6875,
+        "kube-replicaset": 7.6875,
+        "kube-statefulset": 6.4375,
+        "kube-daemonset": -2.5,
+        "kube-job": -4.9375,
+        "kube-cron-jobs": -5.875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 1,
+        "ndcg_at_10": 0.7413544377111377,
+        "top_misses": {
+          "rollout": "contradicted"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "3727e82ee113",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 0.0,
+        "kube-replicaset": -0.5,
+        "kube-statefulset": 8.6875,
+        "kube-daemonset": -7.125,
+        "kube-job": -5.875,
+        "kube-cron-jobs": -4.875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6442869262030828,
+        "top_misses": {
+          "replicas": "unknown",
+          "rollback": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "47f028997e6a",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 6.9375,
+        "kube-replicaset": 1.625,
+        "kube-statefulset": 1.875,
+        "kube-daemonset": -6.75,
+        "kube-job": -4.75,
+        "kube-cron-jobs": -6.25
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9828422279067397,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "3dc99afdd2ed",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.6875,
+        "kube-replicaset": -3.1875,
+        "kube-statefulset": 9.5625,
+        "kube-daemonset": 0.375,
+        "kube-job": -6.5,
+        "kube-cron-jobs": -7.125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7276545800191442,
+        "top_misses": {
+          "rollback": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "10c21c4b1277",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 6.625,
+        "kube-replicaset": 1.375,
+        "kube-statefulset": 10.9375,
+        "kube-daemonset": -2.75,
+        "kube-job": -4.875,
+        "kube-cron-jobs": -6.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7191286864217782,
+        "top_misses": {
+          "surge": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "f589eae8a7ff",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-cron-jobs",
+        "kube-job"
+      ],
+      "scores": {
+        "kube-deployment": 7.875,
+        "kube-replicaset": -4.25,
+        "kube-statefulset": 16.4375,
+        "kube-daemonset": -5.625,
+        "kube-job": -5.8125,
+        "kube-cron-jobs": -5.6875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6309297535714575,
+        "top_misses": {
+          "rollback": "unknown",
+          "surge": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "a1e47d2d63d0",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.0625,
+        "kube-replicaset": -0.75,
+        "kube-statefulset": 9.875,
+        "kube-daemonset": -0.875,
+        "kube-job": -6.5625,
+        "kube-cron-jobs": -7.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6880143536338883,
+        "top_misses": {
+          "replicas": "unknown",
+          "rollback": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "14aff233cfdc",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 6.75,
+        "kube-replicaset": 2.875,
+        "kube-statefulset": 9.8125,
+        "kube-daemonset": -4.8125,
+        "kube-job": -5.25,
+        "kube-cron-jobs": -6.3125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6880143536338883,
+        "top_misses": {
+          "replicas": "unknown",
+          "surge": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "e57463bf206b",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 4.3125,
+        "kube-replicaset": -4.625,
+        "kube-statefulset": 9.1875,
+        "kube-daemonset": -7.0625,
+        "kube-job": -5.375,
+        "kube-cron-jobs": -6.5
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.637450648212096,
+        "top_misses": {
+          "replicas": "unknown",
+          "rollback": "unknown",
+          "surge": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "876082430e81",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 10.75,
+        "kube-replicaset": -1.75,
+        "kube-statefulset": 16.1875,
+        "kube-daemonset": -1.25,
+        "kube-job": -4.875,
+        "kube-cron-jobs": -6.3125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6796847095031455,
+        "top_misses": {
+          "rollback": "unknown",
+          "surge": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "856000aa22c1",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-daemonset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -4.75,
+        "kube-replicaset": -6.0,
+        "kube-statefulset": 15.625,
+        "kube-daemonset": -7.625,
+        "kube-job": -7.15625,
+        "kube-cron-jobs": -9.625
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "694434f21d19",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -4.875,
+        "kube-replicaset": -4.5,
+        "kube-statefulset": 19.125,
+        "kube-daemonset": -5.5,
+        "kube-job": -5.9375,
+        "kube-cron-jobs": -8.40625
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "cb880982c2b1",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -3.375,
+        "kube-replicaset": -2.4375,
+        "kube-statefulset": 15.375,
+        "kube-daemonset": -3.25,
+        "kube-job": -5.6875,
+        "kube-cron-jobs": -7.84375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9753714271839448,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "1fc67b6609c0",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-job",
+        "kube-daemonset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -3.75,
+        "kube-replicaset": -3.5625,
+        "kube-statefulset": 11.6875,
+        "kube-daemonset": -6.75,
+        "kube-job": -6.125,
+        "kube-cron-jobs": -8.4375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "e3254ef43c87",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -1.0,
+        "kube-replicaset": -2.25,
+        "kube-statefulset": 7.9375,
+        "kube-daemonset": -2.125,
+        "kube-job": -5.5,
+        "kube-cron-jobs": -7.8125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "e986c498d587",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 7.625,
+        "kube-replicaset": 4.0,
+        "kube-statefulset": 8.3125,
+        "kube-daemonset": 1.125,
+        "kube-job": -7.0,
+        "kube-cron-jobs": -8.875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.991474106402634,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "8f6133f5cf74",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-daemonset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -5.0625,
+        "kube-replicaset": -5.3125,
+        "kube-statefulset": 16.4375,
+        "kube-daemonset": -7.4375,
+        "kube-job": -6.1875,
+        "kube-cron-jobs": -9.625
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "02ac1df61709",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -4.0625,
+        "kube-replicaset": -3.625,
+        "kube-statefulset": 12.0,
+        "kube-daemonset": -5.0,
+        "kube-job": -5.25,
+        "kube-cron-jobs": -8.53125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9875857623486503,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "c9ada4052baa",
+      "ranking": [
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -3.375,
+        "kube-replicaset": -3.3125,
+        "kube-statefulset": 11.75,
+        "kube-daemonset": -2.625,
+        "kube-job": -6.6875,
+        "kube-cron-jobs": -7.0
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.995702452184366,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "13ce6b6f61e7",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 1.125,
+        "kube-replicaset": -2.0625,
+        "kube-statefulset": 5.25,
+        "kube-daemonset": -3.5625,
+        "kube-job": -5.625,
+        "kube-cron-jobs": -7.90625
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.995702452184366,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "02ddfcfaf92e",
+      "ranking": [
+        "kube-daemonset",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -6.1875,
+        "kube-replicaset": -3.5625,
+        "kube-statefulset": -4.6875,
+        "kube-daemonset": 9.875,
+        "kube-job": -3.4375,
+        "kube-cron-jobs": -6.125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "735aa30b1ad5",
+      "ranking": [
+        "kube-daemonset",
+        "kube-job",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -6.0625,
+        "kube-replicaset": -3.75,
+        "kube-statefulset": -3.625,
+        "kube-daemonset": 10.4375,
+        "kube-job": -2.5625,
+        "kube-cron-jobs": -5.875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "3b099f1558b9",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -2.75,
+        "kube-replicaset": -3.5625,
+        "kube-statefulset": -2.3125,
+        "kube-daemonset": 8.6875,
+        "kube-job": -5.375,
+        "kube-cron-jobs": -6.4375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "58e3dd338c3e",
+      "ranking": [
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -5.8125,
+        "kube-replicaset": -4.3125,
+        "kube-statefulset": -4.75,
+        "kube-daemonset": 8.625,
+        "kube-job": -4.375,
+        "kube-cron-jobs": -5.4375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "e5c76e70f1b7",
+      "ranking": [
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -4.3125,
+        "kube-replicaset": -1.5625,
+        "kube-statefulset": -1.875,
+        "kube-daemonset": 3.875,
+        "kube-job": -5.6875,
+        "kube-cron-jobs": -7.5
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9753714271839448,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "a334aa0770fd",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -2.8125,
+        "kube-replicaset": -6.0625,
+        "kube-statefulset": -2.25,
+        "kube-daemonset": 7.625,
+        "kube-job": -4.9375,
+        "kube-cron-jobs": -6.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "6c2f94ef318c",
+      "ranking": [
+        "kube-daemonset",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -6.0625,
+        "kube-replicaset": -3.5,
+        "kube-statefulset": -5.4375,
+        "kube-daemonset": 7.9375,
+        "kube-job": -2.125,
+        "kube-cron-jobs": -5.6875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "bf7f8b900181",
+      "ranking": [
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment",
+        "kube-job"
+      ],
+      "scores": {
+        "kube-deployment": -4.125,
+        "kube-replicaset": -1.0,
+        "kube-statefulset": -1.75,
+        "kube-daemonset": 7.125,
+        "kube-job": -4.5,
+        "kube-cron-jobs": -4.0
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9848690094082844,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "2ee01b37e287",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -2.3125,
+        "kube-replicaset": -1.9375,
+        "kube-statefulset": -1.875,
+        "kube-daemonset": 8.0,
+        "kube-job": -3.8125,
+        "kube-cron-jobs": -6.125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.995702452184366,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "189ceed87dc8",
+      "ranking": [
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -3.625,
+        "kube-replicaset": -0.9375,
+        "kube-statefulset": -1.8125,
+        "kube-daemonset": 7.0625,
+        "kube-job": -4.625,
+        "kube-cron-jobs": -5.6875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9875857623486503,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "9373db3c3ccb",
+      "ranking": [
+        "kube-job",
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-replicaset",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -3.9375,
+        "kube-replicaset": -6.4375,
+        "kube-statefulset": -3.9375,
+        "kube-daemonset": -7.875,
+        "kube-job": 6.125,
+        "kube-cron-jobs": -5.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "9e1352403a24",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -4.375,
+        "kube-replicaset": -1.125,
+        "kube-statefulset": -3.5625,
+        "kube-daemonset": -7.125,
+        "kube-job": 12.5625,
+        "kube-cron-jobs": -3.25
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "010be13ef7f2",
+      "ranking": [
+        "kube-job",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -5.5,
+        "kube-replicaset": -5.0,
+        "kube-statefulset": -4.75,
+        "kube-daemonset": -7.1875,
+        "kube-job": 8.8125,
+        "kube-cron-jobs": -6.25
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "416d8df08aa6",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -6.5,
+        "kube-replicaset": -5.5,
+        "kube-statefulset": -7.125,
+        "kube-daemonset": -8.40625,
+        "kube-job": 10.3125,
+        "kube-cron-jobs": -6.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "ea3102ad1add",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-replicaset"
+      ],
+      "scores": {
+        "kube-deployment": -7.84375,
+        "kube-replicaset": -11.1875,
+        "kube-statefulset": -7.9375,
+        "kube-daemonset": -8.25,
+        "kube-job": -3.25,
+        "kube-cron-jobs": 19.96875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "43f0b210b689",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-statefulset"
+      ],
+      "scores": {
+        "kube-deployment": -7.4375,
+        "kube-replicaset": -4.9375,
+        "kube-statefulset": -8.75,
+        "kube-daemonset": -7.0,
+        "kube-job": -1.6875,
+        "kube-cron-jobs": 13.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "90c9e47d54ee",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-statefulset"
+      ],
+      "scores": {
+        "kube-deployment": -8.3125,
+        "kube-replicaset": -10.15625,
+        "kube-statefulset": -10.34375,
+        "kube-daemonset": -7.8125,
+        "kube-job": -0.125,
+        "kube-cron-jobs": 13.8125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "50c15f7ef7b4",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-replicaset"
+      ],
+      "scores": {
+        "kube-deployment": -7.15625,
+        "kube-replicaset": -10.28125,
+        "kube-statefulset": -9.34375,
+        "kube-daemonset": -7.8125,
+        "kube-job": -3.1875,
+        "kube-cron-jobs": 15.8125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-01",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 12.5625,
+        "AdaBoostRegressor": -0.5,
+        "HistGradientBoostingClassifier": -3.5,
+        "HistGradientBoostingRegressor": -9.875,
+        "MLPClassifier": -10.1875,
+        "MLPRegressor": -10.46875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9948813634680627,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-02",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 11.25,
+        "AdaBoostRegressor": 6.125,
+        "HistGradientBoostingClassifier": -6.0,
+        "HistGradientBoostingRegressor": -7.5,
+        "MLPClassifier": -7.625,
+        "MLPRegressor": -9.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 5,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9957094174103368,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-03",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -4.0,
+        "AdaBoostRegressor": -7.4375,
+        "HistGradientBoostingClassifier": 8.8125,
+        "HistGradientBoostingRegressor": -2.75,
+        "MLPClassifier": -5.9375,
+        "MLPRegressor": -9.09375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-04",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -6.0625,
+        "AdaBoostRegressor": -9.21875,
+        "HistGradientBoostingClassifier": 13.625,
+        "HistGradientBoostingRegressor": -0.75,
+        "MLPClassifier": -8.3125,
+        "MLPRegressor": -9.1875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-05",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -0.5,
+        "AdaBoostRegressor": -5.5,
+        "HistGradientBoostingClassifier": 18.5,
+        "HistGradientBoostingRegressor": -4.0,
+        "MLPClassifier": -4.4375,
+        "MLPRegressor": -7.6875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-06",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -2.4375,
+        "AdaBoostRegressor": -7.25,
+        "HistGradientBoostingClassifier": 7.375,
+        "HistGradientBoostingRegressor": -6.3125,
+        "MLPClassifier": -5.0,
+        "MLPRegressor": -8.5
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-07",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.6875,
+        "AdaBoostRegressor": -6.5625,
+        "HistGradientBoostingClassifier": 12.3125,
+        "HistGradientBoostingRegressor": -5.375,
+        "MLPClassifier": -2.5,
+        "MLPRegressor": -5.25
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 4,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9856202676888519,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-08",
+      "ranking": [
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -4.1875,
+        "AdaBoostRegressor": -6.8125,
+        "HistGradientBoostingClassifier": -2.75,
+        "HistGradientBoostingRegressor": -5.9375,
+        "MLPClassifier": -0.25,
+        "MLPRegressor": -0.875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-09",
+      "ranking": [
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -4.875,
+        "AdaBoostRegressor": -7.3125,
+        "HistGradientBoostingClassifier": 1.125,
+        "HistGradientBoostingRegressor": -4.0625,
+        "MLPClassifier": 12.75,
+        "MLPRegressor": 12.0
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 4,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-10",
+      "ranking": [
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -4.6875,
+        "AdaBoostRegressor": -7.0,
+        "HistGradientBoostingClassifier": -2.625,
+        "HistGradientBoostingRegressor": -5.125,
+        "MLPClassifier": 8.5625,
+        "MLPRegressor": 4.75
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 4,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-11",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -2.875,
+        "AdaBoostRegressor": -5.875,
+        "HistGradientBoostingClassifier": 5.875,
+        "HistGradientBoostingRegressor": -1.5625,
+        "MLPClassifier": 3.625,
+        "MLPRegressor": -1.125
+      },
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 6,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-12",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -5.1875,
+        "AdaBoostRegressor": -6.75,
+        "HistGradientBoostingClassifier": -2.4375,
+        "HistGradientBoostingRegressor": -6.125,
+        "MLPClassifier": -3.4375,
+        "MLPRegressor": -5.0
+      },
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 8,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    }
+  ],
+  "groups": {
+    "unseen_kubernetes": {
+      "denominators": {
+        "full_at_1": 38,
+        "partial_accuracy": 21,
+        "ndcg_at_10": 38,
+        "coverage_at_1": 38,
+        "contradiction_at_1": 38
+      },
+      "full_at_1": 0.7631578947368421,
+      "partial_accuracy": 0.8809523809523809,
+      "ndcg_at_10": 0.921808566532778,
+      "coverage_at_1": 0.8289473684210527,
+      "contradiction_at_1": 0.02631578947368421
+    },
+    "within_scikit_learn": {
+      "denominators": {
+        "full_at_1": 12,
+        "partial_accuracy": 12,
+        "ndcg_at_10": 12,
+        "coverage_at_1": 12,
+        "contradiction_at_1": 12
+      },
+      "full_at_1": 1,
+      "partial_accuracy": 1,
+      "ndcg_at_10": 0.9980175873806043,
+      "coverage_at_1": 1.0,
+      "contradiction_at_1": 0
+    }
+  },
+  "ranking_seconds": 13.520367537159473,
+  "pairs_scored": 300,
+  "pairs_per_second": 22.188745917999483,
+  "consolidated": {
+    "summary": {
+      "denominators": {
+        "full_at_1": 50,
+        "partial_accuracy": 33,
+        "ndcg_at_10": 50,
+        "coverage_at_1": 50,
+        "contradiction_at_1": 50
+      },
+      "full_at_1": 0.86,
+      "partial_accuracy": 0.9444444444444444,
+      "ndcg_at_10": 0.9522963213764777,
+      "coverage_at_1": 0.8933333333333333,
+      "contradiction_at_1": 0
+    },
+    "predictions": [
+      {
+        "scenario": "b3eb1e6b80b9",
+        "ranking": [
+          "kube-deployment",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-cron-jobs",
+          "kube-job"
+        ],
+        "scores": {
+          "kube-deployment": 7.5625,
+          "kube-replicaset": 3.3125,
+          "kube-statefulset": 5.375,
+          "kube-daemonset": -4.25,
+          "kube-job": -6.375,
+          "kube-cron-jobs": -5.375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "3727e82ee113",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-cron-jobs",
+          "kube-job",
+          "kube-daemonset"
+        ],
+        "scores": {
+          "kube-deployment": 1.8125,
+          "kube-replicaset": -3.3125,
+          "kube-statefulset": 9.4375,
+          "kube-daemonset": -6.90625,
+          "kube-job": -6.5,
+          "kube-cron-jobs": -4.4375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 1,
+          "coverage_at_1": 0.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.6442869262030828,
+          "top_misses": {
+            "replicas": "unknown",
+            "rollback": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "47f028997e6a",
+        "ranking": [
+          "kube-deployment",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-job",
+          "kube-cron-jobs",
+          "kube-daemonset"
+        ],
+        "scores": {
+          "kube-deployment": 5.5625,
+          "kube-replicaset": 1.75,
+          "kube-statefulset": 4.4375,
+          "kube-daemonset": -5.9375,
+          "kube-job": -5.375,
+          "kube-cron-jobs": -5.8125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 1,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9828422279067397,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "3dc99afdd2ed",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-replicaset",
+          "kube-cron-jobs",
+          "kube-job"
+        ],
+        "scores": {
+          "kube-deployment": 8.5,
+          "kube-replicaset": -3.8125,
+          "kube-statefulset": 12.0,
+          "kube-daemonset": -2.5625,
+          "kube-job": -6.9375,
+          "kube-cron-jobs": -6.5625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 0.5,
+          "partial_pairs": 2,
+          "coverage_at_1": 0.5,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.7276545800191442,
+          "top_misses": {
+            "rollback": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "10c21c4b1277",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 10.5,
+          "kube-replicaset": 0.4375,
+          "kube-statefulset": 12.125,
+          "kube-daemonset": -3.875,
+          "kube-job": -5.25,
+          "kube-cron-jobs": -6.625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 0.5,
+          "partial_pairs": 2,
+          "coverage_at_1": 0.5,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.7191286864217782,
+          "top_misses": {
+            "surge": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "f589eae8a7ff",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-job",
+          "kube-daemonset",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 10.5,
+          "kube-replicaset": -5.375,
+          "kube-statefulset": 16.8125,
+          "kube-daemonset": -6.375,
+          "kube-job": -5.625,
+          "kube-cron-jobs": -6.5
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 0.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.6309297535714575,
+          "top_misses": {
+            "rollback": "unknown",
+            "surge": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "a1e47d2d63d0",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-cron-jobs",
+          "kube-job"
+        ],
+        "scores": {
+          "kube-deployment": 5.5,
+          "kube-replicaset": -2.9375,
+          "kube-statefulset": 9.4375,
+          "kube-daemonset": -3.0,
+          "kube-job": -6.875,
+          "kube-cron-jobs": -6.75
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 0.6666666666666666,
+          "partial_pairs": 3,
+          "coverage_at_1": 0.3333333333333333,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.6880143536338883,
+          "top_misses": {
+            "replicas": "unknown",
+            "rollback": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "14aff233cfdc",
+        "ranking": [
+          "kube-deployment",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 9.3125,
+          "kube-replicaset": 2.6875,
+          "kube-statefulset": 7.25,
+          "kube-daemonset": -5.1875,
+          "kube-job": -5.5625,
+          "kube-cron-jobs": -5.9375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "e57463bf206b",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 8.6875,
+          "kube-replicaset": -4.9375,
+          "kube-statefulset": 10.75,
+          "kube-daemonset": -5.3125,
+          "kube-job": -5.4375,
+          "kube-cron-jobs": -6.625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 1,
+          "coverage_at_1": 0.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.637450648212096,
+          "top_misses": {
+            "replicas": "unknown",
+            "rollback": "unknown",
+            "surge": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "876082430e81",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-replicaset",
+          "kube-cron-jobs",
+          "kube-job"
+        ],
+        "scores": {
+          "kube-deployment": 12.4375,
+          "kube-replicaset": -3.625,
+          "kube-statefulset": 14.3125,
+          "kube-daemonset": -3.1875,
+          "kube-job": -6.3125,
+          "kube-cron-jobs": -6.125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 0,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 0.5,
+          "partial_pairs": 2,
+          "coverage_at_1": 0.3333333333333333,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.6796847095031455,
+          "top_misses": {
+            "rollback": "unknown",
+            "surge": "unknown"
+          },
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "856000aa22c1",
+        "ranking": [
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-job",
+          "kube-daemonset",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -4.6875,
+          "kube-replicaset": -3.875,
+          "kube-statefulset": 20.8125,
+          "kube-daemonset": -6.375,
+          "kube-job": -6.25,
+          "kube-cron-jobs": -9.40625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "694434f21d19",
+        "ranking": [
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -3.9375,
+          "kube-replicaset": -0.375,
+          "kube-statefulset": 23.796875,
+          "kube-daemonset": -4.875,
+          "kube-job": -5.5625,
+          "kube-cron-jobs": -8.4375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "cb880982c2b1",
+        "ranking": [
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -2.3125,
+          "kube-replicaset": -1.625,
+          "kube-statefulset": 18.84375,
+          "kube-daemonset": -2.375,
+          "kube-job": -5.25,
+          "kube-cron-jobs": -7.0625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9753714271839448,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "1fc67b6609c0",
+        "ranking": [
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -1.25,
+          "kube-replicaset": 0.375,
+          "kube-statefulset": 15.875,
+          "kube-daemonset": -4.9375,
+          "kube-job": -4.9375,
+          "kube-cron-jobs": -7.5625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "e3254ef43c87",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 1.0,
+          "kube-replicaset": -1.4375,
+          "kube-statefulset": 10.9375,
+          "kube-daemonset": -1.75,
+          "kube-job": -4.875,
+          "kube-cron-jobs": -7.25
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.991474106402634,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "e986c498d587",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-replicaset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 10.9375,
+          "kube-replicaset": 4.0625,
+          "kube-statefulset": 15.0625,
+          "kube-daemonset": 4.8125,
+          "kube-job": -5.625,
+          "kube-cron-jobs": -6.875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "8f6133f5cf74",
+        "ranking": [
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-job",
+          "kube-daemonset",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -3.25,
+          "kube-replicaset": -1.75,
+          "kube-statefulset": 22.5,
+          "kube-daemonset": -5.0625,
+          "kube-job": -4.625,
+          "kube-cron-jobs": -8.4375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "02ac1df61709",
+        "ranking": [
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -2.3125,
+          "kube-replicaset": -1.9375,
+          "kube-statefulset": 20.28125,
+          "kube-daemonset": -4.0,
+          "kube-job": -4.625,
+          "kube-cron-jobs": -7.875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9875857623486503,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "c9ada4052baa",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-replicaset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 0.875,
+          "kube-replicaset": -0.25,
+          "kube-statefulset": 18.6875,
+          "kube-daemonset": 0.0,
+          "kube-job": -5.3125,
+          "kube-cron-jobs": -6.5
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "13ce6b6f61e7",
+        "ranking": [
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-daemonset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 4.25,
+          "kube-replicaset": 1.5,
+          "kube-statefulset": 12.125,
+          "kube-daemonset": -3.3125,
+          "kube-job": -4.8125,
+          "kube-cron-jobs": -7.0
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.995702452184366,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "02ddfcfaf92e",
+        "ranking": [
+          "kube-daemonset",
+          "kube-job",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-cron-jobs",
+          "kube-deployment"
+        ],
+        "scores": {
+          "kube-deployment": -6.25,
+          "kube-replicaset": -4.3125,
+          "kube-statefulset": -3.875,
+          "kube-daemonset": 9.5,
+          "kube-job": -2.4375,
+          "kube-cron-jobs": -6.0625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "735aa30b1ad5",
+        "ranking": [
+          "kube-daemonset",
+          "kube-job",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -5.125,
+          "kube-replicaset": -4.875,
+          "kube-statefulset": -3.8125,
+          "kube-daemonset": 13.25,
+          "kube-job": -2.0,
+          "kube-cron-jobs": -5.875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "3b099f1558b9",
+        "ranking": [
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 0.625,
+          "kube-replicaset": -3.3125,
+          "kube-statefulset": 0.75,
+          "kube-daemonset": 8.0625,
+          "kube-job": -5.0625,
+          "kube-cron-jobs": -6.5
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "58e3dd338c3e",
+        "ranking": [
+          "kube-daemonset",
+          "kube-job",
+          "kube-replicaset",
+          "kube-statefulset",
+          "kube-cron-jobs",
+          "kube-deployment"
+        ],
+        "scores": {
+          "kube-deployment": -5.125,
+          "kube-replicaset": -4.5,
+          "kube-statefulset": -4.5,
+          "kube-daemonset": 8.8125,
+          "kube-job": -2.75,
+          "kube-cron-jobs": -4.9375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "e5c76e70f1b7",
+        "ranking": [
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -2.9375,
+          "kube-replicaset": -2.25,
+          "kube-statefulset": 0.5,
+          "kube-daemonset": 5.875,
+          "kube-job": -3.9375,
+          "kube-cron-jobs": -6.1875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.991474106402634,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "a334aa0770fd",
+        "ranking": [
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-job",
+          "kube-cron-jobs",
+          "kube-replicaset"
+        ],
+        "scores": {
+          "kube-deployment": 0.5625,
+          "kube-replicaset": -4.75,
+          "kube-statefulset": 0.875,
+          "kube-daemonset": 7.4375,
+          "kube-job": -3.9375,
+          "kube-cron-jobs": -4.625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "6c2f94ef318c",
+        "ranking": [
+          "kube-daemonset",
+          "kube-job",
+          "kube-replicaset",
+          "kube-statefulset",
+          "kube-cron-jobs",
+          "kube-deployment"
+        ],
+        "scores": {
+          "kube-deployment": -5.75,
+          "kube-replicaset": -3.625,
+          "kube-statefulset": -4.4375,
+          "kube-daemonset": 11.125,
+          "kube-job": -2.0,
+          "kube-cron-jobs": -5.125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "bf7f8b900181",
+        "ranking": [
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-job",
+          "kube-deployment",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -3.25,
+          "kube-replicaset": -3.0,
+          "kube-statefulset": 0.375,
+          "kube-daemonset": 4.0,
+          "kube-job": -3.125,
+          "kube-cron-jobs": -5.875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9929856992439999,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "2ee01b37e287",
+        "ranking": [
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-job",
+          "kube-replicaset",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": 0.0,
+          "kube-replicaset": -3.375,
+          "kube-statefulset": 1.0,
+          "kube-daemonset": 7.4375,
+          "kube-job": -2.0625,
+          "kube-cron-jobs": -6.8125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "189ceed87dc8",
+        "ranking": [
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-job",
+          "kube-cron-jobs"
+        ],
+        "scores": {
+          "kube-deployment": -1.9375,
+          "kube-replicaset": -1.125,
+          "kube-statefulset": 1.125,
+          "kube-daemonset": 7.3125,
+          "kube-job": -2.5,
+          "kube-cron-jobs": -5.625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 2,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.995702452184366,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "9373db3c3ccb",
+        "ranking": [
+          "kube-job",
+          "kube-cron-jobs",
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset",
+          "kube-daemonset"
+        ],
+        "scores": {
+          "kube-deployment": -5.625,
+          "kube-replicaset": -6.125,
+          "kube-statefulset": -5.125,
+          "kube-daemonset": -9.0625,
+          "kube-job": 11.8125,
+          "kube-cron-jobs": -4.5
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "9e1352403a24",
+        "ranking": [
+          "kube-job",
+          "kube-replicaset",
+          "kube-cron-jobs",
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-daemonset"
+        ],
+        "scores": {
+          "kube-deployment": -3.375,
+          "kube-replicaset": 1.375,
+          "kube-statefulset": -3.0625,
+          "kube-daemonset": -6.125,
+          "kube-job": 14.375,
+          "kube-cron-jobs": -2.9375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "010be13ef7f2",
+        "ranking": [
+          "kube-job",
+          "kube-replicaset",
+          "kube-statefulset",
+          "kube-cron-jobs",
+          "kube-deployment",
+          "kube-daemonset"
+        ],
+        "scores": {
+          "kube-deployment": -5.9375,
+          "kube-replicaset": -5.3125,
+          "kube-statefulset": -5.375,
+          "kube-daemonset": -7.6875,
+          "kube-job": 9.3125,
+          "kube-cron-jobs": -5.4375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "416d8df08aa6",
+        "ranking": [
+          "kube-job",
+          "kube-replicaset",
+          "kube-cron-jobs",
+          "kube-deployment",
+          "kube-statefulset",
+          "kube-daemonset"
+        ],
+        "scores": {
+          "kube-deployment": -5.5625,
+          "kube-replicaset": -4.4375,
+          "kube-statefulset": -6.25,
+          "kube-daemonset": -7.0625,
+          "kube-job": 14.1875,
+          "kube-cron-jobs": -5.0625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "ea3102ad1add",
+        "ranking": [
+          "kube-cron-jobs",
+          "kube-job",
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-deployment",
+          "kube-replicaset"
+        ],
+        "scores": {
+          "kube-deployment": -7.34375,
+          "kube-replicaset": -10.53125,
+          "kube-statefulset": -7.125,
+          "kube-daemonset": -6.6875,
+          "kube-job": -3.0,
+          "kube-cron-jobs": 20.1875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "43f0b210b689",
+        "ranking": [
+          "kube-cron-jobs",
+          "kube-job",
+          "kube-replicaset",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-statefulset"
+        ],
+        "scores": {
+          "kube-deployment": -6.875,
+          "kube-replicaset": -5.75,
+          "kube-statefulset": -7.40625,
+          "kube-daemonset": -7.0625,
+          "kube-job": 0.25,
+          "kube-cron-jobs": 8.625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "90c9e47d54ee",
+        "ranking": [
+          "kube-cron-jobs",
+          "kube-job",
+          "kube-daemonset",
+          "kube-deployment",
+          "kube-statefulset",
+          "kube-replicaset"
+        ],
+        "scores": {
+          "kube-deployment": -8.71875,
+          "kube-replicaset": -10.46875,
+          "kube-statefulset": -9.3125,
+          "kube-daemonset": -7.375,
+          "kube-job": -1.3125,
+          "kube-cron-jobs": 13.8125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "50c15f7ef7b4",
+        "ranking": [
+          "kube-cron-jobs",
+          "kube-job",
+          "kube-deployment",
+          "kube-daemonset",
+          "kube-statefulset",
+          "kube-replicaset"
+        ],
+        "scores": {
+          "kube-deployment": -7.84375,
+          "kube-replicaset": -9.625,
+          "kube-statefulset": -8.0625,
+          "kube-daemonset": -7.9375,
+          "kube-job": -2.9375,
+          "kube-cron-jobs": 15.3125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": null,
+          "partial_pairs": 0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-01",
+        "ranking": [
+          "AdaBoostClassifier",
+          "AdaBoostRegressor",
+          "HistGradientBoostingClassifier",
+          "HistGradientBoostingRegressor",
+          "MLPClassifier",
+          "MLPRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": 13.1875,
+          "AdaBoostRegressor": 0.5,
+          "HistGradientBoostingClassifier": -1.5625,
+          "HistGradientBoostingRegressor": -8.28125,
+          "MLPClassifier": -9.34375,
+          "MLPRegressor": -9.875
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9948813634680627,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-02",
+        "ranking": [
+          "AdaBoostClassifier",
+          "AdaBoostRegressor",
+          "HistGradientBoostingClassifier",
+          "HistGradientBoostingRegressor",
+          "MLPClassifier",
+          "MLPRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": 17.8125,
+          "AdaBoostRegressor": 7.6875,
+          "HistGradientBoostingClassifier": -4.1875,
+          "HistGradientBoostingRegressor": -6.5,
+          "MLPClassifier": -8.03125,
+          "MLPRegressor": -9.59375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 5,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9957094174103368,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-03",
+        "ranking": [
+          "HistGradientBoostingClassifier",
+          "HistGradientBoostingRegressor",
+          "AdaBoostClassifier",
+          "MLPClassifier",
+          "AdaBoostRegressor",
+          "MLPRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -3.875,
+          "AdaBoostRegressor": -7.3125,
+          "HistGradientBoostingClassifier": 10.0625,
+          "HistGradientBoostingRegressor": -2.0625,
+          "MLPClassifier": -6.0625,
+          "MLPRegressor": -7.9375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-04",
+        "ranking": [
+          "HistGradientBoostingClassifier",
+          "HistGradientBoostingRegressor",
+          "AdaBoostClassifier",
+          "MLPClassifier",
+          "AdaBoostRegressor",
+          "MLPRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -4.125,
+          "AdaBoostRegressor": -8.71875,
+          "HistGradientBoostingClassifier": 13.3125,
+          "HistGradientBoostingRegressor": -0.25,
+          "MLPClassifier": -6.9375,
+          "MLPRegressor": -9.65625
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-05",
+        "ranking": [
+          "HistGradientBoostingClassifier",
+          "AdaBoostClassifier",
+          "HistGradientBoostingRegressor",
+          "MLPClassifier",
+          "AdaBoostRegressor",
+          "MLPRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -0.875,
+          "AdaBoostRegressor": -6.6875,
+          "HistGradientBoostingClassifier": 18.25,
+          "HistGradientBoostingRegressor": -4.375,
+          "MLPClassifier": -4.625,
+          "MLPRegressor": -7.5
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-06",
+        "ranking": [
+          "HistGradientBoostingClassifier",
+          "AdaBoostClassifier",
+          "MLPClassifier",
+          "HistGradientBoostingRegressor",
+          "AdaBoostRegressor",
+          "MLPRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -1.125,
+          "AdaBoostRegressor": -6.625,
+          "HistGradientBoostingClassifier": 9.9375,
+          "HistGradientBoostingRegressor": -6.1875,
+          "MLPClassifier": -4.6875,
+          "MLPRegressor": -7.3125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-07",
+        "ranking": [
+          "HistGradientBoostingClassifier",
+          "AdaBoostClassifier",
+          "MLPClassifier",
+          "MLPRegressor",
+          "AdaBoostRegressor",
+          "HistGradientBoostingRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": 1.0,
+          "AdaBoostRegressor": -5.0625,
+          "HistGradientBoostingClassifier": 15.0625,
+          "HistGradientBoostingRegressor": -5.6875,
+          "MLPClassifier": 0.5,
+          "MLPRegressor": -2.8125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 4,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 0.9839373965235596,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-08",
+        "ranking": [
+          "MLPClassifier",
+          "MLPRegressor",
+          "AdaBoostClassifier",
+          "HistGradientBoostingClassifier",
+          "HistGradientBoostingRegressor",
+          "AdaBoostRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -2.625,
+          "AdaBoostRegressor": -6.6875,
+          "HistGradientBoostingClassifier": -2.75,
+          "HistGradientBoostingRegressor": -5.6875,
+          "MLPClassifier": 4.5,
+          "MLPRegressor": -0.375
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 3,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-09",
+        "ranking": [
+          "MLPClassifier",
+          "MLPRegressor",
+          "HistGradientBoostingClassifier",
+          "AdaBoostClassifier",
+          "HistGradientBoostingRegressor",
+          "AdaBoostRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -3.625,
+          "AdaBoostRegressor": -6.0625,
+          "HistGradientBoostingClassifier": 1.0,
+          "HistGradientBoostingRegressor": -3.75,
+          "MLPClassifier": 14.375,
+          "MLPRegressor": 12.125
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 4,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-10",
+        "ranking": [
+          "MLPClassifier",
+          "MLPRegressor",
+          "HistGradientBoostingClassifier",
+          "AdaBoostClassifier",
+          "HistGradientBoostingRegressor",
+          "AdaBoostRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -3.25,
+          "AdaBoostRegressor": -5.4375,
+          "HistGradientBoostingClassifier": -1.75,
+          "HistGradientBoostingRegressor": -4.25,
+          "MLPClassifier": 13.125,
+          "MLPRegressor": 7.0
+        },
+        "metrics": {
+          "known_positives": 1,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 1.0,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 4,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-11",
+        "ranking": [
+          "MLPClassifier",
+          "HistGradientBoostingClassifier",
+          "MLPRegressor",
+          "HistGradientBoostingRegressor",
+          "AdaBoostClassifier",
+          "AdaBoostRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -2.625,
+          "AdaBoostRegressor": -5.4375,
+          "HistGradientBoostingClassifier": 3.875,
+          "HistGradientBoostingRegressor": -1.5,
+          "MLPClassifier": 9.625,
+          "MLPRegressor": 1.625
+        },
+        "metrics": {
+          "known_positives": 2,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 6,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      },
+      {
+        "scenario": "within-ml-12",
+        "ranking": [
+          "MLPClassifier",
+          "HistGradientBoostingClassifier",
+          "AdaBoostClassifier",
+          "MLPRegressor",
+          "HistGradientBoostingRegressor",
+          "AdaBoostRegressor"
+        ],
+        "scores": {
+          "AdaBoostClassifier": -1.75,
+          "AdaBoostRegressor": -5.25,
+          "HistGradientBoostingClassifier": 0.125,
+          "HistGradientBoostingRegressor": -4.4375,
+          "MLPClassifier": 0.5,
+          "MLPRegressor": -2.375
+        },
+        "metrics": {
+          "known_positives": 2,
+          "full_at_1": 1,
+          "full_hit_at_5": 1,
+          "candidate_recall": 1.0,
+          "recall_at_1": 0.5,
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "partial_accuracy": 1,
+          "partial_pairs": 8,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0,
+          "ndcg_at_10": 1.0,
+          "top_misses": {},
+          "top_joint_failure": false
+        }
+      }
+    ],
+    "groups": {
+      "unseen_kubernetes": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 21,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.9126984126984127,
+        "ndcg_at_10": 0.937902312932156,
+        "coverage_at_1": 0.8596491228070176,
+        "contradiction_at_1": 0
+      },
+      "within_scikit_learn": {
+        "denominators": {
+          "full_at_1": 12,
+          "partial_accuracy": 12,
+          "ndcg_at_10": 12,
+          "coverage_at_1": 12,
+          "contradiction_at_1": 12
+        },
+        "full_at_1": 1,
+        "partial_accuracy": 1,
+        "ndcg_at_10": 0.9978773481168299,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0
+      }
+    },
+    "ranking_seconds": 12.88333031674847,
+    "pairs_scored": 300,
+    "pairs_per_second": 23.285904546745705
+  },
+  "train_cohort": [
+    "cd1533bd32a4",
+    "redis-15196f471b",
+    "852fbdbf2494",
+    "c5b78b727992",
+    "f1fe2f86de61",
+    "4591c4707835",
+    "294aba61ee5a",
+    "9f6797b4a095",
+    "redis-11fa02bdcd",
+    "6f4fccf666a5",
+    "redis-3e61ba02e2",
+    "805dc1193595",
+    "redis-25643cc037",
+    "d0b1048d3f15",
+    "redis-838ad2bf8a",
+    "3efb7cc3cf76",
+    "redis-3d1c3181f6",
+    "9724e7f5c712",
+    "585421d79148",
+    "postgresql-03f19a87e0",
+    "redis-c9234ee899",
+    "0bd757839b29",
+    "postgresql-e9a4dba521",
+    "a53d6479a191",
+    "ab5027a7682e",
+    "redis-c015a44085",
+    "redis-acce6a41f1",
+    "redis-9eb20910c5",
+    "51b0cb5776d4",
+    "544828082ab1",
+    "5e14ea256464",
+    "4d0e402897e0",
+    "d92feede4dd8",
+    "ac086079fdee",
+    "1fc6a7febf4e",
+    "91c8054f3414",
+    "redis-5555c1abd2",
+    "0cf1b95cb855",
+    "48dd6e8680f1",
+    "9e939ec06cba",
+    "a649054fa735",
+    "557f87b8db3d",
+    "b7f1d8790ccb",
+    "58f8d2feee61",
+    "1d7db809e4bb",
+    "1f6a007d6024",
+    "d4b0444e0cdd",
+    "redis-b215cd2992",
+    "2c0078e0e0e4",
+    "postgresql-9bc3b925b4",
+    "54641901d2db",
+    "redis-68c40cf495",
+    "b3931b0ea574",
+    "3286ac07a3a4",
+    "postgresql-2fff5aa8bf",
+    "d052f889eb83",
+    "0ac34b46c726",
+    "e56aec142d8b",
+    "d7659fd5b675",
+    "redis-ba7c03b27a",
+    "9caa658995a2",
+    "redis-bf86542489",
+    "redis-f69cc6a2f8",
+    "db3a1a2e4218",
+    "5bf06214cfdb",
+    "redis-6d5fbe5df1",
+    "redis-3822c1bb42",
+    "6d24f5ebc823",
+    "5e2db1c30395",
+    "redis-a5e1c344b0",
+    "redis-f49fc9eb1d",
+    "1a3257598c93",
+    "e46a83b7f1c3",
+    "3ac13260a494",
+    "redis-69a0227fbc",
+    "414da0e2dccc",
+    "4cf53c27a3cb",
+    "65369c1f3ce1",
+    "7d2ccbe0eb9e",
+    "92c5db7695a9",
+    "0de341bee45d",
+    "42804615cff0",
+    "redis-f4a5387d5e",
+    "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+    "numpy-array-ordering:numpy_stable+numpy_fields",
+    "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+    "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+    "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+    "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+    "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+    "numpy-array-ordering:numpy_kth+numpy_copy",
+    "numpy-array-ordering:numpy_kth+numpy_in_place",
+    "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+    "numpy-array-ordering:numpy_fields+numpy_kth",
+    "numpy-array-ordering:numpy_axis+numpy_stable+numpy_fields",
+    "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+    "cpython-subprocess-apis:python_timeout+python_failure",
+    "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+    "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+    "numpy-array-ordering:numpy_fields+numpy_indices",
+    "numpy-array-ordering:numpy_indices+numpy_kth",
+    "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+    "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+    "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+    "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+    "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+    "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+    "numpy-array-ordering:numpy_stable+numpy_indices",
+    "numpy-array-ordering:numpy_stable+numpy_copy",
+    "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+    "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+    "numpy-array-ordering:numpy_stable+numpy_in_place",
+    "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+    "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+    "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+    "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+    "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+    "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+    "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+    "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+    "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+    "cpython-subprocess-apis:python_timeout+python_failure+python_stdout"
+  ],
+  "train_pairs": [
+    [
+      "a649054fa735",
+      0,
+      "RandomForestClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "3efb7cc3cf76",
+      0,
+      "ExtraTreeClassifier",
+      "LogisticRegression"
+    ],
+    [
+      "numpy-array-ordering:numpy_kth+numpy_in_place",
+      0,
+      "numpy-array-ordering:ndarray.partition",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "4cf53c27a3cb",
+      0,
+      "ExtraTreeClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "redis-15196f471b",
+      0,
+      "redis-xrange",
+      "redis-xread"
+    ],
+    [
+      "805dc1193595",
+      0,
+      "pg-ivfflat",
+      "pg-half-precision-indexing"
+    ],
+    [
+      "postgresql-9bc3b925b4",
+      1,
+      "pg17-brin",
+      "pg17-hash"
+    ],
+    [
+      "414da0e2dccc",
+      1,
+      "pg-hnsw",
+      "pg-querying"
+    ],
+    [
+      "e46a83b7f1c3",
+      1,
+      "RandomForestClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_output"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure",
+      1,
+      "cpython-subprocess-apis:check_output",
+      "cpython-subprocess-apis:call"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      0,
+      "numpy-array-ordering:argsort",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "redis-a5e1c344b0",
+      1,
+      "redis-xread",
+      "redis-xrange"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      1,
+      "numpy-array-ordering:ndarray.sort",
+      "numpy-array-ordering:partition"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "redis-b215cd2992",
+      1,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "redis-f4a5387d5e",
+      0,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields",
+      1,
+      "numpy-array-ordering:sort",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "585421d79148",
+      1,
+      "RandomForestClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "redis-69a0227fbc",
+      0,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "4591c4707835",
+      1,
+      "RandomForestClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      0,
+      "numpy-array-ordering:argsort",
+      "numpy-array-ordering:sort"
+    ],
+    [
+      "0cf1b95cb855",
+      1,
+      "pg-filtering",
+      "pg-hnsw"
+    ],
+    [
+      "db3a1a2e4218",
+      1,
+      "DecisionTreeClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "294aba61ee5a",
+      0,
+      "DecisionTreeClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "d052f889eb83",
+      0,
+      "DecisionTreeClassifier",
+      "LogisticRegression"
+    ],
+    [
+      "9724e7f5c712",
+      0,
+      "LogisticRegression",
+      "SVC"
+    ],
+    [
+      "6f4fccf666a5",
+      1,
+      "LogisticRegression",
+      "LinearSVC"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_kth",
+      1,
+      "numpy-array-ordering:argpartition",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "557f87b8db3d",
+      0,
+      "RandomForestClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "redis-3e61ba02e2",
+      1,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "redis-acce6a41f1",
+      1,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "58f8d2feee61",
+      1,
+      "pg-querying",
+      "pg-hnsw"
+    ],
+    [
+      "postgresql-2fff5aa8bf",
+      1,
+      "pg17-btree",
+      "pg17-gist"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "3286ac07a3a4",
+      0,
+      "pg-hnsw",
+      "pg-ivfflat"
+    ],
+    [
+      "e56aec142d8b",
+      1,
+      "pg-filtering",
+      "pg-querying"
+    ],
+    [
+      "0bd757839b29",
+      0,
+      "pg-hnsw",
+      "pg-half-precision-indexing"
+    ],
+    [
+      "5bf06214cfdb",
+      1,
+      "ExtraTreesClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "redis-ba7c03b27a",
+      1,
+      "redis-xpending",
+      "redis-xreadgroup"
+    ],
+    [
+      "a53d6479a191",
+      1,
+      "LogisticRegression",
+      "SVC"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "redis-f49fc9eb1d",
+      1,
+      "redis-xpending",
+      "redis-xack"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+      0,
+      "numpy-array-ordering:sort",
+      "numpy-array-ordering:lexsort"
+    ],
+    [
+      "3ac13260a494",
+      1,
+      "ExtraTreesClassifier",
+      "SVC"
+    ],
+    [
+      "cd1533bd32a4",
+      1,
+      "pg-filtering",
+      "pg-sparse-vectors"
+    ],
+    [
+      "0ac34b46c726",
+      0,
+      "pg-filtering",
+      "pg-indexing-subvectors"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      1,
+      "numpy-array-ordering:ndarray.argpartition",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "852fbdbf2494",
+      1,
+      "pg-hnsw",
+      "pg-half-precision-indexing"
+    ],
+    [
+      "redis-3d1c3181f6",
+      1,
+      "redis-xreadgroup",
+      "redis-xautoclaim"
+    ],
+    [
+      "redis-25643cc037",
+      0,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "redis-5555c1abd2",
+      1,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "0de341bee45d",
+      1,
+      "RandomForestClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "9f6797b4a095",
+      1,
+      "ExtraTreesClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "d92feede4dd8",
+      0,
+      "pg-ivfflat",
+      "pg-hnsw"
+    ],
+    [
+      "redis-f69cc6a2f8",
+      1,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "redis-bf86542489",
+      1,
+      "redis-xpending",
+      "redis-xreadgroup"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:call"
+    ],
+    [
+      "54641901d2db",
+      1,
+      "pg-ivfflat",
+      "pg-hnsw"
+    ],
+    [
+      "d4b0444e0cdd",
+      0,
+      "ExtraTreesClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "redis-3822c1bb42",
+      1,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "redis-9eb20910c5",
+      0,
+      "redis-xpending",
+      "redis-xrange"
+    ],
+    [
+      "48dd6e8680f1",
+      1,
+      "ExtraTreesClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      1,
+      "numpy-array-ordering:ndarray.sort",
+      "numpy-array-ordering:argsort"
+    ],
+    [
+      "numpy-array-ordering:numpy_kth+numpy_copy",
+      1,
+      "numpy-array-ordering:partition",
+      "numpy-array-ordering:argpartition"
+    ],
+    [
+      "6d24f5ebc823",
+      0,
+      "ExtraTreesClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_indices",
+      0,
+      "numpy-array-ordering:argsort",
+      "numpy-array-ordering:ndarray.argsort"
+    ],
+    [
+      "ac086079fdee",
+      1,
+      "ExtraTreesClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "redis-838ad2bf8a",
+      0,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "42804615cff0",
+      1,
+      "ExtraTreesClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "7d2ccbe0eb9e",
+      0,
+      "pg-hnsw",
+      "pg-half-precision-indexing"
+    ],
+    [
+      "5e2db1c30395",
+      0,
+      "pg-hnsw",
+      "pg-binary-vectors"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "redis-6d5fbe5df1",
+      0,
+      "redis-xrevrange",
+      "redis-xrange"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+      0,
+      "numpy-array-ordering:sort",
+      "numpy-array-ordering:argsort"
+    ],
+    [
+      "65369c1f3ce1",
+      1,
+      "RandomForestClassifier",
+      "LogisticRegression"
+    ],
+    [
+      "redis-11fa02bdcd",
+      0,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "91c8054f3414",
+      1,
+      "pg-querying",
+      "pg-indexing-subvectors"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+      1,
+      "numpy-array-ordering:sort",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "redis-68c40cf495",
+      1,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "ab5027a7682e",
+      0,
+      "ExtraTreesClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      1,
+      "numpy-array-ordering:partition",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      1,
+      "numpy-array-ordering:ndarray.sort",
+      "numpy-array-ordering:argsort"
+    ],
+    [
+      "544828082ab1",
+      1,
+      "pg-hnsw",
+      "pg-binary-vectors"
+    ],
+    [
+      "9e939ec06cba",
+      0,
+      "ExtraTreesClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "1d7db809e4bb",
+      1,
+      "pg-hnsw",
+      "pg-ivfflat"
+    ],
+    [
+      "d7659fd5b675",
+      1,
+      "pg-ivfflat",
+      "pg-hnsw"
+    ],
+    [
+      "redis-c015a44085",
+      1,
+      "redis-xpending",
+      "redis-xrange"
+    ],
+    [
+      "51b0cb5776d4",
+      0,
+      "pg-hnsw",
+      "pg-ivfflat"
+    ],
+    [
+      "9caa658995a2",
+      1,
+      "RandomForestClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "f1fe2f86de61",
+      1,
+      "RandomForestClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "2c0078e0e0e4",
+      0,
+      "RandomForestClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_output"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      1,
+      "numpy-array-ordering:ndarray.partition",
+      "numpy-array-ordering:partition"
+    ],
+    [
+      "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "1fc6a7febf4e",
+      0,
+      "ExtraTreesClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "4d0e402897e0",
+      0,
+      "pg-hnsw",
+      "pg-binary-quantization"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_copy",
+      0,
+      "numpy-array-ordering:sort",
+      "numpy-array-ordering:argsort"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      1,
+      "numpy-array-ordering:ndarray.partition",
+      "numpy-array-ordering:argpartition"
+    ],
+    [
+      "numpy-array-ordering:numpy_indices+numpy_kth",
+      1,
+      "numpy-array-ordering:argpartition",
+      "numpy-array-ordering:partition"
+    ],
+    [
+      "b7f1d8790ccb",
+      1,
+      "ExtraTreesClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_fields",
+      1,
+      "numpy-array-ordering:argsort",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+      0,
+      "numpy-array-ordering:ndarray.partition",
+      "numpy-array-ordering:ndarray.argsort"
+    ],
+    [
+      "c5b78b727992",
+      0,
+      "pg-filtering",
+      "pg-indexing-subvectors"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "postgresql-e9a4dba521",
+      0,
+      "pg17-btree",
+      "pg17-gist"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      0,
+      "numpy-array-ordering:argsort",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      0,
+      "numpy-array-ordering:argpartition",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "redis-c9234ee899",
+      1,
+      "redis-xpending",
+      "redis-xack"
+    ],
+    [
+      "5e14ea256464",
+      1,
+      "ExtraTreesClassifier",
+      "LogisticRegression"
+    ],
+    [
+      "postgresql-03f19a87e0",
+      0,
+      "pg17-btree",
+      "pg17-hash"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_output"
+    ],
+    [
+      "92c5db7695a9",
+      1,
+      "pg-filtering",
+      "pg-iterative-index-scans"
+    ],
+    [
+      "b3931b0ea574",
+      1,
+      "ExtraTreesClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_in_place",
+      1,
+      "numpy-array-ordering:ndarray.sort",
+      "numpy-array-ordering:sort"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      0,
+      "numpy-array-ordering:partition",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "1a3257598c93",
+      0,
+      "RandomForestClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices",
+      1,
+      "numpy-array-ordering:argsort",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "1f6a007d6024",
+      0,
+      "RandomForestClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "d0b1048d3f15",
+      0,
+      "RandomForestClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices",
+      0,
+      "numpy-array-ordering:argpartition",
+      "numpy-array-ordering:sort"
+    ],
+    [
+      "e46a83b7f1c3",
+      0,
+      "ExtraTreesClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      0,
+      "numpy-array-ordering:ndarray.partition",
+      "numpy-array-ordering:partition"
+    ],
+    [
+      "redis-9eb20910c5",
+      1,
+      "redis-xpending",
+      "redis-xack"
+    ],
+    [
+      "numpy-array-ordering:numpy_indices+numpy_kth",
+      0,
+      "numpy-array-ordering:ndarray.argpartition",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "a53d6479a191",
+      0,
+      "LinearSVC",
+      "KNeighborsClassifier"
+    ],
+    [
+      "9f6797b4a095",
+      0,
+      "RandomForestClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+      1,
+      "numpy-array-ordering:partition",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "d92feede4dd8",
+      1,
+      "pg-ivfflat",
+      "pg-half-precision-indexing"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      0,
+      "numpy-array-ordering:argpartition",
+      "numpy-array-ordering:partition"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      1,
+      "numpy-array-ordering:partition",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:call"
+    ],
+    [
+      "redis-acce6a41f1",
+      0,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "1d7db809e4bb",
+      0,
+      "pg-hnsw",
+      "pg-half-precision-indexing"
+    ],
+    [
+      "0cf1b95cb855",
+      0,
+      "pg-filtering",
+      "pg-querying"
+    ],
+    [
+      "postgresql-03f19a87e0",
+      1,
+      "pg17-btree",
+      "pg17-gist"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:call"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_copy",
+      1,
+      "numpy-array-ordering:sort",
+      "numpy-array-ordering:ndarray.sort"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      0,
+      "numpy-array-ordering:ndarray.partition",
+      "numpy-array-ordering:sort"
+    ],
+    [
+      "58f8d2feee61",
+      0,
+      "pg-querying",
+      "pg-sparse-vectors"
+    ],
+    [
+      "redis-25643cc037",
+      1,
+      "redis-xreadgroup",
+      "redis-xpending"
+    ],
+    [
+      "54641901d2db",
+      0,
+      "pg-ivfflat",
+      "pg-binary-vectors"
+    ],
+    [
+      "4cf53c27a3cb",
+      1,
+      "ExtraTreesClassifier",
+      "GradientBoostingClassifier"
+    ],
+    [
+      "redis-15196f471b",
+      1,
+      "redis-xrevrange",
+      "redis-xadd"
+    ],
+    [
+      "1f6a007d6024",
+      1,
+      "ExtraTreesClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "48dd6e8680f1",
+      0,
+      "RandomForestClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "557f87b8db3d",
+      1,
+      "ExtraTreeClassifier",
+      "RandomForestRegressor"
+    ],
+    [
+      "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "544828082ab1",
+      0,
+      "pg-hnsw",
+      "pg-ivfflat"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+      1,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:call"
+    ],
+    [
+      "852fbdbf2494",
+      0,
+      "pg-hnsw",
+      "pg-ivfflat"
+    ],
+    [
+      "redis-f4a5387d5e",
+      1,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "91c8054f3414",
+      0,
+      "pg-querying",
+      "pg-sparse-vectors"
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      0,
+      "numpy-array-ordering:ndarray.sort",
+      "numpy-array-ordering:sort"
+    ],
+    [
+      "redis-838ad2bf8a",
+      1,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      1,
+      "cpython-subprocess-apis:check_output",
+      "cpython-subprocess-apis:check_call"
+    ],
+    [
+      "redis-11fa02bdcd",
+      1,
+      "redis-xreadgroup",
+      "redis-xack"
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      1,
+      "numpy-array-ordering:argpartition",
+      "numpy-array-ordering:ndarray.partition"
+    ],
+    [
+      "1fc6a7febf4e",
+      1,
+      "RandomForestClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      0,
+      "numpy-array-ordering:ndarray.sort",
+      "numpy-array-ordering:sort"
+    ],
+    [
+      "0bd757839b29",
+      1,
+      "pg-hnsw",
+      "pg-ivfflat"
+    ],
+    [
+      "d4b0444e0cdd",
+      1,
+      "RandomForestClassifier",
+      "DecisionTreeClassifier"
+    ],
+    [
+      "redis-f69cc6a2f8",
+      0,
+      "redis-xpending",
+      "redis-xrange"
+    ],
+    [
+      "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+      0,
+      "cpython-subprocess-apis:run",
+      "cpython-subprocess-apis:check_output"
+    ],
+    [
+      "f1fe2f86de61",
+      0,
+      "ExtraTreesClassifier",
+      "ExtraTreeClassifier"
+    ],
+    [
+      "redis-f49fc9eb1d",
+      0,
+      "redis-xpending",
+      "redis-xrange"
+    ]
+  ],
+  "updates": 84,
+  "training_query": "multiparty",
+  "mining_tag": "expanded-mining",
+  "train_schedule": [
+    [
+      "a649054fa735",
+      0,
+      1,
+      1
+    ],
+    [
+      "3efb7cc3cf76",
+      0,
+      1,
+      1
+    ],
+    [
+      "numpy-array-ordering:numpy_kth+numpy_in_place",
+      0,
+      1,
+      0
+    ],
+    [
+      "4cf53c27a3cb",
+      0,
+      1,
+      1
+    ],
+    [
+      "redis-15196f471b",
+      0,
+      1,
+      1
+    ],
+    [
+      "805dc1193595",
+      0,
+      1,
+      0
+    ],
+    [
+      "postgresql-9bc3b925b4",
+      1,
+      1,
+      0
+    ],
+    [
+      "414da0e2dccc",
+      1,
+      1,
+      0
+    ],
+    [
+      "e46a83b7f1c3",
+      1,
+      0,
+      1
+    ],
+    [
+      "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      0,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      0,
+      0,
+      1
+    ],
+    [
+      "redis-a5e1c344b0",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      1,
+      1,
+      1
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+      0,
+      1,
+      0
+    ],
+    [
+      "redis-b215cd2992",
+      1,
+      0,
+      0
+    ],
+    [
+      "redis-f4a5387d5e",
+      0,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields",
+      1,
+      1,
+      2
+    ],
+    [
+      "585421d79148",
+      1,
+      0,
+      2
+    ],
+    [
+      "redis-69a0227fbc",
+      0,
+      0,
+      0
+    ],
+    [
+      "4591c4707835",
+      1,
+      1,
+      1
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      0,
+      1,
+      0
+    ],
+    [
+      "0cf1b95cb855",
+      1,
+      1,
+      0
+    ],
+    [
+      "db3a1a2e4218",
+      1,
+      1,
+      0
+    ],
+    [
+      "294aba61ee5a",
+      0,
+      1,
+      0
+    ],
+    [
+      "d052f889eb83",
+      0,
+      0,
+      0
+    ],
+    [
+      "9724e7f5c712",
+      0,
+      1,
+      0
+    ],
+    [
+      "6f4fccf666a5",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_kth",
+      1,
+      0,
+      0
+    ],
+    [
+      "557f87b8db3d",
+      0,
+      0,
+      3
+    ],
+    [
+      "redis-3e61ba02e2",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-acce6a41f1",
+      1,
+      1,
+      0
+    ],
+    [
+      "58f8d2feee61",
+      1,
+      0,
+      0
+    ],
+    [
+      "postgresql-2fff5aa8bf",
+      1,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      0,
+      0,
+      0
+    ],
+    [
+      "3286ac07a3a4",
+      0,
+      0,
+      0
+    ],
+    [
+      "e56aec142d8b",
+      1,
+      1,
+      0
+    ],
+    [
+      "0bd757839b29",
+      0,
+      1,
+      0
+    ],
+    [
+      "5bf06214cfdb",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-ba7c03b27a",
+      1,
+      1,
+      0
+    ],
+    [
+      "a53d6479a191",
+      1,
+      1,
+      1
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-f49fc9eb1d",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+      0,
+      1,
+      1
+    ],
+    [
+      "3ac13260a494",
+      1,
+      1,
+      0
+    ],
+    [
+      "cd1533bd32a4",
+      1,
+      1,
+      0
+    ],
+    [
+      "0ac34b46c726",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      1,
+      0,
+      1
+    ],
+    [
+      "852fbdbf2494",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-3d1c3181f6",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-25643cc037",
+      0,
+      0,
+      0
+    ],
+    [
+      "redis-5555c1abd2",
+      1,
+      1,
+      0
+    ],
+    [
+      "0de341bee45d",
+      1,
+      0,
+      1
+    ],
+    [
+      "9f6797b4a095",
+      1,
+      0,
+      0
+    ],
+    [
+      "d92feede4dd8",
+      0,
+      1,
+      0
+    ],
+    [
+      "redis-f69cc6a2f8",
+      1,
+      0,
+      1
+    ],
+    [
+      "redis-bf86542489",
+      1,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      0,
+      1,
+      1
+    ],
+    [
+      "54641901d2db",
+      1,
+      0,
+      0
+    ],
+    [
+      "d4b0444e0cdd",
+      0,
+      1,
+      0
+    ],
+    [
+      "redis-3822c1bb42",
+      1,
+      1,
+      1
+    ],
+    [
+      "redis-9eb20910c5",
+      0,
+      0,
+      0
+    ],
+    [
+      "48dd6e8680f1",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_kth+numpy_copy",
+      1,
+      1,
+      0
+    ],
+    [
+      "6d24f5ebc823",
+      0,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_indices",
+      0,
+      1,
+      0
+    ],
+    [
+      "ac086079fdee",
+      1,
+      0,
+      0
+    ],
+    [
+      "redis-838ad2bf8a",
+      0,
+      1,
+      0
+    ],
+    [
+      "42804615cff0",
+      1,
+      0,
+      0
+    ],
+    [
+      "7d2ccbe0eb9e",
+      0,
+      0,
+      0
+    ],
+    [
+      "5e2db1c30395",
+      0,
+      0,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-6d5fbe5df1",
+      0,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+      0,
+      1,
+      0
+    ],
+    [
+      "65369c1f3ce1",
+      1,
+      0,
+      1
+    ],
+    [
+      "redis-11fa02bdcd",
+      0,
+      1,
+      0
+    ],
+    [
+      "91c8054f3414",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+      1,
+      0,
+      0
+    ],
+    [
+      "redis-68c40cf495",
+      1,
+      1,
+      0
+    ],
+    [
+      "ab5027a7682e",
+      0,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      1,
+      1,
+      0
+    ],
+    [
+      "544828082ab1",
+      1,
+      0,
+      0
+    ],
+    [
+      "9e939ec06cba",
+      0,
+      0,
+      0
+    ],
+    [
+      "1d7db809e4bb",
+      1,
+      1,
+      0
+    ],
+    [
+      "d7659fd5b675",
+      1,
+      0,
+      0
+    ],
+    [
+      "redis-c015a44085",
+      1,
+      1,
+      0
+    ],
+    [
+      "51b0cb5776d4",
+      0,
+      1,
+      0
+    ],
+    [
+      "9caa658995a2",
+      1,
+      1,
+      1
+    ],
+    [
+      "f1fe2f86de61",
+      1,
+      1,
+      1
+    ],
+    [
+      "2c0078e0e0e4",
+      0,
+      1,
+      1
+    ],
+    [
+      "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      1,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+      0,
+      0,
+      0
+    ],
+    [
+      "1fc6a7febf4e",
+      0,
+      1,
+      0
+    ],
+    [
+      "4d0e402897e0",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_copy",
+      0,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      0,
+      1,
+      1
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_indices+numpy_kth",
+      1,
+      1,
+      0
+    ],
+    [
+      "b7f1d8790ccb",
+      1,
+      1,
+      2
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_fields",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+      0,
+      1,
+      1
+    ],
+    [
+      "c5b78b727992",
+      0,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      0,
+      1,
+      0
+    ],
+    [
+      "postgresql-e9a4dba521",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      0,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      0,
+      1,
+      0
+    ],
+    [
+      "redis-c9234ee899",
+      1,
+      0,
+      0
+    ],
+    [
+      "5e14ea256464",
+      1,
+      0,
+      0
+    ],
+    [
+      "postgresql-03f19a87e0",
+      0,
+      0,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+      0,
+      0,
+      0
+    ],
+    [
+      "92c5db7695a9",
+      1,
+      0,
+      0
+    ],
+    [
+      "b3931b0ea574",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_in_place",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      0,
+      1,
+      0
+    ],
+    [
+      "1a3257598c93",
+      0,
+      1,
+      1
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices",
+      1,
+      0,
+      1
+    ],
+    [
+      "1f6a007d6024",
+      0,
+      1,
+      1
+    ],
+    [
+      "d0b1048d3f15",
+      0,
+      1,
+      3
+    ],
+    [
+      "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices",
+      0,
+      1,
+      0
+    ],
+    [
+      "e46a83b7f1c3",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      0,
+      0,
+      0
+    ],
+    [
+      "redis-9eb20910c5",
+      1,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_indices+numpy_kth",
+      0,
+      0,
+      1
+    ],
+    [
+      "a53d6479a191",
+      0,
+      0,
+      0
+    ],
+    [
+      "9f6797b4a095",
+      0,
+      1,
+      1
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+      1,
+      0,
+      2
+    ],
+    [
+      "d92feede4dd8",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      1,
+      0,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      1,
+      1,
+      0
+    ],
+    [
+      "redis-acce6a41f1",
+      0,
+      0,
+      0
+    ],
+    [
+      "1d7db809e4bb",
+      0,
+      0,
+      0
+    ],
+    [
+      "0cf1b95cb855",
+      0,
+      0,
+      0
+    ],
+    [
+      "postgresql-03f19a87e0",
+      1,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_copy",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      0,
+      0,
+      0
+    ],
+    [
+      "58f8d2feee61",
+      0,
+      1,
+      0
+    ],
+    [
+      "redis-25643cc037",
+      1,
+      1,
+      0
+    ],
+    [
+      "54641901d2db",
+      0,
+      1,
+      0
+    ],
+    [
+      "4cf53c27a3cb",
+      1,
+      0,
+      2
+    ],
+    [
+      "redis-15196f471b",
+      1,
+      0,
+      2
+    ],
+    [
+      "1f6a007d6024",
+      1,
+      0,
+      0
+    ],
+    [
+      "48dd6e8680f1",
+      0,
+      0,
+      1
+    ],
+    [
+      "557f87b8db3d",
+      1,
+      1,
+      1
+    ],
+    [
+      "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      1,
+      0,
+      0
+    ],
+    [
+      "544828082ab1",
+      0,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+      1,
+      0,
+      0
+    ],
+    [
+      "852fbdbf2494",
+      0,
+      0,
+      0
+    ],
+    [
+      "redis-f4a5387d5e",
+      1,
+      1,
+      0
+    ],
+    [
+      "91c8054f3414",
+      0,
+      1,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      0,
+      0,
+      0
+    ],
+    [
+      "redis-838ad2bf8a",
+      1,
+      0,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      1,
+      0,
+      0
+    ],
+    [
+      "redis-11fa02bdcd",
+      1,
+      0,
+      0
+    ],
+    [
+      "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      1,
+      0,
+      0
+    ],
+    [
+      "1fc6a7febf4e",
+      1,
+      0,
+      1
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      0,
+      0,
+      0
+    ],
+    [
+      "0bd757839b29",
+      1,
+      0,
+      0
+    ],
+    [
+      "d4b0444e0cdd",
+      1,
+      0,
+      1
+    ],
+    [
+      "redis-f69cc6a2f8",
+      0,
+      1,
+      0
+    ],
+    [
+      "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+      0,
+      1,
+      0
+    ],
+    [
+      "f1fe2f86de61",
+      0,
+      0,
+      0
+    ],
+    [
+      "redis-f49fc9eb1d",
+      0,
+      1,
+      0
+    ]
+  ],
+  "train_query_styles": [
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty",
+    "multiparty"
+  ],
+  "pairs_per_epoch": 266,
+  "training_seconds": 43.28628548467532,
+  "peak_training_mib": 4799.2685546875,
+  "train_losses": [
+    0.3019561590626836,
+    0.48551495373249054,
+    0.3316484352981206,
+    0.07086672470904887,
+    0.09645351208746433,
+    2.9003512859344482,
+    0.06877428013831377,
+    0.8634599447250366,
+    1.3482676994754001,
+    1.2382244993932545,
+    0.7466854676604271,
+    0.8468045853078365,
+    0.35684454161673784,
+    0.041136030573397875,
+    0.3206182047724724,
+    1.8144286274909973,
+    0.07273995701689273,
+    0.4407140165567398,
+    0.016117111779749393,
+    0.6166452020406723,
+    0.04231630079448223,
+    0.22738454351201653,
+    1.7383725964464247,
+    2.1339810714125633,
+    0.06341328308917582,
+    0.7103941589593887,
+    0.046192361041903496,
+    0.2963273450732231,
+    0.23659320175647736,
+    0.11752949468791485,
+    3.321018695831299,
+    0.35506125539541245,
+    0.12814773619174957,
+    2.1055922228842974,
+    0.19851597771048546,
+    0.4099782109260559,
+    3.127056954195723,
+    0.008645068497571629,
+    0.10593276470899582,
+    0.14767442643642426,
+    0.3167276614403818,
+    0.008147740547428839,
+    0.2165386974811554,
+    0.3632937872898765,
+    0.13961930200457573,
+    0.12602625325962435,
+    2.690972970216535,
+    0.026752414414659142,
+    0.08346974407322705,
+    0.025830157527707343,
+    0.20422519091516733,
+    0.08013779161410639,
+    0.00023300333123188466,
+    1.554364644078305,
+    0.07134760147346242,
+    0.00012533959124993999,
+    0.7280827494105324,
+    0.08974149916321039,
+    0.19343612486693473,
+    0.004095386313565541,
+    0.00014792416004638653,
+    0.11279065943381283,
+    1.5840612156753195,
+    3.9356126580387354,
+    0.0016118625062517822,
+    0.04766217232099734,
+    0.011623337438436465,
+    0.0009570782422088087,
+    0.46792559025925584,
+    0.02647748403251171,
+    3.5321063333249185,
+    0.1837053526105592,
+    0.03291770847404152,
+    0.2615967893143534,
+    6.772510801056342e-06,
+    0.0501033960864703,
+    0.05641620468804831,
+    0.048298990121111274,
+    9.122319647758559e-05,
+    0.0014068983582546934,
+    9.923470224748598e-05,
+    0.08011207231742468,
+    0.11271810239759361,
+    0.0007995618089660164
+  ],
+  "training_margin_before": 2.03125,
+  "training_margin_after": 14.802083333333334,
+  "max_gradient_norm": 76.52005004882812,
+  "learning_rate": 0.0001,
+  "lora_rank": 8,
+  "adapter": "data/raw/qwen_adapters/expanded-budget/Q4",
+  "adapter_reload_verified": true,
+  "adapter_sha256": "539883a2098c168ff0e3be5fb2c8299183ff4ebff2989ddda1ca150a1f067bd1"
+}

@@ -1,0 +1,5358 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 42,
+  "max_input": 1024,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "dataset_sha256": "49472b76c00f9453a1f29b17bf08d0ab9be0cc3af8b265b536f2efe3ec113280",
+  "runtime_seconds": 36.6590750082396,
+  "mining_query": "consolidated",
+  "selections": {
+    "2c0078e0e0e4": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 11,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "rank": {
+          "DecisionTreeClassifier": 0,
+          "GradientBoostingClassifier": 1,
+          "ExtraTreesClassifier": 2,
+          "RandomForestClassifier": 3,
+          "RandomForestRegressor": 4,
+          "ExtraTreeClassifier": 5,
+          "GaussianNB": 6,
+          "MultinomialNB": 7,
+          "SVC": 8,
+          "LogisticRegression": 9,
+          "LinearSVC": 10,
+          "BaggingClassifier": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": true
+      }
+    },
+    "42804615cff0": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "BaggingClassifier"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "RandomForestRegressor": 1,
+          "ExtraTreesClassifier": 2,
+          "GradientBoostingClassifier": 3,
+          "ExtraTreeClassifier": 4,
+          "DecisionTreeClassifier": 5,
+          "BaggingClassifier": 6,
+          "MultinomialNB": 7,
+          "LogisticRegression": 8,
+          "SVC": 9,
+          "LinearSVC": 10,
+          "KNeighborsClassifier": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "b7f1d8790ccb": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "SVC",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "rank": {
+          "DecisionTreeClassifier": 0,
+          "ExtraTreeClassifier": 1,
+          "RandomForestClassifier": 2,
+          "ExtraTreesClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "SVC": 6,
+          "MultinomialNB": 7,
+          "LogisticRegression": 8,
+          "LinearSVC": 9,
+          "GaussianNB": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "557f87b8db3d": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "rank": {
+          "DecisionTreeClassifier": 0,
+          "ExtraTreeClassifier": 1,
+          "RandomForestClassifier": 2,
+          "ExtraTreesClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "LogisticRegression": 6,
+          "MultinomialNB": 7,
+          "SVC": 8,
+          "GaussianNB": 9,
+          "LinearSVC": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "585421d79148": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "LogisticRegression"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "LogisticRegression"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 5,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "BaggingClassifier": 2,
+          "RandomForestRegressor": 3,
+          "LogisticRegression": 4,
+          "GradientBoostingClassifier": 5,
+          "LinearSVC": 6,
+          "DecisionTreeClassifier": 7,
+          "SVC": 8,
+          "ExtraTreeClassifier": 9,
+          "MultinomialNB": 10,
+          "KNeighborsClassifier": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "3ac13260a494": {
+      "Q1": [
+        "MultinomialNB",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "MultinomialNB",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "MultinomialNB",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "LogisticRegression",
+        "SVC"
+      ],
+      "Q5": [
+        "LogisticRegression",
+        "SVC"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "MultinomialNB",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "MultinomialNB",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "LogisticRegression": 0,
+          "SVC": 1,
+          "DecisionTreeClassifier": 2,
+          "LinearSVC": 3,
+          "MultinomialNB": 4,
+          "ExtraTreeClassifier": 5,
+          "RandomForestClassifier": 6,
+          "GaussianNB": 7,
+          "ExtraTreesClassifier": 8,
+          "GradientBoostingClassifier": 9,
+          "KNeighborsClassifier": 10,
+          "BaggingClassifier": 11,
+          "RandomForestRegressor": 12
+        },
+        "model_false_positive": true
+      }
+    },
+    "b3931b0ea574": {
+      "Q1": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "LogisticRegression",
+        "GradientBoostingClassifier"
+      ],
+      "Q5": [
+        "LogisticRegression",
+        "GradientBoostingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 7,
+        "greedy_seeded": [
+          "SVC",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "SVC",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "LogisticRegression": 1,
+          "GradientBoostingClassifier": 2,
+          "RandomForestRegressor": 3,
+          "RandomForestClassifier": 4,
+          "DecisionTreeClassifier": 5,
+          "ExtraTreeClassifier": 6,
+          "SVC": 7,
+          "GaussianNB": 8,
+          "MultinomialNB": 9,
+          "BaggingClassifier": 10,
+          "LinearSVC": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "ac086079fdee": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "rank": {
+          "DecisionTreeClassifier": 0,
+          "RandomForestClassifier": 1,
+          "ExtraTreesClassifier": 2,
+          "GradientBoostingClassifier": 3,
+          "ExtraTreeClassifier": 4,
+          "RandomForestRegressor": 5,
+          "GaussianNB": 6,
+          "LogisticRegression": 7,
+          "MultinomialNB": 8,
+          "LinearSVC": 9,
+          "SVC": 10,
+          "BaggingClassifier": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": true
+      }
+    },
+    "65369c1f3ce1": {
+      "Q1": [
+        "BaggingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "BaggingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "LogisticRegression",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "BaggingClassifier",
+        "LogisticRegression"
+      ],
+      "Q5": [
+        "BaggingClassifier",
+        "LogisticRegression"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "BaggingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "LogisticRegression"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "BaggingClassifier": 2,
+          "LogisticRegression": 3,
+          "RandomForestRegressor": 4,
+          "DecisionTreeClassifier": 5,
+          "ExtraTreeClassifier": 6,
+          "GradientBoostingClassifier": 7,
+          "LinearSVC": 8,
+          "SVC": 9,
+          "KNeighborsClassifier": 10,
+          "MultinomialNB": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "9f6797b4a095": {
+      "Q1": [
+        "RandomForestRegressor",
+        "BaggingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "BaggingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "ExtraTreeClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "DecisionTreeClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "DecisionTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "ExtraTreeClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "ExtraTreeClassifier"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "RandomForestRegressor": 2,
+          "DecisionTreeClassifier": 3,
+          "ExtraTreeClassifier": 4,
+          "GradientBoostingClassifier": 5,
+          "LogisticRegression": 6,
+          "BaggingClassifier": 7,
+          "SVC": 8,
+          "MultinomialNB": 9,
+          "GaussianNB": 10,
+          "KNeighborsClassifier": 11,
+          "LinearSVC": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "f1fe2f86de61": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "BaggingClassifier"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "RandomForestRegressor": 2,
+          "GradientBoostingClassifier": 3,
+          "DecisionTreeClassifier": 4,
+          "ExtraTreeClassifier": 5,
+          "BaggingClassifier": 6,
+          "LogisticRegression": 7,
+          "MultinomialNB": 8,
+          "SVC": 9,
+          "KNeighborsClassifier": 10,
+          "LinearSVC": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "d052f889eb83": {
+      "Q1": [
+        "SVC",
+        "MultinomialNB"
+      ],
+      "Q2": [
+        "SVC",
+        "MultinomialNB"
+      ],
+      "Q3": [
+        "SVC",
+        "MultinomialNB"
+      ],
+      "Q4": [
+        "LogisticRegression",
+        "SVC"
+      ],
+      "Q5": [
+        "LogisticRegression",
+        "SVC"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 6,
+        "greedy_seeded": [
+          "SVC",
+          "MultinomialNB"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "SVC",
+          "MultinomialNB"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "LogisticRegression": 4,
+          "SVC": 5,
+          "MultinomialNB": 6,
+          "GradientBoostingClassifier": 7,
+          "RandomForestRegressor": 8,
+          "GaussianNB": 9,
+          "LinearSVC": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "a53d6479a191": {
+      "Q1": [
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "Q2": [
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "Q3": [
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "Q4": [
+        "KNeighborsClassifier",
+        "SVC"
+      ],
+      "Q5": [
+        "KNeighborsClassifier",
+        "SVC"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "MultinomialNB",
+          "KNeighborsClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "MultinomialNB",
+          "KNeighborsClassifier"
+        ],
+        "rank": {
+          "LogisticRegression": 0,
+          "LinearSVC": 1,
+          "KNeighborsClassifier": 2,
+          "SVC": 3,
+          "MultinomialNB": 4,
+          "ExtraTreeClassifier": 5,
+          "DecisionTreeClassifier": 6,
+          "RandomForestClassifier": 7,
+          "ExtraTreesClassifier": 8,
+          "GaussianNB": 9,
+          "GradientBoostingClassifier": 10,
+          "RandomForestRegressor": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "9724e7f5c712": {
+      "Q1": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q2": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q3": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q4": [
+        "SVC",
+        "LinearSVC"
+      ],
+      "Q5": [
+        "SVC",
+        "LinearSVC"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 6,
+        "greedy_seeded": [
+          "LinearSVC",
+          "MultinomialNB"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "LinearSVC",
+          "MultinomialNB"
+        ],
+        "rank": {
+          "LogisticRegression": 0,
+          "SVC": 1,
+          "LinearSVC": 2,
+          "GradientBoostingClassifier": 3,
+          "MultinomialNB": 4,
+          "DecisionTreeClassifier": 5,
+          "ExtraTreeClassifier": 6,
+          "GaussianNB": 7,
+          "ExtraTreesClassifier": 8,
+          "RandomForestClassifier": 9,
+          "KNeighborsClassifier": 10,
+          "RandomForestRegressor": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "3efb7cc3cf76": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "LogisticRegression"
+      ],
+      "Q5": [
+        "GradientBoostingClassifier",
+        "LogisticRegression"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 10,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "rank": {
+          "DecisionTreeClassifier": 0,
+          "ExtraTreeClassifier": 1,
+          "RandomForestClassifier": 2,
+          "ExtraTreesClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "LogisticRegression": 5,
+          "SVC": 6,
+          "LinearSVC": 7,
+          "RandomForestRegressor": 8,
+          "MultinomialNB": 9,
+          "GaussianNB": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "d0b1048d3f15": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "ExtraTreeClassifier": 2,
+          "DecisionTreeClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "LogisticRegression": 6,
+          "MultinomialNB": 7,
+          "SVC": 8,
+          "GaussianNB": 9,
+          "LinearSVC": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "6f4fccf666a5": {
+      "Q1": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q2": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q3": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q4": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "Q5": [
+        "LinearSVC",
+        "MultinomialNB"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "LinearSVC",
+          "MultinomialNB"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "LinearSVC",
+          "MultinomialNB"
+        ],
+        "rank": {
+          "LogisticRegression": 0,
+          "LinearSVC": 1,
+          "MultinomialNB": 2,
+          "GradientBoostingClassifier": 3,
+          "GaussianNB": 4,
+          "SVC": 5,
+          "ExtraTreesClassifier": 6,
+          "RandomForestClassifier": 7,
+          "DecisionTreeClassifier": 8,
+          "ExtraTreeClassifier": 9,
+          "KNeighborsClassifier": 10,
+          "RandomForestRegressor": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "1fc6a7febf4e": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "LogisticRegression": 6,
+          "MultinomialNB": 7,
+          "SVC": 8,
+          "KNeighborsClassifier": 9,
+          "LinearSVC": 10,
+          "GaussianNB": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "a649054fa735": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 6,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "RandomForestRegressor": 4,
+          "GradientBoostingClassifier": 5,
+          "LogisticRegression": 6,
+          "MultinomialNB": 7,
+          "SVC": 8,
+          "GaussianNB": 9,
+          "BaggingClassifier": 10,
+          "LinearSVC": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "1a3257598c93": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "DecisionTreeClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "DecisionTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "rank": {
+          "RandomForestRegressor": 0,
+          "DecisionTreeClassifier": 1,
+          "RandomForestClassifier": 2,
+          "ExtraTreesClassifier": 3,
+          "ExtraTreeClassifier": 4,
+          "GradientBoostingClassifier": 5,
+          "MultinomialNB": 6,
+          "SVC": 7,
+          "LogisticRegression": 8,
+          "LinearSVC": 9,
+          "BaggingClassifier": 10,
+          "GaussianNB": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": true
+      }
+    },
+    "ab5027a7682e": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "LogisticRegression"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "LogisticRegression"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "LogisticRegression"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "RandomForestRegressor": 3,
+          "ExtraTreeClassifier": 4,
+          "GradientBoostingClassifier": 5,
+          "BaggingClassifier": 6,
+          "LogisticRegression": 7,
+          "KNeighborsClassifier": 8,
+          "MultinomialNB": 9,
+          "LinearSVC": 10,
+          "SVC": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "5bf06214cfdb": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "DecisionTreeClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "DecisionTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "BaggingClassifier"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "RandomForestRegressor": 2,
+          "DecisionTreeClassifier": 3,
+          "ExtraTreeClassifier": 4,
+          "GradientBoostingClassifier": 5,
+          "BaggingClassifier": 6,
+          "LogisticRegression": 7,
+          "MultinomialNB": 8,
+          "SVC": 9,
+          "GaussianNB": 10,
+          "LinearSVC": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "9e939ec06cba": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "ExtraTreeClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "ExtraTreeClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreeClassifier": 1,
+          "ExtraTreesClassifier": 2,
+          "RandomForestRegressor": 3,
+          "DecisionTreeClassifier": 4,
+          "GradientBoostingClassifier": 5,
+          "BaggingClassifier": 6,
+          "SVC": 7,
+          "MultinomialNB": 8,
+          "LogisticRegression": 9,
+          "GaussianNB": 10,
+          "KNeighborsClassifier": 11,
+          "LinearSVC": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "db3a1a2e4218": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "rank": {
+          "DecisionTreeClassifier": 0,
+          "RandomForestClassifier": 1,
+          "ExtraTreesClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "MultinomialNB": 6,
+          "SVC": 7,
+          "LogisticRegression": 8,
+          "LinearSVC": 9,
+          "GaussianNB": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "294aba61ee5a": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "DecisionTreeClassifier": 1,
+          "ExtraTreesClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "MultinomialNB": 6,
+          "LogisticRegression": 7,
+          "SVC": 8,
+          "GaussianNB": 9,
+          "LinearSVC": 10,
+          "BaggingClassifier": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "5e14ea256464": {
+      "Q1": [
+        "BaggingClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "BaggingClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "BaggingClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "LogisticRegression",
+        "BaggingClassifier"
+      ],
+      "Q5": [
+        "LogisticRegression",
+        "BaggingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "BaggingClassifier",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "BaggingClassifier",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "LogisticRegression": 2,
+          "BaggingClassifier": 3,
+          "LinearSVC": 4,
+          "GradientBoostingClassifier": 5,
+          "SVC": 6,
+          "ExtraTreeClassifier": 7,
+          "RandomForestRegressor": 8,
+          "MultinomialNB": 9,
+          "DecisionTreeClassifier": 10,
+          "KNeighborsClassifier": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "6d24f5ebc823": {
+      "Q1": [
+        "BaggingClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "BaggingClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "BaggingClassifier",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "BaggingClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "BaggingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "BaggingClassifier",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "BaggingClassifier",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "RandomForestRegressor": 2,
+          "BaggingClassifier": 3,
+          "DecisionTreeClassifier": 4,
+          "GradientBoostingClassifier": 5,
+          "ExtraTreeClassifier": 6,
+          "LogisticRegression": 7,
+          "SVC": 8,
+          "MultinomialNB": 9,
+          "LinearSVC": 10,
+          "GaussianNB": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "e46a83b7f1c3": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "RandomForestRegressor": 2,
+          "GradientBoostingClassifier": 3,
+          "ExtraTreeClassifier": 4,
+          "DecisionTreeClassifier": 5,
+          "BaggingClassifier": 6,
+          "LogisticRegression": 7,
+          "MultinomialNB": 8,
+          "LinearSVC": 9,
+          "SVC": 10,
+          "KNeighborsClassifier": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "4591c4707835": {
+      "Q1": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "LogisticRegression",
+        "ExtraTreeClassifier"
+      ],
+      "Q5": [
+        "LogisticRegression",
+        "ExtraTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 7,
+        "greedy_seeded": [
+          "SVC",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "SVC",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "LogisticRegression": 0,
+          "ExtraTreesClassifier": 1,
+          "RandomForestClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "DecisionTreeClassifier": 4,
+          "MultinomialNB": 5,
+          "SVC": 6,
+          "GradientBoostingClassifier": 7,
+          "LinearSVC": 8,
+          "GaussianNB": 9,
+          "RandomForestRegressor": 10,
+          "BaggingClassifier": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": true
+      }
+    },
+    "48dd6e8680f1": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q4": [
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "Q5": [
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 7,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "rank": {
+          "ExtraTreeClassifier": 0,
+          "DecisionTreeClassifier": 1,
+          "ExtraTreesClassifier": 2,
+          "RandomForestClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "LogisticRegression": 5,
+          "SVC": 6,
+          "MultinomialNB": 7,
+          "LinearSVC": 8,
+          "RandomForestRegressor": 9,
+          "KNeighborsClassifier": 10,
+          "GaussianNB": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": true
+      }
+    },
+    "9caa658995a2": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "SVC"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 6,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "DecisionTreeClassifier": 1,
+          "ExtraTreeClassifier": 2,
+          "RandomForestClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "LogisticRegression": 5,
+          "RandomForestRegressor": 6,
+          "MultinomialNB": 7,
+          "GaussianNB": 8,
+          "SVC": 9,
+          "LinearSVC": 10,
+          "BaggingClassifier": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "1f6a007d6024": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "RandomForestRegressor": 3,
+          "LogisticRegression": 4,
+          "ExtraTreeClassifier": 5,
+          "BaggingClassifier": 6,
+          "GradientBoostingClassifier": 7,
+          "MultinomialNB": 8,
+          "SVC": 9,
+          "GaussianNB": 10,
+          "LinearSVC": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "d4b0444e0cdd": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "Q4": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "Q5": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "SVC"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "SVC"
+        ],
+        "rank": {
+          "RandomForestClassifier": 0,
+          "ExtraTreesClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "RandomForestRegressor": 4,
+          "GradientBoostingClassifier": 5,
+          "SVC": 6,
+          "LogisticRegression": 7,
+          "BaggingClassifier": 8,
+          "LinearSVC": 9,
+          "MultinomialNB": 10,
+          "KNeighborsClassifier": 11,
+          "GaussianNB": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "0de341bee45d": {
+      "Q1": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q2": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q3": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "Q4": [
+        "RandomForestRegressor",
+        "ExtraTreeClassifier"
+      ],
+      "Q5": [
+        "RandomForestRegressor",
+        "ExtraTreeClassifier"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "RandomForestRegressor": 2,
+          "ExtraTreeClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "DecisionTreeClassifier": 5,
+          "LogisticRegression": 6,
+          "SVC": 7,
+          "BaggingClassifier": 8,
+          "MultinomialNB": 9,
+          "GaussianNB": 10,
+          "LinearSVC": 11,
+          "KNeighborsClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "4cf53c27a3cb": {
+      "Q1": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q2": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q3": [
+        "GradientBoostingClassifier",
+        "MultinomialNB"
+      ],
+      "Q4": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "Q5": [
+        "LogisticRegression",
+        "RandomForestRegressor"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 5,
+        "greedy_seeded": [
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "rank": {
+          "ExtraTreesClassifier": 0,
+          "RandomForestClassifier": 1,
+          "DecisionTreeClassifier": 2,
+          "ExtraTreeClassifier": 3,
+          "GradientBoostingClassifier": 4,
+          "RandomForestRegressor": 5,
+          "LogisticRegression": 6,
+          "SVC": 7,
+          "MultinomialNB": 8,
+          "LinearSVC": 9,
+          "GaussianNB": 10,
+          "KNeighborsClassifier": 11,
+          "BaggingClassifier": 12
+        },
+        "model_false_positive": false
+      }
+    },
+    "7d2ccbe0eb9e": {
+      "Q1": [
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "Q2": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "Q3": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "Q4": [
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-half-precision-indexing",
+          "pg-ivfflat"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "pg-half-precision-indexing",
+          "pg-ivfflat"
+        ],
+        "rank": {
+          "pg-half-precision-indexing": 0,
+          "pg-half-precision-vectors": 1,
+          "pg-hnsw": 2,
+          "pg-filtering": 3,
+          "pg-ivfflat": 4,
+          "pg-indexing-subvectors": 5,
+          "pg-iterative-index-scans": 6,
+          "pg-binary-quantization": 7,
+          "pg-binary-vectors": 8,
+          "pg-querying": 9,
+          "pg-hybrid-search": 10,
+          "pg-sparse-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "4d0e402897e0": {
+      "Q1": [
+        "pg-ivfflat",
+        "pg-filtering"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q4": [
+        "pg-binary-vectors",
+        "pg-binary-quantization"
+      ],
+      "Q5": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "rank": {
+          "pg-binary-vectors": 0,
+          "pg-binary-quantization": 1,
+          "pg-ivfflat": 2,
+          "pg-hnsw": 3,
+          "pg-filtering": 4,
+          "pg-indexing-subvectors": 5,
+          "pg-querying": 6,
+          "pg-iterative-index-scans": 7,
+          "pg-half-precision-indexing": 8,
+          "pg-sparse-vectors": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "d92feede4dd8": {
+      "Q1": [
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "Q2": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "Q3": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "Q4": [
+        "pg-half-precision-indexing",
+        "pg-filtering"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-half-precision-indexing",
+          "pg-hnsw"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "pg-half-precision-indexing",
+          "pg-hnsw"
+        ],
+        "rank": {
+          "pg-half-precision-indexing": 0,
+          "pg-ivfflat": 1,
+          "pg-filtering": 2,
+          "pg-hnsw": 3,
+          "pg-binary-quantization": 4,
+          "pg-half-precision-vectors": 5,
+          "pg-indexing-subvectors": 6,
+          "pg-iterative-index-scans": 7,
+          "pg-querying": 8,
+          "pg-hybrid-search": 9,
+          "pg-sparse-vectors": 10,
+          "pg-binary-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "54641901d2db": {
+      "Q1": [
+        "pg-filtering",
+        "pg-hnsw"
+      ],
+      "Q2": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "Q3": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "Q4": [
+        "pg-binary-quantization",
+        "pg-binary-vectors"
+      ],
+      "Q5": [
+        "pg-binary-quantization",
+        "pg-hnsw"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-hnsw",
+          "pg-binary-quantization"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "pg-hnsw",
+          "pg-binary-quantization"
+        ],
+        "rank": {
+          "pg-binary-quantization": 0,
+          "pg-binary-vectors": 1,
+          "pg-ivfflat": 2,
+          "pg-hnsw": 3,
+          "pg-filtering": 4,
+          "pg-indexing-subvectors": 5,
+          "pg-querying": 6,
+          "pg-half-precision-indexing": 7,
+          "pg-iterative-index-scans": 8,
+          "pg-sparse-vectors": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "1d7db809e4bb": {
+      "Q1": [
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "Q2": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "Q3": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "Q4": [
+        "pg-half-precision-indexing",
+        "pg-binary-vectors"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-half-precision-indexing",
+          "pg-ivfflat"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "pg-half-precision-indexing",
+          "pg-ivfflat"
+        ],
+        "rank": {
+          "pg-half-precision-indexing": 0,
+          "pg-binary-vectors": 1,
+          "pg-hnsw": 2,
+          "pg-half-precision-vectors": 3,
+          "pg-ivfflat": 4,
+          "pg-binary-quantization": 5,
+          "pg-filtering": 6,
+          "pg-indexing-subvectors": 7,
+          "pg-querying": 8,
+          "pg-iterative-index-scans": 9,
+          "pg-hybrid-search": 10,
+          "pg-sparse-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "414da0e2dccc": {
+      "Q1": [
+        "pg-ivfflat",
+        "pg-filtering"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q4": [
+        "pg-ivfflat",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "rank": {
+          "pg-hnsw": 0,
+          "pg-ivfflat": 1,
+          "pg-indexing-subvectors": 2,
+          "pg-binary-quantization": 3,
+          "pg-binary-vectors": 4,
+          "pg-querying": 5,
+          "pg-filtering": 6,
+          "pg-iterative-index-scans": 7,
+          "pg-half-precision-indexing": 8,
+          "pg-sparse-vectors": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": false
+      }
+    },
+    "0bd757839b29": {
+      "Q1": [
+        "pg-filtering",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q4": [
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "rank": {
+          "pg-half-precision-indexing": 0,
+          "pg-half-precision-vectors": 1,
+          "pg-hnsw": 2,
+          "pg-ivfflat": 3,
+          "pg-binary-quantization": 4,
+          "pg-binary-vectors": 5,
+          "pg-filtering": 6,
+          "pg-iterative-index-scans": 7,
+          "pg-indexing-subvectors": 8,
+          "pg-querying": 9,
+          "pg-hybrid-search": 10,
+          "pg-sparse-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "852fbdbf2494": {
+      "Q1": [
+        "pg-filtering",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q4": [
+        "pg-half-precision-indexing",
+        "pg-binary-vectors"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "rank": {
+          "pg-half-precision-indexing": 0,
+          "pg-hnsw": 1,
+          "pg-binary-vectors": 2,
+          "pg-half-precision-vectors": 3,
+          "pg-ivfflat": 4,
+          "pg-binary-quantization": 5,
+          "pg-filtering": 6,
+          "pg-iterative-index-scans": 7,
+          "pg-indexing-subvectors": 8,
+          "pg-querying": 9,
+          "pg-hybrid-search": 10,
+          "pg-sparse-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "5e2db1c30395": {
+      "Q1": [
+        "pg-ivfflat",
+        "pg-filtering"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q4": [
+        "pg-binary-vectors",
+        "pg-binary-quantization"
+      ],
+      "Q5": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "rank": {
+          "pg-binary-vectors": 0,
+          "pg-hnsw": 1,
+          "pg-binary-quantization": 2,
+          "pg-ivfflat": 3,
+          "pg-querying": 4,
+          "pg-indexing-subvectors": 5,
+          "pg-filtering": 6,
+          "pg-iterative-index-scans": 7,
+          "pg-half-precision-indexing": 8,
+          "pg-hybrid-search": 9,
+          "pg-sparse-vectors": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "d7659fd5b675": {
+      "Q1": [
+        "pg-filtering",
+        "pg-hnsw"
+      ],
+      "Q2": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "Q3": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "Q4": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "Q5": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-hnsw",
+          "pg-binary-quantization"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "pg-hnsw",
+          "pg-binary-quantization"
+        ],
+        "rank": {
+          "pg-hnsw": 0,
+          "pg-ivfflat": 1,
+          "pg-binary-quantization": 2,
+          "pg-indexing-subvectors": 3,
+          "pg-binary-vectors": 4,
+          "pg-filtering": 5,
+          "pg-iterative-index-scans": 6,
+          "pg-querying": 7,
+          "pg-half-precision-indexing": 8,
+          "pg-sparse-vectors": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "805dc1193595": {
+      "Q1": [
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "Q2": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "Q3": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "Q4": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-hnsw"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "pg-half-precision-indexing",
+          "pg-hnsw"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "pg-half-precision-indexing",
+          "pg-hnsw"
+        ],
+        "rank": {
+          "pg-ivfflat": 0,
+          "pg-half-precision-indexing": 1,
+          "pg-hnsw": 2,
+          "pg-binary-quantization": 3,
+          "pg-half-precision-vectors": 4,
+          "pg-binary-vectors": 5,
+          "pg-filtering": 6,
+          "pg-indexing-subvectors": 7,
+          "pg-iterative-index-scans": 8,
+          "pg-querying": 9,
+          "pg-sparse-vectors": 10,
+          "pg-hybrid-search": 11
+        },
+        "model_false_positive": false
+      }
+    },
+    "3286ac07a3a4": {
+      "Q1": [
+        "pg-filtering",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q4": [
+        "pg-ivfflat",
+        "pg-binary-vectors"
+      ],
+      "Q5": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "rank": {
+          "pg-hnsw": 0,
+          "pg-ivfflat": 1,
+          "pg-binary-vectors": 2,
+          "pg-indexing-subvectors": 3,
+          "pg-half-precision-indexing": 4,
+          "pg-iterative-index-scans": 5,
+          "pg-half-precision-vectors": 6,
+          "pg-querying": 7,
+          "pg-binary-quantization": 8,
+          "pg-filtering": 9,
+          "pg-hybrid-search": 10,
+          "pg-sparse-vectors": 11
+        },
+        "model_false_positive": false
+      }
+    },
+    "51b0cb5776d4": {
+      "Q1": [
+        "pg-ivfflat",
+        "pg-filtering"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "Q4": [
+        "pg-binary-vectors",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-ivfflat",
+        "pg-binary-quantization"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 3,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-binary-quantization"
+        ],
+        "rank": {
+          "pg-binary-vectors": 0,
+          "pg-hnsw": 1,
+          "pg-indexing-subvectors": 2,
+          "pg-ivfflat": 3,
+          "pg-querying": 4,
+          "pg-binary-quantization": 5,
+          "pg-iterative-index-scans": 6,
+          "pg-filtering": 7,
+          "pg-hybrid-search": 8,
+          "pg-half-precision-indexing": 9,
+          "pg-sparse-vectors": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "544828082ab1": {
+      "Q1": [
+        "pg-filtering",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "Q4": [
+        "pg-binary-vectors",
+        "pg-half-precision-indexing"
+      ],
+      "Q5": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 2.0,
+        "inverse_frequency": [
+          "pg-ivfflat",
+          "pg-half-precision-indexing"
+        ],
+        "rank": {
+          "pg-binary-vectors": 0,
+          "pg-half-precision-indexing": 1,
+          "pg-hnsw": 2,
+          "pg-half-precision-vectors": 3,
+          "pg-ivfflat": 4,
+          "pg-binary-quantization": 5,
+          "pg-querying": 6,
+          "pg-filtering": 7,
+          "pg-indexing-subvectors": 8,
+          "pg-iterative-index-scans": 9,
+          "pg-hybrid-search": 10,
+          "pg-sparse-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "91c8054f3414": {
+      "Q1": [
+        "pg-filtering",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-filtering",
+        "pg-indexing-subvectors"
+      ],
+      "Q3": [
+        "pg-filtering",
+        "pg-indexing-subvectors"
+      ],
+      "Q4": [
+        "pg-indexing-subvectors",
+        "pg-hnsw"
+      ],
+      "Q5": [
+        "pg-indexing-subvectors",
+        "pg-half-precision-indexing"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "pg-filtering",
+          "pg-indexing-subvectors"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1,
+        "inverse_frequency": [
+          "pg-filtering",
+          "pg-indexing-subvectors"
+        ],
+        "rank": {
+          "pg-indexing-subvectors": 0,
+          "pg-querying": 1,
+          "pg-hnsw": 2,
+          "pg-sparse-vectors": 3,
+          "pg-half-precision-indexing": 4,
+          "pg-ivfflat": 5,
+          "pg-filtering": 6,
+          "pg-binary-vectors": 7,
+          "pg-binary-quantization": 8,
+          "pg-hybrid-search": 9,
+          "pg-iterative-index-scans": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "58f8d2feee61": {
+      "Q1": [
+        "pg-ivfflat",
+        "pg-filtering"
+      ],
+      "Q2": [
+        "pg-filtering",
+        "pg-indexing-subvectors"
+      ],
+      "Q3": [
+        "pg-filtering",
+        "pg-indexing-subvectors"
+      ],
+      "Q4": [
+        "pg-hnsw",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-half-precision-indexing",
+        "pg-indexing-subvectors"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "pg-filtering",
+          "pg-indexing-subvectors"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 2.0,
+        "inverse_frequency": [
+          "pg-filtering",
+          "pg-indexing-subvectors"
+        ],
+        "rank": {
+          "pg-querying": 0,
+          "pg-hnsw": 1,
+          "pg-indexing-subvectors": 2,
+          "pg-sparse-vectors": 3,
+          "pg-binary-vectors": 4,
+          "pg-half-precision-indexing": 5,
+          "pg-ivfflat": 6,
+          "pg-binary-quantization": 7,
+          "pg-iterative-index-scans": 8,
+          "pg-filtering": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": false
+      }
+    },
+    "c5b78b727992": {
+      "Q1": [
+        "pg-iterative-index-scans",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q3": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q4": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "rank": {
+          "pg-filtering": 0,
+          "pg-iterative-index-scans": 1,
+          "pg-indexing-subvectors": 2,
+          "pg-sparse-vectors": 3,
+          "pg-querying": 4,
+          "pg-hnsw": 5,
+          "pg-binary-vectors": 6,
+          "pg-half-precision-indexing": 7,
+          "pg-ivfflat": 8,
+          "pg-binary-quantization": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": false
+      }
+    },
+    "cd1533bd32a4": {
+      "Q1": [
+        "pg-hybrid-search",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q3": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q4": [
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans"
+      ],
+      "Q5": [
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "rank": {
+          "pg-filtering": 0,
+          "pg-indexing-subvectors": 1,
+          "pg-iterative-index-scans": 2,
+          "pg-hnsw": 3,
+          "pg-sparse-vectors": 4,
+          "pg-half-precision-indexing": 5,
+          "pg-binary-quantization": 6,
+          "pg-ivfflat": 7,
+          "pg-querying": 8,
+          "pg-binary-vectors": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": false
+      }
+    },
+    "0cf1b95cb855": {
+      "Q1": [
+        "pg-iterative-index-scans",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q3": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q4": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "rank": {
+          "pg-iterative-index-scans": 0,
+          "pg-indexing-subvectors": 1,
+          "pg-filtering": 2,
+          "pg-hnsw": 3,
+          "pg-sparse-vectors": 4,
+          "pg-querying": 5,
+          "pg-binary-quantization": 6,
+          "pg-binary-vectors": 7,
+          "pg-half-precision-indexing": 8,
+          "pg-ivfflat": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "e56aec142d8b": {
+      "Q1": [
+        "pg-iterative-index-scans",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q3": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q4": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "rank": {
+          "pg-iterative-index-scans": 0,
+          "pg-filtering": 1,
+          "pg-indexing-subvectors": 2,
+          "pg-ivfflat": 3,
+          "pg-hnsw": 4,
+          "pg-querying": 5,
+          "pg-sparse-vectors": 6,
+          "pg-binary-quantization": 7,
+          "pg-half-precision-indexing": 8,
+          "pg-binary-vectors": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "92c5db7695a9": {
+      "Q1": [
+        "pg-iterative-index-scans",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q3": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q4": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "rank": {
+          "pg-iterative-index-scans": 0,
+          "pg-filtering": 1,
+          "pg-indexing-subvectors": 2,
+          "pg-hnsw": 3,
+          "pg-querying": 4,
+          "pg-binary-quantization": 5,
+          "pg-half-precision-indexing": 6,
+          "pg-sparse-vectors": 7,
+          "pg-binary-vectors": 8,
+          "pg-ivfflat": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "0ac34b46c726": {
+      "Q1": [
+        "pg-iterative-index-scans",
+        "pg-ivfflat"
+      ],
+      "Q2": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q3": [
+        "pg-iterative-index-scans",
+        "pg-querying"
+      ],
+      "Q4": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "Q5": [
+        "pg-iterative-index-scans",
+        "pg-indexing-subvectors"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "pg-iterative-index-scans",
+          "pg-querying"
+        ],
+        "rank": {
+          "pg-iterative-index-scans": 0,
+          "pg-indexing-subvectors": 1,
+          "pg-filtering": 2,
+          "pg-hnsw": 3,
+          "pg-sparse-vectors": 4,
+          "pg-querying": 5,
+          "pg-binary-quantization": 6,
+          "pg-half-precision-indexing": 7,
+          "pg-binary-vectors": 8,
+          "pg-ivfflat": 9,
+          "pg-hybrid-search": 10,
+          "pg-half-precision-vectors": 11
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-3822c1bb42": {
+      "Q1": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q4": [
+        "redis-xautoclaim",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xautoclaim",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "rank": {
+          "redis-xautoclaim": 0,
+          "redis-xread": 1,
+          "redis-xpending": 2,
+          "redis-xack": 3,
+          "redis-xadd": 4,
+          "redis-xrange": 5,
+          "redis-xreadgroup": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-15196f471b": {
+      "Q1": [
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      "Q2": [
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      "Q3": [
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      "Q4": [
+        "redis-xautoclaim",
+        "redis-xack"
+      ],
+      "Q5": [
+        "redis-xautoclaim",
+        "redis-xreadgroup"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "redis-xautoclaim",
+          "redis-xread"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "redis-xautoclaim",
+          "redis-xread"
+        ],
+        "rank": {
+          "redis-xrange": 0,
+          "redis-xpending": 1,
+          "redis-xautoclaim": 2,
+          "redis-xrevrange": 3,
+          "redis-xack": 4,
+          "redis-xreadgroup": 5,
+          "redis-xread": 6,
+          "redis-xadd": 7
+        },
+        "model_false_positive": false
+      }
+    },
+    "postgresql-9bc3b925b4": {
+      "Q1": [
+        "pg17-btree",
+        "pg17-hash"
+      ],
+      "Q2": [
+        "pg17-btree",
+        "pg17-hash"
+      ],
+      "Q3": [
+        "pg17-btree",
+        "pg17-hash"
+      ],
+      "Q4": [
+        "pg17-btree",
+        "pg17-hash"
+      ],
+      "Q5": [
+        "pg17-btree",
+        "pg17-hash"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg17-btree",
+          "pg17-hash"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "pg17-btree",
+          "pg17-hash"
+        ],
+        "rank": {
+          "pg17-brin": 0,
+          "pg17-btree": 1,
+          "pg17-hash": 2,
+          "pg17-gist": 3,
+          "pg17-gin": 4,
+          "pg17-spgist": 5
+        },
+        "model_false_positive": false
+      }
+    },
+    "postgresql-e9a4dba521": {
+      "Q1": [
+        "pg17-hash",
+        "pg17-brin"
+      ],
+      "Q2": [
+        "pg17-hash",
+        "pg17-brin"
+      ],
+      "Q3": [
+        "pg17-hash",
+        "pg17-brin"
+      ],
+      "Q4": [
+        "pg17-hash",
+        "pg17-gist"
+      ],
+      "Q5": [
+        "pg17-hash",
+        "pg17-brin"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg17-hash",
+          "pg17-brin"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "pg17-hash",
+          "pg17-brin"
+        ],
+        "rank": {
+          "pg17-btree": 0,
+          "pg17-hash": 1,
+          "pg17-gist": 2,
+          "pg17-gin": 3,
+          "pg17-spgist": 4,
+          "pg17-brin": 5
+        },
+        "model_false_positive": false
+      }
+    },
+    "postgresql-03f19a87e0": {
+      "Q1": [
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      "Q2": [
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      "Q3": [
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      "Q4": [
+        "pg17-hash",
+        "pg17-gist"
+      ],
+      "Q5": [
+        "pg17-hash",
+        "pg17-brin"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg17-brin",
+          "pg17-hash"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.0,
+        "inverse_frequency": [
+          "pg17-brin",
+          "pg17-hash"
+        ],
+        "rank": {
+          "pg17-btree": 0,
+          "pg17-hash": 1,
+          "pg17-gist": 2,
+          "pg17-spgist": 3,
+          "pg17-brin": 4,
+          "pg17-gin": 5
+        },
+        "model_false_positive": false
+      }
+    },
+    "postgresql-2fff5aa8bf": {
+      "Q1": [
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      "Q2": [
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      "Q3": [
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      "Q4": [
+        "pg17-hash",
+        "pg17-gist"
+      ],
+      "Q5": [
+        "pg17-hash",
+        "pg17-brin"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "pg17-brin",
+          "pg17-hash"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "pg17-brin",
+          "pg17-hash"
+        ],
+        "rank": {
+          "pg17-btree": 0,
+          "pg17-hash": 1,
+          "pg17-gist": 2,
+          "pg17-brin": 3,
+          "pg17-spgist": 4,
+          "pg17-gin": 5
+        },
+        "model_false_positive": false
+      }
+    },
+    "redis-acce6a41f1": {
+      "Q1": [
+        "redis-xread",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q3": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xread"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xread": 3,
+          "redis-xadd": 4,
+          "redis-xrange": 5,
+          "redis-xautoclaim": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-f49fc9eb1d": {
+      "Q1": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q2": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q3": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xread": 3,
+          "redis-xrange": 4,
+          "redis-xadd": 5,
+          "redis-xautoclaim": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-f69cc6a2f8": {
+      "Q1": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xack",
+        "redis-xrevrange"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xautoclaim"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xautoclaim"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 7,
+        "greedy_seeded": [
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xack",
+          "redis-xrevrange"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xautoclaim": 3,
+          "redis-xrange": 4,
+          "redis-xread": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-69a0227fbc": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xpending": 1,
+          "redis-xreadgroup": 2,
+          "redis-xread": 3,
+          "redis-xautoclaim": 4,
+          "redis-xadd": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-c9234ee899": {
+      "Q1": [
+        "redis-xreadgroup",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xreadgroup",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xreadgroup",
+        "redis-xrange"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "Q5": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xreadgroup",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "redis-xreadgroup",
+          "redis-xrange"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xpending": 1,
+          "redis-xreadgroup": 2,
+          "redis-xrange": 3,
+          "redis-xread": 4,
+          "redis-xautoclaim": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-5555c1abd2": {
+      "Q1": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q2": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q3": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xread"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xread": 3,
+          "redis-xadd": 4,
+          "redis-xautoclaim": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-838ad2bf8a": {
+      "Q1": [
+        "redis-xread",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xread",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xread",
+        "redis-xrange"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xread"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xread"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 6,
+        "greedy_seeded": [
+          "redis-xread",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "redis-xread",
+          "redis-xrange"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xread": 2,
+          "redis-xpending": 3,
+          "redis-xautoclaim": 4,
+          "redis-xadd": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-3e61ba02e2": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xread": 3,
+          "redis-xautoclaim": 4,
+          "redis-xrange": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-9eb20910c5": {
+      "Q1": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q2": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q3": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xrange": 3,
+          "redis-xautoclaim": 4,
+          "redis-xread": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-bf86542489": {
+      "Q1": [
+        "redis-xreadgroup",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xreadgroup",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xreadgroup",
+        "redis-xrange"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xreadgroup"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "redis-xreadgroup",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xreadgroup",
+          "redis-xrange"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xread": 3,
+          "redis-xrange": 4,
+          "redis-xadd": 5,
+          "redis-xautoclaim": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-3d1c3181f6": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xautoclaim"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xautoclaim"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xautoclaim"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xautoclaim"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xack"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xautoclaim": 3,
+          "redis-xread": 4,
+          "redis-xrange": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-25643cc037": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xack"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xack"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xack"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xack"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xpending": 1,
+          "redis-xreadgroup": 2,
+          "redis-xautoclaim": 3,
+          "redis-xread": 4,
+          "redis-xadd": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-c015a44085": {
+      "Q1": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xack",
+        "redis-xrevrange"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xautoclaim"
+      ],
+      "Q5": [
+        "redis-xack",
+        "redis-xautoclaim"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 7,
+        "greedy_seeded": [
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xack",
+          "redis-xrevrange"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xreadgroup": 1,
+          "redis-xpending": 2,
+          "redis-xautoclaim": 3,
+          "redis-xread": 4,
+          "redis-xadd": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-68c40cf495": {
+      "Q1": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q2": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q3": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "Q4": [
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      "Q5": [
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "rank": {
+          "redis-xautoclaim": 0,
+          "redis-xread": 1,
+          "redis-xreadgroup": 2,
+          "redis-xack": 3,
+          "redis-xpending": 4,
+          "redis-xadd": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-f4a5387d5e": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xread",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xpending": 1,
+          "redis-xreadgroup": 2,
+          "redis-xread": 3,
+          "redis-xautoclaim": 4,
+          "redis-xrange": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-a5e1c344b0": {
+      "Q1": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q2": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q3": [
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      "Q4": [
+        "redis-xautoclaim",
+        "redis-xack"
+      ],
+      "Q5": [
+        "redis-xautoclaim",
+        "redis-xreadgroup"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 4,
+        "greedy_seeded": [
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "rank": {
+          "redis-xread": 0,
+          "redis-xautoclaim": 1,
+          "redis-xack": 2,
+          "redis-xreadgroup": 3,
+          "redis-xpending": 4,
+          "redis-xrange": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": false
+      }
+    },
+    "redis-11fa02bdcd": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xautoclaim",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xpending": 1,
+          "redis-xreadgroup": 2,
+          "redis-xautoclaim": 3,
+          "redis-xread": 4,
+          "redis-xadd": 5,
+          "redis-xrange": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-ba7c03b27a": {
+      "Q1": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q2": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q3": [
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      "Q4": [
+        "redis-xreadgroup",
+        "redis-xack"
+      ],
+      "Q5": [
+        "redis-xreadgroup",
+        "redis-xautoclaim"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 2,
+        "greedy_seeded": [
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 0.5,
+        "inverse_frequency": [
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "rank": {
+          "redis-xpending": 0,
+          "redis-xreadgroup": 1,
+          "redis-xack": 2,
+          "redis-xautoclaim": 3,
+          "redis-xrange": 4,
+          "redis-xadd": 5,
+          "redis-xread": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": false
+      }
+    },
+    "redis-6d5fbe5df1": {
+      "Q1": [
+        "redis-xrange",
+        "redis-xpending"
+      ],
+      "Q2": [
+        "redis-xrange",
+        "redis-xpending"
+      ],
+      "Q3": [
+        "redis-xrange",
+        "redis-xpending"
+      ],
+      "Q4": [
+        "redis-xrange",
+        "redis-xread"
+      ],
+      "Q5": [
+        "redis-xrange",
+        "redis-xread"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 1,
+        "greedy_seeded": [
+          "redis-xrange",
+          "redis-xpending"
+        ],
+        "q5_matches_q4_strata": true,
+        "q5_mean_rank_gap_from_q4": 0.0,
+        "inverse_frequency": [
+          "redis-xrange",
+          "redis-xpending"
+        ],
+        "rank": {
+          "redis-xrange": 0,
+          "redis-xread": 1,
+          "redis-xautoclaim": 2,
+          "redis-xpending": 3,
+          "redis-xreadgroup": 4,
+          "redis-xrevrange": 5,
+          "redis-xack": 6,
+          "redis-xadd": 7
+        },
+        "model_false_positive": true
+      }
+    },
+    "redis-b215cd2992": {
+      "Q1": [
+        "redis-xpending",
+        "redis-xautoclaim"
+      ],
+      "Q2": [
+        "redis-xpending",
+        "redis-xautoclaim"
+      ],
+      "Q3": [
+        "redis-xpending",
+        "redis-xautoclaim"
+      ],
+      "Q4": [
+        "redis-xack",
+        "redis-xpending"
+      ],
+      "Q5": [
+        "redis-xautoclaim",
+        "redis-xpending"
+      ],
+      "diagnostics": {
+        "feasible_subsets": 3,
+        "greedy_seeded": [
+          "redis-xpending",
+          "redis-xautoclaim"
+        ],
+        "q5_matches_q4_strata": false,
+        "q5_mean_rank_gap_from_q4": 1.5,
+        "inverse_frequency": [
+          "redis-xpending",
+          "redis-xautoclaim"
+        ],
+        "rank": {
+          "redis-xack": 0,
+          "redis-xpending": 1,
+          "redis-xreadgroup": 2,
+          "redis-xautoclaim": 3,
+          "redis-xread": 4,
+          "redis-xrange": 5,
+          "redis-xadd": 6,
+          "redis-xrevrange": 7
+        },
+        "model_false_positive": true
+      }
+    }
+  },
+  "candidate_scores": {
+    "2c0078e0e0e4": {
+      "RandomForestClassifier": 6.6875,
+      "ExtraTreesClassifier": 6.8125,
+      "RandomForestRegressor": 6.3125,
+      "GradientBoostingClassifier": 6.9375,
+      "DecisionTreeClassifier": 7.5625,
+      "ExtraTreeClassifier": 6.0625,
+      "LogisticRegression": -2.1875,
+      "GaussianNB": 0.75,
+      "MultinomialNB": -1.125,
+      "KNeighborsClassifier": -4.6875,
+      "SVC": -1.4375,
+      "LinearSVC": -2.75,
+      "BaggingClassifier": -3.5625
+    },
+    "42804615cff0": {
+      "RandomForestClassifier": 7.9375,
+      "ExtraTreesClassifier": 6.5,
+      "RandomForestRegressor": 7.0625,
+      "GradientBoostingClassifier": 6.125,
+      "DecisionTreeClassifier": 5.3125,
+      "ExtraTreeClassifier": 5.625,
+      "LogisticRegression": -1.9375,
+      "GaussianNB": -4.5625,
+      "MultinomialNB": -1.3125,
+      "KNeighborsClassifier": -3.5,
+      "SVC": -2.75,
+      "LinearSVC": -3.125,
+      "BaggingClassifier": 1.125
+    },
+    "b7f1d8790ccb": {
+      "RandomForestClassifier": 6.4375,
+      "ExtraTreesClassifier": 6.0,
+      "RandomForestRegressor": 3.875,
+      "GradientBoostingClassifier": 5.8125,
+      "DecisionTreeClassifier": 7.0625,
+      "ExtraTreeClassifier": 6.9375,
+      "LogisticRegression": 0.5,
+      "GaussianNB": -2.5,
+      "MultinomialNB": 1.375,
+      "KNeighborsClassifier": -3.9375,
+      "SVC": 1.75,
+      "LinearSVC": -0.8125,
+      "BaggingClassifier": -6.4375
+    },
+    "557f87b8db3d": {
+      "RandomForestClassifier": 7.125,
+      "ExtraTreesClassifier": 7.0625,
+      "RandomForestRegressor": 4.75,
+      "GradientBoostingClassifier": 5.625,
+      "DecisionTreeClassifier": 7.9375,
+      "ExtraTreeClassifier": 7.5,
+      "LogisticRegression": 0.0,
+      "GaussianNB": -2.8125,
+      "MultinomialNB": -0.375,
+      "KNeighborsClassifier": -5.25,
+      "SVC": -1.5,
+      "LinearSVC": -4.625,
+      "BaggingClassifier": -6.25
+    },
+    "585421d79148": {
+      "RandomForestClassifier": 4.875,
+      "ExtraTreesClassifier": 5.0625,
+      "RandomForestRegressor": 4.8125,
+      "GradientBoostingClassifier": 1.125,
+      "DecisionTreeClassifier": -1.5625,
+      "ExtraTreeClassifier": -2.625,
+      "LogisticRegression": 2.375,
+      "GaussianNB": -3.1875,
+      "MultinomialNB": -2.9375,
+      "KNeighborsClassifier": -3.125,
+      "SVC": -1.6875,
+      "LinearSVC": -0.6875,
+      "BaggingClassifier": 4.8125
+    },
+    "3ac13260a494": {
+      "RandomForestClassifier": 1.875,
+      "ExtraTreesClassifier": 1.125,
+      "RandomForestRegressor": -2.625,
+      "GradientBoostingClassifier": -1.0625,
+      "DecisionTreeClassifier": 3.625,
+      "ExtraTreeClassifier": 2.25,
+      "LogisticRegression": 5.625,
+      "GaussianNB": 1.625,
+      "MultinomialNB": 3.0,
+      "KNeighborsClassifier": -1.3125,
+      "SVC": 4.375,
+      "LinearSVC": 3.375,
+      "BaggingClassifier": -1.8125
+    },
+    "b3931b0ea574": {
+      "RandomForestClassifier": 2.0,
+      "ExtraTreesClassifier": 4.4375,
+      "RandomForestRegressor": 2.5,
+      "GradientBoostingClassifier": 2.625,
+      "DecisionTreeClassifier": 1.875,
+      "ExtraTreeClassifier": 1.75,
+      "LogisticRegression": 3.8125,
+      "GaussianNB": 0.375,
+      "MultinomialNB": -0.1875,
+      "KNeighborsClassifier": -5.0625,
+      "SVC": 0.5,
+      "LinearSVC": -2.5625,
+      "BaggingClassifier": -2.5625
+    },
+    "ac086079fdee": {
+      "RandomForestClassifier": 5.8125,
+      "ExtraTreesClassifier": 5.3125,
+      "RandomForestRegressor": 4.25,
+      "GradientBoostingClassifier": 5.3125,
+      "DecisionTreeClassifier": 6.0,
+      "ExtraTreeClassifier": 5.1875,
+      "LogisticRegression": 1.375,
+      "GaussianNB": 1.625,
+      "MultinomialNB": 0.25,
+      "KNeighborsClassifier": -3.3125,
+      "SVC": -0.9375,
+      "LinearSVC": -0.125,
+      "BaggingClassifier": -1.4375
+    },
+    "65369c1f3ce1": {
+      "RandomForestClassifier": 6.0,
+      "ExtraTreesClassifier": 5.8125,
+      "RandomForestRegressor": 3.8125,
+      "GradientBoostingClassifier": 1.25,
+      "DecisionTreeClassifier": 3.625,
+      "ExtraTreeClassifier": 2.125,
+      "LogisticRegression": 4.1875,
+      "GaussianNB": -2.375,
+      "MultinomialNB": -1.5,
+      "KNeighborsClassifier": -1.0,
+      "SVC": -0.9375,
+      "LinearSVC": -0.875,
+      "BaggingClassifier": 4.6875
+    },
+    "9f6797b4a095": {
+      "RandomForestClassifier": 7.3125,
+      "ExtraTreesClassifier": 8.0,
+      "RandomForestRegressor": 5.6875,
+      "GradientBoostingClassifier": 3.375,
+      "DecisionTreeClassifier": 4.5625,
+      "ExtraTreeClassifier": 3.5,
+      "LogisticRegression": 2.25,
+      "GaussianNB": -2.5,
+      "MultinomialNB": -1.5,
+      "KNeighborsClassifier": -3.5,
+      "SVC": -0.5625,
+      "LinearSVC": -3.5,
+      "BaggingClassifier": 2.0
+    },
+    "f1fe2f86de61": {
+      "RandomForestClassifier": 8.3125,
+      "ExtraTreesClassifier": 7.5,
+      "RandomForestRegressor": 6.5625,
+      "GradientBoostingClassifier": 6.4375,
+      "DecisionTreeClassifier": 6.125,
+      "ExtraTreeClassifier": 6.125,
+      "LogisticRegression": 0.125,
+      "GaussianNB": -2.75,
+      "MultinomialNB": -0.625,
+      "KNeighborsClassifier": -2.0625,
+      "SVC": -1.4375,
+      "LinearSVC": -2.1875,
+      "BaggingClassifier": 2.125
+    },
+    "d052f889eb83": {
+      "RandomForestClassifier": 5.5625,
+      "ExtraTreesClassifier": 5.4375,
+      "RandomForestRegressor": -1.0625,
+      "GradientBoostingClassifier": 1.125,
+      "DecisionTreeClassifier": 4.875,
+      "ExtraTreeClassifier": 4.375,
+      "LogisticRegression": 4.375,
+      "GaussianNB": -1.4375,
+      "MultinomialNB": 2.25,
+      "KNeighborsClassifier": -3.3125,
+      "SVC": 2.625,
+      "LinearSVC": -1.5,
+      "BaggingClassifier": -6.125
+    },
+    "a53d6479a191": {
+      "RandomForestClassifier": 1.125,
+      "ExtraTreesClassifier": 0.5,
+      "RandomForestRegressor": -3.3125,
+      "GradientBoostingClassifier": -0.9375,
+      "DecisionTreeClassifier": 2.0,
+      "ExtraTreeClassifier": 3.25,
+      "LogisticRegression": 5.8125,
+      "GaussianNB": 0.5,
+      "MultinomialNB": 3.75,
+      "KNeighborsClassifier": 4.875,
+      "SVC": 4.125,
+      "LinearSVC": 5.5625,
+      "BaggingClassifier": -5.1875
+    },
+    "9724e7f5c712": {
+      "RandomForestClassifier": -2.4375,
+      "ExtraTreesClassifier": -1.875,
+      "RandomForestRegressor": -5.75,
+      "GradientBoostingClassifier": 2.5,
+      "DecisionTreeClassifier": -0.125,
+      "ExtraTreeClassifier": -1.5,
+      "LogisticRegression": 7.5625,
+      "GaussianNB": -1.75,
+      "MultinomialNB": 1.5,
+      "KNeighborsClassifier": -5.25,
+      "SVC": 3.5,
+      "LinearSVC": 3.25,
+      "BaggingClassifier": -7.34375
+    },
+    "3efb7cc3cf76": {
+      "RandomForestClassifier": 6.6875,
+      "ExtraTreesClassifier": 6.5,
+      "RandomForestRegressor": 2.25,
+      "GradientBoostingClassifier": 6.5,
+      "DecisionTreeClassifier": 7.125,
+      "ExtraTreeClassifier": 6.75,
+      "LogisticRegression": 3.4375,
+      "GaussianNB": -0.8125,
+      "MultinomialNB": 1.6875,
+      "KNeighborsClassifier": -1.625,
+      "SVC": 2.625,
+      "LinearSVC": 2.375,
+      "BaggingClassifier": -4.4375
+    },
+    "d0b1048d3f15": {
+      "RandomForestClassifier": 7.625,
+      "ExtraTreesClassifier": 7.125,
+      "RandomForestRegressor": 4.4375,
+      "GradientBoostingClassifier": 5.9375,
+      "DecisionTreeClassifier": 6.8125,
+      "ExtraTreeClassifier": 6.9375,
+      "LogisticRegression": 1.625,
+      "GaussianNB": -1.5,
+      "MultinomialNB": 1.0,
+      "KNeighborsClassifier": -5.1875,
+      "SVC": -0.125,
+      "LinearSVC": -2.125,
+      "BaggingClassifier": -5.8125
+    },
+    "6f4fccf666a5": {
+      "RandomForestClassifier": -2.5625,
+      "ExtraTreesClassifier": -2.375,
+      "RandomForestRegressor": -4.5625,
+      "GradientBoostingClassifier": 2.5625,
+      "DecisionTreeClassifier": -3.0,
+      "ExtraTreeClassifier": -3.4375,
+      "LogisticRegression": 7.5625,
+      "GaussianNB": 0.5,
+      "MultinomialNB": 3.6875,
+      "KNeighborsClassifier": -3.8125,
+      "SVC": 0.375,
+      "LinearSVC": 4.75,
+      "BaggingClassifier": -6.625
+    },
+    "1fc6a7febf4e": {
+      "RandomForestClassifier": 6.125,
+      "ExtraTreesClassifier": 5.6875,
+      "RandomForestRegressor": 3.25,
+      "GradientBoostingClassifier": 4.625,
+      "DecisionTreeClassifier": 5.5,
+      "ExtraTreeClassifier": 5.4375,
+      "LogisticRegression": 2.5,
+      "GaussianNB": -0.375,
+      "MultinomialNB": 2.25,
+      "KNeighborsClassifier": 0.75,
+      "SVC": 2.0,
+      "LinearSVC": 0.125,
+      "BaggingClassifier": -3.8125
+    },
+    "a649054fa735": {
+      "RandomForestClassifier": 6.8125,
+      "ExtraTreesClassifier": 6.875,
+      "RandomForestRegressor": 5.375,
+      "GradientBoostingClassifier": 4.0625,
+      "DecisionTreeClassifier": 5.9375,
+      "ExtraTreeClassifier": 5.6875,
+      "LogisticRegression": 1.625,
+      "GaussianNB": -1.8125,
+      "MultinomialNB": 0.75,
+      "KNeighborsClassifier": -5.25,
+      "SVC": -0.9375,
+      "LinearSVC": -2.8125,
+      "BaggingClassifier": -2.1875
+    },
+    "1a3257598c93": {
+      "RandomForestClassifier": 7.5,
+      "ExtraTreesClassifier": 7.3125,
+      "RandomForestRegressor": 7.75,
+      "GradientBoostingClassifier": 6.5625,
+      "DecisionTreeClassifier": 7.5,
+      "ExtraTreeClassifier": 6.75,
+      "LogisticRegression": -2.5,
+      "GaussianNB": -3.5,
+      "MultinomialNB": -2.0625,
+      "KNeighborsClassifier": -4.8125,
+      "SVC": -2.0625,
+      "LinearSVC": -2.75,
+      "BaggingClassifier": -2.8125
+    },
+    "ab5027a7682e": {
+      "RandomForestClassifier": 8.1875,
+      "ExtraTreesClassifier": 8.0625,
+      "RandomForestRegressor": 6.875,
+      "GradientBoostingClassifier": 5.4375,
+      "DecisionTreeClassifier": 7.125,
+      "ExtraTreeClassifier": 6.5625,
+      "LogisticRegression": 2.625,
+      "GaussianNB": -3.4375,
+      "MultinomialNB": -2.25,
+      "KNeighborsClassifier": -1.9375,
+      "SVC": -2.8125,
+      "LinearSVC": -2.5625,
+      "BaggingClassifier": 3.1875
+    },
+    "5bf06214cfdb": {
+      "RandomForestClassifier": 8.3125,
+      "ExtraTreesClassifier": 8.125,
+      "RandomForestRegressor": 7.1875,
+      "GradientBoostingClassifier": 5.875,
+      "DecisionTreeClassifier": 6.875,
+      "ExtraTreeClassifier": 6.4375,
+      "LogisticRegression": -0.125,
+      "GaussianNB": -3.75,
+      "MultinomialNB": -2.75,
+      "KNeighborsClassifier": -5.0625,
+      "SVC": -2.9375,
+      "LinearSVC": -4.875,
+      "BaggingClassifier": 0.0
+    },
+    "9e939ec06cba": {
+      "RandomForestClassifier": 8.75,
+      "ExtraTreesClassifier": 7.6875,
+      "RandomForestRegressor": 7.6875,
+      "GradientBoostingClassifier": 7.375,
+      "DecisionTreeClassifier": 7.5625,
+      "ExtraTreeClassifier": 7.875,
+      "LogisticRegression": -3.4375,
+      "GaussianNB": -3.75,
+      "MultinomialNB": -3.125,
+      "KNeighborsClassifier": -4.25,
+      "SVC": -2.75,
+      "LinearSVC": -4.4375,
+      "BaggingClassifier": 1.125
+    },
+    "db3a1a2e4218": {
+      "RandomForestClassifier": 8.8125,
+      "ExtraTreesClassifier": 8.0,
+      "RandomForestRegressor": 6.1875,
+      "GradientBoostingClassifier": 7.6875,
+      "DecisionTreeClassifier": 8.9375,
+      "ExtraTreeClassifier": 7.75,
+      "LogisticRegression": -1.3125,
+      "GaussianNB": -3.4375,
+      "MultinomialNB": -0.25,
+      "KNeighborsClassifier": -3.5,
+      "SVC": -0.5,
+      "LinearSVC": -1.5,
+      "BaggingClassifier": -5.0625
+    },
+    "294aba61ee5a": {
+      "RandomForestClassifier": 9.75,
+      "ExtraTreesClassifier": 8.875,
+      "RandomForestRegressor": 6.75,
+      "GradientBoostingClassifier": 8.0625,
+      "DecisionTreeClassifier": 8.9375,
+      "ExtraTreeClassifier": 8.75,
+      "LogisticRegression": -1.375,
+      "GaussianNB": -2.625,
+      "MultinomialNB": -0.6875,
+      "KNeighborsClassifier": -5.125,
+      "SVC": -1.5625,
+      "LinearSVC": -3.9375,
+      "BaggingClassifier": -5.125
+    },
+    "5e14ea256464": {
+      "RandomForestClassifier": 5.5,
+      "ExtraTreesClassifier": 5.625,
+      "RandomForestRegressor": 2.1875,
+      "GradientBoostingClassifier": 2.375,
+      "DecisionTreeClassifier": 1.625,
+      "ExtraTreeClassifier": 2.25,
+      "LogisticRegression": 4.0,
+      "GaussianNB": -1.5625,
+      "MultinomialNB": 1.875,
+      "KNeighborsClassifier": 0.875,
+      "SVC": 2.375,
+      "LinearSVC": 3.25,
+      "BaggingClassifier": 3.75
+    },
+    "6d24f5ebc823": {
+      "RandomForestClassifier": 6.3125,
+      "ExtraTreesClassifier": 6.25,
+      "RandomForestRegressor": 4.5,
+      "GradientBoostingClassifier": 3.0625,
+      "DecisionTreeClassifier": 3.5,
+      "ExtraTreeClassifier": 2.875,
+      "LogisticRegression": 2.125,
+      "GaussianNB": -2.8125,
+      "MultinomialNB": -1.1875,
+      "KNeighborsClassifier": -4.1875,
+      "SVC": -0.375,
+      "LinearSVC": -2.0,
+      "BaggingClassifier": 3.9375
+    },
+    "e46a83b7f1c3": {
+      "RandomForestClassifier": 7.9375,
+      "ExtraTreesClassifier": 7.4375,
+      "RandomForestRegressor": 6.5,
+      "GradientBoostingClassifier": 5.9375,
+      "DecisionTreeClassifier": 4.9375,
+      "ExtraTreeClassifier": 5.6875,
+      "LogisticRegression": 1.25,
+      "GaussianNB": -2.6875,
+      "MultinomialNB": -0.625,
+      "KNeighborsClassifier": -1.4375,
+      "SVC": -1.0,
+      "LinearSVC": -0.6875,
+      "BaggingClassifier": 2.25
+    },
+    "4591c4707835": {
+      "RandomForestClassifier": 5.0,
+      "ExtraTreesClassifier": 5.25,
+      "RandomForestRegressor": -1.4375,
+      "GradientBoostingClassifier": 1.375,
+      "DecisionTreeClassifier": 3.9375,
+      "ExtraTreeClassifier": 4.125,
+      "LogisticRegression": 5.375,
+      "GaussianNB": 0.25,
+      "MultinomialNB": 3.75,
+      "KNeighborsClassifier": -3.1875,
+      "SVC": 2.875,
+      "LinearSVC": 0.5625,
+      "BaggingClassifier": -1.5
+    },
+    "48dd6e8680f1": {
+      "RandomForestClassifier": 5.9375,
+      "ExtraTreesClassifier": 6.0625,
+      "RandomForestRegressor": 1.5,
+      "GradientBoostingClassifier": 5.25,
+      "DecisionTreeClassifier": 6.125,
+      "ExtraTreeClassifier": 6.1875,
+      "LogisticRegression": 3.8125,
+      "GaussianNB": 0.5,
+      "MultinomialNB": 3.6875,
+      "KNeighborsClassifier": 1.125,
+      "SVC": 3.75,
+      "LinearSVC": 3.375,
+      "BaggingClassifier": -2.375
+    },
+    "9caa658995a2": {
+      "RandomForestClassifier": 5.9375,
+      "ExtraTreesClassifier": 6.9375,
+      "RandomForestRegressor": 2.625,
+      "GradientBoostingClassifier": 5.25,
+      "DecisionTreeClassifier": 6.875,
+      "ExtraTreeClassifier": 5.9375,
+      "LogisticRegression": 3.3125,
+      "GaussianNB": 2.25,
+      "MultinomialNB": 2.375,
+      "KNeighborsClassifier": -3.9375,
+      "SVC": -0.125,
+      "LinearSVC": -1.375,
+      "BaggingClassifier": -2.375
+    },
+    "1f6a007d6024": {
+      "RandomForestClassifier": 6.6875,
+      "ExtraTreesClassifier": 7.75,
+      "RandomForestRegressor": 4.5625,
+      "GradientBoostingClassifier": 2.125,
+      "DecisionTreeClassifier": 4.875,
+      "ExtraTreeClassifier": 4.125,
+      "LogisticRegression": 4.4375,
+      "GaussianNB": -2.5,
+      "MultinomialNB": -1.375,
+      "KNeighborsClassifier": -3.625,
+      "SVC": -1.5625,
+      "LinearSVC": -3.25,
+      "BaggingClassifier": 2.3125
+    },
+    "d4b0444e0cdd": {
+      "RandomForestClassifier": 8.125,
+      "ExtraTreesClassifier": 7.6875,
+      "RandomForestRegressor": 6.4375,
+      "GradientBoostingClassifier": 6.3125,
+      "DecisionTreeClassifier": 7.125,
+      "ExtraTreeClassifier": 6.5,
+      "LogisticRegression": 1.375,
+      "GaussianNB": -3.6875,
+      "MultinomialNB": -1.75,
+      "KNeighborsClassifier": -3.0625,
+      "SVC": 1.625,
+      "LinearSVC": -0.375,
+      "BaggingClassifier": 1.0
+    },
+    "0de341bee45d": {
+      "RandomForestClassifier": 7.6875,
+      "ExtraTreesClassifier": 8.1875,
+      "RandomForestRegressor": 7.3125,
+      "GradientBoostingClassifier": 6.125,
+      "DecisionTreeClassifier": 5.125,
+      "ExtraTreeClassifier": 6.625,
+      "LogisticRegression": 1.0,
+      "GaussianNB": -3.1875,
+      "MultinomialNB": -1.625,
+      "KNeighborsClassifier": -4.375,
+      "SVC": 0.5,
+      "LinearSVC": -3.6875,
+      "BaggingClassifier": -1.375
+    },
+    "4cf53c27a3cb": {
+      "RandomForestClassifier": 7.625,
+      "ExtraTreesClassifier": 7.625,
+      "RandomForestRegressor": 4.625,
+      "GradientBoostingClassifier": 6.25,
+      "DecisionTreeClassifier": 7.0625,
+      "ExtraTreeClassifier": 6.9375,
+      "LogisticRegression": 2.9375,
+      "GaussianNB": -2.3125,
+      "MultinomialNB": -0.625,
+      "KNeighborsClassifier": -3.875,
+      "SVC": 2.5,
+      "LinearSVC": -0.75,
+      "BaggingClassifier": -5.875
+    },
+    "7d2ccbe0eb9e": {
+      "pg-querying": -0.8125,
+      "pg-hnsw": 4.9375,
+      "pg-ivfflat": 3.75,
+      "pg-filtering": 4.8125,
+      "pg-iterative-index-scans": 2.0625,
+      "pg-half-precision-vectors": 5.5625,
+      "pg-half-precision-indexing": 7.3125,
+      "pg-binary-vectors": 0.0,
+      "pg-binary-quantization": 1.4375,
+      "pg-sparse-vectors": -2.1875,
+      "pg-hybrid-search": -2.1875,
+      "pg-indexing-subvectors": 2.5
+    },
+    "4d0e402897e0": {
+      "pg-querying": 1.375,
+      "pg-hnsw": 4.0,
+      "pg-ivfflat": 4.0625,
+      "pg-filtering": 2.9375,
+      "pg-iterative-index-scans": -0.25,
+      "pg-half-precision-vectors": -5.75,
+      "pg-half-precision-indexing": -1.625,
+      "pg-binary-vectors": 4.9375,
+      "pg-binary-quantization": 4.625,
+      "pg-sparse-vectors": -3.1875,
+      "pg-hybrid-search": -3.6875,
+      "pg-indexing-subvectors": 2.0625
+    },
+    "d92feede4dd8": {
+      "pg-querying": -0.375,
+      "pg-hnsw": 4.8125,
+      "pg-ivfflat": 6.0,
+      "pg-filtering": 4.875,
+      "pg-iterative-index-scans": 2.8125,
+      "pg-half-precision-vectors": 3.3125,
+      "pg-half-precision-indexing": 6.9375,
+      "pg-binary-vectors": -1.75,
+      "pg-binary-quantization": 4.125,
+      "pg-sparse-vectors": -1.6875,
+      "pg-hybrid-search": -1.6875,
+      "pg-indexing-subvectors": 3.3125
+    },
+    "54641901d2db": {
+      "pg-querying": 1.0625,
+      "pg-hnsw": 4.8125,
+      "pg-ivfflat": 4.875,
+      "pg-filtering": 3.5625,
+      "pg-iterative-index-scans": -0.6875,
+      "pg-half-precision-vectors": -5.3125,
+      "pg-half-precision-indexing": -0.375,
+      "pg-binary-vectors": 5.0625,
+      "pg-binary-quantization": 5.5625,
+      "pg-sparse-vectors": -1.8125,
+      "pg-hybrid-search": -2.3125,
+      "pg-indexing-subvectors": 3.375
+    },
+    "1d7db809e4bb": {
+      "pg-querying": 1.125,
+      "pg-hnsw": 5.8125,
+      "pg-ivfflat": 4.25,
+      "pg-filtering": 2.5625,
+      "pg-iterative-index-scans": 0.25,
+      "pg-half-precision-vectors": 5.4375,
+      "pg-half-precision-indexing": 6.75,
+      "pg-binary-vectors": 6.1875,
+      "pg-binary-quantization": 3.5625,
+      "pg-sparse-vectors": -2.5,
+      "pg-hybrid-search": -1.25,
+      "pg-indexing-subvectors": 1.3125
+    },
+    "414da0e2dccc": {
+      "pg-querying": 2.6875,
+      "pg-hnsw": 6.0625,
+      "pg-ivfflat": 5.8125,
+      "pg-filtering": 1.75,
+      "pg-iterative-index-scans": 1.625,
+      "pg-half-precision-vectors": -5.8125,
+      "pg-half-precision-indexing": -1.25,
+      "pg-binary-vectors": 4.125,
+      "pg-binary-quantization": 4.375,
+      "pg-sparse-vectors": -2.9375,
+      "pg-hybrid-search": -4.25,
+      "pg-indexing-subvectors": 4.625
+    },
+    "0bd757839b29": {
+      "pg-querying": -0.9375,
+      "pg-hnsw": 5.1875,
+      "pg-ivfflat": 4.875,
+      "pg-filtering": 2.9375,
+      "pg-iterative-index-scans": 0.875,
+      "pg-half-precision-vectors": 5.5,
+      "pg-half-precision-indexing": 7.0,
+      "pg-binary-vectors": 3.75,
+      "pg-binary-quantization": 3.75,
+      "pg-sparse-vectors": -3.125,
+      "pg-hybrid-search": -3.0,
+      "pg-indexing-subvectors": 0.5
+    },
+    "852fbdbf2494": {
+      "pg-querying": 0.0625,
+      "pg-hnsw": 5.3125,
+      "pg-ivfflat": 4.0,
+      "pg-filtering": 2.8125,
+      "pg-iterative-index-scans": 0.5,
+      "pg-half-precision-vectors": 5.0,
+      "pg-half-precision-indexing": 6.3125,
+      "pg-binary-vectors": 5.1875,
+      "pg-binary-quantization": 2.875,
+      "pg-sparse-vectors": -3.0,
+      "pg-hybrid-search": -1.6875,
+      "pg-indexing-subvectors": 0.3125
+    },
+    "5e2db1c30395": {
+      "pg-querying": 1.125,
+      "pg-hnsw": 5.4375,
+      "pg-ivfflat": 3.5625,
+      "pg-filtering": -0.875,
+      "pg-iterative-index-scans": -1.6875,
+      "pg-half-precision-vectors": -6.125,
+      "pg-half-precision-indexing": -2.5625,
+      "pg-binary-vectors": 6.375,
+      "pg-binary-quantization": 3.5625,
+      "pg-sparse-vectors": -3.625,
+      "pg-hybrid-search": -2.5625,
+      "pg-indexing-subvectors": -0.25
+    },
+    "d7659fd5b675": {
+      "pg-querying": 1.0,
+      "pg-hnsw": 6.25,
+      "pg-ivfflat": 6.125,
+      "pg-filtering": 2.4375,
+      "pg-iterative-index-scans": 1.125,
+      "pg-half-precision-vectors": -5.0,
+      "pg-half-precision-indexing": -0.125,
+      "pg-binary-vectors": 4.25,
+      "pg-binary-quantization": 5.0,
+      "pg-sparse-vectors": -2.0,
+      "pg-hybrid-search": -3.0,
+      "pg-indexing-subvectors": 4.5625
+    },
+    "805dc1193595": {
+      "pg-querying": -2.0,
+      "pg-hnsw": 4.625,
+      "pg-ivfflat": 5.8125,
+      "pg-filtering": 2.8125,
+      "pg-iterative-index-scans": 0.375,
+      "pg-half-precision-vectors": 4.0,
+      "pg-half-precision-indexing": 5.75,
+      "pg-binary-vectors": 2.8125,
+      "pg-binary-quantization": 4.0625,
+      "pg-sparse-vectors": -2.375,
+      "pg-hybrid-search": -3.4375,
+      "pg-indexing-subvectors": 1.25
+    },
+    "3286ac07a3a4": {
+      "pg-querying": 3.125,
+      "pg-hnsw": 7.0,
+      "pg-ivfflat": 6.1875,
+      "pg-filtering": 1.5,
+      "pg-iterative-index-scans": 3.5625,
+      "pg-half-precision-vectors": 3.5,
+      "pg-half-precision-indexing": 5.1875,
+      "pg-binary-vectors": 6.0,
+      "pg-binary-quantization": 2.125,
+      "pg-sparse-vectors": -1.8125,
+      "pg-hybrid-search": -0.9375,
+      "pg-indexing-subvectors": 5.25
+    },
+    "51b0cb5776d4": {
+      "pg-querying": 4.125,
+      "pg-hnsw": 6.25,
+      "pg-ivfflat": 5.25,
+      "pg-filtering": -0.3125,
+      "pg-iterative-index-scans": 2.4375,
+      "pg-half-precision-vectors": -5.9375,
+      "pg-half-precision-indexing": -1.625,
+      "pg-binary-vectors": 7.0,
+      "pg-binary-quantization": 4.0,
+      "pg-sparse-vectors": -1.9375,
+      "pg-hybrid-search": -1.375,
+      "pg-indexing-subvectors": 5.8125
+    },
+    "544828082ab1": {
+      "pg-querying": 1.875,
+      "pg-hnsw": 5.5625,
+      "pg-ivfflat": 4.5625,
+      "pg-filtering": 0.0,
+      "pg-iterative-index-scans": -0.3125,
+      "pg-half-precision-vectors": 4.875,
+      "pg-half-precision-indexing": 6.375,
+      "pg-binary-vectors": 6.5,
+      "pg-binary-quantization": 4.0,
+      "pg-sparse-vectors": -3.25,
+      "pg-hybrid-search": -1.875,
+      "pg-indexing-subvectors": -0.3125
+    },
+    "91c8054f3414": {
+      "pg-querying": 5.1875,
+      "pg-hnsw": 3.625,
+      "pg-ivfflat": 1.625,
+      "pg-filtering": 1.25,
+      "pg-iterative-index-scans": -2.25,
+      "pg-half-precision-vectors": -3.5625,
+      "pg-half-precision-indexing": 1.875,
+      "pg-binary-vectors": 0.75,
+      "pg-binary-quantization": -1.5,
+      "pg-sparse-vectors": 3.625,
+      "pg-hybrid-search": -2.25,
+      "pg-indexing-subvectors": 5.875
+    },
+    "58f8d2feee61": {
+      "pg-querying": 4.3125,
+      "pg-hnsw": 3.25,
+      "pg-ivfflat": 0.125,
+      "pg-filtering": -2.6875,
+      "pg-iterative-index-scans": -2.25,
+      "pg-half-precision-vectors": -4.1875,
+      "pg-half-precision-indexing": 0.125,
+      "pg-binary-vectors": 0.9375,
+      "pg-binary-quantization": -2.125,
+      "pg-sparse-vectors": 1.125,
+      "pg-hybrid-search": -2.8125,
+      "pg-indexing-subvectors": 2.0
+    },
+    "c5b78b727992": {
+      "pg-querying": 2.3125,
+      "pg-hnsw": 1.75,
+      "pg-ivfflat": 1.375,
+      "pg-filtering": 7.4375,
+      "pg-iterative-index-scans": 6.5,
+      "pg-half-precision-vectors": -4.1875,
+      "pg-half-precision-indexing": 1.375,
+      "pg-binary-vectors": 1.5625,
+      "pg-binary-quantization": 1.125,
+      "pg-sparse-vectors": 2.875,
+      "pg-hybrid-search": -1.0625,
+      "pg-indexing-subvectors": 3.125
+    },
+    "cd1533bd32a4": {
+      "pg-querying": 2.8125,
+      "pg-hnsw": 4.3125,
+      "pg-ivfflat": 3.0625,
+      "pg-filtering": 5.1875,
+      "pg-iterative-index-scans": 4.4375,
+      "pg-half-precision-vectors": -3.1875,
+      "pg-half-precision-indexing": 3.375,
+      "pg-binary-vectors": 2.125,
+      "pg-binary-quantization": 3.1875,
+      "pg-sparse-vectors": 4.125,
+      "pg-hybrid-search": 0.75,
+      "pg-indexing-subvectors": 5.0
+    },
+    "0cf1b95cb855": {
+      "pg-querying": 3.25,
+      "pg-hnsw": 4.9375,
+      "pg-ivfflat": 1.0,
+      "pg-filtering": 5.25,
+      "pg-iterative-index-scans": 6.875,
+      "pg-half-precision-vectors": -3.75,
+      "pg-half-precision-indexing": 2.3125,
+      "pg-binary-vectors": 2.875,
+      "pg-binary-quantization": 3.125,
+      "pg-sparse-vectors": 4.25,
+      "pg-hybrid-search": -1.1875,
+      "pg-indexing-subvectors": 5.625
+    },
+    "e56aec142d8b": {
+      "pg-querying": 1.75,
+      "pg-hnsw": 2.1875,
+      "pg-ivfflat": 2.3125,
+      "pg-filtering": 7.125,
+      "pg-iterative-index-scans": 7.3125,
+      "pg-half-precision-vectors": -4.0625,
+      "pg-half-precision-indexing": 1.0,
+      "pg-binary-vectors": 0.375,
+      "pg-binary-quantization": 1.5,
+      "pg-sparse-vectors": 1.625,
+      "pg-hybrid-search": -1.0,
+      "pg-indexing-subvectors": 2.625
+    },
+    "92c5db7695a9": {
+      "pg-querying": 2.9375,
+      "pg-hnsw": 3.75,
+      "pg-ivfflat": -0.375,
+      "pg-filtering": 7.75,
+      "pg-iterative-index-scans": 8.75,
+      "pg-half-precision-vectors": -3.6875,
+      "pg-half-precision-indexing": 2.375,
+      "pg-binary-vectors": 0.5,
+      "pg-binary-quantization": 2.875,
+      "pg-sparse-vectors": 2.3125,
+      "pg-hybrid-search": -0.625,
+      "pg-indexing-subvectors": 4.75
+    },
+    "0ac34b46c726": {
+      "pg-querying": 3.8125,
+      "pg-hnsw": 5.4375,
+      "pg-ivfflat": 1.5,
+      "pg-filtering": 5.4375,
+      "pg-iterative-index-scans": 6.9375,
+      "pg-half-precision-vectors": -4.25,
+      "pg-half-precision-indexing": 2.625,
+      "pg-binary-vectors": 2.375,
+      "pg-binary-quantization": 3.4375,
+      "pg-sparse-vectors": 4.0,
+      "pg-hybrid-search": -0.25,
+      "pg-indexing-subvectors": 5.6875
+    },
+    "redis-3822c1bb42": {
+      "redis-xread": 3.6875,
+      "redis-xreadgroup": -3.5625,
+      "redis-xrange": -3.3125,
+      "redis-xpending": 3.0,
+      "redis-xautoclaim": 4.0625,
+      "redis-xack": -1.0,
+      "redis-xadd": -1.1875,
+      "redis-xrevrange": -5.9375
+    },
+    "redis-15196f471b": {
+      "redis-xread": -1.0,
+      "redis-xreadgroup": -0.25,
+      "redis-xrange": 4.9375,
+      "redis-xpending": 3.5,
+      "redis-xautoclaim": 3.25,
+      "redis-xack": 0.5,
+      "redis-xadd": -1.875,
+      "redis-xrevrange": 1.625
+    },
+    "postgresql-9bc3b925b4": {
+      "pg17-btree": 2.8125,
+      "pg17-hash": 1.5,
+      "pg17-gist": -0.875,
+      "pg17-spgist": -1.8125,
+      "pg17-gin": -1.0,
+      "pg17-brin": 6.0
+    },
+    "postgresql-e9a4dba521": {
+      "pg17-btree": 6.875,
+      "pg17-hash": 0.8125,
+      "pg17-gist": 0.5,
+      "pg17-spgist": -1.5625,
+      "pg17-gin": -0.25,
+      "pg17-brin": -2.9375
+    },
+    "postgresql-03f19a87e0": {
+      "pg17-btree": 5.75,
+      "pg17-hash": 1.5625,
+      "pg17-gist": -0.25,
+      "pg17-spgist": -1.8125,
+      "pg17-gin": -1.9375,
+      "pg17-brin": -1.9375
+    },
+    "postgresql-2fff5aa8bf": {
+      "pg17-btree": 6.4375,
+      "pg17-hash": 2.0,
+      "pg17-gist": 0.25,
+      "pg17-spgist": -2.125,
+      "pg17-gin": -2.5,
+      "pg17-brin": -0.375
+    },
+    "redis-acce6a41f1": {
+      "redis-xread": 3.0625,
+      "redis-xreadgroup": 4.5625,
+      "redis-xrange": -0.75,
+      "redis-xpending": 3.5,
+      "redis-xautoclaim": -2.0,
+      "redis-xack": 7.3125,
+      "redis-xadd": 0.125,
+      "redis-xrevrange": -7.46875
+    },
+    "redis-f49fc9eb1d": {
+      "redis-xread": 3.75,
+      "redis-xreadgroup": 6.625,
+      "redis-xrange": 3.6875,
+      "redis-xpending": 5.5,
+      "redis-xautoclaim": 0.0,
+      "redis-xack": 7.5,
+      "redis-xadd": 1.625,
+      "redis-xrevrange": -0.625
+    },
+    "redis-f69cc6a2f8": {
+      "redis-xread": 1.5,
+      "redis-xreadgroup": 6.3125,
+      "redis-xrange": 2.0,
+      "redis-xpending": 5.125,
+      "redis-xautoclaim": 3.6875,
+      "redis-xack": 7.4375,
+      "redis-xadd": 1.1875,
+      "redis-xrevrange": -3.375
+    },
+    "redis-69a0227fbc": {
+      "redis-xread": 3.75,
+      "redis-xreadgroup": 4.625,
+      "redis-xrange": -1.6875,
+      "redis-xpending": 6.0625,
+      "redis-xautoclaim": -0.5,
+      "redis-xack": 6.8125,
+      "redis-xadd": -0.875,
+      "redis-xrevrange": -7.21875
+    },
+    "redis-c9234ee899": {
+      "redis-xread": 4.1875,
+      "redis-xreadgroup": 6.4375,
+      "redis-xrange": 4.375,
+      "redis-xpending": 6.625,
+      "redis-xautoclaim": 2.25,
+      "redis-xack": 7.1875,
+      "redis-xadd": 0.875,
+      "redis-xrevrange": -1.25
+    },
+    "redis-5555c1abd2": {
+      "redis-xread": 0.875,
+      "redis-xreadgroup": 4.6875,
+      "redis-xrange": -2.75,
+      "redis-xpending": 3.375,
+      "redis-xautoclaim": -2.4375,
+      "redis-xack": 7.0,
+      "redis-xadd": -1.4375,
+      "redis-xrevrange": -9.0
+    },
+    "redis-838ad2bf8a": {
+      "redis-xread": 3.75,
+      "redis-xreadgroup": 5.3125,
+      "redis-xrange": 0.0625,
+      "redis-xpending": 3.125,
+      "redis-xautoclaim": 3.0,
+      "redis-xack": 6.75,
+      "redis-xadd": 1.0,
+      "redis-xrevrange": -5.125
+    },
+    "redis-3e61ba02e2": {
+      "redis-xread": 2.3125,
+      "redis-xreadgroup": 5.5,
+      "redis-xrange": -1.375,
+      "redis-xpending": 4.8125,
+      "redis-xautoclaim": -1.1875,
+      "redis-xack": 7.375,
+      "redis-xadd": -1.5,
+      "redis-xrevrange": -8.21875
+    },
+    "redis-9eb20910c5": {
+      "redis-xread": 2.75,
+      "redis-xreadgroup": 5.75,
+      "redis-xrange": 4.375,
+      "redis-xpending": 4.5625,
+      "redis-xautoclaim": 4.0,
+      "redis-xack": 7.4375,
+      "redis-xadd": 2.6875,
+      "redis-xrevrange": -1.1875
+    },
+    "redis-bf86542489": {
+      "redis-xread": 1.9375,
+      "redis-xreadgroup": 6.625,
+      "redis-xrange": 1.0625,
+      "redis-xpending": 6.4375,
+      "redis-xautoclaim": -0.5,
+      "redis-xack": 7.5625,
+      "redis-xadd": 0.1875,
+      "redis-xrevrange": -2.6875
+    },
+    "redis-3d1c3181f6": {
+      "redis-xread": 0.5,
+      "redis-xreadgroup": 5.875,
+      "redis-xrange": 0.0625,
+      "redis-xpending": 4.125,
+      "redis-xautoclaim": 2.75,
+      "redis-xack": 7.75,
+      "redis-xadd": -0.5,
+      "redis-xrevrange": -4.5625
+    },
+    "redis-25643cc037": {
+      "redis-xread": -1.625,
+      "redis-xreadgroup": 5.0,
+      "redis-xrange": -3.375,
+      "redis-xpending": 5.8125,
+      "redis-xautoclaim": -0.125,
+      "redis-xack": 7.9375,
+      "redis-xadd": -2.5,
+      "redis-xrevrange": -7.15625
+    },
+    "redis-c015a44085": {
+      "redis-xread": -0.4375,
+      "redis-xreadgroup": 6.0625,
+      "redis-xrange": -1.0625,
+      "redis-xpending": 5.4375,
+      "redis-xautoclaim": 2.375,
+      "redis-xack": 7.6875,
+      "redis-xadd": -0.6875,
+      "redis-xrevrange": -6.1875
+    },
+    "redis-68c40cf495": {
+      "redis-xread": 5.0,
+      "redis-xreadgroup": 4.4375,
+      "redis-xrange": -0.1875,
+      "redis-xpending": 2.8125,
+      "redis-xautoclaim": 5.5,
+      "redis-xack": 3.375,
+      "redis-xadd": 1.0625,
+      "redis-xrevrange": -4.375
+    },
+    "redis-f4a5387d5e": {
+      "redis-xread": 2.3125,
+      "redis-xreadgroup": 3.75,
+      "redis-xrange": -2.0,
+      "redis-xpending": 5.3125,
+      "redis-xautoclaim": -1.5625,
+      "redis-xack": 6.3125,
+      "redis-xadd": -2.25,
+      "redis-xrevrange": -8.4375
+    },
+    "redis-a5e1c344b0": {
+      "redis-xread": 6.6875,
+      "redis-xreadgroup": 4.3125,
+      "redis-xrange": 1.75,
+      "redis-xpending": 2.375,
+      "redis-xautoclaim": 5.125,
+      "redis-xack": 4.625,
+      "redis-xadd": 0.75,
+      "redis-xrevrange": -3.75
+    },
+    "redis-11fa02bdcd": {
+      "redis-xread": 4.0625,
+      "redis-xreadgroup": 5.5625,
+      "redis-xrange": -0.375,
+      "redis-xpending": 5.5625,
+      "redis-xautoclaim": 4.6875,
+      "redis-xack": 6.5,
+      "redis-xadd": 1.1875,
+      "redis-xrevrange": -5.0625
+    },
+    "redis-ba7c03b27a": {
+      "redis-xread": 3.4375,
+      "redis-xreadgroup": 6.6875,
+      "redis-xrange": 5.9375,
+      "redis-xpending": 7.25,
+      "redis-xautoclaim": 6.25,
+      "redis-xack": 6.5625,
+      "redis-xadd": 3.5625,
+      "redis-xrevrange": 2.625
+    },
+    "redis-6d5fbe5df1": {
+      "redis-xread": 6.0625,
+      "redis-xreadgroup": 4.8125,
+      "redis-xrange": 6.5625,
+      "redis-xpending": 4.875,
+      "redis-xautoclaim": 6.0,
+      "redis-xack": 3.75,
+      "redis-xadd": 3.6875,
+      "redis-xrevrange": 4.3125
+    },
+    "redis-b215cd2992": {
+      "redis-xread": 0.625,
+      "redis-xreadgroup": 5.125,
+      "redis-xrange": -0.3125,
+      "redis-xpending": 6.0,
+      "redis-xautoclaim": 5.0625,
+      "redis-xack": 6.625,
+      "redis-xadd": -1.6875,
+      "redis-xrevrange": -3.9375
+    }
+  },
+  "counts": {
+    "q2_q3_different_scenarios": 6,
+    "q2_q3_changed_slots": 8,
+    "model_mined_higher_than_positive": 41,
+    "greedy_differs_from_balanced": 3,
+    "inverse_differs_from_balanced": 4
+  },
+  "exposure": {
+    "Q1": {
+      "fit_parallel": 24,
+      "importance": 4,
+      "classifier": 16,
+      "oob_accuracy": 12,
+      "class_weight": 26,
+      "monotone": 28,
+      "sparse_input": 2,
+      "multinomial": 4,
+      "pruning": 3,
+      "ann_half": 8,
+      "empty_index": 12,
+      "ann_hamming": 10,
+      "faster_build": 8,
+      "ann_jaccard": 12,
+      "ann_cosine": 4,
+      "cosine_query": 2,
+      "neighbor_query": 14,
+      "ip_similarity": 2,
+      "post_filter": 3,
+      "auto_scan": 4,
+      "strict_hnsw": 3,
+      "redis_block": 12,
+      "redis_bounded_id": 7,
+      "pg_brin_summary": 2,
+      "pg_range": 4,
+      "pg_left_prefix": 2,
+      "pg_null": 2,
+      "pg_sorted": 2,
+      "redis_ack": 15,
+      "redis_pending": 11,
+      "redis_consumer_group": 12,
+      "redis_multiple_streams": 2,
+      "redis_reverse": 2
+    },
+    "Q2": {
+      "fit_parallel": 24,
+      "importance": 4,
+      "classifier": 16,
+      "oob_accuracy": 12,
+      "class_weight": 26,
+      "monotone": 28,
+      "sparse_input": 2,
+      "multinomial": 4,
+      "pruning": 3,
+      "empty_index": 12,
+      "faster_build": 8,
+      "ann_jaccard": 12,
+      "ann_cosine": 4,
+      "ann_hamming": 3,
+      "cosine_query": 2,
+      "ip_similarity": 2,
+      "neighbor_query": 6,
+      "post_filter": 3,
+      "auto_scan": 3,
+      "strict_hnsw": 3,
+      "redis_block": 12,
+      "redis_bounded_id": 7,
+      "pg_brin_summary": 2,
+      "pg_range": 4,
+      "pg_left_prefix": 2,
+      "pg_null": 2,
+      "pg_sorted": 2,
+      "redis_ack": 13,
+      "redis_pending": 11,
+      "redis_consumer_group": 12,
+      "redis_multiple_streams": 2,
+      "redis_reverse": 2
+    },
+    "Q3": {
+      "fit_parallel": 24,
+      "importance": 5,
+      "classifier": 16,
+      "oob_accuracy": 14,
+      "class_weight": 23,
+      "monotone": 27,
+      "sparse_input": 2,
+      "multinomial": 4,
+      "pruning": 4,
+      "empty_index": 12,
+      "faster_build": 8,
+      "ann_jaccard": 12,
+      "ann_cosine": 4,
+      "ann_hamming": 3,
+      "cosine_query": 2,
+      "ip_similarity": 2,
+      "neighbor_query": 6,
+      "post_filter": 3,
+      "auto_scan": 3,
+      "strict_hnsw": 3,
+      "redis_block": 12,
+      "redis_bounded_id": 7,
+      "pg_brin_summary": 2,
+      "pg_range": 4,
+      "pg_left_prefix": 2,
+      "pg_null": 2,
+      "pg_sorted": 2,
+      "redis_ack": 11,
+      "redis_count": 2,
+      "redis_pending": 11,
+      "redis_consumer_group": 12,
+      "redis_multiple_streams": 2,
+      "redis_reverse": 2
+    },
+    "Q4": {
+      "fit_parallel": 22,
+      "classifier": 18,
+      "oob_accuracy": 14,
+      "class_weight": 12,
+      "monotone": 19,
+      "sparse_input": 2,
+      "multinomial": 4,
+      "pruning": 1,
+      "empty_index": 12,
+      "ann_half": 7,
+      "ann_hamming": 11,
+      "faster_build": 8,
+      "ann_jaccard": 12,
+      "ann_cosine": 5,
+      "cosine_query": 2,
+      "neighbor_query": 8,
+      "ip_similarity": 2,
+      "post_filter": 3,
+      "auto_scan": 3,
+      "strict_hnsw": 3,
+      "redis_block": 18,
+      "redis_bounded_id": 13,
+      "redis_count": 10,
+      "pg_brin_summary": 2,
+      "pg_range": 7,
+      "pg_left_prefix": 2,
+      "pg_equality": 3,
+      "pg_null": 2,
+      "pg_sorted": 2,
+      "redis_ack": 3,
+      "redis_pending": 11,
+      "redis_consumer_group": 12,
+      "redis_multiple_streams": 2,
+      "redis_reverse": 2
+    },
+    "Q5": {
+      "fit_parallel": 22,
+      "classifier": 18,
+      "oob_accuracy": 14,
+      "importance": 1,
+      "class_weight": 10,
+      "monotone": 19,
+      "sparse_input": 2,
+      "multinomial": 4,
+      "pruning": 2,
+      "empty_index": 12,
+      "faster_build": 8,
+      "ann_jaccard": 12,
+      "ann_cosine": 4,
+      "ann_hamming": 3,
+      "cosine_query": 2,
+      "ip_similarity": 2,
+      "neighbor_query": 6,
+      "post_filter": 3,
+      "auto_scan": 3,
+      "strict_hnsw": 3,
+      "redis_block": 13,
+      "redis_bounded_id": 12,
+      "pg_brin_summary": 2,
+      "pg_range": 4,
+      "pg_left_prefix": 2,
+      "pg_null": 2,
+      "pg_sorted": 2,
+      "redis_ack": 5,
+      "redis_count": 5,
+      "redis_pending": 11,
+      "redis_consumer_group": 12,
+      "redis_multiple_streams": 2,
+      "redis_reverse": 2
+    }
+  },
+  "eligible_scenarios": 83
+}

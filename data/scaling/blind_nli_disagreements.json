@@ -1,0 +1,557 @@
+{
+  "status": "Independent review pending.",
+  "cases": [
+    {
+      "id": "pg17-brin:pg_equality",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Index simple equality comparisons on scalar data.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-brin:pg_sorted",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Retrieve rows in sorted order via the index.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-btree:pg_equality",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Index simple equality comparisons on scalar data.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-btree:pg_left_prefix",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Use an index for a text pattern anchored at the beginning.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-btree:pg_null",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Use the index to search for null indexed column values.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-btree:pg_range",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Use an index for ordinary less-than and greater-than range comparisons.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-hash:pg_brin_summary",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Summarize consecutive physical block ranges when values follow row order.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-hash:pg_equality",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Index simple equality comparisons on scalar data.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-hash:pg_range",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Use an index for ordinary less-than and greater-than range comparisons.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "pg17-spgist:pg_range",
+      "source": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+      "version": "17.0",
+      "requirement": "Use an index for ordinary less-than and greater-than range comparisons.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_block",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Wait for work when no new stream items are available.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_bounded_id",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Query stream entries or pending records within an ID range.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_consumer_group",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_count",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Bound the number of returned or claimed entries for an operation.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_pending",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Inspect or track entries pending acknowledgment in a consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xack:redis_reverse",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read the ID range starting at the highest ID.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xadd:redis_ack",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xadd.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Document explicit acknowledgment that removes a pending entry.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xadd:redis_bounded_id",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xadd.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Query stream entries or pending records within an ID range.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xadd:redis_count",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xadd.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Bound the number of returned or claimed entries for an operation.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xadd:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xadd.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xadd:redis_pending",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xadd.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Inspect or track entries pending acknowledgment in a consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xautoclaim:redis_ack",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Document explicit acknowledgment that removes a pending entry.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xautoclaim:redis_bounded_id",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Query stream entries or pending records within an ID range.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xautoclaim:redis_consumer_group",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xautoclaim:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xautoclaim:redis_pending",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Inspect or track entries pending acknowledgment in a consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xautoclaim:redis_reverse",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read the ID range starting at the highest ID.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xpending:redis_consumer_group",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xpending.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xpending:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xpending.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrange:redis_block",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Wait for work when no new stream items are available.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrange:redis_consumer_group",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrange:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrange:redis_pending",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Inspect or track entries pending acknowledgment in a consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xread:redis_ack",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xread.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Document explicit acknowledgment that removes a pending entry.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xread:redis_bounded_id",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xread.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Query stream entries or pending records within an ID range.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xread:redis_consumer_group",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xread.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xread:redis_pending",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xread.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Inspect or track entries pending acknowledgment in a consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xread:redis_reverse",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xread.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read the ID range starting at the highest ID.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xreadgroup:redis_ack",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xreadgroup.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Document explicit acknowledgment that removes a pending entry.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xreadgroup:redis_bounded_id",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xreadgroup.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Query stream entries or pending records within an ID range.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xreadgroup:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xreadgroup.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrevrange:redis_ack",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrevrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Document explicit acknowledgment that removes a pending entry.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrevrange:redis_block",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrevrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Wait for work when no new stream items are available.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrevrange:redis_consumer_group",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrevrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read stream events in the context of a named consumer group.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    },
+    {
+      "id": "redis-xrevrange:redis_multiple_streams",
+      "source": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrevrange.md",
+      "version": "pinned redis-doc snapshot",
+      "requirement": "Read more than one stream in a single command.",
+      "review": {
+        "status": null,
+        "joint_configuration": null,
+        "evidence": null,
+        "notes": null
+      }
+    }
+  ]
+}

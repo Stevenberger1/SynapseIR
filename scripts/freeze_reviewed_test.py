@@ -7,14 +7,16 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from src.evidence_context import normalized
-from src.milestone import DATA
-from src.pilot import load
-from src.within_domain import DOC_PATH
+from src.pilot import ROOT, load
+from src.qwen_research import data_sources
 
 
 def source_key(url):
     parsed = urlsplit(url)
-    return (parsed.hostname or "").removeprefix("www."), parsed.path.rstrip("/")
+    host = (parsed.hostname or "").removeprefix("www.")
+    if host.endswith(".docs.kubernetes.io"):
+        host = "kubernetes.io"
+    return host, parsed.path.rstrip("/")
 
 
 def require_case(case, seen_doc_keys, seen_text, seen_queries):
@@ -68,12 +70,19 @@ def main():
     cases = payload["cases"]
     if not cases or not payload["annotated_source_families_reviewed"]:
         parser.error("Provide a nonempty independently adjudicated set and confirm source-family review")
-    old = [*load("data/processed/documents.json"), *load(DATA / "source_documents.json"), *load(DOC_PATH)]
-    docs = {source_key(row[k]) for row in old for k in ("url", "source_url") if k in row}
+    dataset, source_documents = data_sources("expanded" if (ROOT / "data/raw/scaling_dataset.json").is_file() else "first")
+    old = list(source_documents.values())
     text = {normalized(row["text"]).casefold() for row in old}
-    dataset = load(DATA / "scenarios.json")
-    queries = {normalized(q).casefold() for row in [*dataset["train"], *dataset["development"],
-               *load("data/next_milestone/within_domain_cases.json")["cases"]] for q in row["queries"]}
+    if (ROOT / "experiments/scaling/training_expansion.json").is_file():
+        old.extend(load("experiments/scaling/training_expansion.json")["documents"])
+    if (ROOT / "experiments/scaling/official_source_manifest.json").is_file():
+        old.extend(load("experiments/scaling/official_source_manifest.json")["sources"])
+    docs = {source_key(row[k]) for row in old for k in ("url", "source_url") if k in row}
+    cohorts = [*dataset["train"], *(row for rows in dataset["evaluation"].values() for row in rows)]
+    queries = {normalized(q).casefold() for row in cohorts for q in row["queries"]}
+    for packet in ("data/scaling/blind_api_review.json", "data/scaling/blind_task_first_development.json"):
+        if (ROOT / packet).is_file():
+            queries.update(normalized(row["conversation"]).casefold() for row in load(packet)["cases"])
     ids = set()
     for case in cases:
         if not case["id"] or case["id"] in ids:

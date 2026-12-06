@@ -1,0 +1,118 @@
+{
+  "dataset_revision": "6071ea28a64745a46a7f4572dd9a9ad1dba48aac",
+  "parquet": {
+    "train": {
+      "rows": 426107,
+      "bytes": 179676582,
+      "sha256": "df1e6d4bdf69c37a20f5c4c071083cbac135819c4e8f7cecbeb3dc9c7c52da3c"
+    },
+    "test": {
+      "rows": 1000,
+      "bytes": 430807,
+      "sha256": "9976a32696f99c874e3fcab9541095d1a55695a90fd716c75e167ba4b19e55e9"
+    }
+  },
+  "by_source": {
+    "github_actions": {
+      "eligible_urls": 151,
+      "unique_pages": 150,
+      "available_sections": 1099,
+      "skipped_short_pages": 1
+    },
+    "docker": {
+      "eligible_urls": 472,
+      "unique_pages": 446,
+      "available_sections": 2706,
+      "skipped_short_pages": 20,
+      "duplicate_pages": 6
+    },
+    "sqlite": {
+      "eligible_urls": 479,
+      "unique_pages": 438,
+      "available_sections": 4534,
+      "skipped_short_pages": 41
+    },
+    "scikit_learn": {
+      "eligible_urls": 61,
+      "unique_pages": 59,
+      "available_sections": 1248,
+      "skipped_short_pages": 2
+    },
+    "redis": {
+      "eligible_urls": 467,
+      "unique_pages": 456,
+      "available_sections": 10977,
+      "skipped_short_pages": 11
+    },
+    "postgresql": {
+      "eligible_urls": 361,
+      "unique_pages": 361,
+      "available_sections": 2868
+    },
+    "python": {
+      "eligible_urls": 486,
+      "unique_pages": 485,
+      "available_sections": 11362,
+      "duplicate_pages": 1
+    },
+    "numpy": {
+      "eligible_urls": 30,
+      "unique_pages": 30,
+      "available_sections": 346
+    },
+    "pytorch": {
+      "eligible_urls": 167,
+      "unique_pages": 157,
+      "available_sections": 2455,
+      "skipped_short_pages": 10
+    },
+    "kubernetes": {
+      "eligible_urls": 367,
+      "unique_pages": 357,
+      "available_sections": 8244,
+      "duplicate_pages": 10
+    },
+    "go": {
+      "eligible_urls": 104,
+      "unique_pages": 102,
+      "available_sections": 2287,
+      "duplicate_pages": 2
+    },
+    "qdrant": {
+      "eligible_urls": 107,
+      "unique_pages": 107,
+      "available_sections": 565
+    },
+    "django": {
+      "eligible_urls": 51,
+      "unique_pages": 51,
+      "available_sections": 694
+    },
+    "transformers": {
+      "eligible_urls": 4,
+      "unique_pages": 4,
+      "available_sections": 29
+    }
+  },
+  "indexed_sections": 49414,
+  "indexed_by_source": {
+    "github_actions": 1099,
+    "docker": 2706,
+    "sqlite": 4534,
+    "scikit_learn": 1248,
+    "redis": 10977,
+    "postgresql": 2868,
+    "python": 11362,
+    "numpy": 346,
+    "pytorch": 2455,
+    "kubernetes": 8244,
+    "go": 2287,
+    "qdrant": 565,
+    "django": 694,
+    "transformers": 29
+  },
+  "indexed_parents": 3195,
+  "sections_file_sha256": "6a8cb8d361f794d8f8b81e393c1d420297b7cc6c94fad07ca3f69201ef3bbce1",
+  "method": "Reconstructed contiguous chunks from the complete snapshot, deduplicating within versioned parents.",
+  "license": "Upstream terms apply to document text; raw reconstructed text remains outside Git."
+}

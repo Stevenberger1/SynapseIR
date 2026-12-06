@@ -1,12 +1,48 @@
 # SynapseIR
 
-SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest milestone expands the provisional corpus, compares four matched Qwen adapters against the pretrained ranker, and tests ways of presenting the same conversation. [Qwen research results](reports/qwen_research.md) · [Data and evidence milestone](reports/next_milestone.md) · [First controlled training results](reports/synapseir_milestone.md)
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest milestone repairs Qwen's training coverage, adds source families, and measures open retrieval and reranking with versioned documentation. [Scaling results](reports/scaling_milestone.md) · [First Qwen research results](reports/qwen_research.md) · [Data and evidence milestone](reports/next_milestone.md)
 
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.
 
+## Reproduce the scaling milestone
+
+The [scaling report](reports/scaling_milestone.md) identifies which data and model comparisons share a candidate pool and which use the open index. Run acquisition and document preparation first. Use Python 3.11.9 with NumPy 2.4.6 for the API docstring snapshot, and PyArrow for the full Parquet pass.
+
+```text
+python -m scripts.build_scaling_dataset
+python -m scripts.expand_devbase data/raw/devbase --broad
+python -m scripts.acquire_scaling_sources
+python -m src.scaling_retrieval lexical --supplemented
+python -m scripts.prepare_scaling_review
+python -m scripts.prepare_task_first_review
+python -m scripts.prepare_procis_augmentation --expanded
+python -m scripts.prepare_procis_learning --expanded
+```
+
+Execute model work with one visible GPU and a per-process wall-clock limit. Use fresh tags for fixed-pool training runs to preserve the committed artifacts. A complete epoch includes both negative slots and all positives and variants. An explicit step count selects a fixed exposure budget.
+
+```text
+python -m src.qwen_research train --arms Q4 --steps 42 --tag reproduced-84
+python -m src.qwen_research train --arms Q5 --epochs 1 --tag reproduced-full
+python -m src.qwen_research mine --dataset expanded --skip-evidence --tag reproduced-expanded
+python -m src.qwen_research train --dataset expanded --mining-tag reproduced-expanded --arms Q4 --steps 84 --tag reproduced-expanded-168
+python -m src.scaling_retrieval bge --supplemented
+python -m src.scaling_retrieval qwen-embedding --supplemented
+python -m src.scaling_retrieval rerank --supplemented --pool qwen-embedding-hybrid --tag reproduced-open-q0
+python -m src.scaling_retrieval rerank --supplemented --pool qwen-embedding-hybrid --tag reproduced-open-q4 --adapter data/raw/qwen_adapters/reproduced-84/Q4
+python -m src.scaling_conversation generate
+python -m src.scaling_conversation rank
+python -m src.procis_learning --expanded
+python -m scripts.audit_scaling
+python -m scripts.plot_scaling
+python -m unittest discover -s tests -v
+```
+
 ## Reproduce the Qwen research milestone
+
+The commands in this section describe the historical 84-exposure study as archived in the [first public Qwen snapshot](https://github.com/Stevenberger1/SynapseIR/tree/aa19893f7eabd3f84f8cfa4b0c18f994828f947f). Use that snapshot to reproduce its training schedule. The current scheduler uses a complete epoch by default and scores each trained adapter on original and consolidated inputs.
 
 The first data build uses the checked-in source snapshots and manifests. Pass `--acquire` to refetch the pinned Redis and PostgreSQL sources. Reviewed labels, a frozen final test, and machine-annotated development results have different status. See the [review protocol](reports/next_milestone_review_protocol.md) and [blind training packet](data/qwen_milestone/review_packet.json).
 

@@ -1,0 +1,269 @@
+{
+  "cases": [
+    {
+      "id": "development-draft-01",
+      "domain": "numpy",
+      "conversation": "Maya: Our archive arrives as two arrays of sample rows from different instruments.\nSam: Join them along an existing row axis. The remaining dimensions match.\nMaya: I suggested inferring the output dtype earlier, but the receiving buffer is already allocated so the shape must work with that buffer.",
+      "candidate_urls": [
+        "https://numpy.org/doc/stable/user/absolute_beginners.html",
+        "https://numpy.org/doc/stable/glossary.html",
+        "https://numpy.org/doc/stable/reference/generated/numpy.recarray.html",
+        "https://numpy.org/doc/stable/reference/generated/numpy.ravel.html",
+        "https://numpy.org/doc/stable/user/basics.rec.html",
+        "https://numpy.org/doc/stable/reference/ufuncs.html",
+        "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+        "https://numpy.org/doc/stable/reference/generated/numpy.matrix.html",
+        "https://numpy.org/doc/stable/reference/generated/numpy.array.html",
+        "https://numpy.org/doc/stable/reference/arrays.scalars.html"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-02",
+      "domain": "numpy",
+      "conversation": "Dana: We have duplicate coordinates in a table and need the distinct rows, not distinct scalar values.\nAmir: Keep a way to map every original row back to its group. Leave original order out of scope.",
+      "candidate_urls": [
+        "https://numpy.org/doc/stable/user/absolute_beginners.html",
+        "https://numpy.org/doc/stable/glossary.html",
+        "https://numpy.org/doc/stable/reference/ufuncs.html",
+        "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+        "https://numpy.org/doc/stable/user/basics.rec.html",
+        "https://numpy.org/doc/stable/reference/arrays.ndarray.html",
+        "https://numpy.org/doc/stable/reference/arrays.html",
+        "https://numpy.org/doc/stable/reference/generated/numpy.matrix.html",
+        "https://numpy.org/doc/stable/release/1.20.0-notes.html",
+        "https://numpy.org/doc/stable/reference/generated/numpy.recarray.html"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-03",
+      "domain": "python",
+      "conversation": "Lee: We run short background jobs through an executor and must stop queued work during shutdown.\nJo: Let jobs already running finish. The shutdown option should cancel work that has not started.\nLee: The service runs Python 3.11.",
+      "candidate_urls": [
+        "https://docs.python.org/3/library/concurrent.futures.html",
+        "https://docs.python.org/3/library/asyncio-eventloop.html",
+        "https://docs.python.org/3/whatsnew/3.9.html",
+        "https://docs.python.org/3/library/threading.html",
+        "https://docs.python.org/3/library/socketserver.html",
+        "https://docs.python.org/3/whatsnew/changelog.html",
+        "https://docs.python.org/3/library/asyncio-runner.html",
+        "https://docs.python.org/3/library/trace.html",
+        "https://docs.python.org/3/library/asyncio-task.html",
+        "https://docs.python.org/3/library/logging.handlers.html"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-04",
+      "domain": "python",
+      "conversation": "Noa: A consumer is reading bytes from an asyncio stream.\nMaya: We can wait for a delimiter, but if it is missing the application needs a bounded read and a recoverable error.",
+      "candidate_urls": [
+        "https://docs.python.org/3/library/io.html",
+        "https://docs.python.org/3/library/codecs.html",
+        "https://docs.python.org/3/library/asyncio-stream.html",
+        "https://docs.python.org/3/c-api/buffer.html",
+        "https://docs.python.org/3/c-api/marshal.html",
+        "https://docs.python.org/3/library/asyncio-sync.html",
+        "https://docs.python.org/3/library/threading.html",
+        "https://docs.python.org/3/library/pickle.html",
+        "https://docs.python.org/3/library/asyncio-subprocess.html",
+        "https://docs.python.org/3/library/email.html"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-05",
+      "domain": "kubernetes",
+      "conversation": "Lior: The nightly importer must not overlap a previous occurrence.\nDana: The business schedule follows a named local timezone, even if the control plane clock is UTC.\nLior: I mentioned terminating the older run before; skip the new one instead. Keep missed-run behavior explicit.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+        "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/",
+        "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/deployment-v1/",
+        "https://kubernetes.io/docs/concepts/cluster-administration/logging/",
+        "https://kubernetes.io/docs/reference/setup-tools/kubeadm/kubeadm-init/",
+        "https://kubernetes.io/docs/reference/labels-annotations-taints/",
+        "https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/",
+        "https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-06",
+      "domain": "kubernetes",
+      "conversation": "Dana: The batch worker processes numbered shards and should be able to identify its own shard.\nNoa: Treat several retries of one shard independently from the retries for another shard. Can we find the version where that policy is supported?",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/policy/node-resource-managers/",
+        "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+        "https://kubernetes.io/docs/setup/production-environment/",
+        "https://kubernetes.io/docs/reference/using-api/deprecation-policy/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job/",
+        "https://kubernetes.io/docs/contribute/new-content/new-features/",
+        "https://kubernetes.io/docs/concepts/architecture/",
+        "https://kubernetes.io/docs/reference/using-api/",
+        "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-07",
+      "domain": "postgresql",
+      "conversation": "Ari: Our reporting query sorts by a mixed direction on two columns.\nSam: Match the order without sorting in memory. We also need the NULL position to be explicit for the secondary column.",
+      "candidate_urls": [
+        "https://www.postgresql.org/docs/release/17.0/",
+        "https://www.postgresql.org/docs/release/8.2.0/",
+        "https://www.postgresql.org/docs/release/15.13/",
+        "https://www.postgresql.org/docs/release/10.18/",
+        "https://www.postgresql.org/docs/release/14.18/",
+        "https://www.postgresql.org/docs/release/13.11/",
+        "https://www.postgresql.org/docs/release/7.0.0/",
+        "https://www.postgresql.org/docs/release/13.21/",
+        "https://www.postgresql.org/docs/release/15.0/",
+        "https://www.postgresql.org/docs/release/18.0/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-08",
+      "domain": "postgresql",
+      "conversation": "Noa: We import append-only measurements with timestamp values roughly following physical order.\nDana: The index must remain compact. Require pruning of ranges by inspecting stored summaries, with control over how many pages each summary covers.",
+      "candidate_urls": [
+        "https://www.postgresql.org/docs/release/14.0/",
+        "https://www.postgresql.org/docs/release/14.9/",
+        "https://www.postgresql.org/docs/release/13.12/",
+        "https://www.postgresql.org/docs/release/11.21/",
+        "https://www.postgresql.org/docs/release/17.7/",
+        "https://www.postgresql.org/docs/release/8.1.0/",
+        "https://www.postgresql.org/docs/release/15.4/",
+        "https://www.postgresql.org/docs/release/9.5.0/",
+        "https://www.postgresql.org/docs/release/9.0.6/",
+        "https://www.postgresql.org/docs/release/8.0.0/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-09",
+      "domain": "docker",
+      "conversation": "Jo: We build the same service for two CPU architectures and publish one image name.\nMaya: Keep secret credentials out of build arguments and image layers. The build needs a temporary secret only for dependency download.",
+      "candidate_urls": [
+        "https://docs.docker.com/guides/genai-leveraging-rag/",
+        "https://docs.docker.com/guides/azure-pipelines/",
+        "https://docs.docker.com/reference/dockerfile/",
+        "https://docs.docker.com/reference/compose-file/services/",
+        "https://docs.docker.com/dhi/how-to/hardened-packages/",
+        "https://docs.docker.com/reference/cli/docker/buildx/build/",
+        "https://docs.docker.com/build/building/secrets/",
+        "https://docs.docker.com/reference/cli/docker/compose/run/",
+        "https://docs.docker.com/guides/dhi-openshift/",
+        "https://docs.docker.com/engine/storage/drivers/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-10",
+      "domain": "django",
+      "conversation": "Sam: Two requests may try to update the same reservation row at once.\nAri: We want to lock the selected row inside a transaction. If another transaction holds the lock, fail immediately. Please document database backend differences.",
+      "candidate_urls": [
+        "https://docs.djangoproject.com/en/2.1/faq/help/",
+        "https://docs.djangoproject.com/en/2.0/faq/help/",
+        "https://docs.djangoproject.com/en/5.2/faq/help/",
+        "https://docs.djangoproject.com/en/6.0/faq/help/",
+        "https://docs.djangoproject.com/en/5.1/faq/help/",
+        "https://docs.djangoproject.com/en/3.0/faq/help/",
+        "https://docs.djangoproject.com/en/4.2/faq/help/",
+        "https://docs.djangoproject.com/en/dev/faq/help/",
+        "https://docs.djangoproject.com/en/5.0/",
+        "https://docs.djangoproject.com/en/3.1/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-11",
+      "domain": "sqlite",
+      "conversation": "Lior: Audit records contain an array of items inside JSON.\nDana: We need a row per immediate array element and its key or index. Do not recursively expand elements nested below that array.",
+      "candidate_urls": [
+        "https://www.sqlite.org/json1.html",
+        "https://www.sqlite.org/opcode.html",
+        "https://www.sqlite.org/vdbe.html",
+        "https://www.sqlite.org/fts5.html",
+        "https://www.sqlite.org/queryplanner.html",
+        "https://www.sqlite.org/geopoly.html",
+        "https://www.sqlite.org/session.html",
+        "https://www.sqlite.org/foreignkeys.html",
+        "https://www.sqlite.org/withoutrowid.html",
+        "https://www.sqlite.org/c3ref/index_info.html"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    },
+    {
+      "id": "development-draft-12",
+      "domain": "redis",
+      "conversation": "Jo: The queue workers share a group, and some suppliers append to multiple streams.\nSam: Block while there are no new deliveries and cap the work returned to one worker. Retain the consumer identity for recovery.",
+      "candidate_urls": [
+        "https://redis.io/docs/latest/commands/xpending/",
+        "https://redis.io/docs/latest/develop/data-types/streams/",
+        "https://redis.io/docs/latest/commands/xautoclaim/",
+        "https://redis.io/docs/latest/commands/xreadgroup/",
+        "https://redis.io/docs/latest/develop/data-types/lists/",
+        "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/",
+        "https://redis.io/docs/latest/operate/oss_and_stack/management/optimization/latency/",
+        "https://redis.io/docs/latest/commands/redis-8-2-commands/",
+        "https://redis.io/docs/latest/develop/data-types/compare-data-types/",
+        "https://redis.io/docs/latest/commands/xread/"
+      ],
+      "review": {
+        "essential_requirements": null,
+        "candidate_judgments": null,
+        "revised_turns": null
+      }
+    }
+  ],
+  "status": "Project-generated development drafts awaiting review. Outside all scored datasets."
+}

@@ -2,7 +2,6 @@
 
 import argparse
 import hashlib
-import math
 import random
 import re
 import time
@@ -36,10 +35,13 @@ def representation(query, mode):
     return [query]
 
 
-def data_sources():
-    data = load(DATASET / "judged_cases.json")
+def data_sources(dataset="first"):
+    expanded = dataset == "expanded"
+    data = load("data/raw/scaling_dataset.json" if expanded else DATASET / "judged_cases.json")
     docs = {d["id"]: d for d in [*load("data/processed/documents.json"), *load(DATA / "source_documents.json"),
                                 *load(DOC_PATH), *load(DATASET / "source_documents.json")]}
+    if expanded:
+        docs.update({d["id"]: d for d in load("data/raw/scaling_source_documents.json")})
     return data, docs
 
 
@@ -47,14 +49,46 @@ def nested_schedule(cases, total, seed):
     if not cases:
         raise ValueError("No eligible cases for Qwen training")
     rng = random.Random(seed)
-    sequence, epoch = [], 0
-    for _ in range(math.ceil(total / len(cases))):
-        shuffled = list(cases)
-        rng.shuffle(shuffled)
-        for case in shuffled:
-            sequence.append((case["id"], epoch % len(case["queries"]), epoch % 2))
-        epoch += 1
+    if total < 1:
+        raise ValueError("The pair budget must be positive")
+    sequence = []
+    while len(sequence) < total:
+        plans = {}
+        for case in cases:
+            variants = list(range(len(case["queries"])))
+            positives = list(range(len(case["positive_ids"])))
+            slots = [0, 1]
+            for indices in (variants, positives, slots):
+                rng.shuffle(indices)
+            plans[case["id"]] = [(
+                case["id"], variants[i % len(variants)], slots[i % len(slots)], positives[i % len(positives)]
+            ) for i in range(max(len(variants), len(positives), len(slots)))]
+        for offset in range(max(map(len, plans.values()))):
+            layer = [plan[offset] for plan in plans.values() if offset < len(plan)]
+            rng.shuffle(layer)
+            sequence.extend(layer)
     return sequence[:total]
+
+
+def epoch_size(cases):
+    return sum(max(2, len(case["positive_ids"]), len(case["queries"])) for case in cases)
+
+
+def with_q5(mining, train, arm_names):
+    """Derive Q5 from archived training scores without executing a different baseline."""
+    selected = mining["selections"]
+    if "Q5" not in arm_names:
+        return selected
+    result = {}
+    for sid, sample in selected.items():
+        if "Q5" in sample:
+            result[sid] = sample
+            continue
+        choice = select(train[sid], mining["candidate_scores"][sid])
+        if choice is None:
+            raise ValueError(f"Archived case {sid} lacks two partial negatives")
+        result[sid] = {**sample, "Q5": choice["Q5"], "diagnostics": choice["diagnostics"]}
+    return result
 
 
 def main():
@@ -63,28 +97,41 @@ def main():
     import transformers as tr
 
     arg = argparse.ArgumentParser()
-    arg.add_argument("mode", choices=("mine", "train", "inference"))
-    arg.add_argument("--arms", nargs="+", choices=("Q1", "Q2", "Q3", "Q4"), default=["Q1", "Q2", "Q3", "Q4"])
+    arg.add_argument("mode", choices=("mine", "train", "inference", "evidence"))
+    arms = ("Q1", "Q2", "Q3", "Q4", "Q5")
+    arg.add_argument("--arms", nargs="+", choices=arms, default=list(arms))
     arg.add_argument("--seed", type=int, default=42)
-    arg.add_argument("--steps", type=int, default=42)
+    budgets = arg.add_mutually_exclusive_group()
+    budgets.add_argument("--steps", type=int)
+    budgets.add_argument("--epochs", type=int)
     arg.add_argument("--pairs-per-step", type=int, default=2)
     arg.add_argument("--size", type=int)
     arg.add_argument("--max-input", type=int, default=1024)
-    arg.add_argument("--tag", default="first")
+    arg.add_argument("--context-layout", choices=("selected", "whole", "lexical"), default="selected")
+    arg.add_argument("--tag", default="coverage")
+    arg.add_argument("--mining-tag", default="first")
+    arg.add_argument("--mining-query", choices=("multiparty", "consolidated"), default="multiparty")
+    arg.add_argument("--dataset", choices=("first", "expanded"), default="first")
+    arg.add_argument("--training-query", choices=("multiparty", "consolidated", "mixed"), default="multiparty")
+    arg.add_argument("--skip-evidence", action="store_true")
     arg.add_argument("--lr", type=float, default=1e-4)
     arg.add_argument("--rank", type=int, default=8)
-    arg.add_argument("--combine", action="store_true", help="Also score the trained adapter on consolidated turns.")
+    arg.add_argument("--combine", action="store_true", help=argparse.SUPPRESS)
     arg.add_argument("--presentations", nargs="+", choices=("multiparty", "consolidated", "single_speaker", "noisy", "decomposition"),
                      default=["multiparty", "consolidated", "single_speaker", "noisy", "decomposition"])
     args = arg.parse_args()
-    if (not re.fullmatch("[a-z0-9-]+", args.tag) or not 1 <= args.steps <= 90
-            or not 1 <= args.pairs_per_step <= 4 or not 256 <= args.max_input <= 1536
+    if (any(not re.fullmatch("[a-z0-9-]+", tag) for tag in (args.tag, args.mining_tag))
+            or args.steps is not None and args.steps < 1 or args.epochs is not None and args.epochs < 1
+            or not 1 <= args.pairs_per_step <= 4 or not 256 <= args.max_input <= 8192
             or not 1 <= args.rank <= 32 or not 0 < args.lr <= .002 or args.size is not None and args.size < 1
             or torch.cuda.device_count() != 1):
-        arg.error("Use one GPU and a bounded configuration")
-    data, docs = data_sources()
+        arg.error("Use one GPU and a valid configuration")
+    data, docs = data_sources(args.dataset)
     train = {s["id"]: s for s in data["train"]}
     dev = [s for group in data["evaluation"].values() for s in group]
+    path = DATASET / "judged_cases.json" if args.dataset == "first" else "data/raw/scaling_dataset.json"
+    dataset_text = (ROOT / path).read_text(encoding="utf-8")
+    dataset_hash = hashlib.sha256(dataset_text.encode("utf-8")).hexdigest()
     model_id, revision = load("configs/models.json")["qwen-reranker"]
     started = time.perf_counter()
     torch.manual_seed(args.seed)
@@ -96,7 +143,13 @@ def main():
     def context(query, d):
         key = (query, d)
         if key not in cached_contexts:
-            cached_contexts[key] = choose_context(docs[d], query, diversified=True, budget=3600)
+            doc = docs[d]
+            if args.context_layout == "whole":
+                cached_contexts[key] = doc["title"] + "\n" + doc["text"]
+            elif args.context_layout == "lexical":
+                cached_contexts[key] = choose_context(doc, query, budget=args.max_input * 3600 // 1024)
+            else:
+                cached_contexts[key] = choose_context(doc, query, diversified=True, budget=args.max_input * 3600 // 1024)
         return cached_contexts[key]
 
     def scores(net, inputs):
@@ -132,17 +185,20 @@ def main():
                 "ranking_seconds": elapsed, "pairs_scored": requests, "pairs_per_second": requests / elapsed}
 
     def metadata():
-        canonical_dataset = (ROOT / DATASET / "judged_cases.json").read_text(encoding="utf-8").encode("utf-8")
         return {"model": model_id, "revision": revision, "seed": args.seed, "max_input": args.max_input,
+                "dataset": args.dataset, "context_layout": args.context_layout,
                 "gpu": torch.cuda.get_device_name(), "torch": str(torch.__version__),
-                "dataset_sha256": hashlib.sha256(canonical_dataset).hexdigest(),
+                "dataset_sha256": dataset_hash,
                 "runtime_seconds": time.perf_counter() - started}
 
     if args.mode == "mine":
+        if (ROOT / PHASE / f"mining-{args.tag}.json").exists():
+            arg.error("Choose a fresh output tag")
         chosen, exposure, sizes, row_scores = {}, defaultdict_counter(), Counter(), {}
         for case in train.values():
-            q = case["queries"][0]
-            values = dict(zip(case["candidate_ids"], predict(model, q, [context(q, d) for d in case["candidate_ids"]]), strict=True))
+            observed = case["queries"][0]
+            q, = representation(observed, args.mining_query)
+            values = dict(zip(case["candidate_ids"], predict(model, q, [context(observed, d) for d in case["candidate_ids"]]), strict=True))
             sample = select(case, values)
             if sample is None:
                 continue
@@ -156,15 +212,20 @@ def main():
             for arm in exposure:
                 for doc in sample[arm]:
                     exposure[arm].update(missing(case, doc))
-        write(PHASE / f"mining-{args.tag}.json", {**metadata(), "selections": chosen, "candidate_scores": row_scores,
+        write(PHASE / f"mining-{args.tag}.json", {**metadata(), "mining_query": args.mining_query,
+              "selections": chosen, "candidate_scores": row_scores,
               "counts": sizes, "exposure": exposure, "eligible_scenarios": len(chosen)})
+        if args.skip_evidence:
+            return
+
+    if args.mode in {"mine", "evidence"}:
         retention = Counter()
         for split, cases in (("train", train.values()), ("development", dev)):
             for case in cases:
                 q = case["queries"][0]
                 for d, j in case["judgments"].items():
                     positive = "positive" if j["joint"] else "negative"
-                    for layout, text in (("original", visible_passage(docs[d], q)), ("selected", context(q, d))):
+                    for layout, text in (("original", visible_passage(docs[d], q)), (args.context_layout, context(q, d))):
                         prefix = f"{split}:{positive}:{layout}:"
                         v = visible_evidence(qwen_visible_text(tokenizer, q, text, args.max_input), j)
                         if v:
@@ -173,38 +234,56 @@ def main():
                             retention[prefix + "individual_total"] += len(v)
                             retention[prefix + "individual_visible"] += sum(v.values())
         write(PHASE / f"evidence-{args.tag}.json", dict(retention))
-        print(f"Mined {len(chosen)} training cases", flush=True)
+        print(f"Audited evidence at {args.max_input} tokens", flush=True)
         return
 
     if args.mode == "inference":
         for mode in args.presentations:
+            path = PHASE / f"Q0-{mode}-{args.tag}.json"
+            if (ROOT / path).exists():
+                print(f"Existing result {path}; use a fresh tag for a repeat.", flush=True)
+                continue
             result = evaluate(model, mode)
-            write(PHASE / f"Q0-{mode}-{args.tag}.json", {**metadata(), **result})
+            write(path, {**metadata(), **result})
             print(f"Q0 {mode}: {result['summary']['full_at_1']}", flush=True)
         return
 
     from peft import LoraConfig, PeftModel, get_peft_model
 
-    mining = load(PHASE / "mining-first.json")
-    chosen = mining["selections"]
-    cohort = sorted(chosen)
+    mining = load(PHASE / f"mining-{args.mining_tag}.json")
+    windows_hash = hashlib.sha256(dataset_text.replace("\n", "\r\n").encode("utf-8")).hexdigest()
+    if mining["dataset_sha256"] not in {dataset_hash, windows_hash}:
+        arg.error("Mining inputs differ from the training dataset")
+    chosen = with_q5(mining, train, args.arms)
+    original_ids = {case["id"] for case in load(DATASET / "judged_cases.json")["train"]}
+    cohort, added = sorted(chosen.keys() & original_ids), sorted(chosen.keys() - original_ids)
     random.Random(42).shuffle(cohort)
+    random.Random(42).shuffle(added)
+    cohort.extend(added)
     cohort = cohort[:args.size]
-    schedule = nested_schedule([train[sid] for sid in cohort], args.steps * args.pairs_per_step, args.seed)
     if not cohort:
         arg.error("No eligible training cases")
+    cohort_cases = [train[sid] for sid in cohort]
+    total = args.steps * args.pairs_per_step if args.steps else (args.epochs or 1) * epoch_size(cohort_cases)
+    schedule = nested_schedule(cohort_cases, total, args.seed)
+    if any((ROOT / PHASE / f"{arm}-{args.tag}.json").exists() for arm in args.arms):
+        arg.error("Choose a fresh output tag")
     for arm in args.arms:
         torch.manual_seed(args.seed)
         adapted = get_peft_model(model, LoraConfig(r=args.rank, lora_alpha=2 * args.rank, target_modules=["q_proj", "v_proj"]))
         trainable = [p for p in adapted.parameters() if p.requires_grad]
         optimizer = torch.optim.AdamW(trainable, lr=args.lr)
         prepared = []
-        for sid, variant, slot in schedule:
+        styles = []
+        for position, (sid, variant, slot, positive) in enumerate(schedule):
             case = train[sid]
-            q = case["queries"][variant]
-            pos = case["positive_ids"][(variant + slot) % len(case["positive_ids"])]
+            observed = case["queries"][variant]
+            style = ("multiparty", "consolidated")[position % 2] if args.training_query == "mixed" else args.training_query
+            q, = representation(observed, style)
+            styles.append(style)
+            pos = case["positive_ids"][positive]
             neg = chosen[sid][arm][slot]
-            prepared.append((sid, variant, pos, neg, q, [context(q, pos), context(q, neg)]))
+            prepared.append((sid, variant, pos, neg, q, [context(observed, pos), context(observed, neg)]))
         diagnostic = prepared[:6]
 
         def margins(net):
@@ -246,10 +325,11 @@ def main():
         reloaded = PeftModel.from_pretrained(unloaded, path).eval()
         torch.testing.assert_close(torch.tensor(margins(reloaded)), torch.tensor(after), atol=.075, rtol=.005)
         results = evaluate(reloaded)
-        combined = args.combine or (arm in ("Q3", "Q4") and args.tag == "first")
-        consolidated = evaluate(reloaded, "consolidated") if combined else None
+        consolidated = evaluate(reloaded, "consolidated")
         write(PHASE / f"{arm}-{args.tag}.json", {**metadata(), **results, "consolidated": consolidated,
-              "train_cohort": cohort, "train_pairs": [list(p[:4]) for p in prepared], "updates": args.steps,
+              "train_cohort": cohort, "train_pairs": [list(p[:4]) for p in prepared], "updates": len(losses),
+              "training_query": args.training_query, "mining_tag": args.mining_tag,
+              "train_schedule": schedule, "train_query_styles": styles, "pairs_per_epoch": epoch_size(cohort_cases),
               "training_seconds": secs, "peak_training_mib": peak, "train_losses": losses,
               "training_margin_before": mean(before), "training_margin_after": mean(after),
               "max_gradient_norm": max_gradient, "learning_rate": args.lr, "lora_rank": args.rank,
@@ -262,7 +342,7 @@ def main():
 
 
 def defaultdict_counter():
-    return {arm: Counter() for arm in ("Q1", "Q2", "Q3", "Q4")}
+    return {arm: Counter() for arm in ("Q1", "Q2", "Q3", "Q4", "Q5")}
 
 
 if __name__ == "__main__":

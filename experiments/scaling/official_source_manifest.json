@@ -1,0 +1,396 @@
+{
+  "source_parents": 55,
+  "sections": 2831,
+  "sections_sha256": "78a794f5f549a73fa4303fa89da98ead133d1b89b93e09b4046eb188bc8df348",
+  "families": [
+    "Kubernetes workload chapter",
+    "scikit-learn ensemble and neural_network module trees"
+  ],
+  "sources": [
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Workloads",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Autoscaling Workloads",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/autoscaling/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Horizontal Pod Autoscaling",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Vertical Pod Autoscaling",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/autoscaling/vertical-pod-autoscale/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Workload Management",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "CronJob",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "DaemonSet",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Deployments",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Jobs",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "ReplicaSet",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicaset/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "ReplicationController",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "StatefulSets",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Automatic Cleanup for Finished Jobs",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/ttlafterfinished/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Managing Workloads",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/management/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Pods",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Advanced Pod Configuration",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/advanced-pod-config/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Disruptions",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Downward API",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/downward-api/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Ephemeral Containers",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/ephemeral-containers/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Init Containers",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/init-containers/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Pod Conditions",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-condition/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Pod Hostname",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-hostname/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Pod Lifecycle",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Pod Quality of Service Classes",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-qos/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Sidecar Containers",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/sidecar-containers/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "User Namespaces",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/user-namespaces/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Workload Reference",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/workload-reference/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Workload API",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/workload-api/"
+    },
+    {
+      "source": "kubernetes",
+      "revision": "8817d358864b70a9710c5ad34f78df6a239be33d",
+      "version": "1.35",
+      "title": "Pod Group Policies",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/workload-api/policies/"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "BaggingClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "BaggingRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L1195"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "RandomForestClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "RandomForestRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1571"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "ExtraTreesClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "ExtraTreesRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L2326"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "RandomTreesEmbedding",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L2677"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "GradientBoostingClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "GradientBoostingRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1738"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "HistGradientBoostingRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1470"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "HistGradientBoostingClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "TreeNode",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/grower.py#L30"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "TreeGrower",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/grower.py#L148"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "TreePredictor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/predictor.py#L18"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "IsolationForest",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_iforest.py#L54"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "StackingClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "StackingRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L841"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "VotingClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_voting.py#L194"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "VotingRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_voting.py#L542"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "AdaBoostClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "AdaBoostRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L867"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "MLPClassifier",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "MLPRegressor",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L1382"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "BernoulliRBM",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_rbm.py#L25"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "SGDOptimizer",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_stochastic_optimizers.py#L72"
+    },
+    {
+      "source": "scikit_learn",
+      "revision": "25dee604bae18205b01548348388baf7a1cdfe0e",
+      "version": "1.7.2",
+      "title": "AdamOptimizer",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_stochastic_optimizers.py#L197"
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 """Run the three small matched Wikipedia adaptation arms separately."""
 
+import argparse
 import hashlib
 import math
 import time
@@ -28,16 +29,21 @@ def main():
     import transformers as tr
     from peft import LoraConfig, PeftModel, get_peft_model
 
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--expanded", action="store_true")
+    args = parser.parse_args()
     if torch.cuda.device_count() != 1:
         raise RuntimeError("Expose exactly one GPU")
     started = time.perf_counter()
     document_store = load("data/raw/procis_milestone.json")["wikipedia"]
-    arms = load("data/raw/procis_augmentation_arms.json")
-    test = load("data/raw/procis_qwen_evaluation.json")
+    arms = load("data/raw/procis_expanded_arms.json" if args.expanded else "data/raw/procis_augmentation_arms.json")
+    test = load("data/raw/procis_expanded_evaluation.json" if args.expanded else "data/raw/procis_qwen_evaluation.json")
     signals = [{(x["post_id"], x["positive"], x["negative"]) for x in cases} for cases in arms.values()]
     if any(signal != signals[0] for signal in signals[1:]) or any(len(rows) != len(signals[0]) for rows in arms.values()):
         raise ValueError("Wikipedia arms do not share positive, negative and family slots")
     train_docs = {d for signal in signals for _, p, n in signal for d in (p, n)}
+    if {row["post_id"] for rows in arms.values() for row in rows} & {case["id"] for case in test["ordinary_prefixes"]}:
+        raise ValueError("A training conversation family entered ProCIS evaluation")
     if train_docs & {d for group in ("ordinary_prefixes", "collective_challenge") for case in test[group]
                      for d in case["candidates"]}:
         raise ValueError("A training article entered ProCIS evaluation")
@@ -94,7 +100,7 @@ def main():
         torch.cuda.synchronize()
         elapsed = time.perf_counter() - begin
         peak = torch.cuda.max_memory_allocated() / 1024**2
-        path = ROOT / "data/raw/procis_qwen_adapters" / arm
+        path = ROOT / ("data/raw/procis_expanded_adapters" if args.expanded else "data/raw/procis_qwen_adapters") / arm
         model.save_pretrained(path)
         reloaded = PeftModel.from_pretrained(model.unload(), path).eval()
         results[arm] = {**evaluate(reloaded), "steps": len(losses), "losses": losses,
@@ -105,7 +111,8 @@ def main():
         del model, reloaded, optimizer, actual
         torch.cuda.empty_cache()
         print(f"Completed ProCIS {arm}", flush=True)
-    write(PHASE / "procis_learning.json", {"model": model_id, "revision": revision, "seed": 42,
+    output = "experiments/scaling/procis_expanded_results.json" if args.expanded else PHASE / "procis_learning.json"
+    write(output, {"model": model_id, "revision": revision, "seed": 42,
           "arms": results, "runtime_seconds": time.perf_counter() - started, "gpu": torch.cuda.get_device_name(),
           "context_tokens": LIMIT, "query_token_limit": MAX_QUERY_TOKENS,
           "distinct_queries_tail_truncated": len(truncated_queries),

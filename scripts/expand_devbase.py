@@ -19,16 +19,26 @@ FILTERS = {
     "kubernetes": ("kubernetes.io", ("/docs/",)),
     "transformers": ("huggingface.co", ("/docs/transformers/",)),
 }
+FAMILY_FILTERS = {
+    "docker": ("docs.docker.com", ("/",)),
+    "django": ("docs.djangoproject.com", ("/en/",)),
+    "github_actions": ("docs.github.com", ("/en/actions/",)),
+    "go": ("go.dev", ("/doc/", "/ref/")),
+    "numpy": ("numpy.org", ("/doc/",)),
+    "python": ("docs.python.org", ("/3",)),
+    "pytorch": ("pytorch.org", ("/docs/",)),
+    "sqlite": ("sqlite.org", ("/",)),
+}
 
 
 def digest(text):
     return hashlib.sha256(normalized(text).casefold().encode()).hexdigest()
 
 
-def eligible(source, url):
-    if source not in FILTERS or not url:
+def eligible(source, url, filters=FILTERS):
+    if source not in filters or not url:
         return False
-    domain, prefixes = FILTERS[source]
+    domain, prefixes = filters[source]
     parts = urlsplit(url)
     host = parts.hostname or ""
     return (host == domain or host.endswith("." + domain)) and not parts.query and parts.path.startswith(prefixes)
@@ -40,10 +50,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("directory", type=Path)
     parser.add_argument("--max-sections", type=int, default=12000)
+    parser.add_argument("--broad", action="store_true", help="Index all reconstructed sections across the broader source list.")
     args = parser.parse_args()
     if args.max_sections < 1:
         parser.error("Use a positive index limit")
     revision = load("configs/sources.json")["devbase"]
+    filters = {**FILTERS, **FAMILY_FILTERS} if args.broad else FILTERS
     files, pages, sources = {}, defaultdict(dict), {}
     conflicts = set()
     for split in ("train", "test"):
@@ -55,7 +67,7 @@ def main():
         for batch in parquet.iter_batches(columns=["source", "url", "chunk_id", "content", "last_updated"]):
             for row in batch.to_pylist():
                 source, url = row["source"], row["url"]
-                if not eligible(source, url) or not row["content"]:
+                if not eligible(source, url, filters) or not row["content"]:
                     continue
                 slot = pages[url].setdefault(row["chunk_id"], row["content"])
                 if slot != row["content"]:
@@ -76,21 +88,27 @@ def main():
             stat["skipped_short_pages"] += 1
             continue
         key = digest(text)
-        if key in visited_pages:
+        parts = urlsplit(url)
+        # Keep provenance of distinct versions and addressable parents in the broad index.
+        parent = (source, parts.netloc, parts.path.rstrip("/"), parts.fragment)
+        parent_fingerprint = (parent, key) if args.broad else key
+        if parent_fingerprint in visited_pages:
             stat["duplicate_pages"] += 1
             continue
-        visited_pages.add(key)
+        visited_pages.add(parent_fingerprint)
         stat["unique_pages"] += 1
         title = urlsplit(url).path.rstrip("/").rsplit("/", 1)[-1].removesuffix(".html").replace("-", " ")
         for n, section in enumerate(coherent_passages(text, limit=1100)):
             if len(section.split()) < 45:
                 continue
             fingerprint = digest(section)
-            if fingerprint in visited_sections:
+            section_key = (parent, fingerprint) if args.broad else fingerprint
+            if section_key in visited_sections:
                 stat["duplicate_sections"] += 1
                 continue
-            visited_sections.add(fingerprint)
-            sections_by_source[source].append({"id": f"{key[:16]}:{n}", "source": source, "url": url,
+            visited_sections.add(section_key)
+            ident = hashlib.sha256(url.encode()).hexdigest()[:16] if args.broad else key[:16]
+            sections_by_source[source].append({"id": f"{ident}:{n}", "source": source, "url": url,
                 "title": title or source, "crawl_timestamp": timestamp, "source_revision": revision,
                 "parent_sha256": key, "normalized_section_sha256": fingerprint, "text": section})
             stat["available_sections"] += 1
@@ -100,19 +118,21 @@ def main():
         for group in groups:
             if i < len(group):
                 selected.append(group[i])
-                if len(selected) == args.max_sections:
+                if not args.broad and len(selected) == args.max_sections:
                     break
-        if len(selected) == args.max_sections:
+        if not args.broad and len(selected) == args.max_sections:
             break
-    output = ROOT / "data/raw/next_devbase_sections.jsonl"
+    output = ROOT / ("data/raw/broad_devbase_sections.jsonl" if args.broad else "data/raw/next_devbase_sections.jsonl")
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", encoding="utf-8", newline="\n") as stream:
         for row in selected:
             stream.write(json.dumps(row, ensure_ascii=False) + "\n")
-    write(NEXT / "devbase_expansion.json", {"dataset_revision": revision, "parquet": files, "by_source": counts,
+    manifest = Path("experiments/scaling/broad_index.json") if args.broad else NEXT / "devbase_expansion.json"
+    write(manifest, {"dataset_revision": revision, "parquet": files, "by_source": counts,
           "indexed_sections": len(selected), "indexed_by_source": Counter(r["source"] for r in selected),
           "indexed_parents": len({r["url"] for r in selected}), "sections_file_sha256": hashlib.sha256(output.read_bytes()).hexdigest(),
-          "method": "Reopened the complete Parquet files, reunited contiguous chunk IDs, removed exact duplicates and selected bounded sections round-robin.",
+          "method": ("Reconstructed contiguous chunks from the complete snapshot, deduplicating within versioned parents."
+                     if args.broad else "Reopened the complete Parquet files, reunited contiguous chunk IDs, removed exact duplicates and selected bounded sections round-robin."),
           "license": "Upstream terms apply to document text; raw reconstructed text remains outside Git."})
     print(f"Indexed {len(selected)} sections from {len(groups)} source collections.")
 

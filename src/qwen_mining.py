@@ -49,9 +49,23 @@ def select(case, pretrained):
     fixed = [d if d in balanced else None for d in control]
     replacements = iter(d for d in balanced if d not in control)
     balanced = [d if d is not None else next(replacements) for d in fixed]
+    mined = [d for d in order(pretrained) if d not in positive][:budget]
+    mined_partial = sorted(partial, key=ranks.__getitem__)[:budget]
+    mined_rank = mean(ranks[d] for d in mined_partial)
+    targeted = [pair for pair in combinations(partial, budget)
+                if strata(pair) == strata(mined_partial) and mean(ranks[d] for d in pair) <= mined_rank + 1.5]
+    positive_max = max(pretrained[d] for d in positive)
+    diverse = max(targeted, key=lambda pair: (
+        sum(pretrained[d] >= positive_max for d in pair), *spread(pair), sum(pretrained[d] for d in pair)
+    ))
+    shared = [d if d in diverse else None for d in mined]
+    remaining = iter(sorted(set(diverse) - set(mined), key=ranks.__getitem__))
+    diverse = [d if d is not None else next(remaining) for d in shared]
     return {"Q1": negatives[:budget], "Q2": control, "Q3": balanced,
-            "Q4": [d for d in order(pretrained) if d not in positive][:budget],
+            "Q4": mined, "Q5": diverse,
             "diagnostics": {"feasible_subsets": len(feasible), "greedy_seeded": greedy,
+                            "q5_matches_q4_strata": strata(diverse) == strata(mined),
+                            "q5_mean_rank_gap_from_q4": mean(ranks[d] for d in diverse) - mean(ranks[d] for d in mined),
                             "inverse_frequency": inverse, "rank": ranks,
                             "model_false_positive": any(ranks[n] < min(ranks[p] for p in positive)
                                                         for n in negatives)}}

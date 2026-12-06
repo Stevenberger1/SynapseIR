@@ -1,5 +1,6 @@
 """Prepare separate official-prefix and synthetic collective Wikipedia evaluation."""
 
+import argparse
 import json
 import zipfile
 from itertools import islice
@@ -39,11 +40,46 @@ CHALLENGES = (
         ("tetravalent metalloid and semiconductor", "Noa: It should be documented as both a metalloid and a semiconductor.")],
      ["aluminium", "moon", "mercury (planet)"]),
 )
+HARDER = (
+    ("programming", "ada (programming language)", [
+        ("statically typed", "We are considering a language whose types are checked statically."),
+        ("design-by-contract", "The language should provide built-in support for contracts."),
+        ("synchronous message passing", "We also require synchronous communication between tasks.")],
+     ["java (programming language)", "python (programming language)", "logo (programming language)", "formal language"]),
+    ("programming", "logo (programming language)", [
+        ("educational programming language", "Select a language aimed at teaching programming."),
+        ("designed in 1967", "Its original design should date to the late 1960s."),
+        ("Wally Feurzeig, Seymour Papert and Cynthia Solomon", "I need a source crediting Feurzeig, Papert and Solomon.")],
+     ["ada (programming language)", "functional programming", "python (programming language)", "java (programming language)"]),
+    ("algorithms", "algorithms for calculating variance", [
+        ("computational statistics", "We need an algorithmic reference for a statistic of dispersion."),
+        ("sums of squares", "Discuss the squared terms that appear in its formulas."),
+        ("numerical instability as well as to arithmetic overflow", "Explain both numerical error and overflow with large inputs.")],
+     ["statistics", "sorting algorithm", "arithmetic mean", "algorithm"]),
+    ("politics", "single transferable vote", [
+        ("proportional representation through ranked voting", "Find a system that combines ranked ballots with proportional outcomes."),
+        ("multi-seat organizations or constituencies", "It must apply to districts that elect more than one representative."),
+        ("initially allocated to their most preferred candidate", "Count the first ballot choice before any transfers.")],
+     ["approval voting", "tactical voting", "anarchism"]),
+    ("geography", "atlantic ocean", [
+        ("second largest of the world's oceans", "Find the ocean ranked second by area."),
+        ("20 percent of the Earth's surface", "The source should put its coverage at around one fifth of the Earth's surface."),
+        ('separates the "Old World" from the "New World"', "It must separate the Old and New Worlds.")],
+     ["oceania", "moon", "albedo"]),
+    ("mathematics", "formal language", [
+        ("set of strings of symbols", "I need a mathematical account of a language as a collection of strings."),
+        ("set of rules that are specific to it", "The definition should include language-specific formation rules."),
+        ("symbols, letters, or tokens", "It should define an alphabet from which those strings are constructed.")],
+     ["ada (programming language)", "algorithm", "functional programming", "logo (programming language)"]),
+)
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--expanded", action="store_true")
+    args = parser.parse_args()
     wiki = load("data/raw/procis_milestone.json")["wikipedia"]
-    arms = load("data/raw/procis_augmentation_arms.json")
+    arms = load("data/raw/procis_expanded_arms.json" if args.expanded else "data/raw/procis_augmentation_arms.json")
     train_docs = {row[k] for rows in arms.values() for row in rows for k in ("positive", "negative")}
     test_index = {d: text[:10000] for d, text in wiki.items() if d not in train_docs}
     index = BM25(test_index)
@@ -62,11 +98,11 @@ def main():
                 pool = list(dict.fromkeys([*sorted(qrels), *ranked]))[:8]
                 examples.append({"id": row["post"]["id"], "target": target, "query": q, "qrels": qrels, "candidates": pool})
                 break
-            if len(examples) == 14:
+            if len(examples) == (42 if args.expanded else 14):
                 break
     challenge = []
     excluded = []
-    for i, (topic, positive, anchors, negatives) in enumerate(CHALLENGES, 1):
+    for i, (topic, positive, anchors, negatives) in enumerate(CHALLENGES + HARDER if args.expanded else CHALLENGES, 1):
         if {positive, *negatives} & train_docs:
             excluded.append(positive)
             continue
@@ -74,7 +110,8 @@ def main():
         challenge.append({"id": f"collective-{i}", "topic": topic, "qrels": {positive: 2},
                           "query": "\n".join(message for _, message in anchors),
                           "candidates": [positive, *negatives], "source_spans": evidence})
-    write("data/raw/procis_qwen_evaluation.json", {"ordinary_prefixes": examples, "collective_challenge": challenge,
+    write("data/raw/procis_expanded_evaluation.json" if args.expanded else "data/raw/procis_qwen_evaluation.json",
+          {"ordinary_prefixes": examples, "collective_challenge": challenge,
           "excluded_challenge_titles_overlap_training": excluded})
     print(f"Prepared {len(examples)} prefix judgments and {len(challenge)} source-backed collective cases.")
 

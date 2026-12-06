@@ -1,0 +1,735 @@
+{
+  "cases": [
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Specify the precedence of named fields in a structured array.\nLior: Please include this. Keep the relative order of elements that compare equal.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_indices",
+      "conversation": "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: We need this capability. Keep the relative order of elements that compare equal.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Return indices for use when accessing associated arrays."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_in_place",
+      "conversation": "Noa: We need to arrange NumPy array data for downstream processing.\nMaya: Please include this. Rearrange the existing array in place.\nDana: We need this capability. Keep the relative order of elements that compare equal.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_copy",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Keep the relative order of elements that compare equal.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_indices",
+      "conversation": "Noa: We need to arrange NumPy array data for downstream processing.\nDana: Please include this. Return indices for use when accessing associated arrays.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Specify the precedence of named fields in a structured array.",
+        "Return indices for use when accessing associated arrays."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth",
+      "conversation": "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Specify the precedence of named fields in a structured array.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition.",
+      "requirements": [
+        "Specify the precedence of named fields in a structured array.",
+        "Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_indices+numpy_kth",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Return indices for use when accessing associated arrays.",
+      "requirements": [
+        "Return indices for use when accessing associated arrays.",
+        "Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_kth+numpy_in_place",
+      "conversation": "Noa: We need to arrange NumPy array data for downstream processing.\nDana: For my part, this is essential. Rearrange the existing array in place.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.",
+      "requirements": [
+        "Put designated order statistics in their final positions without fully sorting every partition.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_kth+numpy_copy",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.",
+      "requirements": [
+        "Put designated order statistics in their final positions without fully sorting every partition.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_fields",
+      "conversation": "Noa: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nAmir: For my part, this is essential. Choose the array axis to order.\nDana: For my part, this is essential. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Keep the relative order of elements that compare equal.",
+        "Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Choose the array axis to order.\nNoa: We need this capability. Keep the relative order of elements that compare equal.\nLior: We need this capability. Return indices for use when accessing associated arrays.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Keep the relative order of elements that compare equal.",
+        "Return indices for use when accessing associated arrays."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      "conversation": "Maya: We need to arrange NumPy array data for downstream processing.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nDana: We need this capability. Choose the array axis to order.\nNoa: We need this capability. Rearrange the existing array in place.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Keep the relative order of elements that compare equal.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+      "conversation": "Amir: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nLior: For my part, this is essential. Keep the relative order of elements that compare equal.\nMaya: We need this capability. Choose the array axis to order.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Keep the relative order of elements that compare equal.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nNoa: Please include this. Return indices for use when accessing associated arrays.\nMaya: For my part, this is essential. Choose the array axis to order.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Specify the precedence of named fields in a structured array.",
+        "Return indices for use when accessing associated arrays."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+      "conversation": "Noa: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: We need this capability. Choose the array axis to order.\nLior: For my part, this is essential. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Specify the precedence of named fields in a structured array.",
+        "Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      "conversation": "Amir: We need to arrange NumPy array data for downstream processing.\nDana: Please include this. Rearrange the existing array in place.\nLior: Please include this. Choose the array axis to order.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Specify the precedence of named fields in a structured array.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Return a rearranged copy of the array values.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Specify the precedence of named fields in a structured array.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      "conversation": "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Return indices for use when accessing associated arrays.",
+        "Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: For my part, this is essential. Rearrange the existing array in place.\nNoa: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Choose the array axis to order.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Put designated order statistics in their final positions without fully sorting every partition.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      "conversation": "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition.",
+      "requirements": [
+        "Choose the array axis to order.",
+        "Put designated order statistics in their final positions without fully sorting every partition.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      "conversation": "Lior: We need to arrange NumPy array data for downstream processing.\nDana: For my part, this is essential. Return indices for use when accessing associated arrays.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nNoa: We need this capability. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Specify the precedence of named fields in a structured array.",
+        "Return indices for use when accessing associated arrays."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      "conversation": "Noa: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Rearrange the existing array in place.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nMaya: Please include this. Keep the relative order of elements that compare equal.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Specify the precedence of named fields in a structured array.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+      "conversation": "Lior: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Keep the relative order of elements that compare equal.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Keep the relative order of elements that compare equal.",
+        "Specify the precedence of named fields in a structured array.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Return indices for use when accessing associated arrays.",
+      "requirements": [
+        "Specify the precedence of named fields in a structured array.",
+        "Return indices for use when accessing associated arrays.",
+        "Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Specify the precedence of named fields in a structured array.\nMaya: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nNoa: For my part, this is essential. Rearrange the existing array in place.",
+      "requirements": [
+        "Specify the precedence of named fields in a structured array.",
+        "Put designated order statistics in their final positions without fully sorting every partition.",
+        "Rearrange the existing array in place."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: Please include this. Specify the precedence of named fields in a structured array.",
+      "requirements": [
+        "Specify the precedence of named fields in a structured array.",
+        "Put designated order statistics in their final positions without fully sorting every partition.",
+        "Return a rearranged copy of the array values."
+      ],
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argpartition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.argsort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.sort_complex.html"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_failure",
+      "conversation": "Maya: We need a Python API to run a local tool and wait for completion.\nDana: We need this capability. Raise a CalledProcessError on a nonzero exit.\nLior: We need this capability. Set a time limit for waiting for the process.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Raise a CalledProcessError on a nonzero exit."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      "conversation": "Lior: We need a Python API to run a local tool and wait for completion.\nMaya: For my part, this is essential. Supply the child's standard input directly with the call.\nDana: Please include this. Set a time limit for waiting for the process.\nAmir: We need this capability. Raise a CalledProcessError on a nonzero exit.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Supply the child's standard input directly with the call.",
+        "Raise a CalledProcessError on a nonzero exit."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+      "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nLior: Please include this. Supply the child's standard input directly with the call.\nAmir: Please include this. Return standard error separately from standard output.\nNoa: For my part, this is essential. Set a time limit for waiting for the process.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Supply the child's standard input directly with the call.",
+        "Return standard error separately from standard output."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+      "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nLior: Please include this. Return a process result object with the exit status and original arguments.\nAmir: For my part, this is essential. Supply the child's standard input directly with the call.\nNoa: For my part, this is essential. Set a time limit for waiting for the process.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Supply the child's standard input directly with the call.",
+        "Return a process result object with the exit status and original arguments."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      "conversation": "Amir: We need a Python API to run a local tool and wait for completion.\nMaya: Please include this. Read the completed child's standard output as returned data.\nNoa: For my part, this is essential. Raise a CalledProcessError on a nonzero exit.\nLior: We need this capability. Set a time limit for waiting for the process.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Read the completed child's standard output as returned data."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      "conversation": "Amir: We need a Python API to run a local tool and wait for completion.\nNoa: Please include this. Set a time limit for waiting for the process.\nLior: For my part, this is essential. Return standard error separately from standard output.\nMaya: Please include this. Raise a CalledProcessError on a nonzero exit.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Return standard error separately from standard output."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      "conversation": "Noa: We need a Python API to run a local tool and wait for completion.\nAmir: We need this capability. Set a time limit for waiting for the process.\nLior: Please include this. Raise a CalledProcessError on a nonzero exit.\nDana: For my part, this is essential. Return a process result object with the exit status and original arguments.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Return a process result object with the exit status and original arguments."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+      "conversation": "Maya: We need a Python API to run a local tool and wait for completion.\nDana: For my part, this is essential. Read the completed child's standard output as returned data.\nAmir: Please include this. Set a time limit for waiting for the process.\nLior: Please include this. Return standard error separately from standard output.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Read the completed child's standard output as returned data.",
+        "Return standard error separately from standard output."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nMaya: Please include this. Return a process result object with the exit status and original arguments.\nAmir: Please include this. Set a time limit for waiting for the process.\nNoa: For my part, this is essential. Read the completed child's standard output as returned data.",
+      "requirements": [
+        "Set a time limit for waiting for the process.",
+        "Read the completed child's standard output as returned data.",
+        "Return a process result object with the exit status and original arguments."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+      "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nMaya: Please include this. Return standard error separately from standard output.\nLior: We need this capability. Supply the child's standard input directly with the call.\nAmir: Please include this. Raise a CalledProcessError on a nonzero exit.",
+      "requirements": [
+        "Supply the child's standard input directly with the call.",
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Return standard error separately from standard output."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+      "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nLior: For my part, this is essential. Supply the child's standard input directly with the call.\nMaya: We need this capability. Return a process result object with the exit status and original arguments.\nNoa: We need this capability. Raise a CalledProcessError on a nonzero exit.",
+      "requirements": [
+        "Supply the child's standard input directly with the call.",
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Return a process result object with the exit status and original arguments."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      "conversation": "Noa: We need a Python API to run a local tool and wait for completion.\nAmir: Please include this. Read the completed child's standard output as returned data.\nMaya: We need this capability. Return standard error separately from standard output.\nDana: For my part, this is essential. Raise a CalledProcessError on a nonzero exit.",
+      "requirements": [
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Read the completed child's standard output as returned data.",
+        "Return standard error separately from standard output."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    },
+    {
+      "id": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      "conversation": "Lior: We need a Python API to run a local tool and wait for completion.\nMaya: We need this capability. Read the completed child's standard output as returned data.\nDana: Please include this. Raise a CalledProcessError on a nonzero exit.\nAmir: For my part, this is essential. Return a process result object with the exit status and original arguments.",
+      "requirements": [
+        "Raise a CalledProcessError on a nonzero exit.",
+        "Read the completed child's standard output as returned data.",
+        "Return a process result object with the exit status and original arguments."
+      ],
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_output",
+        "https://docs.python.org/3.11/library/subprocess.html#subprocess.run"
+      ]
+    }
+  ]
+}

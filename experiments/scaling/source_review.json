@@ -1,0 +1,222 @@
+{
+  "status": "Source-verified corrections and open review points",
+  "kubernetes": {
+    "document": "kube-statefulset",
+    "requirement": "rollback",
+    "label": "supported",
+    "scope": "rolling",
+    "anchor": "kubectl rollout undo statefulset/webapp --to-revision=3",
+    "source": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+    "updated_judgments": {
+      "3727e82ee113": {
+        "cells": {
+          "replicas": {
+            "label": "unknown"
+          },
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "3dc99afdd2ed": {
+        "cells": {
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "rollout": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 14167,
+              "end": 14240,
+              "text": "The `RollingUpdate` update strategy implements automated, rolling updates"
+            }
+          }
+        },
+        "joint": true,
+        "supported": 2,
+        "joint_scopes": [
+          "rolling"
+        ],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "f589eae8a7ff": {
+        "cells": {
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "a1e47d2d63d0": {
+        "cells": {
+          "replicas": {
+            "label": "unknown"
+          },
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "rollout": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 14167,
+              "end": 14240,
+              "text": "The `RollingUpdate` update strategy implements automated, rolling updates"
+            }
+          }
+        },
+        "joint": false,
+        "supported": 2,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "e57463bf206b": {
+        "cells": {
+          "replicas": {
+            "label": "unknown"
+          },
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "876082430e81": {
+        "cells": {
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "rollout": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 14167,
+              "end": 14240,
+              "text": "The `RollingUpdate` update strategy implements automated, rolling updates"
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 2,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      }
+    }
+  },
+  "findings": [
+    {
+      "document": "pg17-hash",
+      "requirement": "pg_range",
+      "label": "contradicted",
+      "why": "The index type section explicitly limits hash indexes to equality."
+    },
+    {
+      "document": "pg17-brin",
+      "requirement": "pg_sorted",
+      "label": "contradicted",
+      "source": "https://www.postgresql.org/docs/17/indexes-ordering.html",
+      "why": "The ordering chapter says B-tree alone produces sorted output. Carry this evidence into a versioned cross-section label."
+    },
+    {
+      "document": "redis-xreadgroup",
+      "requirement": "redis_multiple_streams",
+      "label": "supported",
+      "source": "https://redis.io/docs/latest/commands/xreadgroup/",
+      "why": "The command syntax allows repeated stream keys. Its pinned narrative omits that syntax, so add versioned command metadata before using the corrected cell for training."
+    },
+    {
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "label": "unknown",
+      "why": "A scan start cursor does not establish an arbitrary lower and upper range for reading entries."
+    },
+    {
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "label": "unknown",
+      "why": "Acknowledgment and group bookkeeping provide no evidence of waiting for new work."
+    }
+  ],
+  "remaining_blind_cells": 46,
+  "protocol": "Existing training inputs remain immutable for the scheduler comparison. Corrections are tracked separately."
+}
