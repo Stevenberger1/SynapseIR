@@ -1,0 +1,110 @@
+{
+  "forest-oob": [
+    "ExtraTreesClassifier",
+    "RandomForestClassifier",
+    "RandomForestRegressor",
+    "GradientBoostingClassifier",
+    "ExtraTreeClassifier",
+    "DecisionTreeClassifier",
+    "LinearSVC",
+    "LogisticRegression",
+    "SVC",
+    "KNeighborsClassifier"
+  ],
+  "tree-monotone": [
+    "SVC",
+    "GradientBoostingClassifier",
+    "LinearSVC",
+    "ExtraTreeClassifier",
+    "LogisticRegression",
+    "ExtraTreesClassifier",
+    "RandomForestClassifier",
+    "DecisionTreeClassifier",
+    "GaussianNB",
+    "KNeighborsClassifier"
+  ],
+  "sparse-linear": [
+    "LogisticRegression",
+    "LinearSVC",
+    "SVC",
+    "MultinomialNB",
+    "KNeighborsClassifier",
+    "GradientBoostingClassifier",
+    "DecisionTreeClassifier",
+    "RandomForestClassifier",
+    "ExtraTreeClassifier",
+    "ExtraTreesClassifier"
+  ],
+  "forest-prune": [
+    "RandomForestClassifier",
+    "ExtraTreesClassifier",
+    "RandomForestRegressor",
+    "ExtraTreeClassifier",
+    "DecisionTreeClassifier",
+    "GradientBoostingClassifier",
+    "SVC",
+    "LogisticRegression",
+    "LinearSVC",
+    "KNeighborsClassifier"
+  ],
+  "preload-vector-index": [
+    "pg-half-precision-indexing",
+    "pg-indexing-subvectors",
+    "pg-querying",
+    "pg-hnsw",
+    "pg-ivfflat",
+    "pg-filtering",
+    "pg-half-precision-vectors",
+    "pg-binary-vectors",
+    "pg-iterative-index-scans",
+    "KNeighborsClassifier"
+  ],
+  "binary-ann": [
+    "pg-filtering",
+    "pg-binary-quantization",
+    "pg-binary-vectors",
+    "ExtraTreeClassifier",
+    "pg-hnsw",
+    "DecisionTreeClassifier",
+    "RandomForestClassifier",
+    "ExtraTreesClassifier",
+    "KNeighborsClassifier",
+    "GradientBoostingClassifier"
+  ],
+  "vector-distance": [
+    "pg-querying",
+    "pg-ivfflat",
+    "pg-binary-vectors",
+    "pg-hnsw",
+    "pg-indexing-subvectors",
+    "pg-binary-quantization",
+    "pg-sparse-vectors",
+    "KNeighborsClassifier",
+    "SVC",
+    "pg-hybrid-search"
+  ],
+  "vector-filtered": [
+    "pg-filtering",
+    "pg-iterative-index-scans",
+    "KNeighborsClassifier",
+    "pg-ivfflat",
+    "pg-hnsw",
+    "pg-querying",
+    "pg-binary-vectors",
+    "LogisticRegression",
+    "ExtraTreeClassifier",
+    "DecisionTreeClassifier"
+  ],
+  "preload-vector-index-counterfactual": [
+    "pg-ivfflat",
+    "pg-hnsw",
+    "pg-half-precision-indexing",
+    "pg-querying",
+    "LogisticRegression",
+    "pg-indexing-subvectors",
+    "pg-iterative-index-scans",
+    "LinearSVC",
+    "pg-filtering",
+    "RandomForestRegressor"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "dataset_revision": "6071ea28a64745a46a7f4572dd9a9ad1dba48aac",
+  "parquet": {
+    "train": {
+      "rows": 426107,
+      "bytes": 179676582,
+      "sha256": "df1e6d4bdf69c37a20f5c4c071083cbac135819c4e8f7cecbeb3dc9c7c52da3c"
+    },
+    "test": {
+      "rows": 1000,
+      "bytes": 430807,
+      "sha256": "9976a32696f99c874e3fcab9541095d1a55695a90fd716c75e167ba4b19e55e9"
+    }
+  },
+  "by_source": {
+    "scikit_learn": {
+      "eligible_urls": 61,
+      "unique_pages": 58,
+      "available_sections": 1245,
+      "skipped_short_pages": 2,
+      "duplicate_pages": 1
+    },
+    "redis": {
+      "eligible_urls": 467,
+      "unique_pages": 433,
+      "available_sections": 10619,
+      "duplicate_pages": 23,
+      "skipped_short_pages": 11,
+      "duplicate_sections": 2
+    },
+    "postgresql": {
+      "eligible_urls": 361,
+      "unique_pages": 359,
+      "available_sections": 2834,
+      "duplicate_sections": 28,
+      "duplicate_pages": 2
+    },
+    "kubernetes": {
+      "eligible_urls": 367,
+      "unique_pages": 353,
+      "available_sections": 8014,
+      "duplicate_pages": 14,
+      "duplicate_sections": 19
+    },
+    "qdrant": {
+      "eligible_urls": 107,
+      "unique_pages": 106,
+      "available_sections": 561,
+      "duplicate_pages": 1
+    },
+    "transformers": {
+      "eligible_urls": 4,
+      "unique_pages": 4,
+      "available_sections": 29
+    }
+  },
+  "indexed_sections": 12000,
+  "indexed_by_source": {
+    "scikit_learn": 1245,
+    "redis": 3666,
+    "postgresql": 2834,
+    "kubernetes": 3665,
+    "qdrant": 561,
+    "transformers": 29
+  },
+  "indexed_parents": 862,
+  "sections_file_sha256": "ed314307a57a40523acde6c06f8bedaa2c216e79bf438a0a0e4af5f005bda5e9",
+  "method": "Reopened the complete Parquet files, reunited contiguous chunk IDs, removed exact duplicates and selected bounded sections round-robin.",
+  "license": "Upstream terms apply to document text; raw reconstructed text remains outside Git."
+}

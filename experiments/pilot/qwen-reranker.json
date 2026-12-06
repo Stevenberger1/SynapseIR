@@ -1,0 +1,849 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 36,
+  "batch_size": 2,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.8.0",
+  "load_seconds": 8.272383138071746,
+  "index_seconds": 0,
+  "max_input_tokens": 4096,
+  "truncated_inputs": 0,
+  "peak_allocated_mib": 1417.294921875,
+  "peak_reserved_mib": 1630.0,
+  "metrics": [
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenarios": 9,
+      "full_at_1": 0.5555555555555556,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "partial_accuracy": 0.8005952380952381,
+      "coverage_at_1": 0.7407407407407407,
+      "contradiction_at_1": 0.1111111111111111,
+      "ndcg_at_10": 0.854159264301698,
+      "mean_ms": 1239.8307021810776,
+      "top_misses": {
+        "fit_parallel:unknown": 1,
+        "oob_accuracy:unknown": 1,
+        "empty_index:contradicted": 1,
+        "ann_hamming:unknown": 1,
+        "ann_jaccard:unknown": 1,
+        "faster_build:unknown": 1
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenarios": 9,
+      "full_at_1": 0.7777777777777778,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "partial_accuracy": 0.8541666666666666,
+      "coverage_at_1": 0.8518518518518519,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.8974836369041914,
+      "mean_ms": 3222.903879462845,
+      "top_misses": {
+        "ann_hamming:unknown": 1,
+        "ann_jaccard:unknown": 1,
+        "faster_build:unknown": 1
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "ExtraTreesClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "LogisticRegression",
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "ExtraTreesClassifier": 2.3828125,
+        "RandomForestClassifier": 3.4296875,
+        "RandomForestRegressor": 2.5078125,
+        "GradientBoostingClassifier": 1.578125,
+        "ExtraTreeClassifier": 1.0,
+        "DecisionTreeClassifier": 3.4609375,
+        "LinearSVC": -3.2890625,
+        "LogisticRegression": -1.8125,
+        "SVC": -2.6953125,
+        "KNeighborsClassifier": -3.828125
+      },
+      "elapsed_ms": 1985.520632006228,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 6,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6852654555511313,
+        "top_misses": {
+          "fit_parallel": "unknown",
+          "oob_accuracy": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "RandomForestClassifier",
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreesClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "ExtraTreeClassifier",
+        "SVC"
+      ],
+      "scores": {
+        "DecisionTreeClassifier": 0.047162673392181595,
+        "RandomForestClassifier": 0.04814747488101534,
+        "GradientBoostingClassifier": 0.04642338900734423,
+        "ExtraTreeClassifier": 0.044610507246376815,
+        "ExtraTreesClassifier": 0.04554334554334554,
+        "RandomForestRegressor": 0.04598642976252085,
+        "LogisticRegression": 0.04647033090879433,
+        "KNeighborsClassifier": 0.045284780578898225,
+        "SVC": 0.04456964190903192,
+        "LinearSVC": 0.04470046082949308
+      },
+      "elapsed_ms": 5054.450450930744,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 6,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.8419124022497149,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "ExtraTreeClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreesClassifier",
+        "LogisticRegression",
+        "GaussianNB",
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "SVC": -4.265625,
+        "GradientBoostingClassifier": 0.6875,
+        "LinearSVC": -4.765625,
+        "ExtraTreeClassifier": 1.7265625,
+        "LogisticRegression": -1.5546875,
+        "ExtraTreesClassifier": 0.4453125,
+        "RandomForestClassifier": 2.3203125,
+        "DecisionTreeClassifier": 3.0390625,
+        "GaussianNB": -3.5078125,
+        "KNeighborsClassifier": -5.5390625
+      },
+      "elapsed_ms": 1574.1591500118375,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.9375,
+        "partial_pairs": 16,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9837794702195429,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "ExtraTreeClassifier",
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "ExtraTreesClassifier",
+        "SVC",
+        "GaussianNB",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "DecisionTreeClassifier": 0.04865990111891751,
+        "RandomForestClassifier": 0.04715356328259554,
+        "GradientBoostingClassifier": 0.04551728464771943,
+        "ExtraTreeClassifier": 0.046679405392392875,
+        "ExtraTreesClassifier": 0.04529532967032967,
+        "LogisticRegression": 0.04666516279419505,
+        "GaussianNB": 0.044337137840210705,
+        "SVC": 0.04525625548726953,
+        "LinearSVC": 0.04537894986932763,
+        "KNeighborsClassifier": 0.04395604395604395
+      },
+      "elapsed_ms": 4624.660431873053,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.8125,
+        "partial_pairs": 16,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9657723839864444,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "sparse-linear",
+      "ranking": [
+        "LogisticRegression",
+        "LinearSVC",
+        "MultinomialNB",
+        "SVC",
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "KNeighborsClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "scores": {
+        "LogisticRegression": 5.3046875,
+        "LinearSVC": 4.5546875,
+        "SVC": -2.2265625,
+        "MultinomialNB": -2.109375,
+        "KNeighborsClassifier": -6.71875,
+        "GradientBoostingClassifier": -4.84375,
+        "DecisionTreeClassifier": -6.0390625,
+        "RandomForestClassifier": -7.2109375,
+        "ExtraTreeClassifier": -6.6640625,
+        "ExtraTreesClassifier": -9.4609375
+      },
+      "elapsed_ms": 1803.5691869445145,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 6,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9831750770313487,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "sparse-linear",
+      "ranking": [
+        "LogisticRegression",
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier",
+        "RandomForestClassifier",
+        "KNeighborsClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "scores": {
+        "LogisticRegression": 0.04865990111891751,
+        "LinearSVC": 0.048651507139079855,
+        "SVC": 0.04738666351569577,
+        "MultinomialNB": 0.04712301587301587,
+        "DecisionTreeClassifier": 0.04592074592074592,
+        "GradientBoostingClassifier": 0.04526926877470356,
+        "KNeighborsClassifier": 0.04434349989184512,
+        "RandomForestClassifier": 0.044782770638784684,
+        "ExtraTreeClassifier": 0.04390451832907076,
+        "ExtraTreesClassifier": 0.04285714285714286
+      },
+      "elapsed_ms": 5334.096400998533,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 6,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9888429001460665,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "forest-prune",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreesClassifier",
+        "RandomForestRegressor",
+        "LogisticRegression",
+        "LinearSVC",
+        "SVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "RandomForestClassifier": 5.5703125,
+        "ExtraTreesClassifier": 5.4375,
+        "RandomForestRegressor": 4.6328125,
+        "ExtraTreeClassifier": 6.2734375,
+        "DecisionTreeClassifier": 6.75,
+        "GradientBoostingClassifier": 5.53125,
+        "SVC": -3.6171875,
+        "LogisticRegression": -1.2890625,
+        "LinearSVC": -2.890625,
+        "KNeighborsClassifier": -3.734375
+      },
+      "elapsed_ms": 1739.1711068339646,
+      "metrics": {
+        "known_positives": 5,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "forest-prune",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreesClassifier",
+        "RandomForestRegressor",
+        "LogisticRegression",
+        "KNeighborsClassifier",
+        "SVC",
+        "LinearSVC"
+      ],
+      "scores": {
+        "RandomForestClassifier": 0.032018442622950824,
+        "ExtraTreeClassifier": 0.03225806451612903,
+        "DecisionTreeClassifier": 0.032266458495966696,
+        "ExtraTreesClassifier": 0.031009615384615385,
+        "RandomForestRegressor": 0.030536130536130537,
+        "GradientBoostingClassifier": 0.031024531024531024,
+        "LogisticRegression": 0.029850746268656716,
+        "KNeighborsClassifier": 0.028991596638655463,
+        "LinearSVC": 0.028985507246376812,
+        "SVC": 0.028991596638655463
+      },
+      "elapsed_ms": 3482.8909770585597,
+      "metrics": {
+        "known_positives": 5,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "preload-vector-index",
+      "ranking": [
+        "pg-ivfflat",
+        "pg-hnsw",
+        "pg-indexing-subvectors",
+        "pg-half-precision-indexing",
+        "pg-binary-vectors",
+        "pg-half-precision-vectors",
+        "pg-filtering",
+        "pg-iterative-index-scans",
+        "pg-querying",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "pg-half-precision-indexing": 5.0,
+        "pg-indexing-subvectors": 5.0234375,
+        "pg-querying": -1.609375,
+        "pg-hnsw": 5.6796875,
+        "pg-ivfflat": 5.6953125,
+        "pg-filtering": 0.546875,
+        "pg-half-precision-vectors": 0.578125,
+        "pg-binary-vectors": 1.046875,
+        "pg-iterative-index-scans": -0.625,
+        "KNeighborsClassifier": -6.4765625
+      },
+      "elapsed_ms": 268.4837491251528,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.6666666666666666,
+        "contradiction_at_1": 1,
+        "ndcg_at_10": 0.7413775138856387,
+        "top_misses": {
+          "empty_index": "contradicted"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "preload-vector-index",
+      "ranking": [
+        "pg-hnsw",
+        "pg-ivfflat",
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-binary-vectors",
+        "pg-iterative-index-scans",
+        "pg-half-precision-vectors",
+        "pg-querying",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "pg-ivfflat": 0.047643442622950824,
+        "pg-filtering": 0.04692742126540875,
+        "pg-hnsw": 0.048131080389144903,
+        "pg-binary-vectors": 0.045934988518943745,
+        "pg-indexing-subvectors": 0.04692957315908136,
+        "pg-iterative-index-scans": 0.04524201288907172,
+        "pg-half-precision-indexing": 0.04602469811022035,
+        "pg-querying": 0.04435015112764473,
+        "pg-half-precision-vectors": 0.04465148378191856,
+        "KNeighborsClassifier": 0.043064182194616975
+      },
+      "elapsed_ms": 785.2836097590625,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 2,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9934945918639382,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "binary-ann",
+      "ranking": [
+        "pg-binary-vectors",
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-filtering",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "pg-filtering": -4.1171875,
+        "pg-binary-quantization": 1.640625,
+        "pg-binary-vectors": 6.6796875,
+        "ExtraTreeClassifier": -5.578125,
+        "pg-hnsw": 5.4453125,
+        "DecisionTreeClassifier": -6.171875,
+        "RandomForestClassifier": -7.34375,
+        "ExtraTreesClassifier": -7.890625,
+        "KNeighborsClassifier": -7.91796875,
+        "GradientBoostingClassifier": -6.68359375
+      },
+      "elapsed_ms": 1364.1009158454835,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6046674149214804,
+        "top_misses": {
+          "ann_hamming": "unknown",
+          "ann_jaccard": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "binary-ann",
+      "ranking": [
+        "pg-binary-vectors",
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-filtering",
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "scores": {
+        "pg-binary-vectors": 0.03278688524590164,
+        "pg-hnsw": 0.03225806451612903,
+        "pg-binary-quantization": 0.031746031746031744,
+        "pg-filtering": 0.03125,
+        "KNeighborsClassifier": 0.029877369007803793,
+        "DecisionTreeClassifier": 0.030536130536130537,
+        "GradientBoostingClassifier": 0.03007688828584351,
+        "ExtraTreeClassifier": 0.029631255487269532,
+        "RandomForestClassifier": 0.02919863597612958,
+        "ExtraTreesClassifier": 0.02857142857142857
+      },
+      "elapsed_ms": 2703.0146080069244,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6046674149214804,
+        "top_misses": {
+          "ann_hamming": "unknown",
+          "ann_jaccard": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "vector-distance",
+      "ranking": [
+        "pg-querying",
+        "pg-indexing-subvectors",
+        "pg-hnsw",
+        "pg-sparse-vectors",
+        "pg-binary-vectors",
+        "pg-ivfflat",
+        "pg-hybrid-search",
+        "pg-binary-quantization",
+        "SVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "pg-querying": 7.109375,
+        "pg-ivfflat": 2.9921875,
+        "pg-binary-vectors": 3.703125,
+        "pg-hnsw": 4.9609375,
+        "pg-indexing-subvectors": 6.0234375,
+        "pg-binary-quantization": 2.25,
+        "pg-sparse-vectors": 4.015625,
+        "KNeighborsClassifier": -5.7265625,
+        "SVC": -5.65625,
+        "pg-hybrid-search": 2.3828125
+      },
+      "elapsed_ms": 499.59231400862336,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9438051756236342,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "vector-distance",
+      "ranking": [
+        "pg-querying",
+        "pg-indexing-subvectors",
+        "pg-hnsw",
+        "pg-binary-vectors",
+        "pg-sparse-vectors",
+        "pg-binary-quantization",
+        "pg-ivfflat",
+        "pg-hybrid-search",
+        "SVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "pg-querying": 0.04918032786885246,
+        "pg-hnsw": 0.04740957966764418,
+        "pg-indexing-subvectors": 0.04787506400409626,
+        "pg-binary-vectors": 0.046875,
+        "pg-sparse-vectors": 0.04664224664224664,
+        "pg-ivfflat": 0.04500226142017187,
+        "pg-binary-quantization": 0.0454615036704589,
+        "pg-hybrid-search": 0.044117647058823525,
+        "SVC": 0.0432712215320911,
+        "KNeighborsClassifier": 0.043064182194616975
+      },
+      "elapsed_ms": 1428.333613090217,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9438051756236342,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "vector-filtered",
+      "ranking": [
+        "pg-iterative-index-scans",
+        "pg-filtering",
+        "pg-hnsw",
+        "pg-binary-vectors",
+        "pg-ivfflat",
+        "pg-querying",
+        "KNeighborsClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "LogisticRegression"
+      ],
+      "scores": {
+        "pg-filtering": 4.328125,
+        "pg-iterative-index-scans": 5.9609375,
+        "KNeighborsClassifier": -6.5546875,
+        "pg-ivfflat": -5.0546875,
+        "pg-hnsw": -0.109375,
+        "pg-querying": -5.3984375,
+        "pg-binary-vectors": -3.375,
+        "LogisticRegression": -7.265625,
+        "ExtraTreeClassifier": -6.75390625,
+        "DecisionTreeClassifier": -7.2578125
+      },
+      "elapsed_ms": 877.5749439373612,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "vector-filtered",
+      "ranking": [
+        "pg-iterative-index-scans",
+        "pg-filtering",
+        "pg-binary-vectors",
+        "pg-hnsw",
+        "pg-ivfflat",
+        "pg-querying",
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "scores": {
+        "pg-iterative-index-scans": 0.04918032786885246,
+        "pg-filtering": 0.04838709677419355,
+        "pg-binary-vectors": 0.04713064713064713,
+        "pg-hnsw": 0.04688263125763126,
+        "pg-ivfflat": 0.04616113053613054,
+        "KNeighborsClassifier": 0.04500226142017187,
+        "pg-querying": 0.04570188828584351,
+        "DecisionTreeClassifier": 0.044117647058823525,
+        "ExtraTreeClassifier": 0.043478260869565216,
+        "LogisticRegression": 0.04285714285714286
+      },
+      "elapsed_ms": 2554.818505421281,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "preload-vector-index-counterfactual",
+      "ranking": [
+        "pg-hnsw",
+        "pg-ivfflat",
+        "pg-half-precision-indexing",
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-querying",
+        "pg-iterative-index-scans",
+        "LogisticRegression",
+        "LinearSVC",
+        "RandomForestRegressor"
+      ],
+      "scores": {
+        "pg-ivfflat": 4.78125,
+        "pg-hnsw": 5.671875,
+        "pg-half-precision-indexing": 3.140625,
+        "pg-querying": -2.765625,
+        "LogisticRegression": -7.6328125,
+        "pg-indexing-subvectors": 2.5546875,
+        "pg-iterative-index-scans": -2.9453125,
+        "LinearSVC": -8.57421875,
+        "pg-filtering": -1.5234375,
+        "RandomForestRegressor": -8.8515625
+      },
+      "elapsed_ms": 1046.3043209165335,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.6666666666666666,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.745363271482506,
+        "top_misses": {
+          "faster_build": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "preload-vector-index-counterfactual",
+      "ranking": [
+        "pg-hnsw",
+        "pg-ivfflat",
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-iterative-index-scans",
+        "pg-querying",
+        "LogisticRegression",
+        "LinearSVC",
+        "RandomForestRegressor"
+      ],
+      "scores": {
+        "pg-ivfflat": 0.047891458495966696,
+        "pg-hnsw": 0.04838709677419355,
+        "pg-filtering": 0.04713064713064713,
+        "pg-indexing-subvectors": 0.047643442622950824,
+        "pg-iterative-index-scans": 0.04592074592074592,
+        "pg-half-precision-indexing": 0.046470330908794336,
+        "pg-querying": 0.04500226142017187,
+        "LogisticRegression": 0.044117647058823525,
+        "RandomForestRegressor": 0.043064182194616975,
+        "LinearSVC": 0.0432712215320911
+      },
+      "elapsed_ms": 3038.586318027228,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.6666666666666666,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7388578633464443,
+        "top_misses": {
+          "faster_build": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    }
+  ],
+  "direct_queries_per_second": 0.8065617331792366
+}

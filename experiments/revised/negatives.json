@@ -1,0 +1,1278 @@
+{
+  "forest-oob": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "classifier": 4,
+        "importance": 4,
+        "fit_parallel": 4,
+        "oob_accuracy": 4
+      },
+      "strata": {
+        "4_missing/0_contradicted": 4
+      },
+      "bm25": [
+        9.516710625560421,
+        2.859171935345339,
+        6.926247003573752,
+        0.2767542619110696
+      ],
+      "word_counts": [
+        172,
+        76,
+        171,
+        20
+      ]
+    },
+    "N1": {
+      "ids": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {
+        "fit_parallel": 3,
+        "oob_accuracy": 3,
+        "classifier": 1,
+        "importance": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 2,
+        "1_missing/1_contradicted": 1,
+        "3_missing/0_contradicted": 1
+      },
+      "bm25": [
+        41.05822689676545,
+        32.330085429596174,
+        29.386997960469415,
+        28.46344692691207
+      ],
+      "word_counts": [
+        1905,
+        1708,
+        1311,
+        1612
+      ]
+    },
+    "N2": {
+      "ids": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {
+        "fit_parallel": 3,
+        "oob_accuracy": 3,
+        "classifier": 1,
+        "importance": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 2,
+        "1_missing/1_contradicted": 1,
+        "3_missing/0_contradicted": 1
+      },
+      "bm25": [
+        41.05822689676545,
+        32.330085429596174,
+        29.386997960469415,
+        28.46344692691207
+      ],
+      "word_counts": [
+        1905,
+        1708,
+        1311,
+        1612
+      ]
+    },
+    "N3": {
+      "ids": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {
+        "fit_parallel": 3,
+        "oob_accuracy": 3,
+        "classifier": 1,
+        "importance": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 2,
+        "1_missing/1_contradicted": 1,
+        "3_missing/0_contradicted": 1
+      },
+      "bm25": [
+        41.05822689676545,
+        32.330085429596174,
+        29.386997960469415,
+        28.46344692691207
+      ],
+      "word_counts": [
+        1905,
+        1708,
+        1311,
+        1612
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "tree-monotone": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "classifier": 4,
+        "importance": 4,
+        "monotone": 4,
+        "class_weight": 4
+      },
+      "strata": {
+        "4_missing/0_contradicted": 4
+      },
+      "bm25": [
+        3.4178561633026243,
+        3.1527036493435583,
+        4.4322305560578945,
+        0.2767542619110696
+      ],
+      "word_counts": [
+        172,
+        76,
+        171,
+        20
+      ]
+    },
+    "N1": {
+      "ids": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {
+        "importance": 3,
+        "monotone": 4,
+        "class_weight": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        20.638300729542753,
+        19.023904128758865,
+        17.348731186655,
+        16.337196014674284
+      ],
+      "word_counts": [
+        1246,
+        1905,
+        1160,
+        1612
+      ]
+    },
+    "N2": {
+      "ids": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {
+        "importance": 3,
+        "monotone": 4,
+        "class_weight": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        20.638300729542753,
+        19.023904128758865,
+        17.348731186655,
+        16.337196014674284
+      ],
+      "word_counts": [
+        1246,
+        1905,
+        1160,
+        1612
+      ]
+    },
+    "N3": {
+      "ids": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {
+        "importance": 3,
+        "monotone": 4,
+        "class_weight": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        20.638300729542753,
+        19.023904128758865,
+        17.348731186655,
+        16.337196014674284
+      ],
+      "word_counts": [
+        1246,
+        1905,
+        1160,
+        1612
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "sparse-linear": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "classifier": 4,
+        "sparse_input": 4,
+        "multinomial": 4,
+        "class_weight": 4
+      },
+      "strata": {
+        "4_missing/0_contradicted": 4
+      },
+      "bm25": [
+        3.9253585433710056,
+        0.38999111680011533,
+        2.2022614068694253,
+        0.2767542619110696
+      ],
+      "word_counts": [
+        172,
+        76,
+        171,
+        20
+      ]
+    },
+    "N1": {
+      "ids": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "requirement_exposure": {
+        "multinomial": 4,
+        "sparse_input": 2,
+        "class_weight": 2
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/1_contradicted": 1,
+        "3_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        25.921160031492967,
+        22.639629607932974,
+        16.887661258904057,
+        16.12858673146967
+      ],
+      "word_counts": [
+        1160,
+        1246,
+        409,
+        743
+      ]
+    },
+    "N2": {
+      "ids": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "requirement_exposure": {
+        "multinomial": 4,
+        "sparse_input": 2,
+        "class_weight": 2
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/1_contradicted": 1,
+        "3_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        25.921160031492967,
+        22.639629607932974,
+        16.887661258904057,
+        16.12858673146967
+      ],
+      "word_counts": [
+        1160,
+        1246,
+        409,
+        743
+      ]
+    },
+    "N3": {
+      "ids": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "requirement_exposure": {
+        "multinomial": 4,
+        "sparse_input": 2,
+        "class_weight": 2
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/1_contradicted": 1,
+        "3_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        25.921160031492967,
+        22.639629607932974,
+        16.887661258904057,
+        16.12858673146967
+      ],
+      "word_counts": [
+        1160,
+        1246,
+        409,
+        743
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "forest-prune": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "classifier": 4,
+        "importance": 4,
+        "pruning": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        12.402491029806928,
+        2.2037138012465673,
+        5.258636948015341,
+        0.7900213792931053
+      ],
+      "word_counts": [
+        172,
+        76,
+        171,
+        20
+      ]
+    },
+    "N1": {
+      "ids": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "requirement_exposure": {
+        "classifier": 1,
+        "importance": 3,
+        "pruning": 3
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/0_contradicted": 3
+      },
+      "bm25": [
+        24.40286992960551,
+        23.058404738604366,
+        20.92818081351708,
+        19.341852115519686
+      ],
+      "word_counts": [
+        1708,
+        1246,
+        1612,
+        1160
+      ]
+    },
+    "N2": {
+      "ids": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "requirement_exposure": {
+        "classifier": 1,
+        "importance": 3,
+        "pruning": 3
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/0_contradicted": 3
+      },
+      "bm25": [
+        24.40286992960551,
+        23.058404738604366,
+        20.92818081351708,
+        19.341852115519686
+      ],
+      "word_counts": [
+        1708,
+        1246,
+        1612,
+        1160
+      ]
+    },
+    "N3": {
+      "ids": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "requirement_exposure": {
+        "classifier": 1,
+        "importance": 3,
+        "pruning": 3
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/0_contradicted": 3
+      },
+      "bm25": [
+        24.40286992960551,
+        23.058404738604366,
+        20.92818081351708,
+        19.341852115519686
+      ],
+      "word_counts": [
+        1708,
+        1246,
+        1612,
+        1160
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "preload-vector-index": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "empty_index": 4,
+        "ann_cosine": 4,
+        "ann_half": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        19.652231511900936,
+        17.92087151768113,
+        13.66154757559719,
+        13.393402478494576
+      ],
+      "word_counts": [
+        743,
+        1350,
+        1708,
+        1905
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "empty_index": 4,
+        "ann_cosine": 3,
+        "ann_half": 2
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/0_contradicted": 1,
+        "3_missing/0_contradicted": 2
+      },
+      "bm25": [
+        17.692998906850207,
+        15.709479331576919,
+        13.645088490219143,
+        13.581700189762602
+      ],
+      "word_counts": [
+        217,
+        37,
+        171,
+        20
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        17.692998906850207,
+        15.709479331576919
+      ],
+      "word_counts": [
+        217,
+        37
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "strata": {
+        "1_missing/1_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        17.692998906850207,
+        15.709479331576919
+      ],
+      "word_counts": [
+        217,
+        37
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "binary-ann": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "ann_hamming": 4,
+        "ann_jaccard": 4
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        9.305762146093407,
+        10.429138081184254,
+        8.663826391868822,
+        8.85795474707138
+      ],
+      "word_counts": [
+        743,
+        1350,
+        1708,
+        1905
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-filtering",
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-indexing-subvectors"
+      ],
+      "requirement_exposure": {
+        "ann_hamming": 3,
+        "ann_jaccard": 4
+      },
+      "strata": {
+        "2_missing/0_contradicted": 3,
+        "1_missing/0_contradicted": 1
+      },
+      "bm25": [
+        13.32803793816036,
+        13.267726338586801,
+        12.891894976201561,
+        8.707343672929285
+      ],
+      "word_counts": [
+        275,
+        76,
+        60,
+        94
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "requirement_exposure": {
+        "ann_jaccard": 2
+      },
+      "strata": {
+        "1_missing/0_contradicted": 2
+      },
+      "bm25": [
+        13.267726338586801,
+        8.462910868247036
+      ],
+      "word_counts": [
+        76,
+        217
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "requirement_exposure": {
+        "ann_jaccard": 2
+      },
+      "strata": {
+        "1_missing/0_contradicted": 2
+      },
+      "bm25": [
+        13.267726338586801,
+        8.462910868247036
+      ],
+      "word_counts": [
+        76,
+        217
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "vector-distance": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 4,
+        "ip_similarity": 4,
+        "neighbor_query": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        12.425287810226056,
+        4.4136741916402435,
+        6.410207478580213,
+        8.653121641696982
+      ],
+      "word_counts": [
+        743,
+        1350,
+        1708,
+        1905
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-binary-vectors",
+        "pg-hnsw",
+        "pg-indexing-subvectors"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 4,
+        "ip_similarity": 4,
+        "neighbor_query": 3
+      },
+      "strata": {
+        "3_missing/0_contradicted": 3,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        18.03871952605731,
+        17.99795453023108,
+        16.67069849622622,
+        16.591971615441388
+      ],
+      "word_counts": [
+        217,
+        60,
+        172,
+        94
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 3,
+        "ip_similarity": 3
+      },
+      "strata": {
+        "2_missing/0_contradicted": 3
+      },
+      "bm25": [
+        16.591971615441388,
+        8.725313710791376,
+        8.47175451694909
+      ],
+      "word_counts": [
+        94,
+        275,
+        37
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 3,
+        "ip_similarity": 3
+      },
+      "strata": {
+        "2_missing/0_contradicted": 3
+      },
+      "bm25": [
+        16.591971615441388,
+        8.725313710791376,
+        8.47175451694909
+      ],
+      "word_counts": [
+        94,
+        275,
+        37
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "vector-filtered": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "post_filter": 4,
+        "auto_scan": 4,
+        "strict_hnsw": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        16.02311498180251,
+        8.501965791591275,
+        7.260488402024247,
+        6.696793150785886
+      ],
+      "word_counts": [
+        743,
+        1350,
+        1708,
+        1905
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-hnsw",
+        "pg-querying",
+        "pg-binary-vectors"
+      ],
+      "requirement_exposure": {
+        "post_filter": 4,
+        "auto_scan": 4,
+        "strict_hnsw": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        13.538038520343576,
+        10.047399515461644,
+        9.15857087225368,
+        9.033621158742838
+      ],
+      "word_counts": [
+        217,
+        172,
+        171,
+        60
+      ]
+    },
+    "N2": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    },
+    "N3": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "preload-vector-index-counterfactual": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "faster_build": 4,
+        "ann_cosine": 4,
+        "ann_half": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        9.46750834715703,
+        7.771313150914617,
+        10.531183061543711,
+        8.662848393440854
+      ],
+      "word_counts": [
+        743,
+        1350,
+        1708,
+        1905
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-hnsw",
+        "pg-half-precision-indexing",
+        "pg-querying",
+        "pg-indexing-subvectors"
+      ],
+      "requirement_exposure": {
+        "faster_build": 4,
+        "ann_cosine": 3,
+        "ann_half": 2
+      },
+      "strata": {
+        "1_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 1,
+        "3_missing/0_contradicted": 2
+      },
+      "bm25": [
+        19.412602711932028,
+        14.94166872147273,
+        12.875215741042199,
+        12.631293224488942
+      ],
+      "word_counts": [
+        172,
+        37,
+        171,
+        94
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "strata": {
+        "1_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        19.412602711932028,
+        14.94166872147273
+      ],
+      "word_counts": [
+        172,
+        37
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "strata": {
+        "1_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 1
+      },
+      "bm25": [
+        19.412602711932028,
+        14.94166872147273
+      ],
+      "word_counts": [
+        172,
+        37
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "solver-saga-elastic": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "classifier": 4,
+        "elastic_net": 4,
+        "solver_saga": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        6.463555267173609,
+        1.3271291978593704,
+        2.664439076593565,
+        2.956802163707928
+      ],
+      "word_counts": [
+        172,
+        76,
+        171,
+        20
+      ]
+    },
+    "N1": {
+      "ids": [
+        "SVC",
+        "LinearSVC",
+        "RandomForestRegressor",
+        "KNeighborsClassifier"
+      ],
+      "requirement_exposure": {
+        "elastic_net": 4,
+        "solver_saga": 4,
+        "classifier": 1
+      },
+      "strata": {
+        "2_missing/0_contradicted": 3,
+        "3_missing/1_contradicted": 1
+      },
+      "bm25": [
+        24.750069356284257,
+        24.059032590520328,
+        22.910766052010032,
+        20.197891922048136
+      ],
+      "word_counts": [
+        1246,
+        1160,
+        1708,
+        743
+      ]
+    },
+    "N2": {
+      "ids": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "requirement_exposure": {
+        "elastic_net": 4,
+        "solver_saga": 4
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        24.750069356284257,
+        24.059032590520328,
+        20.197891922048136,
+        19.575387207796677
+      ],
+      "word_counts": [
+        1246,
+        1160,
+        743,
+        1848
+      ]
+    },
+    "N3": {
+      "ids": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "requirement_exposure": {
+        "elastic_net": 4,
+        "solver_saga": 4
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        24.750069356284257,
+        24.059032590520328,
+        20.197891922048136,
+        19.575387207796677
+      ],
+      "word_counts": [
+        1246,
+        1160,
+        743,
+        1848
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "strata": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "solver-lbfgs-elastic": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-querying",
+        "pg-half-precision-vectors"
+      ],
+      "requirement_exposure": {
+        "classifier": 4,
+        "elastic_net": 4,
+        "solver_lbfgs": 4
+      },
+      "strata": {
+        "3_missing/0_contradicted": 4
+      },
+      "bm25": [
+        6.463555267173609,
+        1.3271291978593704,
+        2.664439076593565,
+        2.956802163707928
+      ],
+      "word_counts": [
+        172,
+        76,
+        171,
+        20
+      ]
+    },
+    "N1": {
+      "ids": [
+        "LogisticRegression",
+        "SVC",
+        "LinearSVC",
+        "RandomForestRegressor"
+      ],
+      "requirement_exposure": {
+        "elastic_net": 3,
+        "solver_lbfgs": 3,
+        "classifier": 1
+      },
+      "strata": {
+        "0_missing/0_contradicted": 1,
+        "2_missing/0_contradicted": 2,
+        "3_missing/1_contradicted": 1
+      },
+      "bm25": [
+        40.82160113091254,
+        24.750069356284257,
+        24.059032590520328,
+        22.910766052010032
+      ],
+      "word_counts": [
+        1612,
+        1246,
+        1160,
+        1708
+      ]
+    },
+    "N2": {
+      "ids": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "requirement_exposure": {
+        "elastic_net": 4,
+        "solver_lbfgs": 4
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        24.750069356284257,
+        24.059032590520328,
+        20.197891922048136,
+        19.575387207796677
+      ],
+      "word_counts": [
+        1246,
+        1160,
+        743,
+        1848
+      ]
+    },
+    "N3": {
+      "ids": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "requirement_exposure": {
+        "elastic_net": 4,
+        "solver_lbfgs": 4
+      },
+      "strata": {
+        "2_missing/0_contradicted": 4
+      },
+      "bm25": [
+        24.750069356284257,
+        24.059032590520328,
+        20.197891922048136,
+        19.575387207796677
+      ],
+      "word_counts": [
+        1246,
+        1160,
+        743,
+        1848
+      ]
+    },
+    "N4": {
+      "ids": [
+        "LogisticRegression"
+      ],
+      "requirement_exposure": {},
+      "strata": {
+        "0_missing/0_contradicted": 1
+      },
+      "bm25": [
+        40.82160113091254
+      ],
+      "word_counts": [
+        1612
+      ]
+    }
+  }
+}

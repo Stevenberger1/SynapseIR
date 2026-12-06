@@ -1,0 +1,49 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+  "seed": 36,
+  "scenario": "forest-oob",
+  "pair": [
+    "RandomForestClassifier",
+    "RandomForestRegressor"
+  ],
+  "positive_then_negative": true,
+  "updates": 48,
+  "max_input": 512,
+  "truncated_inputs": 0,
+  "sequence_lengths": [
+    211,
+    213
+  ],
+  "pair_representation": "annotated source excerpts",
+  "full_document_probe_truncated_inputs": 2,
+  "adapter_targets": [
+    "query_proj",
+    "value_proj"
+  ],
+  "trainable_parameters": 886273,
+  "adapter_learning_rate": 0.002,
+  "head_learning_rate": 0.01,
+  "max_abs_adapter_gradient": 29.82396125793457,
+  "max_abs_scoring_head_weight_gradient": 21.834802627563477,
+  "minimum_final_margin": 2.0,
+  "initial_scores": [
+    0.05887964740395546,
+    0.05944535508751869
+  ],
+  "final_scores": [
+    98.20447540283203,
+    22.337753295898438
+  ],
+  "adapter_reload_verified": true,
+  "initial_loss": 0.6934300661087036,
+  "final_loss": 1.125903642074453e-33,
+  "training_seconds": 2.0256559350527823,
+  "updates_per_second": 23.69602812076241,
+  "peak_allocated_mib": 1401.998046875,
+  "peak_reserved_mib": 1420.0,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.8.0",
+  "peft": "0.22.0"
+}

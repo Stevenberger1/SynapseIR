@@ -1,0 +1,33 @@
+{
+  "dataset": "Lux1997/MultiConIR_v2",
+  "revision_at_inspection": "8091a3be52f21b61ea61b0185875baffa0da7246",
+  "domains": [
+    "Books",
+    "Legal Document",
+    "Medical Case",
+    "Movies",
+    "People"
+  ],
+  "books": {
+    "corpus": {
+      "fields": [
+        "document_id",
+        "content"
+      ]
+    },
+    "queries": {
+      "fields": [
+        "query_id",
+        "query_content"
+      ]
+    },
+    "qrels": {
+      "fields": [
+        "query_id",
+        "document_id",
+        "label"
+      ]
+    }
+  },
+  "role": "External multi-condition ranking diagnostic. No multiparty technical labels."
+}

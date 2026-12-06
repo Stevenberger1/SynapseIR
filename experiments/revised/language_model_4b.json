@@ -1,0 +1,321 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "scenarios": {
+    "forest-oob": {
+      "dialogue_prompt": "Write a natural workplace chat of 5–9 short messages among at least three of Dana, Amir, Noa, Lior. Ask follow-up questions and clarify requirements. Include every requirement without adding constraints, answering the problem, or repeating the exact requirement wording. Each line must be 'Name: message'. Start immediately with the chat.\nSituation: We need to choose a scikit-learn classifier for structured telemetry.\nRequirements:\n- Predict discrete class labels with a classifier.\n- Expose impurity-based feature importances on the fitted classifier.\n- Allow fitting across multiple workers.\n- Estimate a generalization score from out-of-bag samples.",
+      "dialogue_raw": "Dana: I need to pick a scikit-learn classifier for structured telemetry. Let me think about the requirements. We need to predict discrete class labels, expose impurity-based feature importances, allow fitting across multiple workers, and estimate a generalization score from out-of-bag samples.\n\nAmir: So the main points are classification, feature importances, distributed fitting, and out-of-bag scoring. Which classifiers in scikit-learn support all of these?\n\nNoa: The Random Forest classifier comes to mind. It can handle discrete labels, provides feature importances, and can be parallelized. But does it support out-of-bag scoring?\n\nLior: Yes, Random Forest does support out-of-bag scoring. But if we're fitting across multiple workers, we need to make sure it's compatible with parallel processing. Does scikit-learn's Random Forest support that?\n\nNoa: It does, through the n_jobs",
+      "dialogue": [
+        {
+          "speaker": "Dana",
+          "text": "I need to pick a scikit-learn classifier for structured telemetry. Let me think about the requirements. We need to predict discrete class labels, expose impurity-based feature importances, allow fitting across multiple workers, and estimate a generalization score from out-of-bag samples."
+        },
+        {
+          "speaker": "Amir",
+          "text": "So the main points are classification, feature importances, distributed fitting, and out-of-bag scoring. Which classifiers in scikit-learn support all of these?"
+        },
+        {
+          "speaker": "Noa",
+          "text": "The Random Forest classifier comes to mind. It can handle discrete labels, provides feature importances, and can be parallelized. But does it support out-of-bag scoring?"
+        },
+        {
+          "speaker": "Lior",
+          "text": "Yes, Random Forest does support out-of-bag scoring. But if we're fitting across multiple workers, we need to make sure it's compatible with parallel processing. Does scikit-learn's Random Forest support that?"
+        },
+        {
+          "speaker": "Noa",
+          "text": "It does, through the n_jobs"
+        }
+      ],
+      "rewrite_prompt": "Rewrite the discussion as one precise web search query. Preserve all requirements. Output the query only.\n\nDana: Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?\nAmir: The serial fit took all night on the last dataset. We have eight workers this time.\nDana: Does that help while learning? Faster predictions would not fix the overnight job.\nAmir: Right, fitting needs to spread the work.\nNoa: When this goes to ops they want a built-in importance ranking based on how the splits improve.\nLior: Can we get a sanity-check score from the training rows each tree never saw?\nDana: Yes, we need that and the importance numbers in the handoff.",
+      "rewrite": "Can we predict a fault category from telemetry using scikit-learn, with parallel fitting using eight workers, built-in importance ranking, and a sanity-check score from the training rows each tree never saw?",
+      "decomposition_prompt": "Extract 2–5 distinct, self-contained technical search queries covering the requirements in this discussion. Use one short query per line and no commentary.\n\nDana: Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?\nAmir: The serial fit took all night on the last dataset. We have eight workers this time.\nDana: Does that help while learning? Faster predictions would not fix the overnight job.\nAmir: Right, fitting needs to spread the work.\nNoa: When this goes to ops they want a built-in importance ranking based on how the splits improve.\nLior: Can we get a sanity-check score from the training rows each tree never saw?\nDana: Yes, we need that and the importance numbers in the handoff.",
+      "subquery_raw": "Predicting fault category from telemetry using scikit-learn  \nDistributed training with eight workers for faster fitting  \nBuilt-in importance ranking for splits in model handoff  \nSanity-check score from training rows for each tree  \nImportance numbers for model evaluation and handoff",
+      "subqueries": [
+        "Predicting fault category from telemetry using scikit-learn",
+        "Distributed training with eight workers for faster fitting",
+        "Built-in importance ranking for splits in model handoff",
+        "Sanity-check score from training rows for each tree",
+        "Importance numbers for model evaluation and handoff"
+      ],
+      "semantically_reviewed": false
+    },
+    "tree-monotone": {
+      "dialogue_prompt": "Write a natural workplace chat of 5–9 short messages among at least three of Dana, Amir, Noa, Lior. Ask follow-up questions and clarify requirements. Include every requirement without adding constraints, answering the problem, or repeating the exact requirement wording. Each line must be 'Name: message'. Start immediately with the chat.\nSituation: We are picking a scikit-learn classifier for complete binary tabular data.\nRequirements:\n- Predict discrete class labels with a classifier.\n- Expose impurity-based feature importances on the fitted classifier.\n- Constrain the binary positive-class probability monotonically for a feature.\n- Accept user-specified weights per class.",
+      "dialogue_raw": "Dana: I need to pick a scikit-learn classifier that can predict discrete class labels and expose impurity-based feature importances. Any ideas?\n\nAmir: Maybe a Decision Tree? It can handle discrete classes and gives feature importances. But what about the other requirements?\n\nNoa: Oh, and the positive-class probability for a feature needs to be monotonically constrained. That sounds like a specific requirement. Which classifier supports that?\n\nLior: I think the Gradient Boosting Machine might have that capability. But I’m not sure. Also, the classifier needs to accept class weights. Does Gradient Boosting support that?\n\nDana: Yes, Gradient Boosting does support class weights. But how do I ensure the positive-class probability is monotonically constrained for a feature?\n\nAmir: Maybe the classifier needs to have a specific parameter or method to enforce that. Do you know if Gradient Boosting has that?\n\nNoa:",
+      "dialogue": null,
+      "rewrite_prompt": "Rewrite the discussion as one precise web search query. Preserve all requirements. Output the query only.\n\nDana: We are picking a scikit-learn classifier for complete binary tabular data.\nAmir: We need a score for feature importance straight from the model.\nNoa: For one field the positive-class probability must be monotone.\nLior: I need to pass my own per-class weights.",
+      "rewrite": "sklearn classifier for binary tabular data with feature importance, positive-class probability monotonicity, and custom per-class weights",
+      "decomposition_prompt": "Extract 2–5 distinct, self-contained technical search queries covering the requirements in this discussion. Use one short query per line and no commentary.\n\nDana: We are picking a scikit-learn classifier for complete binary tabular data.\nAmir: We need a score for feature importance straight from the model.\nNoa: For one field the positive-class probability must be monotone.\nLior: I need to pass my own per-class weights.",
+      "subquery_raw": "sklearn classifier with feature importance scores  \nsklearn model with monotonic constraint on positive-class probability  \nsklearn classifier allowing custom per-class weights  \nsklearn model for binary classification with feature importance  \nsklearn classifier supporting monotonic probability constraints",
+      "subqueries": [
+        "sklearn classifier with feature importance scores",
+        "sklearn model with monotonic constraint on positive-class probability",
+        "sklearn classifier allowing custom per-class weights",
+        "sklearn model for binary classification with feature importance",
+        "sklearn classifier supporting monotonic probability constraints"
+      ],
+      "semantically_reviewed": false
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.8.0",
+  "seed": 36,
+  "runtime_seconds": 44.48229864798486,
+  "peak_allocated_mib": 8004.2900390625,
+  "metrics": [
+    {
+      "method": "bm25-generated-rewrite",
+      "variant": "multi",
+      "scenarios": 2,
+      "full_at_1": 1,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.375,
+      "recall_at_3": 0.875,
+      "recall_at_5": 1.0,
+      "partial_accuracy": 1,
+      "coverage_at_1": 1.0,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.99691513725338,
+      "mean_ms": 0.2897449303418398,
+      "top_misses": {}
+    },
+    {
+      "method": "direct-chat-prompt",
+      "variant": "multi",
+      "scenarios": 2,
+      "full_at_1": 0.5,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.125,
+      "recall_at_3": 0.5,
+      "recall_at_5": 1.0,
+      "partial_accuracy": 0.8645833333333333,
+      "coverage_at_1": 0.875,
+      "contradiction_at_1": 0.5,
+      "ndcg_at_10": 0.8625017031366509,
+      "mean_ms": 4609.646244207397,
+      "top_misses": {
+        "classifier:contradicted": 1
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "method": "bm25-generated-rewrite",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "scores": {
+        "RandomForestClassifier": 15.62998921769847,
+        "ExtraTreesClassifier": 15.234096450537455,
+        "RandomForestRegressor": 15.189536647216752,
+        "GradientBoostingClassifier": 13.555407153517514,
+        "DecisionTreeClassifier": 11.04477386609953,
+        "ExtraTreeClassifier": 11.532235145701929,
+        "LogisticRegression": 8.922410863547299,
+        "GaussianNB": 5.873306247750238,
+        "MultinomialNB": 8.854531754518794,
+        "KNeighborsClassifier": 10.089212515134157,
+        "SVC": 10.75373801513726,
+        "LinearSVC": 6.436578131478179,
+        "pg-querying": 4.900897644637231,
+        "pg-hnsw": 6.572018566491837,
+        "pg-ivfflat": 8.32206743627905,
+        "pg-filtering": 9.812381983138843,
+        "pg-iterative-index-scans": 3.760146236816884,
+        "pg-half-precision-vectors": 0.10239595506965642,
+        "pg-half-precision-indexing": 1.2332793420412629,
+        "pg-binary-vectors": 0.3549959794742302,
+        "pg-binary-quantization": 1.2624147675863104,
+        "pg-sparse-vectors": 0.8276651197086415,
+        "pg-hybrid-search": 2.2123954427028645,
+        "pg-indexing-subvectors": 1.2455191047572631
+      },
+      "ranking": [
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "SVC",
+        "KNeighborsClassifier",
+        "pg-filtering",
+        "LogisticRegression"
+      ],
+      "elapsed_ms": 0.2904757857322693,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.5,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 14,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9948820894736217,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "direct-chat-prompt",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "RandomForestRegressor",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreesClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "LinearSVC",
+        "SVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "GradientBoostingClassifier": 3.5,
+        "ExtraTreesClassifier": 1.0,
+        "RandomForestRegressor": 6.75,
+        "RandomForestClassifier": 3.625,
+        "ExtraTreeClassifier": -3.625,
+        "LogisticRegression": -10.4375,
+        "DecisionTreeClassifier": -5.5,
+        "SVC": -13.0,
+        "LinearSVC": -10.5625,
+        "KNeighborsClassifier": -14.4375
+      },
+      "elapsed_ms": 4884.023560211062,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.8125,
+        "partial_pairs": 16,
+        "coverage_at_1": 0.75,
+        "contradiction_at_1": 1,
+        "ndcg_at_10": 0.762983489377288,
+        "top_misses": {
+          "classifier": "contradicted"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bm25-generated-rewrite",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "scores": {
+        "RandomForestClassifier": 13.158498614374137,
+        "ExtraTreesClassifier": 13.21047834206419,
+        "RandomForestRegressor": 9.853262249454609,
+        "GradientBoostingClassifier": 9.64296239121608,
+        "DecisionTreeClassifier": 12.811154113593679,
+        "ExtraTreeClassifier": 13.147069566788863,
+        "LogisticRegression": 11.637771466552683,
+        "GaussianNB": 11.282493644265744,
+        "MultinomialNB": 8.642414226065524,
+        "KNeighborsClassifier": 8.603687975012017,
+        "SVC": 11.301890625141422,
+        "LinearSVC": 10.504398852102618,
+        "pg-querying": 3.567570758565617,
+        "pg-hnsw": 2.1507178974266887,
+        "pg-ivfflat": 2.343700779855865,
+        "pg-filtering": 1.4592358026950873,
+        "pg-iterative-index-scans": 1.4154627860723337,
+        "pg-half-precision-vectors": 0.0,
+        "pg-half-precision-indexing": 0.24557763351706913,
+        "pg-binary-vectors": 2.491151567554764,
+        "pg-binary-quantization": 2.7464552446872403,
+        "pg-sparse-vectors": 0.4715343255699335,
+        "pg-hybrid-search": 0.7969237928973155,
+        "pg-indexing-subvectors": 0.2332189558153805
+      },
+      "ranking": [
+        "ExtraTreesClassifier",
+        "RandomForestClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "SVC",
+        "GaussianNB",
+        "LinearSVC",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "elapsed_ms": 0.2890140749514103,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.75,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 24,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9989481850331383,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "direct-chat-prompt",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "LogisticRegression",
+        "SVC",
+        "GaussianNB",
+        "LinearSVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "SVC": -7.5,
+        "GradientBoostingClassifier": 5.5,
+        "LinearSVC": -9.625,
+        "ExtraTreeClassifier": 5.125,
+        "LogisticRegression": 0.5,
+        "ExtraTreesClassifier": 4.0,
+        "RandomForestClassifier": 5.875,
+        "DecisionTreeClassifier": 12.8125,
+        "GaussianNB": -9.125,
+        "KNeighborsClassifier": -12.0
+      },
+      "elapsed_ms": 4335.268928203732,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.5,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.9166666666666666,
+        "partial_pairs": 24,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9620199168960138,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    }
+  ]
+}

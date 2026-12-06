@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "negative_count": 2,
+  "variants_per_training_scenario": 2,
+  "dev_domain": "kubernetes",
+  "max_bm25_score_shift": 5,
+  "max_length_ratio": 2.0,
+  "training_menus": [
+    {"domain": "ml", "topic": "Our team is choosing a scikit-learn model for a tabular prediction service.", "required": ["classifier"], "options": ["importance", "fit_parallel", "oob_accuracy", "class_weight", "monotone", "sparse_input", "multinomial", "pruning"]},
+    {"domain": "vector", "topic": "We are choosing how to index embeddings in pgvector.", "required": [], "options": ["empty_index", "faster_build", "ann_cosine", "ann_half", "ann_hamming", "ann_jaccard"]},
+    {"domain": "vector", "topic": "We need reliable SQL for a pgvector nearest-neighbor service.", "required": [], "options": ["cosine_query", "ip_similarity", "neighbor_query", "post_filter", "auto_scan", "strict_hnsw"]}
+  ],
+  "development_menus": [
+    {"topic": "We need a Kubernetes controller for an HTTP service whose releases must stay available.", "options": ["replicas", "rollout", "rollback", "surge"]},
+    {"topic": "We need to host database replicas as a Kubernetes workload.", "options": ["identity", "persistent", "ordered", "rollout"]},
+    {"topic": "We need to deliver a node-local monitoring agent across our Kubernetes cluster.", "options": ["every_node", "join_node", "leave_node", "rollout"]},
+    {"topic": "We need Kubernetes to run a bounded data export workload.", "options": ["batch_finish", "batch_retry", "batch_parallel"]},
+    {"topic": "We need Kubernetes to run a daily billing report.", "options": ["schedule", "timezone", "forbid_overlap"]}
+  ],
+  "kubernetes_requirements": {
+    "replicas": "Keep a specified number of interchangeable service pods running.",
+    "rollout": "Roll out workload updates gradually.",
+    "rollback": "Return the workload to a specified earlier revision.",
+    "surge": "Configure the maximum number of extra pods allowed during updates.",
+    "identity": "Maintain a stable, unique network identity per replica.",
+    "persistent": "Keep persistent storage attached to each replica across replacement.",
+    "ordered": "Deploy and scale replicas in a defined order.",
+    "every_node": "Run one pod on each eligible node.",
+    "join_node": "Automatically start a pod when an eligible node joins.",
+    "leave_node": "Clean up the pod when its node leaves the cluster.",
+    "batch_finish": "Stop when the requested number of pods succeed.",
+    "batch_retry": "Retry pod execution after a failure until the target is met.",
+    "batch_parallel": "Run multiple batch pods concurrently.",
+    "schedule": "Start the task on a recurring schedule.",
+    "timezone": "Configure the time zone used to interpret the schedule.",
+    "forbid_overlap": "Skip a scheduled invocation while the last run is active."
+  },
+  "kubernetes_coverage": {
+    "replicas": {
+      "kube-replicaset": "A ReplicaSet's purpose is to maintain a stable set of replica Pods running at any given time.",
+      "kube-deployment": "Pods with `.spec.template` if the number of Pods is less than the desired number."
+    },
+    "rollout": {
+      "kube-replicaset": ["contradicted", "ReplicaSets do not support a rolling update directly."],
+      "kube-deployment": ["supported", "The Deployment updates Pods in a rolling update", "rolling"],
+      "kube-statefulset": ["supported", "The `RollingUpdate` update strategy implements automated, rolling updates", "rolling"],
+      "kube-daemonset": "You can [perform a rolling update]"
+    },
+    "rollback": {"kube-deployment": ["supported", "Alternatively, you can rollback to a specific revision", "rolling"]},
+    "surge": {"kube-deployment": ["supported", "that can be created over the desired number of Pods.", "rolling"]},
+    "identity": {"kube-statefulset": "Stable, unique network identifiers."},
+    "persistent": {"kube-statefulset": "Stable, persistent storage."},
+    "ordered": {"kube-statefulset": "Ordered, graceful deployment and scaling."},
+    "every_node": {"kube-daemonset": "ensures that all (or some) Nodes run a copy of a Pod"},
+    "join_node": {"kube-daemonset": "As nodes are added to the cluster, Pods are added to them."},
+    "leave_node": {"kube-daemonset": "As nodes are removed from the cluster, those Pods are garbage collected."},
+    "batch_finish": {"kube-job": "When a specified number of successful completions is reached, the task (ie, Job) is complete."},
+    "batch_retry": {"kube-job": "will continue to retry execution of the Pods until a specified number of them successfully terminate"},
+    "batch_parallel": {"kube-job": "You can also use a Job to run multiple Pods in parallel."},
+    "schedule": {"kube-cron-jobs": "on a repeating schedule."},
+    "timezone": {"kube-cron-jobs": "You can specify a time zone for a CronJob by setting `.spec.timeZone`"},
+    "forbid_overlap": {"kube-cron-jobs": "long-running Jobs may cause scheduled times to be skipped, but a new Job can be created once the previous Job completes."}
+  }
+}

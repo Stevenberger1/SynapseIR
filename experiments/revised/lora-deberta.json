@@ -1,0 +1,42 @@
+{
+  "model": "microsoft/deberta-v3-base",
+  "revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3",
+  "seed": 36,
+  "scenario": "forest-oob",
+  "pair": [
+    "RandomForestClassifier",
+    "RandomForestRegressor"
+  ],
+  "positive_then_negative": true,
+  "updates": 12,
+  "max_input": 512,
+  "truncated_inputs": 2,
+  "sequence_lengths": [
+    512,
+    512
+  ],
+  "adapter_targets": [
+    "query_proj",
+    "value_proj"
+  ],
+  "trainable_parameters": 886273,
+  "initial_scores": [
+    0.034124888479709625,
+    0.0337163582444191
+  ],
+  "final_scores": [
+    0.10411038249731064,
+    0.09811834245920181
+  ],
+  "adapter_reload_verified": true,
+  "initial_loss": 0.6929429173469543,
+  "final_loss": 0.6901556253433228,
+  "training_seconds": 0.9921828079968691,
+  "updates_per_second": 12.094545383453033,
+  "peak_allocated_mib": 2573.00634765625,
+  "peak_reserved_mib": 2604.0,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.8.0",
+  "peft": "0.22.0"
+}

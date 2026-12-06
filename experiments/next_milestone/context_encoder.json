@@ -1,0 +1,2817 @@
+{
+  "model": "BAAI/bge-reranker-base",
+  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+  "prior_failures": [
+    "14aff233cfdc",
+    "47f028997e6a",
+    "9e1352403a24",
+    "b3eb1e6b80b9",
+    "e57463bf206b",
+    "e986c498d587",
+    "f589eae8a7ff"
+  ],
+  "conditions": {
+    "previous_windows": {
+      "summary": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 21,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.7368421052631579,
+        "partial_accuracy": 0.8412698412698413,
+        "ndcg_at_10": 0.8884395313143159,
+        "coverage_at_1": 0.7850877192982456,
+        "contradiction_at_1": 0
+      },
+      "predictions": [
+        {
+          "scenario": "b3eb1e6b80b9",
+          "ranking": [
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -3.212890625,
+            "kube-replicaset": -6.90625,
+            "kube-statefulset": -9.375,
+            "kube-daemonset": -2.904296875,
+            "kube-job": -4.58984375,
+            "kube-cron-jobs": -4.91796875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.6666666666666666,
+            "partial_pairs": 3,
+            "coverage_at_1": 0.5,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.7194407270239682,
+            "top_misses": {
+              "replicas": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "3727e82ee113",
+          "ranking": [
+            "kube-deployment",
+            "kube-job",
+            "kube-statefulset",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -1.806640625,
+            "kube-replicaset": -6.171875,
+            "kube-statefulset": -4.34765625,
+            "kube-daemonset": -9.3984375,
+            "kube-job": -2.357421875,
+            "kube-cron-jobs": -5.046875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 1,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9680147827042069,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "47f028997e6a",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-job",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -1.302734375,
+            "kube-replicaset": -5.765625,
+            "kube-statefulset": -0.84326171875,
+            "kube-daemonset": -4.7890625,
+            "kube-job": -4.21484375,
+            "kube-cron-jobs": -10.1796875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 1,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6294594810005499,
+            "top_misses": {
+              "replicas": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "3dc99afdd2ed",
+          "ranking": [
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-job",
+            "kube-statefulset",
+            "kube-cron-jobs",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -1.6015625,
+            "kube-replicaset": -6.88671875,
+            "kube-statefulset": -4.68359375,
+            "kube-daemonset": -3.212890625,
+            "kube-job": -3.9921875,
+            "kube-cron-jobs": -5.9921875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.991474106402634,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "10c21c4b1277",
+          "ranking": [
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": 2.212890625,
+            "kube-replicaset": -5.6484375,
+            "kube-statefulset": -2.904296875,
+            "kube-daemonset": -1.8662109375,
+            "kube-job": -3.529296875,
+            "kube-cron-jobs": -7.8359375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "f589eae8a7ff",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -3.486328125,
+            "kube-replicaset": -6.81640625,
+            "kube-statefulset": -1.970703125,
+            "kube-daemonset": -9.5,
+            "kube-job": -7.703125,
+            "kube-cron-jobs": -9.1484375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6309297535714575,
+            "top_misses": {
+              "rollback": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "a1e47d2d63d0",
+          "ranking": [
+            "kube-job",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -3.748046875,
+            "kube-replicaset": -5.4921875,
+            "kube-statefulset": -8.7734375,
+            "kube-daemonset": -4.02734375,
+            "kube-job": -3.3203125,
+            "kube-cron-jobs": -5.671875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 3,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6491417466670559,
+            "top_misses": {
+              "replicas": "unknown",
+              "rollback": "unknown",
+              "rollout": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "14aff233cfdc",
+          "ranking": [
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": 0.305908203125,
+            "kube-replicaset": -5.6015625,
+            "kube-statefulset": -5.984375,
+            "kube-daemonset": -1.966796875,
+            "kube-job": -2.986328125,
+            "kube-cron-jobs": -5.21484375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 3,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9886715962087015,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e57463bf206b",
+          "ranking": [
+            "kube-job",
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-deployment"
+          ],
+          "scores": {
+            "kube-deployment": -6.26953125,
+            "kube-replicaset": -5.54296875,
+            "kube-statefulset": -3.16796875,
+            "kube-daemonset": -4.4375,
+            "kube-job": -2.64453125,
+            "kube-cron-jobs": -6.078125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 0,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "partial_accuracy": 0,
+            "partial_pairs": 1,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.369382017302873,
+            "top_misses": {
+              "replicas": "unknown",
+              "rollback": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "876082430e81",
+          "ranking": [
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-job",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -1.63671875,
+            "kube-replicaset": -5.33984375,
+            "kube-statefulset": -4.73046875,
+            "kube-daemonset": -3.197265625,
+            "kube-job": -7.234375,
+            "kube-cron-jobs": -8.8203125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "856000aa22c1",
+          "ranking": [
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-job"
+          ],
+          "scores": {
+            "kube-deployment": -6.890625,
+            "kube-replicaset": -6.1640625,
+            "kube-statefulset": 0.521484375,
+            "kube-daemonset": -4.984375,
+            "kube-job": -7.3046875,
+            "kube-cron-jobs": -7.27734375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "694434f21d19",
+          "ranking": [
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-job",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -4.7109375,
+            "kube-replicaset": -5.06640625,
+            "kube-statefulset": -0.63623046875,
+            "kube-daemonset": -4.390625,
+            "kube-job": -5.7890625,
+            "kube-cron-jobs": -6.49609375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "cb880982c2b1",
+          "ranking": [
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -4.06640625,
+            "kube-replicaset": -5.703125,
+            "kube-statefulset": -0.261474609375,
+            "kube-daemonset": -1.5595703125,
+            "kube-job": -5.26171875,
+            "kube-cron-jobs": -5.8828125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "1fc67b6609c0",
+          "ranking": [
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-daemonset",
+            "kube-job",
+            "kube-deployment",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -5.7421875,
+            "kube-replicaset": -5.0859375,
+            "kube-statefulset": -2.203125,
+            "kube-daemonset": -5.46484375,
+            "kube-job": -5.61328125,
+            "kube-cron-jobs": -5.7578125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e3254ef43c87",
+          "ranking": [
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -3.111328125,
+            "kube-replicaset": -4.78125,
+            "kube-statefulset": -1.8681640625,
+            "kube-daemonset": -1.701171875,
+            "kube-job": -4.66015625,
+            "kube-cron-jobs": -5.88671875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.5,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.5,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.7276545800191442,
+            "top_misses": {
+              "persistent": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e986c498d587",
+          "ranking": [
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -3.908203125,
+            "kube-replicaset": -4.40234375,
+            "kube-statefulset": -7.16796875,
+            "kube-daemonset": -1.35546875,
+            "kube-job": -4.23046875,
+            "kube-cron-jobs": -5.00390625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 0,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "partial_accuracy": 0,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.5,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5072458117739863,
+            "top_misses": {
+              "ordered": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "8f6133f5cf74",
+          "ranking": [
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-job",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -5.06640625,
+            "kube-replicaset": -5.1015625,
+            "kube-statefulset": 0.2164306640625,
+            "kube-daemonset": -4.41015625,
+            "kube-job": -4.8828125,
+            "kube-cron-jobs": -5.78125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "02ac1df61709",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-job"
+          ],
+          "scores": {
+            "kube-deployment": -1.8701171875,
+            "kube-replicaset": -5.98046875,
+            "kube-statefulset": -1.142578125,
+            "kube-daemonset": -2.841796875,
+            "kube-job": -7.13671875,
+            "kube-cron-jobs": -6.25390625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "c9ada4052baa",
+          "ranking": [
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-deployment"
+          ],
+          "scores": {
+            "kube-deployment": -7.515625,
+            "kube-replicaset": -1.841796875,
+            "kube-statefulset": -0.016448974609375,
+            "kube-daemonset": -1.8154296875,
+            "kube-job": -4.53515625,
+            "kube-cron-jobs": -4.5546875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9910858942981795,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "13ce6b6f61e7",
+          "ranking": [
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -2.197265625,
+            "kube-replicaset": -3.75,
+            "kube-statefulset": -1.845703125,
+            "kube-daemonset": -1.4560546875,
+            "kube-job": -2.634765625,
+            "kube-cron-jobs": -4.78515625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.5,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.3333333333333333,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6796847095031455,
+            "top_misses": {
+              "ordered": "unknown",
+              "persistent": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "02ddfcfaf92e",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -7.6796875,
+            "kube-replicaset": -5.1796875,
+            "kube-statefulset": -3.515625,
+            "kube-daemonset": -1.2666015625,
+            "kube-job": -2.02734375,
+            "kube-cron-jobs": -8.921875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "735aa30b1ad5",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -8.7734375,
+            "kube-replicaset": -3.068359375,
+            "kube-statefulset": -4.49609375,
+            "kube-daemonset": 0.5830078125,
+            "kube-job": -1.6552734375,
+            "kube-cron-jobs": -10.125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "3b099f1558b9",
+          "ranking": [
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-job",
+            "kube-deployment",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -3.986328125,
+            "kube-replicaset": -2.232421875,
+            "kube-statefulset": -2.052734375,
+            "kube-daemonset": -0.78173828125,
+            "kube-job": -2.568359375,
+            "kube-cron-jobs": -8.6953125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9860843475230173,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "58e3dd338c3e",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-deployment"
+          ],
+          "scores": {
+            "kube-deployment": -9.34375,
+            "kube-replicaset": -5.4453125,
+            "kube-statefulset": -3.537109375,
+            "kube-daemonset": -1.0634765625,
+            "kube-job": -1.1357421875,
+            "kube-cron-jobs": -7.734375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e5c76e70f1b7",
+          "ranking": [
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-job",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -5.76953125,
+            "kube-replicaset": -3.912109375,
+            "kube-statefulset": -6.86328125,
+            "kube-daemonset": -3.408203125,
+            "kube-job": -4.421875,
+            "kube-cron-jobs": -7.41796875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9614557747069621,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "a334aa0770fd",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -6.109375,
+            "kube-replicaset": -5.734375,
+            "kube-statefulset": -6.37890625,
+            "kube-daemonset": -1.6416015625,
+            "kube-job": -4.93359375,
+            "kube-cron-jobs": -7.98828125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9614557747069621,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "6c2f94ef318c",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -5.46875,
+            "kube-replicaset": -4.96484375,
+            "kube-statefulset": -3.76171875,
+            "kube-daemonset": 0.21337890625,
+            "kube-job": -1.62109375,
+            "kube-cron-jobs": -8.5859375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "bf7f8b900181",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -4.265625,
+            "kube-replicaset": -3.06640625,
+            "kube-statefulset": -7.11328125,
+            "kube-daemonset": -1.646484375,
+            "kube-job": -2.65625,
+            "kube-cron-jobs": -8.484375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9805714615926503,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "2ee01b37e287",
+          "ranking": [
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-job",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -6.3671875,
+            "kube-replicaset": -4.6796875,
+            "kube-statefulset": -9.0703125,
+            "kube-daemonset": -3.58984375,
+            "kube-job": -5.77734375,
+            "kube-cron-jobs": -8.4453125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9786716566468296,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "189ceed87dc8",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -6.546875,
+            "kube-replicaset": -5.6796875,
+            "kube-statefulset": -9.0078125,
+            "kube-daemonset": -3.67578125,
+            "kube-job": -4.73046875,
+            "kube-cron-jobs": -8.828125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9786716566468296,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "9373db3c3ccb",
+          "ranking": [
+            "kube-job",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-daemonset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -1.2177734375,
+            "kube-replicaset": -4.59765625,
+            "kube-statefulset": -3.451171875,
+            "kube-daemonset": -5.55078125,
+            "kube-job": 3.484375,
+            "kube-cron-jobs": -5.72265625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "9e1352403a24",
+          "ranking": [
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-job",
+            "kube-daemonset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -2.134765625,
+            "kube-replicaset": -3.9765625,
+            "kube-statefulset": -3.3046875,
+            "kube-daemonset": -4.375,
+            "kube-job": -3.984375,
+            "kube-cron-jobs": -5.26171875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.43067655807339306,
+            "top_misses": {
+              "batch_finish": "unknown",
+              "batch_parallel": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "010be13ef7f2",
+          "ranking": [
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -4.68359375,
+            "kube-replicaset": -1.4052734375,
+            "kube-statefulset": -4.296875,
+            "kube-daemonset": -4.8671875,
+            "kube-job": 2.556640625,
+            "kube-cron-jobs": -4.26171875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "416d8df08aa6",
+          "ranking": [
+            "kube-job",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -2.732421875,
+            "kube-replicaset": -4.5703125,
+            "kube-statefulset": -2.94140625,
+            "kube-daemonset": -6.26953125,
+            "kube-job": 1.3642578125,
+            "kube-cron-jobs": -4.54296875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "ea3102ad1add",
+          "ranking": [
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -5.76953125,
+            "kube-replicaset": -9.375,
+            "kube-statefulset": -8.2265625,
+            "kube-daemonset": -9.8828125,
+            "kube-job": -6.05078125,
+            "kube-cron-jobs": -6.015625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6309297535714575,
+            "top_misses": {
+              "schedule": "unknown",
+              "timezone": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "43f0b210b689",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -7.7421875,
+            "kube-replicaset": -7.9296875,
+            "kube-statefulset": -7.13671875,
+            "kube-daemonset": -7.52734375,
+            "kube-job": -5.33203125,
+            "kube-cron-jobs": -2.525390625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "90c9e47d54ee",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-job",
+            "kube-replicaset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -5.76953125,
+            "kube-replicaset": -8.6484375,
+            "kube-statefulset": -9.3046875,
+            "kube-daemonset": -5.54296875,
+            "kube-job": -7.2109375,
+            "kube-cron-jobs": -3.271484375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "50c15f7ef7b4",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-deployment",
+            "kube-job",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -7.3515625,
+            "kube-replicaset": -9.6875,
+            "kube-statefulset": -9.6796875,
+            "kube-daemonset": -8.9375,
+            "kube-job": -7.7578125,
+            "kube-cron-jobs": -6.1796875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        }
+      ],
+      "ranking_seconds": 1.1244157054461539,
+      "truncated_pairs": 228,
+      "case_count": 38
+    },
+    "diversified_sections": {
+      "summary": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 21,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.4473684210526316,
+        "partial_accuracy": 0.7936507936507936,
+        "ndcg_at_10": 0.7711518109528397,
+        "coverage_at_1": 0.5219298245614035,
+        "contradiction_at_1": 0.05263157894736842
+      },
+      "predictions": [
+        {
+          "scenario": "b3eb1e6b80b9",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -5.76953125,
+            "kube-replicaset": -5.72265625,
+            "kube-statefulset": -7.75,
+            "kube-daemonset": -3.40234375,
+            "kube-job": -4.578125,
+            "kube-cron-jobs": -5.55078125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.3333333333333333,
+            "partial_pairs": 3,
+            "coverage_at_1": 0.5,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5250011776072495,
+            "top_misses": {
+              "replicas": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "3727e82ee113",
+          "ranking": [
+            "kube-job",
+            "kube-statefulset",
+            "kube-cron-jobs",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -6.3671875,
+            "kube-replicaset": -6.78515625,
+            "kube-statefulset": -4.03515625,
+            "kube-daemonset": -5.3515625,
+            "kube-job": -3.708984375,
+            "kube-cron-jobs": -4.9296875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 1,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.40154698532190075,
+            "top_misses": {
+              "replicas": "unknown",
+              "rollback": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "47f028997e6a",
+          "ranking": [
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-daemonset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -1.87109375,
+            "kube-replicaset": -4.91015625,
+            "kube-statefulset": -3.23828125,
+            "kube-daemonset": -5.87890625,
+            "kube-job": -3.359375,
+            "kube-cron-jobs": -6.28515625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 1,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9737576937588317,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "3dc99afdd2ed",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -3.142578125,
+            "kube-replicaset": -9.84375,
+            "kube-statefulset": -2.103515625,
+            "kube-daemonset": -3.462890625,
+            "kube-job": -4.703125,
+            "kube-cron-jobs": -5.4375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.5,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.5,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.7276545800191442,
+            "top_misses": {
+              "rollback": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "10c21c4b1277",
+          "ranking": [
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-job",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -0.890625,
+            "kube-replicaset": -4.58984375,
+            "kube-statefulset": -2.080078125,
+            "kube-daemonset": -1.4072265625,
+            "kube-job": -3.125,
+            "kube-cron-jobs": -5.18359375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "f589eae8a7ff",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-daemonset",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -2.080078125,
+            "kube-replicaset": -6.45703125,
+            "kube-statefulset": -1.1533203125,
+            "kube-daemonset": -5.7265625,
+            "kube-job": -4.296875,
+            "kube-cron-jobs": -4.71875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6309297535714575,
+            "top_misses": {
+              "rollback": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "a1e47d2d63d0",
+          "ranking": [
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-statefulset",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -4.77734375,
+            "kube-replicaset": -7.49609375,
+            "kube-statefulset": -6.0234375,
+            "kube-daemonset": -4.11328125,
+            "kube-job": -5.0234375,
+            "kube-cron-jobs": -4.78515625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.6666666666666666,
+            "partial_pairs": 3,
+            "coverage_at_1": 0.3333333333333333,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6766859498425898,
+            "top_misses": {
+              "replicas": "unknown",
+              "rollback": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "14aff233cfdc",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-job"
+          ],
+          "scores": {
+            "kube-deployment": -1.90234375,
+            "kube-replicaset": -6.19140625,
+            "kube-statefulset": -1.7900390625,
+            "kube-daemonset": -2.580078125,
+            "kube-job": -6.21484375,
+            "kube-cron-jobs": -4.640625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.6666666666666666,
+            "partial_pairs": 3,
+            "coverage_at_1": 0.3333333333333333,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6853682485391163,
+            "top_misses": {
+              "replicas": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e57463bf206b",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -5.390625,
+            "kube-replicaset": -6.26171875,
+            "kube-statefulset": -5.12109375,
+            "kube-daemonset": -4.8984375,
+            "kube-job": -2.857421875,
+            "kube-cron-jobs": -5.40625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 1,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.4360812610428034,
+            "top_misses": {
+              "replicas": "unknown",
+              "rollback": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "876082430e81",
+          "ranking": [
+            "kube-statefulset",
+            "kube-job",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-cron-jobs",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -4.24609375,
+            "kube-replicaset": -5.8984375,
+            "kube-statefulset": -1.2109375,
+            "kube-daemonset": -4.421875,
+            "kube-job": -3.994140625,
+            "kube-cron-jobs": -4.65234375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0.5,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.3333333333333333,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5536368141517759,
+            "top_misses": {
+              "rollback": "unknown",
+              "surge": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "856000aa22c1",
+          "ranking": [
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-daemonset",
+            "kube-cron-jobs",
+            "kube-deployment",
+            "kube-job"
+          ],
+          "scores": {
+            "kube-deployment": -6.91015625,
+            "kube-replicaset": -4.01953125,
+            "kube-statefulset": 0.05352783203125,
+            "kube-daemonset": -6.28515625,
+            "kube-job": -8.4921875,
+            "kube-cron-jobs": -6.875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "694434f21d19",
+          "ranking": [
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-cron-jobs",
+            "kube-job"
+          ],
+          "scores": {
+            "kube-deployment": -3.013671875,
+            "kube-replicaset": -2.291015625,
+            "kube-statefulset": -0.076171875,
+            "kube-daemonset": -5.046875,
+            "kube-job": -6.29296875,
+            "kube-cron-jobs": -6.21484375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "cb880982c2b1",
+          "ranking": [
+            "kube-replicaset",
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-job",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -3.11328125,
+            "kube-replicaset": -1.4638671875,
+            "kube-statefulset": -2.416015625,
+            "kube-daemonset": -2.98828125,
+            "kube-job": -5.76953125,
+            "kube-cron-jobs": -5.84375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 1,
+            "ndcg_at_10": 0.6576351038729463,
+            "top_misses": {
+              "identity": "unknown",
+              "rollout": "contradicted"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "1fc67b6609c0",
+          "ranking": [
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -4.33984375,
+            "kube-replicaset": -5.6015625,
+            "kube-statefulset": -1.1572265625,
+            "kube-daemonset": -7.01171875,
+            "kube-job": -6.5234375,
+            "kube-cron-jobs": -6.3671875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e3254ef43c87",
+          "ranking": [
+            "kube-job",
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -5.37109375,
+            "kube-replicaset": -7.734375,
+            "kube-statefulset": -4.21484375,
+            "kube-daemonset": -4.8359375,
+            "kube-job": -4.2109375,
+            "kube-cron-jobs": -5.7578125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6576351038729463,
+            "top_misses": {
+              "persistent": "unknown",
+              "rollout": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e986c498d587",
+          "ranking": [
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-replicaset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -3.046875,
+            "kube-replicaset": -5.50390625,
+            "kube-statefulset": -5.78125,
+            "kube-daemonset": -2.302734375,
+            "kube-job": -5.26171875,
+            "kube-cron-jobs": -4.984375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 0,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 0.0,
+            "partial_accuracy": 0,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.5,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5072458117739863,
+            "top_misses": {
+              "ordered": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "8f6133f5cf74",
+          "ranking": [
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-daemonset"
+          ],
+          "scores": {
+            "kube-deployment": -3.265625,
+            "kube-replicaset": -1.5390625,
+            "kube-statefulset": -3.578125,
+            "kube-daemonset": -6.0390625,
+            "kube-job": -5.30859375,
+            "kube-cron-jobs": -5.71875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5,
+            "top_misses": {
+              "identity": "unknown",
+              "ordered": "unknown",
+              "persistent": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "02ac1df61709",
+          "ranking": [
+            "kube-replicaset",
+            "kube-statefulset",
+            "kube-cron-jobs",
+            "kube-daemonset",
+            "kube-job",
+            "kube-deployment"
+          ],
+          "scores": {
+            "kube-deployment": -6.48828125,
+            "kube-replicaset": -2.294921875,
+            "kube-statefulset": -3.53515625,
+            "kube-daemonset": -5.78125,
+            "kube-job": -5.921875,
+            "kube-cron-jobs": -5.2421875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 1,
+            "ndcg_at_10": 0.635476702543057,
+            "top_misses": {
+              "identity": "unknown",
+              "persistent": "unknown",
+              "rollout": "contradicted"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "c9ada4052baa",
+          "ranking": [
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-deployment",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -5.28125,
+            "kube-replicaset": -5.69140625,
+            "kube-statefulset": -0.2252197265625,
+            "kube-daemonset": -2.65234375,
+            "kube-job": -3.88671875,
+            "kube-cron-jobs": -4.3671875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9929856992439999,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "13ce6b6f61e7",
+          "ranking": [
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-cron-jobs",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-job"
+          ],
+          "scores": {
+            "kube-deployment": -2.767578125,
+            "kube-replicaset": -5.84765625,
+            "kube-statefulset": -4.71875,
+            "kube-daemonset": -3.2578125,
+            "kube-job": -8.09375,
+            "kube-cron-jobs": -3.453125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 0.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 0,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.3333333333333333,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5015878345686152,
+            "top_misses": {
+              "ordered": "unknown",
+              "persistent": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "02ddfcfaf92e",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-statefulset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -3.6640625,
+            "kube-replicaset": -4.24609375,
+            "kube-statefulset": -6.15234375,
+            "kube-daemonset": -1.2060546875,
+            "kube-job": -0.76220703125,
+            "kube-cron-jobs": -8.03125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6309297535714575,
+            "top_misses": {
+              "every_node": "unknown",
+              "join_node": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "735aa30b1ad5",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -4.12109375,
+            "kube-replicaset": -5.671875,
+            "kube-statefulset": -3.298828125,
+            "kube-daemonset": 0.091796875,
+            "kube-job": 0.2252197265625,
+            "kube-cron-jobs": -9.421875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6309297535714575,
+            "top_misses": {
+              "every_node": "unknown",
+              "leave_node": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "3b099f1558b9",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-statefulset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -4.08984375,
+            "kube-replicaset": -4.62109375,
+            "kube-statefulset": -5.84375,
+            "kube-daemonset": 0.269287109375,
+            "kube-job": -2.23046875,
+            "kube-cron-jobs": -6.15234375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9699816683043281,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "58e3dd338c3e",
+          "ranking": [
+            "kube-job",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -4.1875,
+            "kube-replicaset": -7.0234375,
+            "kube-statefulset": -6.015625,
+            "kube-daemonset": -4.54296875,
+            "kube-job": -0.348388671875,
+            "kube-cron-jobs": -7.6484375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.5,
+            "top_misses": {
+              "join_node": "unknown",
+              "leave_node": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "e5c76e70f1b7",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -5.67578125,
+            "kube-replicaset": -5.2265625,
+            "kube-statefulset": -6.44140625,
+            "kube-daemonset": -3.703125,
+            "kube-job": -2.537109375,
+            "kube-cron-jobs": -6.1640625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6399504334539431,
+            "top_misses": {
+              "join_node": "unknown",
+              "rollout": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "a334aa0770fd",
+          "ranking": [
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -2.8984375,
+            "kube-replicaset": -5.87109375,
+            "kube-statefulset": -6.87890625,
+            "kube-daemonset": -1.03515625,
+            "kube-job": -3.3828125,
+            "kube-cron-jobs": -5.15234375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9823153295809968,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "6c2f94ef318c",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-replicaset",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -6.40625,
+            "kube-replicaset": -5.01953125,
+            "kube-statefulset": -5.76171875,
+            "kube-daemonset": -0.7724609375,
+            "kube-job": 0.65478515625,
+            "kube-cron-jobs": -7.8203125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6309297535714575,
+            "top_misses": {
+              "every_node": "unknown",
+              "join_node": "unknown",
+              "leave_node": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "bf7f8b900181",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -3.60546875,
+            "kube-replicaset": -4.45703125,
+            "kube-statefulset": -9.3828125,
+            "kube-daemonset": -1.79296875,
+            "kube-job": -0.47900390625,
+            "kube-cron-jobs": -7.26171875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6397742503586912,
+            "top_misses": {
+              "every_node": "unknown",
+              "join_node": "unknown",
+              "rollout": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "2ee01b37e287",
+          "ranking": [
+            "kube-daemonset",
+            "kube-job",
+            "kube-cron-jobs",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -6.15234375,
+            "kube-replicaset": -6.01953125,
+            "kube-statefulset": -6.875,
+            "kube-daemonset": -3.517578125,
+            "kube-job": -3.712890625,
+            "kube-cron-jobs": -5.13671875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.9759549037064639,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "189ceed87dc8",
+          "ranking": [
+            "kube-job",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -4.5390625,
+            "kube-replicaset": -6.734375,
+            "kube-statefulset": -7.65625,
+            "kube-daemonset": -3.91796875,
+            "kube-job": -2.9140625,
+            "kube-cron-jobs": -7.52734375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 0,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 0.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": 1,
+            "partial_pairs": 2,
+            "coverage_at_1": 0.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 0.6397742503586912,
+            "top_misses": {
+              "join_node": "unknown",
+              "leave_node": "unknown",
+              "rollout": "unknown"
+            },
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "9373db3c3ccb",
+          "ranking": [
+            "kube-job",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-replicaset",
+            "kube-daemonset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -2.837890625,
+            "kube-replicaset": -5.53515625,
+            "kube-statefulset": -3.69140625,
+            "kube-daemonset": -7.10546875,
+            "kube-job": 4.015625,
+            "kube-cron-jobs": -7.52734375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "9e1352403a24",
+          "ranking": [
+            "kube-job",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-cron-jobs",
+            "kube-daemonset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -2.552734375,
+            "kube-replicaset": -2.2578125,
+            "kube-statefulset": -4.58203125,
+            "kube-daemonset": -4.421875,
+            "kube-job": 1.31640625,
+            "kube-cron-jobs": -3.900390625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "010be13ef7f2",
+          "ranking": [
+            "kube-job",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-daemonset",
+            "kube-cron-jobs"
+          ],
+          "scores": {
+            "kube-deployment": -3.369140625,
+            "kube-replicaset": -3.05859375,
+            "kube-statefulset": -3.87109375,
+            "kube-daemonset": -4.1328125,
+            "kube-job": 3.77734375,
+            "kube-cron-jobs": -6.48046875
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "416d8df08aa6",
+          "ranking": [
+            "kube-job",
+            "kube-replicaset",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-cron-jobs",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -5.5625,
+            "kube-replicaset": -5.11328125,
+            "kube-statefulset": -6.0390625,
+            "kube-daemonset": -5.7578125,
+            "kube-job": -1.1484375,
+            "kube-cron-jobs": -5.95703125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "ea3102ad1add",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-statefulset",
+            "kube-job",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -8.21875,
+            "kube-replicaset": -10.0625,
+            "kube-statefulset": -8.5078125,
+            "kube-daemonset": -8.03125,
+            "kube-job": -8.828125,
+            "kube-cron-jobs": 1.1181640625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "43f0b210b689",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-daemonset",
+            "kube-deployment",
+            "kube-replicaset",
+            "kube-statefulset"
+          ],
+          "scores": {
+            "kube-deployment": -7.98828125,
+            "kube-replicaset": -8.65625,
+            "kube-statefulset": -10.1171875,
+            "kube-daemonset": -7.8046875,
+            "kube-job": -5.78515625,
+            "kube-cron-jobs": -5.1953125
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "90c9e47d54ee",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-statefulset",
+            "kube-deployment",
+            "kube-daemonset",
+            "kube-replicaset"
+          ],
+          "scores": {
+            "kube-deployment": -7.56640625,
+            "kube-replicaset": -9.0234375,
+            "kube-statefulset": -7.09765625,
+            "kube-daemonset": -7.94921875,
+            "kube-job": -5.83984375,
+            "kube-cron-jobs": 0.364990234375
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        },
+        {
+          "scenario": "50c15f7ef7b4",
+          "ranking": [
+            "kube-cron-jobs",
+            "kube-job",
+            "kube-replicaset",
+            "kube-daemonset",
+            "kube-statefulset",
+            "kube-deployment"
+          ],
+          "scores": {
+            "kube-deployment": -9.9609375,
+            "kube-replicaset": -7.3671875,
+            "kube-statefulset": -8.6328125,
+            "kube-daemonset": -7.40234375,
+            "kube-job": -6.953125,
+            "kube-cron-jobs": -3.759765625
+          },
+          "metrics": {
+            "known_positives": 1,
+            "full_at_1": 1,
+            "full_hit_at_5": 1,
+            "candidate_recall": 1.0,
+            "recall_at_1": 1.0,
+            "recall_at_3": 1.0,
+            "recall_at_5": 1.0,
+            "partial_accuracy": null,
+            "partial_pairs": 0,
+            "coverage_at_1": 1.0,
+            "contradiction_at_1": 0,
+            "ndcg_at_10": 1.0,
+            "top_misses": {},
+            "top_joint_failure": false
+          }
+        }
+      ],
+      "ranking_seconds": 0.9655135874636471,
+      "truncated_pairs": 228,
+      "case_count": 38
+    }
+  },
+  "visibility": [],
+  "positive_evidence_counts": {},
+  "runtime_seconds": 11.558029130101204,
+  "peak_allocated_mib": 571.896484375,
+  "gpu": "NVIDIA GeForce RTX 3080"
+}

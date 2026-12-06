@@ -1,0 +1,318 @@
+{
+  "failures": [
+    {
+      "scenario": "b3eb1e6b80b9",
+      "winner": "kube-replicaset",
+      "requirements": [
+        "replicas",
+        "rollout"
+      ],
+      "previous_winner_labels": {
+        "rollout": "contradicted"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "replicas": {
+            "label": "supported",
+            "scopes": [],
+            "evidence": {
+              "start": 19,
+              "end": 112,
+              "text": "A ReplicaSet's purpose is to maintain a stable set of replica Pods running at any given time."
+            }
+          },
+          "rollout": {
+            "label": "contradicted",
+            "scopes": [],
+            "evidence": {
+              "start": 10996,
+              "end": 11049,
+              "text": "ReplicaSets do not support a rolling update directly."
+            }
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 1,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-deployment": {
+          "replicas": true,
+          "rollout": false
+        }
+      }
+    },
+    {
+      "scenario": "47f028997e6a",
+      "winner": "kube-replicaset",
+      "requirements": [
+        "replicas",
+        "surge"
+      ],
+      "previous_winner_labels": {
+        "surge": "unknown"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "replicas": {
+            "label": "supported",
+            "scopes": [],
+            "evidence": {
+              "start": 19,
+              "end": 112,
+              "text": "A ReplicaSet's purpose is to maintain a stable set of replica Pods running at any given time."
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-deployment": {
+          "replicas": false,
+          "surge": false
+        }
+      }
+    },
+    {
+      "scenario": "f589eae8a7ff",
+      "winner": "kube-statefulset",
+      "requirements": [
+        "rollback",
+        "surge"
+      ],
+      "previous_winner_labels": {
+        "rollback": "unknown",
+        "surge": "unknown"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-deployment": {
+          "rollback": false,
+          "surge": true
+        }
+      }
+    },
+    {
+      "scenario": "14aff233cfdc",
+      "winner": "kube-statefulset",
+      "requirements": [
+        "replicas",
+        "rollout",
+        "surge"
+      ],
+      "previous_winner_labels": {
+        "replicas": "unknown",
+        "surge": "unknown"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "replicas": {
+            "label": "unknown"
+          },
+          "rollout": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 14167,
+              "end": 14240,
+              "text": "The `RollingUpdate` update strategy implements automated, rolling updates"
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-deployment": {
+          "replicas": false,
+          "rollout": true,
+          "surge": false
+        }
+      }
+    },
+    {
+      "scenario": "e57463bf206b",
+      "winner": "kube-statefulset",
+      "requirements": [
+        "replicas",
+        "rollback",
+        "surge"
+      ],
+      "previous_winner_labels": {
+        "replicas": "unknown",
+        "rollback": "unknown",
+        "surge": "unknown"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "replicas": {
+            "label": "unknown"
+          },
+          "rollback": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 18849,
+              "end": 18904,
+              "text": "kubectl rollout undo statefulset/webapp --to-revision=3"
+            }
+          },
+          "surge": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-deployment": {
+          "replicas": false,
+          "rollback": false,
+          "surge": false
+        }
+      }
+    },
+    {
+      "scenario": "e986c498d587",
+      "winner": "kube-deployment",
+      "requirements": [
+        "ordered",
+        "rollout"
+      ],
+      "previous_winner_labels": {
+        "ordered": "unknown"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "ordered": {
+            "label": "unknown"
+          },
+          "rollout": {
+            "label": "supported",
+            "scopes": [
+              "rolling"
+            ],
+            "evidence": {
+              "start": 51620,
+              "end": 51667,
+              "text": "The Deployment updates Pods in a rolling update"
+            }
+          }
+        },
+        "joint": false,
+        "supported": 1,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-statefulset": {
+          "ordered": false,
+          "rollout": false
+        }
+      }
+    },
+    {
+      "scenario": "9e1352403a24",
+      "winner": "kube-deployment",
+      "requirements": [
+        "batch_finish",
+        "batch_parallel"
+      ],
+      "previous_winner_labels": {
+        "batch_finish": "unknown",
+        "batch_parallel": "unknown"
+      },
+      "source_reaudit_winner": {
+        "cells": {
+          "batch_finish": {
+            "label": "unknown"
+          },
+          "batch_parallel": {
+            "label": "unknown"
+          }
+        },
+        "joint": false,
+        "supported": 0,
+        "joint_scopes": [],
+        "contradicted": 0,
+        "same_domain": true
+      },
+      "prior_positive_evidence_visibility": {
+        "kube-job": {
+          "batch_finish": false,
+          "batch_parallel": false
+        }
+      }
+    }
+  ],
+  "provisional_correction": {
+    "document": "kube-statefulset",
+    "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset/",
+    "requirement": "rollback",
+    "before": "unknown",
+    "proposed": "supported",
+    "scope": "rolling",
+    "verbatim_command": "kubectl rollout undo statefulset/webapp --to-revision=3"
+  },
+  "corrected_metrics": {
+    "denominators": {
+      "full_at_1": 38,
+      "partial_accuracy": 22,
+      "ndcg_at_10": 38,
+      "coverage_at_1": 38,
+      "contradiction_at_1": 38
+    },
+    "full_at_1": 0.8157894736842105,
+    "partial_accuracy": 0.75,
+    "ndcg_at_10": 0.9262119264076706,
+    "coverage_at_1": 0.8859649122807017,
+    "contradiction_at_1": 0.02631578947368421
+  },
+  "human_adjudication": "pending",
+  "method": "Recomputed metrics on unchanged predictions to isolate one source-backed correction."
+}

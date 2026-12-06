@@ -1,0 +1,332 @@
+{
+  "seed": 36,
+  "pool_size": 10,
+  "negative_count": 4,
+  "scenarios": [
+    {
+      "id": "forest-oob",
+      "domain": "ml",
+      "strategy": "document_first",
+      "topic": "We need to choose a scikit-learn classifier for structured telemetry.",
+      "requires": [
+        "classifier",
+        "importance",
+        "fit_parallel",
+        "oob_accuracy"
+      ],
+      "messages": [
+        "Ops wants a built-in impurity-based feature importance vector.",
+        "The fit itself has to use more than one worker.",
+        "Can we estimate a generalization score from out-of-bag samples?"
+      ],
+      "turns": [
+        {
+          "speaker": 0,
+          "text": "Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?"
+        },
+        {
+          "speaker": 1,
+          "text": "The serial fit took all night on the last dataset. We have eight workers this time."
+        },
+        {
+          "speaker": 0,
+          "text": "Does that help while learning? Faster predictions would not fix the overnight job."
+        },
+        {
+          "speaker": 1,
+          "text": "Right, fitting needs to spread the work."
+        },
+        {
+          "speaker": 2,
+          "text": "When this goes to ops they want a built-in importance ranking based on how the splits improve."
+        },
+        {
+          "speaker": 3,
+          "text": "Can we get a sanity-check score from the training rows each tree never saw?"
+        },
+        {
+          "speaker": 0,
+          "text": "Yes, we need that and the importance numbers in the handoff."
+        }
+      ],
+      "consolidated": "Find a scikit-learn classifier with parallel fitting, impurity-based feature importance and an out-of-bag generalization score."
+    },
+    {
+      "id": "tree-monotone",
+      "domain": "ml",
+      "strategy": "task_first",
+      "topic": "We are picking a scikit-learn classifier for complete binary tabular data.",
+      "requires": [
+        "classifier",
+        "importance",
+        "monotone",
+        "class_weight"
+      ],
+      "messages": [
+        "We need a score for feature importance straight from the model.",
+        "For one field the positive-class probability must be monotone.",
+        "I need to pass my own per-class weights."
+      ]
+    },
+    {
+      "id": "sparse-linear",
+      "domain": "ml",
+      "strategy": "document_first",
+      "topic": "Our scikit-learn linear classifier has to work with many term-count features.",
+      "requires": [
+        "classifier",
+        "sparse_input",
+        "multinomial",
+        "class_weight"
+      ],
+      "messages": [
+        "The design matrix arrives sparse, and we need to keep it sparse.",
+        "We need a multinomial loss for the multiclass problem.",
+        "Different classes need different user-assigned weights."
+      ]
+    },
+    {
+      "id": "forest-prune",
+      "domain": "ml",
+      "strategy": "document_first",
+      "topic": "We need a scikit-learn classifier for a noisy small tabular dataset.",
+      "requires": [
+        "classifier",
+        "importance",
+        "pruning"
+      ],
+      "messages": [
+        "The fitted classifier should expose impurity-based feature importances.",
+        "I want a minimal cost-complexity pruning parameter."
+      ],
+      "turns": [
+        {
+          "speaker": 0,
+          "text": "The small tabular set labels incoming issues by category. Could we use a tree-based classifier?"
+        },
+        {
+          "speaker": 1,
+          "text": "Last week the tree split on noise. How do we turn up the penalty for keeping extra branches?"
+        },
+        {
+          "speaker": 2,
+          "text": "We need cost-complexity pruning specifically, so we can scan that penalty at validation time."
+        },
+        {
+          "speaker": 1,
+          "text": "Fair. Does it also give us an importance vector from split impurity?"
+        },
+        {
+          "speaker": 0,
+          "text": "That would let us keep the handoff script free of extra explanation packages."
+        }
+      ],
+      "consolidated": "Find a tree classifier with built-in impurity feature importance and a cost-complexity pruning parameter."
+    },
+    {
+      "id": "preload-vector-index",
+      "domain": "vector",
+      "strategy": "task_first",
+      "topic": "We need a pgvector approximate index for a new deployment.",
+      "requires": [
+        "empty_index",
+        "ann_cosine",
+        "ann_half"
+      ],
+      "messages": [
+        "Let's create the index before loading anything.",
+        "The application ranks neighbors by cosine distance.",
+        "We need half-precision vector support in the index."
+      ],
+      "turns": [
+        {
+          "speaker": 0,
+          "text": "Our pgvector deployment can create schema objects before the data import."
+        },
+        {
+          "speaker": 1,
+          "text": "Please check the ANN index can also be created on an empty table. I don?t want a second deploy."
+        },
+        {
+          "speaker": 2,
+          "text": "We rank by angle, same as the offline cosine metric."
+        },
+        {
+          "speaker": 0,
+          "text": "And storage says our vectors are half precision. That needs to be supported by the index."
+        },
+        {
+          "speaker": 1,
+          "text": "Can we get a doc to put behind the deployment ticket?"
+        }
+      ],
+      "consolidated": "Find a pgvector ANN index family supporting cosine search and half-precision vectors that can be built before loading rows."
+    },
+    {
+      "id": "binary-ann",
+      "domain": "vector",
+      "strategy": "document_first",
+      "topic": "We're indexing bit signatures in pgvector.",
+      "requires": [
+        "ann_hamming",
+        "ann_jaccard"
+      ],
+      "messages": [
+        "One service requires approximate Hamming search.",
+        "The same index family needs to offer a Jaccard operator class, with a separate physical index if required."
+      ]
+    },
+    {
+      "id": "vector-distance",
+      "domain": "vector",
+      "strategy": "document_first",
+      "topic": "We're writing pgvector SQL for a floating-point embedding service.",
+      "requires": [
+        "cosine_query",
+        "ip_similarity",
+        "neighbor_query"
+      ],
+      "messages": [
+        "Show me how to compute cosine similarity from the distance operator.",
+        "We need to turn the inner-product distance operator into an ordinary inner-product score.",
+        "We also need SQL for nearest neighbors with a limit."
+      ]
+    },
+    {
+      "id": "vector-filtered",
+      "domain": "vector",
+      "strategy": "task_first",
+      "topic": "A category filter is reducing pgvector approximate nearest-neighbor result counts.",
+      "requires": [
+        "post_filter",
+        "auto_scan",
+        "strict_hnsw"
+      ],
+      "messages": [
+        "We need a doc explaining when the filter is applied relative to the ANN scan.",
+        "I want the scan to keep searching automatically for enough hits.",
+        "Can the HNSW scan return rows in exact distance order?"
+      ]
+    },
+    {
+      "id": "preload-vector-index-counterfactual",
+      "parent": "preload-vector-index",
+      "domain": "vector",
+      "strategy": "task_first",
+      "topic": "We need a pgvector approximate index for a new deployment.",
+      "requires": [
+        "faster_build",
+        "ann_cosine",
+        "ann_half"
+      ],
+      "messages": [
+        "We'll load data first. I want the option documented as faster to build than HNSW.",
+        "The application ranks neighbors by cosine distance.",
+        "We need half-precision vector support in the index."
+      ]
+    },
+    {
+      "id": "solver-saga-elastic",
+      "domain": "ml",
+      "strategy": "challenge",
+      "topic": "We are choosing a scikit-learn classifier for a multiclass problem.",
+      "requires": [
+        "classifier",
+        "elastic_net",
+        "solver_saga"
+      ],
+      "messages": [
+        "We need Elastic Net regularization.",
+        "Keep the existing solver for the same fitted model."
+      ],
+      "turns": [
+        {
+          "speaker": 0,
+          "text": "We need to predict a class label and keep this on scikit-learn."
+        },
+        {
+          "speaker": 1,
+          "text": "Could we keep both the feature selection and shrinkage? I need Elastic Net."
+        },
+        {
+          "speaker": 0,
+          "text": "Our training config is partly fixed already. What solver did the reproducibility run use?"
+        },
+        {
+          "speaker": 2,
+          "text": "SAGA. The new penalty must work with that solver on the same fit."
+        },
+        {
+          "speaker": 1,
+          "text": "Then let?s find the exact compatibility table before changing anything."
+        }
+      ],
+      "consolidated": "Find a scikit-learn classifier that supports Elastic Net with SAGA in the same configuration."
+    },
+    {
+      "id": "solver-lbfgs-elastic",
+      "domain": "ml",
+      "strategy": "challenge",
+      "topic": "We are choosing a scikit-learn classifier for a multiclass problem.",
+      "requires": [
+        "classifier",
+        "elastic_net",
+        "solver_lbfgs"
+      ],
+      "messages": [
+        "We need Elastic Net regularization.",
+        "Keep the existing solver for the same fitted model."
+      ],
+      "turns": [
+        {
+          "speaker": 0,
+          "text": "We need to predict a class label and keep this on scikit-learn."
+        },
+        {
+          "speaker": 1,
+          "text": "Could we keep both the feature selection and shrinkage? I need Elastic Net."
+        },
+        {
+          "speaker": 0,
+          "text": "Our training config is partly fixed already. What solver did the reproducibility run use?"
+        },
+        {
+          "speaker": 2,
+          "text": "LBFGS. The new penalty must work with that solver on the same fit."
+        },
+        {
+          "speaker": 1,
+          "text": "Then let?s find the exact compatibility table before changing anything."
+        }
+      ],
+      "consolidated": "Find a scikit-learn classifier that supports Elastic Net with LBFGS in the same configuration.",
+      "parent": "solver-saga-elastic"
+    }
+  ],
+  "requirements": {
+    "classifier": "Predict discrete class labels with a classifier.",
+    "importance": "Expose impurity-based feature importances on the fitted classifier.",
+    "fit_parallel": "Allow fitting across multiple workers.",
+    "oob_accuracy": "Estimate a generalization score from out-of-bag samples.",
+    "monotone": "Constrain the binary positive-class probability monotonically for a feature.",
+    "class_weight": "Accept user-specified weights per class.",
+    "sparse_input": "Accept sparse feature input for fitting.",
+    "multinomial": "Optimize a native multinomial multiclass loss.",
+    "pruning": "Expose minimal cost-complexity pruning.",
+    "empty_index": "Recommend building a usable approximate index before loading rows.",
+    "faster_build": "Document faster approximate-index builds than HNSW.",
+    "ann_cosine": "Provide an approximate index for cosine distance.",
+    "ann_half": "Provide approximate indexing for half-precision vectors.",
+    "ann_hamming": "Offer an approximate Hamming index over bit signatures.",
+    "ann_jaccard": "Offer an approximate Jaccard index over bit signatures.",
+    "cosine_query": "Explain how to derive cosine similarity from cosine distance.",
+    "ip_similarity": "Explain how to recover a positive inner product from the distance operator.",
+    "neighbor_query": "Provide a limited nearest-neighbor query over floating-point vectors.",
+    "post_filter": "Document that filtering is applied after the approximate index scan.",
+    "auto_scan": "Automatically continue approximate index scanning for additional filtered hits.",
+    "strict_hnsw": "Allow strict distance ordering in iterative HNSW scans.",
+    "elastic_net": "Support Elastic Net regularization.",
+    "solver_lbfgs": "Use the L-BFGS solver for fitting the same model.",
+    "solver_saga": "Use the SAGA solver for fitting the same model."
+  }
+}

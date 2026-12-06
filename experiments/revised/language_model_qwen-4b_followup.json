@@ -1,0 +1,453 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "scenarios": {
+    "forest-oob": {
+      "dialogue_prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We need to choose a scikit-learn classifier for structured telemetry.\nRequirements:\n- Predict discrete class labels with a classifier.\n- Expose impurity-based feature importances on the fitted classifier.\n- Allow fitting across multiple workers.\n- Estimate a generalization score from out-of-bag samples.",
+      "dialogue_raw": "Dana: Should we use a classifier that supports out-of-bag estimation for generalization score?  \nAmir: Does the chosen classifier need to be compatible with distributed training across multiple workers?  \nNoa: Can the classifier provide impurity-based feature importances after being fitted?  \nLior: Are there any specific constraints on the type of discrete class labels we need to predict?  \nDana: Do we need to ensure the classifier can be exposed as a model with feature importances?  \nAmir: Should we document the requirements for the classifier selection process?",
+      "dialogue": [
+        {
+          "speaker": "Dana",
+          "text": "Should we use a classifier that supports out-of-bag estimation for generalization score?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Does the chosen classifier need to be compatible with distributed training across multiple workers?"
+        },
+        {
+          "speaker": "Noa",
+          "text": "Can the classifier provide impurity-based feature importances after being fitted?"
+        },
+        {
+          "speaker": "Lior",
+          "text": "Are there any specific constraints on the type of discrete class labels we need to predict?"
+        },
+        {
+          "speaker": "Dana",
+          "text": "Do we need to ensure the classifier can be exposed as a model with feature importances?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Should we document the requirements for the classifier selection process?"
+        }
+      ],
+      "dialogue_issues": [],
+      "dialogue_generated_tokens": 116,
+      "dialogue_token_limit": 512,
+      "semantically_reviewed": false,
+      "binary_trace": {
+        "GradientBoostingClassifier": {
+          "top_token": "Yes",
+          "yes": {
+            " Yes": 19.375,
+            "Yes": 38.5,
+            "yes": 22.375,
+            " yes": 17.0,
+            "YES": 20.5,
+            " YES": 13.0625
+          },
+          "no": {
+            " no": 13.8125,
+            "no": 18.875,
+            " No": 14.375,
+            "No": 35.25,
+            " NO": 7.5,
+            "NO": 19.75
+          }
+        },
+        "ExtraTreesClassifier": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 18.375,
+            "Yes": 37.5,
+            "yes": 21.375,
+            " yes": 16.125,
+            "YES": 20.125,
+            " YES": 12.625
+          },
+          "no": {
+            " no": 15.75,
+            "no": 20.375,
+            " No": 16.5,
+            "No": 37.5,
+            " NO": 9.6875,
+            "NO": 22.125
+          }
+        },
+        "RandomForestRegressor": {
+          "top_token": "Yes",
+          "yes": {
+            " Yes": 20.875,
+            "Yes": 40.25,
+            "yes": 24.25,
+            " yes": 19.0,
+            "YES": 22.25,
+            " YES": 14.5625
+          },
+          "no": {
+            " no": 12.1875,
+            "no": 17.5,
+            " No": 12.125,
+            "No": 33.25,
+            " NO": 5.875,
+            "NO": 18.625
+          }
+        },
+        "RandomForestClassifier": {
+          "top_token": "Yes",
+          "yes": {
+            " Yes": 19.375,
+            "Yes": 38.5,
+            "yes": 23.125,
+            " yes": 17.5,
+            "YES": 21.5,
+            " YES": 13.875
+          },
+          "no": {
+            " no": 14.125,
+            "no": 19.5,
+            " No": 13.9375,
+            "No": 35.0,
+            " NO": 7.9375,
+            "NO": 20.25
+          }
+        },
+        "ExtraTreeClassifier": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 15.375,
+            "Yes": 35.0,
+            "yes": 18.875,
+            " yes": 12.75,
+            "YES": 17.375,
+            " YES": 9.75
+          },
+          "no": {
+            " no": 17.25,
+            "no": 22.5,
+            " No": 18.5,
+            "No": 40.0,
+            " NO": 11.1875,
+            "NO": 23.875
+          }
+        },
+        "LogisticRegression": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 9.0,
+            "Yes": 28.75,
+            "yes": 12.0625,
+            " yes": 4.875,
+            "YES": 12.0625,
+            " YES": 3.375
+          },
+          "no": {
+            " no": 17.125,
+            "no": 22.5,
+            " No": 20.5,
+            "No": 41.75,
+            " NO": 12.6875,
+            "NO": 26.125
+          }
+        },
+        "DecisionTreeClassifier": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 13.0,
+            "Yes": 32.75,
+            "yes": 17.125,
+            " yes": 10.625,
+            "YES": 15.8125,
+            " YES": 7.75
+          },
+          "no": {
+            " no": 17.5,
+            "no": 22.625,
+            " No": 18.625,
+            "No": 40.0,
+            " NO": 11.6875,
+            "NO": 24.75
+          }
+        },
+        "SVC": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 7.375,
+            "Yes": 28.0,
+            "yes": 10.625,
+            " yes": 3.5,
+            "YES": 10.75,
+            " YES": 2.078125
+          },
+          "no": {
+            " no": 18.0,
+            "no": 23.625,
+            " No": 21.5,
+            "No": 43.5,
+            " NO": 13.5,
+            "NO": 27.5
+          }
+        },
+        "LinearSVC": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 9.875,
+            "Yes": 30.5,
+            "yes": 12.3125,
+            " yes": 5.1875,
+            "YES": 12.8125,
+            " YES": 3.5
+          },
+          "no": {
+            " no": 17.25,
+            "no": 22.875,
+            " No": 22.5,
+            "No": 44.75,
+            " NO": 13.6875,
+            "NO": 27.875
+          }
+        },
+        "KNeighborsClassifier": {
+          "top_token": "No",
+          "yes": {
+            " Yes": 5.71875,
+            "Yes": 25.875,
+            "yes": 8.1875,
+            " yes": 1.0078125,
+            "YES": 8.375,
+            " YES": -0.671875
+          },
+          "no": {
+            " no": 17.5,
+            "no": 22.625,
+            " No": 22.0,
+            "No": 43.75,
+            " NO": 13.5,
+            "NO": 27.25
+          }
+        }
+      },
+      "lowercase_only_scores": {
+        "GradientBoostingClassifier": 3.5,
+        "ExtraTreesClassifier": 1.0,
+        "RandomForestRegressor": 6.75,
+        "RandomForestClassifier": 3.625,
+        "ExtraTreeClassifier": -3.625,
+        "LogisticRegression": -10.4375,
+        "DecisionTreeClassifier": -5.5,
+        "SVC": -13.0,
+        "LinearSVC": -10.5625,
+        "KNeighborsClassifier": -14.4375
+      },
+      "lowercase_only_ranking": [
+        "RandomForestRegressor",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreesClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "LinearSVC",
+        "SVC",
+        "KNeighborsClassifier"
+      ]
+    },
+    "tree-monotone": {
+      "dialogue_prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We are picking a scikit-learn classifier for complete binary tabular data.\nRequirements:\n- Predict discrete class labels with a classifier.\n- Expose impurity-based feature importances on the fitted classifier.\n- Constrain the binary positive-class probability monotonically for a feature.\n- Accept user-specified weights per class.",
+      "dialogue_raw": "Dana: Should we use a classifier that supports feature importances based on impurity?  \nAmir: Do any of the scikit-learn classifiers expose impurity-based feature importances by default?  \nNoa: How can we ensure the positive-class probability for a feature is monotonically constrained?  \nLior: Does the classifier need to accept class weights as a parameter?  \nDana: Can we confirm that the chosen classifier will handle binary classification correctly?  \nAmir: Could you summarize the requirements for the classifier selection?",
+      "dialogue": [
+        {
+          "speaker": "Dana",
+          "text": "Should we use a classifier that supports feature importances based on impurity?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Do any of the scikit-learn classifiers expose impurity-based feature importances by default?"
+        },
+        {
+          "speaker": "Noa",
+          "text": "How can we ensure the positive-class probability for a feature is monotonically constrained?"
+        },
+        {
+          "speaker": "Lior",
+          "text": "Does the classifier need to accept class weights as a parameter?"
+        },
+        {
+          "speaker": "Dana",
+          "text": "Can we confirm that the chosen classifier will handle binary classification correctly?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Could you summarize the requirements for the classifier selection?"
+        }
+      ],
+      "dialogue_issues": [],
+      "dialogue_generated_tokens": 110,
+      "dialogue_token_limit": 512,
+      "semantically_reviewed": false
+    },
+    "preload-vector-index": {
+      "dialogue_prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We need a pgvector approximate index for a new deployment.\nRequirements:\n- Recommend building a usable approximate index before loading rows.\n- Provide an approximate index for cosine distance.\n- Provide approximate indexing for half-precision vectors.",
+      "dialogue_raw": "Dana: Should we build the approximate index before loading the rows, or after?  \nAmir: Does the approximate index need to support cosine distance specifically?  \nNoa: Can the approximate index handle half-precision vectors efficiently?  \nLior: Are there any constraints on the type of index we can use for this?  \nDana: Do we need to document the exact steps for setting up the approximate index?  \nAmir: Should we clarify if the index needs to be compatible with future vector formats?",
+      "dialogue": [
+        {
+          "speaker": "Dana",
+          "text": "Should we build the approximate index before loading the rows, or after?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Does the approximate index need to support cosine distance specifically?"
+        },
+        {
+          "speaker": "Noa",
+          "text": "Can the approximate index handle half-precision vectors efficiently?"
+        },
+        {
+          "speaker": "Lior",
+          "text": "Are there any constraints on the type of index we can use for this?"
+        },
+        {
+          "speaker": "Dana",
+          "text": "Do we need to document the exact steps for setting up the approximate index?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "Should we clarify if the index needs to be compatible with future vector formats?"
+        }
+      ],
+      "dialogue_issues": [],
+      "dialogue_generated_tokens": 105,
+      "dialogue_token_limit": 512,
+      "semantically_reviewed": false
+    },
+    "vector-filtered": {
+      "dialogue_prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: A category filter is reducing pgvector approximate nearest-neighbor result counts.\nRequirements:\n- Document that filtering is applied after the approximate index scan.\n- Automatically continue approximate index scanning for additional filtered hits.\n- Allow strict distance ordering in iterative HNSW scans.",
+      "dialogue_raw": "Dana: Can you confirm if the filtering is applied after the approximate index scan?  \nAmir: I think it's applied, but we need to make sure it's documented clearly.  \nNoa: How do we ensure the approximate index scan continues after filtering?  \nLior: We need to allow the scan to keep searching for more hits once filtering is applied.  \nDana: Is there a way to maintain strict distance ordering during iterative HNSW scans?  \nLior: We should document the requirements and make sure they're all covered in the next meeting.",
+      "dialogue": [
+        {
+          "speaker": "Dana",
+          "text": "Can you confirm if the filtering is applied after the approximate index scan?"
+        },
+        {
+          "speaker": "Amir",
+          "text": "I think it's applied, but we need to make sure it's documented clearly."
+        },
+        {
+          "speaker": "Noa",
+          "text": "How do we ensure the approximate index scan continues after filtering?"
+        },
+        {
+          "speaker": "Lior",
+          "text": "We need to allow the scan to keep searching for more hits once filtering is applied."
+        },
+        {
+          "speaker": "Dana",
+          "text": "Is there a way to maintain strict distance ordering during iterative HNSW scans?"
+        },
+        {
+          "speaker": "Lior",
+          "text": "We should document the requirements and make sure they're all covered in the next meeting."
+        }
+      ],
+      "dialogue_issues": [],
+      "dialogue_generated_tokens": 117,
+      "dialogue_token_limit": 512,
+      "semantically_reviewed": false
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.8.0",
+  "seed": 36,
+  "runtime_seconds": 38.046671552117914,
+  "peak_allocated_mib": 8003.609375,
+  "answer_token_ids": {
+    "yes": [
+      7414,
+      9454,
+      9693,
+      9834,
+      14004,
+      14080
+    ],
+    "no": [
+      902,
+      2152,
+      2308,
+      2753,
+      5664,
+      8996
+    ]
+  },
+  "metrics": [
+    {
+      "method": "direct-chat-prompt",
+      "variant": "multi",
+      "scenarios": 1,
+      "full_at_1": 0,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.5,
+      "recall_at_5": 1.0,
+      "partial_accuracy": 0.8125,
+      "coverage_at_1": 0.75,
+      "contradiction_at_1": 1,
+      "ndcg_at_10": 0.762983489377288,
+      "mean_ms": 4902.016272768378,
+      "top_misses": {
+        "classifier:contradicted": 1
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "method": "direct-chat-prompt",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "RandomForestRegressor",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreesClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "LinearSVC",
+        "SVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "GradientBoostingClassifier": 3.25,
+        "ExtraTreesClassifier": 0.0,
+        "RandomForestRegressor": 7.0,
+        "RandomForestClassifier": 3.5,
+        "ExtraTreeClassifier": -5.0,
+        "LogisticRegression": -13.0,
+        "DecisionTreeClassifier": -7.25,
+        "SVC": -15.5,
+        "LinearSVC": -14.25,
+        "KNeighborsClassifier": -17.875
+      },
+      "elapsed_ms": 4902.016272768378,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.8125,
+        "partial_pairs": 16,
+        "coverage_at_1": 0.75,
+        "contradiction_at_1": 1,
+        "ndcg_at_10": 0.762983489377288,
+        "top_misses": {
+          "classifier": "contradicted"
+        },
+        "top_joint_failure": false
+      }
+    }
+  ]
+}

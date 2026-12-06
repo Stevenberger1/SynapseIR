@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "run": "language_model.json",
+      "scenario": "forest-oob",
+      "issues": [
+        "invalid_turn_format"
+      ],
+      "eligible_for_independent_semantic_review": false
+    },
+    {
+      "run": "language_model.json",
+      "scenario": "tree-monotone",
+      "issues": [
+        "invalid_turn_format"
+      ],
+      "eligible_for_independent_semantic_review": false
+    },
+    {
+      "run": "language_model_4b.json",
+      "scenario": "forest-oob",
+      "issues": [
+        "mentions_positive:random forest",
+        "mentions_positive:random forest classifier"
+      ],
+      "eligible_for_independent_semantic_review": false
+    },
+    {
+      "run": "language_model_4b.json",
+      "scenario": "tree-monotone",
+      "issues": [
+        "invalid_turn_format"
+      ],
+      "eligible_for_independent_semantic_review": false
+    },
+    {
+      "run": "language_model_qwen-4b_followup.json",
+      "scenario": "forest-oob",
+      "issues": [],
+      "eligible_for_independent_semantic_review": true
+    },
+    {
+      "run": "language_model_qwen-4b_followup.json",
+      "scenario": "tree-monotone",
+      "issues": [],
+      "eligible_for_independent_semantic_review": true
+    },
+    {
+      "run": "language_model_qwen-4b_followup.json",
+      "scenario": "preload-vector-index",
+      "issues": [],
+      "eligible_for_independent_semantic_review": true
+    },
+    {
+      "run": "language_model_qwen-4b_followup.json",
+      "scenario": "vector-filtered",
+      "issues": [],
+      "eligible_for_independent_semantic_review": true
+    },
+    {
+      "run": "language_model_retry.json",
+      "scenario": "forest-oob",
+      "issues": [
+        "invalid_turn_format"
+      ],
+      "eligible_for_independent_semantic_review": false
+    },
+    {
+      "run": "language_model_retry.json",
+      "scenario": "tree-monotone",
+      "issues": [
+        "invalid_turn_format"
+      ],
+      "eligible_for_independent_semantic_review": false
+    }
+  ]
+}

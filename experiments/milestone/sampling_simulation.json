@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "scenarios": 100,
+  "candidates_per_scenario": 9,
+  "selected_per_scenario": 4,
+  "pool_failures": {
+    "R1": 6,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+  },
+  "ranking_proxy": "Independent seeded uniform scores. No real documents or model training.",
+  "exposure": {
+    "N2": {
+      "R2": 44,
+      "R1": 273,
+      "R4": 45,
+      "R3": 38
+    },
+    "N3": {
+      "R2": 100,
+      "R1": 100,
+      "R4": 100,
+      "R3": 100
+    }
+  }
+}

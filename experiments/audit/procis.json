@@ -1,0 +1,58 @@
+{
+  "archive_bytes_transferred": 601958,
+  "files": {
+    "test.jsonl": 651425,
+    "__MACOSX/._test.jsonl": 276,
+    "dev.jsonl": 16870612,
+    "__MACOSX/._dev.jsonl": 276,
+    "future_dev.jsonl": 13233690,
+    "__MACOSX/._future_dev.jsonl": 220,
+    "train.jsonl": 12380258919,
+    "__MACOSX/._train.jsonl": 220,
+    "collection.jsonl": 3120416477,
+    "__MACOSX/._collection.jsonl": 220
+  },
+  "examples": {
+    "test.jsonl": {
+      "fields": [
+        "post",
+        "thread",
+        "wiki_links",
+        "annotations"
+      ],
+      "rows_sampled": 20
+    },
+    "dev.jsonl": {
+      "fields": [
+        "post",
+        "thread",
+        "wiki_links"
+      ],
+      "rows_sampled": 3
+    },
+    "future_dev.jsonl": {
+      "fields": [
+        "post",
+        "thread",
+        "wiki_links"
+      ],
+      "rows_sampled": 3
+    },
+    "train.jsonl": {
+      "fields": [
+        "post",
+        "thread",
+        "wiki_links"
+      ],
+      "rows_sampled": 3
+    },
+    "collection.jsonl": {
+      "fields": [
+        "id",
+        "contents",
+        "wiki"
+      ],
+      "rows_sampled": 3
+    }
+  }
+}

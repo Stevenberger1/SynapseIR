@@ -1,0 +1,1796 @@
+{
+  "cases": 57,
+  "pairs_per_condition": 114,
+  "changed_pairs": 8,
+  "cases_single_feasible_failure_pattern": 32,
+  "cases_where_selected_failure_masks_differ": 6,
+  "details": [
+    {
+      "case": "2c0078e0e0e4",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "importance"
+      ],
+      "eligible_partial_count": 10,
+      "matched_subsets": 24,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel",
+          "importance"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel",
+          "importance"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "42804615cff0",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "importance",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 5,
+      "matched_subsets": 4,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "b7f1d8790ccb",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "importance"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "importance"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "importance"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "557f87b8db3d",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "importance",
+        "monotone"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "classifier",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "classifier",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "585421d79148",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 10,
+      "matched_subsets": 9,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "fit_parallel",
+          "oob_accuracy"
+        ],
+        [
+          "classifier"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel",
+          "oob_accuracy"
+        ],
+        [
+          "classifier"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "3ac13260a494",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "fit_parallel"
+        ],
+        [
+          "class_weight",
+          "fit_parallel"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "fit_parallel"
+        ],
+        [
+          "class_weight",
+          "fit_parallel"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "b3931b0ea574",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "monotone"
+      ],
+      "eligible_partial_count": 7,
+      "matched_subsets": 21,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "ac086079fdee",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "pruning"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "pruning"
+        ]
+      ],
+      "changed_training_pairs": 1
+    },
+    {
+      "case": "65369c1f3ce1",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 7,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "classifier"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 2
+    },
+    {
+      "case": "9f6797b4a095",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "classifier",
+          "monotone"
+        ],
+        [
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "classifier",
+          "monotone"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 1
+    },
+    {
+      "case": "f1fe2f86de61",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "eligible_partial_count": 5,
+      "matched_subsets": 4,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "d052f889eb83",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "monotone"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 15,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "a53d6479a191",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "sparse_input"
+      ],
+      "eligible_partial_count": 10,
+      "matched_subsets": 24,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "sparse_input"
+        ],
+        [
+          "class_weight"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "sparse_input"
+        ],
+        [
+          "class_weight"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "9724e7f5c712",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "multinomial"
+      ],
+      "eligible_partial_count": 7,
+      "matched_subsets": 10,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "multinomial"
+        ],
+        [
+          "class_weight",
+          "multinomial"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "multinomial"
+        ],
+        [
+          "class_weight",
+          "multinomial"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "3efb7cc3cf76",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "pruning"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 16,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "pruning"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "pruning"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "d0b1048d3f15",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "monotone",
+        "pruning"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "classifier",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "classifier",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "6f4fccf666a5",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "multinomial",
+        "sparse_input"
+      ],
+      "eligible_partial_count": 9,
+      "matched_subsets": 8,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "multinomial"
+        ],
+        [
+          "multinomial",
+          "sparse_input"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "multinomial"
+        ],
+        [
+          "multinomial",
+          "sparse_input"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "1fc6a7febf4e",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "importance"
+      ],
+      "eligible_partial_count": 5,
+      "matched_subsets": 10,
+      "distinct_matched_mask_patterns": 4,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel",
+          "importance"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel",
+          "importance"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "a649054fa735",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "importance",
+        "monotone"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 12,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "importance",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "importance",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "1a3257598c93",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "importance",
+        "pruning"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "ab5027a7682e",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "importance",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 6,
+      "matched_subsets": 5,
+      "distinct_matched_mask_patterns": 3,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "classifier"
+        ],
+        [
+          "class_weight",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "classifier"
+        ],
+        [
+          "importance",
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 1
+    },
+    {
+      "case": "5bf06214cfdb",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "importance",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 2,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "classifier",
+          "monotone"
+        ],
+        [
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "classifier",
+          "monotone"
+        ],
+        [
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "9e939ec06cba",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "importance",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "classifier"
+        ],
+        [
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "db3a1a2e4218",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "importance",
+        "pruning"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "classifier"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "classifier"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "294aba61ee5a",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "importance",
+        "monotone",
+        "pruning"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "classifier",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "classifier",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "5e14ea256464",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 5,
+      "matched_subsets": 4,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "fit_parallel",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight"
+        ],
+        [
+          "class_weight",
+          "fit_parallel",
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "6d24f5ebc823",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 7,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "e46a83b7f1c3",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "fit_parallel",
+          "oob_accuracy"
+        ],
+        [
+          "classifier"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel",
+          "oob_accuracy"
+        ],
+        [
+          "classifier"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "4591c4707835",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "monotone"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 16,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "fit_parallel",
+          "monotone"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "fit_parallel",
+          "monotone"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "48dd6e8680f1",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "pruning"
+      ],
+      "eligible_partial_count": 7,
+      "matched_subsets": 10,
+      "distinct_matched_mask_patterns": 3,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "fit_parallel"
+        ],
+        [
+          "fit_parallel"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel"
+        ],
+        [
+          "class_weight",
+          "pruning"
+        ]
+      ],
+      "changed_training_pairs": 2
+    },
+    {
+      "case": "9caa658995a2",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "monotone",
+        "pruning"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 12,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "monotone",
+          "pruning"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "fit_parallel",
+          "monotone"
+        ],
+        [
+          "fit_parallel",
+          "monotone",
+          "pruning"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "1f6a007d6024",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "eligible_partial_count": 5,
+      "matched_subsets": 4,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "classifier",
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "classifier",
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "d4b0444e0cdd",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "eligible_partial_count": 6,
+      "matched_subsets": 5,
+      "distinct_matched_mask_patterns": 3,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "classifier"
+        ],
+        [
+          "class_weight",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "classifier"
+        ],
+        [
+          "oob_accuracy",
+          "pruning"
+        ]
+      ],
+      "changed_training_pairs": 1
+    },
+    {
+      "case": "0de341bee45d",
+      "domain": "ml",
+      "requirements": [
+        "classifier",
+        "monotone",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 2,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "classifier",
+          "monotone"
+        ],
+        [
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "classifier",
+          "monotone"
+        ],
+        [
+          "monotone",
+          "oob_accuracy"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "4cf53c27a3cb",
+      "domain": "ml",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "monotone",
+        "pruning"
+      ],
+      "eligible_partial_count": 8,
+      "matched_subsets": 16,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "class_weight",
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "monotone",
+          "pruning"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "class_weight",
+          "monotone"
+        ],
+        [
+          "class_weight",
+          "monotone",
+          "pruning"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "7d2ccbe0eb9e",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "empty_index"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "empty_index"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "empty_index"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "4d0e402897e0",
+      "domain": "vector",
+      "requirements": [
+        "ann_hamming",
+        "empty_index"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "empty_index"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "empty_index"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "d92feede4dd8",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "faster_build"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "faster_build"
+        ],
+        [
+          "faster_build"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "faster_build"
+        ],
+        [
+          "faster_build"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "54641901d2db",
+      "domain": "vector",
+      "requirements": [
+        "ann_hamming",
+        "faster_build"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "faster_build"
+        ],
+        [
+          "faster_build"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "faster_build"
+        ],
+        [
+          "faster_build"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "1d7db809e4bb",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "ann_jaccard"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_jaccard"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_jaccard"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "414da0e2dccc",
+      "domain": "vector",
+      "requirements": [
+        "ann_cosine",
+        "ann_hamming",
+        "empty_index"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "ann_cosine",
+          "empty_index"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "ann_cosine",
+          "empty_index"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "0bd757839b29",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "ann_hamming",
+        "empty_index"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 2,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "ann_hamming",
+          "empty_index"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "empty_index"
+        ],
+        [
+          "ann_hamming",
+          "empty_index"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "852fbdbf2494",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "ann_jaccard",
+        "empty_index"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "ann_jaccard",
+          "empty_index"
+        ],
+        [
+          "ann_jaccard",
+          "empty_index"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_jaccard",
+          "empty_index"
+        ],
+        [
+          "ann_jaccard",
+          "empty_index"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "5e2db1c30395",
+      "domain": "vector",
+      "requirements": [
+        "ann_hamming",
+        "ann_jaccard",
+        "empty_index"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "ann_jaccard",
+          "empty_index"
+        ],
+        [
+          "ann_jaccard",
+          "empty_index"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_jaccard",
+          "empty_index"
+        ],
+        [
+          "ann_jaccard",
+          "empty_index"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "d7659fd5b675",
+      "domain": "vector",
+      "requirements": [
+        "ann_cosine",
+        "ann_hamming",
+        "faster_build"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "faster_build"
+        ],
+        [
+          "ann_cosine",
+          "faster_build"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "faster_build"
+        ],
+        [
+          "ann_cosine",
+          "faster_build"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "805dc1193595",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "ann_hamming",
+        "faster_build"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 2,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "ann_hamming",
+          "faster_build"
+        ],
+        [
+          "faster_build"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_hamming",
+          "faster_build"
+        ],
+        [
+          "faster_build"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "3286ac07a3a4",
+      "domain": "vector",
+      "requirements": [
+        "ann_cosine",
+        "ann_half",
+        "ann_jaccard"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_cosine",
+          "ann_jaccard"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_cosine",
+          "ann_jaccard"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "51b0cb5776d4",
+      "domain": "vector",
+      "requirements": [
+        "ann_cosine",
+        "ann_hamming",
+        "ann_jaccard"
+      ],
+      "eligible_partial_count": 2,
+      "matched_subsets": 1,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_cosine",
+          "ann_jaccard"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_cosine",
+          "ann_jaccard"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "544828082ab1",
+      "domain": "vector",
+      "requirements": [
+        "ann_half",
+        "ann_hamming",
+        "ann_jaccard"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 2,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_hamming",
+          "ann_jaccard"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ann_jaccard"
+        ],
+        [
+          "ann_hamming",
+          "ann_jaccard"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "91c8054f3414",
+      "domain": "vector",
+      "requirements": [
+        "cosine_query",
+        "neighbor_query"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "cosine_query"
+        ],
+        [
+          "cosine_query"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "cosine_query"
+        ],
+        [
+          "cosine_query"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "58f8d2feee61",
+      "domain": "vector",
+      "requirements": [
+        "ip_similarity",
+        "neighbor_query"
+      ],
+      "eligible_partial_count": 3,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "ip_similarity"
+        ],
+        [
+          "ip_similarity"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "ip_similarity"
+        ],
+        [
+          "ip_similarity"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "c5b78b727992",
+      "domain": "vector",
+      "requirements": [
+        "neighbor_query",
+        "post_filter"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "post_filter"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "post_filter"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "cd1533bd32a4",
+      "domain": "vector",
+      "requirements": [
+        "auto_scan",
+        "neighbor_query"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "auto_scan"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "auto_scan"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "0cf1b95cb855",
+      "domain": "vector",
+      "requirements": [
+        "neighbor_query",
+        "strict_hnsw"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 6,
+      "distinct_matched_mask_patterns": 2,
+      "n2_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "strict_hnsw"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "strict_hnsw"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "e56aec142d8b",
+      "domain": "vector",
+      "requirements": [
+        "auto_scan",
+        "neighbor_query",
+        "post_filter"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "auto_scan",
+          "post_filter"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "auto_scan",
+          "post_filter"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "92c5db7695a9",
+      "domain": "vector",
+      "requirements": [
+        "neighbor_query",
+        "post_filter",
+        "strict_hnsw"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "post_filter",
+          "strict_hnsw"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "post_filter",
+          "strict_hnsw"
+        ]
+      ],
+      "changed_training_pairs": 0
+    },
+    {
+      "case": "0ac34b46c726",
+      "domain": "vector",
+      "requirements": [
+        "auto_scan",
+        "neighbor_query",
+        "strict_hnsw"
+      ],
+      "eligible_partial_count": 4,
+      "matched_subsets": 3,
+      "distinct_matched_mask_patterns": 1,
+      "n2_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "auto_scan",
+          "strict_hnsw"
+        ]
+      ],
+      "n3_failure_masks": [
+        [
+          "neighbor_query"
+        ],
+        [
+          "auto_scan",
+          "strict_hnsw"
+        ]
+      ],
+      "changed_training_pairs": 0
+    }
+  ]
+}

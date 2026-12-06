@@ -1,0 +1,154 @@
+# SynapseIR
+
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest milestone expands the provisional corpus, compares four matched Qwen adapters against the pretrained ranker, and tests ways of presenting the same conversation. [Qwen research results](reports/qwen_research.md) · [Data and evidence milestone](reports/next_milestone.md) · [First controlled training results](reports/synapseir_milestone.md)
+
+## Local storage
+
+Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.
+
+## Reproduce the Qwen research milestone
+
+The first data build uses the checked-in source snapshots and manifests. Pass `--acquire` to refetch the pinned Redis and PostgreSQL sources. Reviewed labels, a frozen final test, and machine-annotated development results have different status. See the [review protocol](reports/next_milestone_review_protocol.md) and [blind training packet](data/qwen_milestone/review_packet.json).
+
+```text
+python -m src.qwen_dataset
+python -m scripts.procis_milestone
+python -m scripts.prepare_procis_augmentation
+python -m scripts.prepare_procis_learning
+```
+
+Run each model command with one visible CUDA GPU and pinned model caches. Keep a distinct `--tag` when repeating a run or changing its settings. Keep the corresponding `mining-<tag>.json` alongside any new tag used for training, or let the trainer reuse the original mined pool. Reproduce the primary study with the default seed, two examples per update and 42 updates per arm.
+
+```text
+timeout --kill-after=4s 65s python -m src.qwen_research mine
+timeout --kill-after=4s 65s python -m src.qwen_research inference --presentations multiparty consolidated single_speaker
+timeout --kill-after=4s 65s python -m src.qwen_research inference --presentations noisy decomposition
+for arm in Q1 Q2 Q3 Q4; do
+  timeout --kill-after=4s 90s python -m src.qwen_research train --arms "$arm"
+done
+timeout --kill-after=4s 70s python -m src.qwen_research train --arms Q1 --size 50 --tag nested-50
+timeout --kill-after=4s 90s python -m src.qwen_research train --arms Q4 --seed 7 --tag seed-7 --combine
+timeout --kill-after=4s 90s python -m src.qwen_research_baselines prompted
+timeout --kill-after=4s 50s python -m src.qwen_research_baselines nli
+timeout --kill-after=4s 80s python -m src.procis_learning
+timeout --kill-after=4s 80s python -m src.encoder_learning
+python -m scripts.summarize_qwen_research
+python -m scripts.audit_qwen_retrieval
+python -m scripts.plot_qwen_learning
+python -m unittest discover -s tests -v
+```
+
+The open-index audit expects the 12,000-section input from the previous milestone. Plotting requires Matplotlib. The public release includes source snapshots with attribution, derived metrics, and predictions. Historical sample payloads from third-party benchmark audits and raw adapter files are held locally.
+
+## Reproduce the data and evidence diagnostics
+
+Run acquisition and lightweight checks with Python 3.11 or newer. Run the Parquet expansion and model commands on the university worker using the pinned snapshot and a single visible GPU for CUDA jobs.
+
+```text
+python -m scripts.acquire_within_domain
+python -m src.within_domain
+python -m src.capability_review
+python -m scripts.expand_devbase <parquet-directory>
+python -m scripts.next_mining
+timeout --kill-after=5s 85s python -m src.context_experiment qwen
+timeout --kill-after=5s 55s python -m src.context_experiment qwen-wide
+timeout --kill-after=5s 30s python -m src.context_experiment encoder
+timeout --kill-after=5s 33s python -m src.capability_review --independent-nli --device cuda
+timeout --kill-after=5s 29s python -m src.within_domain --score-checkpoints
+python -m scripts.audit_qwen_failures
+python -m scripts.plot_next_training
+python -m unittest discover -s tests -v
+```
+
+The blind review and final split process is in the [independent review protocol](reports/next_milestone_review_protocol.md). The proposal queue contains unassigned, unjudged candidate sets. The within-domain adapter diagnostic expects the checked weights from the first training run under `data/raw/milestone_adapters/`.
+
+## Run the first controlled experiment
+
+Use Python 3.11 or newer for acquisition and dataset construction. Run the Dev Knowledge Base processing and model commands on the university worker. The pinned Dev Knowledge Base Parquet files go in a worker-local directory as `train.parquet` and `test.parquet`. Their dataset revision is in [source configuration](configs/sources.json). Raw sources and adapter weights live under `data/raw/`.
+
+```text
+python -m scripts.acquire_workloads
+python -m src.milestone
+python -m scripts.extract_devbase <parquet-directory>
+python -m scripts.milestone_retrieval
+python -m scripts.multiconir_sample
+python -m scripts.sampling_simulation
+python -m scripts.procis_milestone
+python -m scripts.prepare_procis_augmentation
+```
+
+Use the previously verified CUDA container or [GPU dependency pins](requirements-gpu.txt). Expose a single GPU and cache the pinned models on worker storage. The time limits below are Linux worker commands after putting the repository in the working directory. The ProCIS, Dev Knowledge Base and NLI steps are CPU jobs.
+
+```text
+timeout --kill-after=5s 36s python -m src.milestone_models bge
+timeout --kill-after=5s 36s python -m src.milestone_models qwen-reranker
+timeout --kill-after=5s 100s python -m src.milestone_models deberta --steps 38 --pairs-per-step 3
+timeout --kill-after=5s 35s python -m src.milestone_models deberta --verify-adapters
+timeout --kill-after=5s 72s python -m src.milestone_models qwen-4b --limit-dev 10 --generate-dialogues 4
+python -m src.milestone_dialogue_audit
+python -m unittest discover -s tests -v
+```
+
+Technical results are under `experiments/milestone/`. The generated training and development scenarios are provisional. The [blind review packet](data/milestone/review_packet.json) contains unlabeled candidate documents, and the [split manifest](data/milestone/splits.json) reserves a separate, currently empty final test partition.
+
+## Initial CollectiveIR verification
+
+In the initial seed, the corrected sampler changed selections for fully judged FreshStack pools, and the small technical seed still had identical coverage-aware and balanced selections. See the [review response](reports/review_response.md) and [follow-up verification](reports/follow_up_verification.md).
+
+## Reproduce the lightweight pipeline
+
+Python 3.11 or newer runs the corpus builder, lexical baseline and unit tests. Run these commands from the repository root.
+
+```text
+python scripts/build_corpus.py
+python -m src.pilot
+python -m unittest discover -s tests -v
+python -m pip install -r requirements-audit.txt
+python scripts/audit.py devbase
+python scripts/audit.py freshstack
+python scripts/audit.py procis
+python -m scripts.mining_feasibility
+```
+
+The corpus builder fetches selected source files at the revisions in `configs/sources.json`. The Dev Knowledge Base and FreshStack corpus samples use viewer endpoints, while the FreshStack query files use pinned Parquet URLs. The ProCIS audit uses seekable HTTP range reads and enforces a download budget. The full Dev Knowledge Base audit uses `python -m scripts.devbase_census <parquet-directory>` with the pinned train and test files renamed to `train.parquet` and `test.parquet`. Run that census on the university worker.
+
+## Reproduce the GPU verification
+
+The tested environment was a single RTX 3080 on `dsiofir01` through `dsihead`. Use Python 3.12 with [the GPU dependency pins](requirements-gpu.txt) or the existing container identified in the compute report. Expose a single GPU and keep Hugging Face caches on worker storage. Use a time limit for each verification process. Current outputs go to `experiments/revised/`. The initial work remains in `experiments/pilot/` with its original configuration snapshots.
+
+```text
+python -m src.lora_smoke deberta
+python -m src.lora_smoke qwen-reranker --steps 12
+python -m src.language_model --scenarios 2 --rank
+python -m src.language_model --model qwen-4b --scenarios 2 --rank
+python -m src.pretrained qwen-reranker --max-scenarios 2 --max-input 1024 --oracle --generated --tag decomposition
+python -m src.label_audit --limit 36
+python -m scripts.token_budget_audit
+python -m scripts.audit_generated_dialogues
+```
+
+Rerankers use the candidates emitted by the lexical run. The oracle receives separately written canonical requirements, and the generated stage scores the extracted subqueries against the same pool. The LoRA checks repeat a single classified pair and verify checkpoint reload. See the result files for truncation, model revisions and measured updates.
+
+Use `--generated-from` with the revised reranker to select a new extraction artifact. Without that option, `--generated` uses the saved extraction from the original comparison.
+
+For the four-case dialogue and binary-score check, run:
+
+```text
+python -m src.language_model --model qwen-4b --scenarios 4 --scenario forest-oob --scenario tree-monotone --scenario preload-vector-index --scenario vector-filtered --skip-search --rank --rank-scenarios 1
+```
+
+## Read the results
+
+| Report | Contents |
+|---|---|
+| [Review response and revised results](reports/review_response.md) | Changes, new measurements and answers to the 18 initialization questions |
+| [Decision log](reports/decision_log.md) | Recommendation, evidence, trade-offs and next milestone |
+| [Corpus audit](reports/corpus_audit.md) | Dev Knowledge Base, FreshStack, ProCIS and evidence retention |
+| [Initial pilot results](reports/pilot_results.md) | Original nine-case baseline, retained for provenance |
+| [Literature review](reports/literature_review.md) | Overlapping methods and the remaining research question |
+| [Data methodology](reports/data_methodology.md) | Label definitions, evidence, scenarios and review protocol |
+| [Model comparison](reports/model_comparison.md) | Checkpoints, context limits, interfaces and status |
+| [Compute feasibility](reports/compute_feasibility.md) | Hardware, versions, peak memory and runtime |
+| [Course requirements](reports/course_requirements.md) | Course alignment and outstanding qualifications |
+
+The [corpus manifest](data/manifests/corpus.json) records each document's source, revision, license and content hash. The [split manifest](data/manifests/splits.json) assigns all seed data to development. The [review packet](data/processed/human_review.json) supplies unlabeled candidates and requirement text for independent annotation.

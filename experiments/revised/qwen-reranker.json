@@ -1,0 +1,284 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 36,
+  "batch_size": 2,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.8.0",
+  "load_seconds": 7.518565086182207,
+  "index_seconds": 0,
+  "max_input_tokens": 4096,
+  "truncated_inputs": 0,
+  "inputs_sha256": {
+    "configs/pilot.json": "4d2bda5786231675355714c7a44a76aa71b2e17ce0d3d6840446769b2ce8eab2",
+    "configs/coverage.json": "4107c98c4be3113033411600f6e0522d6dc96f9c6c8b8f14b381bf6a9590e8c8",
+    "experiments/revised/candidates.json": "2ef5f1bbe1fd9ce32bbfed2ab288eb6b0ac42cc93579010a94436d608097b8d5"
+  },
+  "peak_allocated_mib": 1414.82470703125,
+  "peak_reserved_mib": 1556.0,
+  "metrics": [
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenarios": 5,
+      "full_at_1": 0.5,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.3125,
+      "recall_at_3": 0.6875,
+      "recall_at_5": 0.875,
+      "partial_accuracy": 0.765625,
+      "coverage_at_1": 0.7666666666666666,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.8424773227296803,
+      "mean_ms": 1724.4935940019786,
+      "top_misses": {
+        "fit_parallel:unknown": 1,
+        "oob_accuracy:unknown": 1,
+        "empty_index:unknown": 1,
+        "ann_cosine:unknown": 1
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "ExtraTreesClassifier",
+        "LogisticRegression",
+        "LinearSVC",
+        "SVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "GradientBoostingClassifier": -0.703125,
+        "ExtraTreesClassifier": -2.3515625,
+        "RandomForestRegressor": -2.28125,
+        "RandomForestClassifier": -2.2578125,
+        "ExtraTreeClassifier": -2.046875,
+        "LogisticRegression": -2.859375,
+        "DecisionTreeClassifier": -0.0390625,
+        "SVC": -3.953125,
+        "LinearSVC": -3.203125,
+        "KNeighborsClassifier": -4.3984375
+      },
+      "elapsed_ms": 1981.9367555901408,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.5,
+        "partial_accuracy": 0.5625,
+        "partial_pairs": 16,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5905080382634973,
+        "top_misses": {
+          "fit_parallel": "unknown",
+          "oob_accuracy": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "GradientBoostingClassifier",
+        "LogisticRegression",
+        "GaussianNB",
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "SVC": -4.03125,
+        "GradientBoostingClassifier": 0.4921875,
+        "LinearSVC": -4.7265625,
+        "ExtraTreeClassifier": 2.328125,
+        "LogisticRegression": -1.265625,
+        "ExtraTreesClassifier": 1.4765625,
+        "RandomForestClassifier": 2.109375,
+        "DecisionTreeClassifier": 2.7265625,
+        "GaussianNB": -3.5546875,
+        "KNeighborsClassifier": -5.5390625
+      },
+      "elapsed_ms": 1574.0117724053562,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.75,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 24,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9992324761702861,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "preload-vector-index",
+      "ranking": [
+        "pg-half-precision-indexing",
+        "pg-hnsw",
+        "pg-ivfflat",
+        "SVC",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "ExtraTreesClassifier",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "pg-hnsw": 1.6484375,
+        "KNeighborsClassifier": -7.83984375,
+        "SVC": -5.6484375,
+        "DecisionTreeClassifier": -6.921875,
+        "pg-ivfflat": -0.90625,
+        "pg-half-precision-indexing": 3.859375,
+        "ExtraTreesClassifier": -7.796875,
+        "RandomForestClassifier": -6.8671875,
+        "ExtraTreeClassifier": -6.15625,
+        "RandomForestRegressor": -7.10546875
+      },
+      "elapsed_ms": 1219.978075940162,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6878681805565939,
+        "top_misses": {
+          "empty_index": "unknown",
+          "ann_cosine": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "solver-saga-elastic",
+      "ranking": [
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "ExtraTreesClassifier",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "LogisticRegression": 3.5625,
+        "SVC": -2.875,
+        "LinearSVC": -2.7578125,
+        "RandomForestRegressor": -4.4296875,
+        "KNeighborsClassifier": -5.6171875,
+        "RandomForestClassifier": -4.3203125,
+        "ExtraTreesClassifier": -5.5078125,
+        "DecisionTreeClassifier": -4.1953125,
+        "GradientBoostingClassifier": -1.828125,
+        "MultinomialNB": -4.125
+      },
+      "elapsed_ms": 1925.1060890965164,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 8,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9829879004869488,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "solver-lbfgs-elastic",
+      "ranking": [
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "KNeighborsClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "scores": {
+        "LogisticRegression": 4.03125,
+        "SVC": -2.515625,
+        "LinearSVC": -2.5078125,
+        "RandomForestRegressor": -4.484375,
+        "KNeighborsClassifier": -5.4765625,
+        "RandomForestClassifier": -4.2109375,
+        "ExtraTreesClassifier": -5.640625,
+        "DecisionTreeClassifier": -4.2109375,
+        "GradientBoostingClassifier": -1.859375,
+        "MultinomialNB": -4.1015625
+      },
+      "elapsed_ms": 1921.4352769777179,
+      "metrics": {
+        "known_positives": 0,
+        "full_at_1": null,
+        "full_hit_at_5": null,
+        "candidate_recall": null,
+        "recall_at_1": null,
+        "recall_at_3": null,
+        "recall_at_5": null,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9517900181710754,
+        "top_misses": {},
+        "top_joint_failure": true
+      }
+    }
+  ],
+  "direct_queries_per_second": 0.5798803796535603
+}

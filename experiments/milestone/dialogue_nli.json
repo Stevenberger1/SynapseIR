@@ -1,0 +1,201 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "counts": {
+    "template:entailment": 8,
+    "generated:entailment": 6,
+    "generated:neutral": 1,
+    "generated:contradiction": 1
+  },
+  "method": "Independent model screening, including rejected dialogues. Requires independent human review.",
+  "results": [
+    {
+      "scenario": "b3eb1e6b80b9",
+      "automatic_issues": [
+        "mentions_positive:deployment"
+      ],
+      "nli": [
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to keep a specified number of interchangeable service pods running.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9970703125,
+            "neutral": 0.0020160675048828125,
+            "contradiction": 0.0008950233459472656
+          }
+        },
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to roll out workload updates gradually.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9970703125,
+            "neutral": 0.002162933349609375,
+            "contradiction": 0.0007333755493164062
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to keep a specified number of interchangeable service pods running.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.99560546875,
+            "neutral": 0.0038738250732421875,
+            "contradiction": 0.0007410049438476562
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to roll out workload updates gradually.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.87158203125,
+            "neutral": 0.12066650390625,
+            "contradiction": 0.007843017578125
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "856000aa22c1",
+      "automatic_issues": [],
+      "nli": [
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to maintain a stable, unique network identity per replica.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.99609375,
+            "neutral": 0.0031490325927734375,
+            "contradiction": 0.0007982254028320312
+          }
+        },
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to keep persistent storage attached to each replica across replacement.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.99755859375,
+            "neutral": 0.0019140243530273438,
+            "contradiction": 0.0006451606750488281
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to maintain a stable, unique network identity per replica.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.998046875,
+            "neutral": 0.001007080078125,
+            "contradiction": 0.0008754730224609375
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to keep persistent storage attached to each replica across replacement.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.998046875,
+            "neutral": 0.0012712478637695312,
+            "contradiction": 0.0008063316345214844
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "02ddfcfaf92e",
+      "automatic_issues": [
+        "mentions_positive:daemon set"
+      ],
+      "nli": [
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to run one pod on each eligible node.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.99658203125,
+            "neutral": 0.002384185791015625,
+            "contradiction": 0.0011243820190429688
+          }
+        },
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to automatically start a pod when an eligible node joins.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.99560546875,
+            "neutral": 0.0026683807373046875,
+            "contradiction": 0.0016031265258789062
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to run one pod on each eligible node.",
+          "label": "neutral",
+          "scores": {
+            "entailment": 0.00257110595703125,
+            "neutral": 0.92822265625,
+            "contradiction": 0.06927490234375
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to automatically start a pod when an eligible node joins.",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.04522705078125,
+            "neutral": 0.41015625,
+            "contradiction": 0.54443359375
+          }
+        }
+      ]
+    },
+    {
+      "scenario": "9373db3c3ccb",
+      "automatic_issues": [],
+      "nli": [
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to stop when the requested number of pods succeed.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.998046875,
+            "neutral": 0.0012912750244140625,
+            "contradiction": 0.0007905960083007812
+          }
+        },
+        {
+          "version": "template",
+          "hypothesis": "The participants require the solution to retry pod execution after a failure until the target is met.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.998046875,
+            "neutral": 0.0011892318725585938,
+            "contradiction": 0.0006594657897949219
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to stop when the requested number of pods succeed.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.8291015625,
+            "neutral": 0.08685302734375,
+            "contradiction": 0.083984375
+          }
+        },
+        {
+          "version": "generated",
+          "hypothesis": "The participants require the solution to retry pod execution after a failure until the target is met.",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.8466796875,
+            "neutral": 0.06097412109375,
+            "contradiction": 0.09234619140625
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "scikit_learn": [
+    ["Train a tabular classifier for a batch pipeline.", "Handle sparse input.", "Accept per-class weights.", "Train in parallel.", "Expose built-in feature importance.", "Stop training based on held-out performance."],
+    ["Choose and evaluate a cross-validation strategy for grouped observations.", "Keep observations from each group together.", "Stratify label proportions.", "Support repeated evaluation.", "Use reproducible random seeds.", "Handle imbalanced labels."]
+  ],
+  "postgresql": [
+    ["Keep reporting queries fast on a changing PostgreSQL table.", "Support range filtering.", "Keep results in index order.", "Create the index without blocking writes.", "Index only a subset of rows.", "Return selected columns from the index."],
+    ["Maintain a PostgreSQL table that receives frequent writes.", "Clean up dead tuples.", "Track planner statistics.", "Avoid unnecessarily blocking concurrent access.", "Allow per-table tuning.", "Expose progress information."]
+  ],
+  "redis": [
+    ["Design a bounded Redis cache for a shared service.", "Set an expiration per key.", "Set a memory limit.", "Prefer evicting least-recently-used entries.", "Preserve keys without expiration.", "Inspect cache hit and miss counts."],
+    ["Consume event records asynchronously from Redis.", "Track pending messages.", "Acknowledge completed work.", "Reclaim work from inactive consumers.", "Limit retained history.", "Read new records in batches."]
+  ],
+  "qdrant": [
+    ["Serve nearest-neighbor retrieval over a collection of embeddings.", "Filter results by payload fields.", "Use cosine similarity.", "Improve memory consumption through quantization.", "Support dense and sparse vectors.", "Tune search accuracy or latency."],
+    ["Operate a Qdrant collection during data growth.", "Adjust optimizer behavior.", "Restore collection data from a snapshot.", "Support replication.", "Control shard placement.", "Monitor cluster and indexing activity."]
+  ],
+  "kubernetes": [
+    ["Operate a Kubernetes workload with changing traffic.", "Set CPU and memory requests.", "Scale automatically from metrics.", "Wait for readiness before receiving traffic.", "Limit concurrent disruption.", "Roll back a release."],
+    ["Run recurring work with Kubernetes.", "Schedule execution in a named time zone.", "Prevent overlapping executions.", "Retry transient failures.", "Record recent run history.", "Clean up completed jobs."]
+  ],
+  "transformers": [
+    ["Run Transformers inference under a memory budget.", "Batch differently sized inputs.", "Choose a supported low-precision format.", "Reuse an attention cache.", "Limit generated length.", "Stream outputs while decoding."],
+    ["Train or adapt a Transformers checkpoint reproducibly.", "Accumulate gradients.", "Save checkpoints periodically.", "Resume interrupted training.", "Run evaluation on a schedule.", "Use memory-saving gradient checkpointing."]
+  ]
+}

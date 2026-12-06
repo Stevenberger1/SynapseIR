@@ -1,0 +1,80 @@
+{
+  "seed": 36,
+  "pool_size": 10,
+  "negative_count": 2,
+  "scenarios": [
+    {
+      "id": "forest-oob",
+      "domain": "ml",
+      "strategy": "document_first",
+      "topic": "We need to choose a scikit-learn classifier for structured telemetry.",
+      "requires": ["importance", "fit_parallel", "oob_accuracy"],
+      "messages": ["Ops wants a built-in impurity-based feature importance vector.", "The fit itself has to use more than one worker.", "Can we estimate a generalization score from out-of-bag samples?"]
+    },
+    {
+      "id": "tree-monotone",
+      "domain": "ml",
+      "strategy": "task_first",
+      "topic": "We are picking a scikit-learn classifier for complete binary tabular data.",
+      "requires": ["importance", "monotone", "class_weight"],
+      "messages": ["We need a score for feature importance straight from the model.", "For one field the positive-class probability must be monotone.", "I need to pass my own per-class weights."]
+    },
+    {
+      "id": "sparse-linear",
+      "domain": "ml",
+      "strategy": "document_first",
+      "topic": "Our scikit-learn linear classifier has to work with many term-count features.",
+      "requires": ["sparse_csr", "multinomial", "class_weight"],
+      "messages": ["The design matrix arrives as CSR, and we need to keep it sparse.", "We need a multinomial loss for the multiclass problem.", "Different classes need different user-assigned weights."]
+    },
+    {
+      "id": "forest-prune",
+      "domain": "ml",
+      "strategy": "document_first",
+      "topic": "We need a scikit-learn classifier for a noisy small tabular dataset.",
+      "requires": ["importance", "pruning"],
+      "messages": ["The fitted classifier should expose impurity-based feature importances.", "I want a minimal cost-complexity pruning parameter."]
+    },
+    {
+      "id": "preload-vector-index",
+      "domain": "vector",
+      "strategy": "task_first",
+      "topic": "We need a pgvector approximate index for a new deployment.",
+      "requires": ["empty_index", "ann_cosine", "ann_half"],
+      "messages": ["Let's create the index before loading anything.", "The application ranks neighbors by cosine distance.", "We need half-precision vector support in the index."]
+    },
+    {
+      "id": "binary-ann",
+      "domain": "vector",
+      "strategy": "document_first",
+      "topic": "We're indexing bit signatures in pgvector.",
+      "requires": ["ann_hamming", "ann_jaccard"],
+      "messages": ["One service requires approximate Hamming search.", "The same index family needs to offer a Jaccard operator class, with a separate physical index if required."]
+    },
+    {
+      "id": "vector-distance",
+      "domain": "vector",
+      "strategy": "document_first",
+      "topic": "We're writing pgvector SQL for a floating-point embedding service.",
+      "requires": ["cosine_query", "ip_similarity", "neighbor_query"],
+      "messages": ["Show me how to compute cosine similarity from the distance operator.", "We need to turn the inner-product distance operator into an ordinary inner-product score.", "We also need SQL for nearest neighbors with a limit."]
+    },
+    {
+      "id": "vector-filtered",
+      "domain": "vector",
+      "strategy": "task_first",
+      "topic": "A category filter is reducing pgvector approximate nearest-neighbor result counts.",
+      "requires": ["post_filter", "auto_scan", "strict_hnsw"],
+      "messages": ["We need a doc explaining when the filter is applied relative to the ANN scan.", "I want the scan to keep searching automatically for enough hits.", "Can the HNSW scan return rows in exact distance order?"]
+    },
+    {
+      "id": "preload-vector-index-counterfactual",
+      "parent": "preload-vector-index",
+      "domain": "vector",
+      "strategy": "task_first",
+      "topic": "We need a pgvector approximate index for a new deployment.",
+      "requires": ["faster_build", "ann_cosine", "ann_half"],
+      "messages": ["We'll load data first. I want the option documented as faster to build than HNSW.", "The application ranks neighbors by cosine distance.", "We need half-precision vector support in the index."]
+    }
+  ]
+}

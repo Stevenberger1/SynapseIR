@@ -1,0 +1,1943 @@
+{
+  "documents": {
+    "BaggingClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+    "DecisionTreeClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L704",
+    "ExtraTreeClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L1453",
+    "ExtraTreesClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942",
+    "GaussianNB": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/naive_bayes.py#L151",
+    "GradientBoostingClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+    "KNeighborsClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neighbors/_classification.py#L40",
+    "LinearSVC": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L35",
+    "LogisticRegression": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/linear_model/_logistic.py#L829",
+    "MultinomialNB": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/naive_bayes.py#L779",
+    "RandomForestClassifier": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+    "RandomForestRegressor": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1571",
+    "SVC": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L614",
+    "pg-binary-quantization": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-quantization",
+    "pg-binary-vectors": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+    "pg-filtering": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#filtering",
+    "pg-half-precision-indexing": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+    "pg-half-precision-vectors": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-vectors",
+    "pg-hnsw": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+    "pg-hybrid-search": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hybrid-search",
+    "pg-indexing-subvectors": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#indexing-subvectors",
+    "pg-iterative-index-scans": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#iterative-index-scans",
+    "pg-ivfflat": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#ivfflat",
+    "pg-querying": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#querying",
+    "pg-sparse-vectors": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors",
+    "pg17-brin": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+    "pg17-btree": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+    "pg17-gin": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+    "pg17-gist": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+    "pg17-hash": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+    "pg17-spgist": "https://github.com/postgres/postgres/blob/d7ec59a63d745ba74fba0e280bbf85dc6d1caa3e/doc/src/sgml/indices.sgml",
+    "redis-xack": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xack.md",
+    "redis-xadd": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xadd.md",
+    "redis-xautoclaim": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xautoclaim.md",
+    "redis-xpending": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xpending.md",
+    "redis-xrange": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrange.md",
+    "redis-xread": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xread.md",
+    "redis-xreadgroup": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xreadgroup.md",
+    "redis-xrevrange": "https://github.com/redis/redis-doc/blob/1044224477fceacc5af56a636b0a7495d19e533c/commands/xrevrange.md"
+  },
+  "requirements": {
+    "classifier": "Predict discrete class labels with a classifier.",
+    "importance": "Expose impurity-based feature importances on the fitted classifier.",
+    "random_state": "Allow setting a random seed for repeatable training.",
+    "missing": "Support missing feature values natively.",
+    "categories": "Specify categorical input features.",
+    "weights": "Permit user-specified weights for classes.",
+    "early": "Stop training early based on held-out validation performance.",
+    "warm": "Reuse the previous fitted solution in a subsequent fit.",
+    "layers": "Specify the widths of the hidden layers.",
+    "fit_parallel": "Allow fitting across multiple workers.",
+    "oob_accuracy": "Estimate a generalization score from out-of-bag samples.",
+    "monotone": "Constrain the binary positive-class probability monotonically for a feature.",
+    "class_weight": "Accept user-specified weights per class.",
+    "sparse_input": "Accept sparse feature input for fitting.",
+    "multinomial": "Optimize a native multinomial multiclass loss.",
+    "pruning": "Expose minimal cost-complexity pruning.",
+    "empty_index": "Recommend building a usable approximate index before loading rows.",
+    "faster_build": "Document faster approximate-index builds than HNSW.",
+    "ann_cosine": "Provide an approximate index for cosine distance.",
+    "ann_half": "Provide approximate indexing for half-precision vectors.",
+    "ann_hamming": "Offer an approximate Hamming index over bit signatures.",
+    "ann_jaccard": "Offer an approximate Jaccard index over bit signatures.",
+    "cosine_query": "Explain how to derive cosine similarity from cosine distance.",
+    "ip_similarity": "Explain how to recover a positive inner product from the distance operator.",
+    "neighbor_query": "Provide a limited nearest-neighbor query over floating-point vectors.",
+    "post_filter": "Document that filtering is applied after the approximate index scan.",
+    "auto_scan": "Automatically continue approximate index scanning for additional filtered hits.",
+    "strict_hnsw": "Allow strict distance ordering in iterative HNSW scans.",
+    "elastic_net": "Support Elastic Net regularization.",
+    "solver_lbfgs": "Use the L-BFGS solver for fitting the same model.",
+    "solver_saga": "Use the SAGA solver for fitting the same model.",
+    "replicas": "Keep a specified number of interchangeable service pods running.",
+    "rollout": "Roll out workload updates gradually.",
+    "rollback": "Return the workload to a specified earlier revision.",
+    "surge": "Configure the maximum number of extra pods allowed during updates.",
+    "identity": "Maintain a stable, unique network identity per replica.",
+    "persistent": "Keep persistent storage attached to each replica across replacement.",
+    "ordered": "Deploy and scale replicas in a defined order.",
+    "every_node": "Run one pod on each eligible node.",
+    "join_node": "Automatically start a pod when an eligible node joins.",
+    "leave_node": "Clean up the pod when its node leaves the cluster.",
+    "batch_finish": "Stop when the requested number of pods succeed.",
+    "batch_retry": "Retry pod execution after a failure until the target is met.",
+    "batch_parallel": "Run multiple batch pods concurrently.",
+    "schedule": "Start the task on a recurring schedule.",
+    "timezone": "Configure the time zone used to interpret the schedule.",
+    "forbid_overlap": "Skip a scheduled invocation while the last run is active.",
+    "pg_equality": "Index simple equality comparisons on scalar data.",
+    "pg_range": "Use an index for ordinary less-than and greater-than range comparisons.",
+    "pg_sorted": "Retrieve rows in sorted order via the index.",
+    "pg_left_prefix": "Use an index for a text pattern anchored at the beginning.",
+    "pg_brin_summary": "Summarize consecutive physical block ranges when values follow row order.",
+    "pg_null": "Use the index to search for null indexed column values.",
+    "redis_block": "Wait for work when no new stream items are available.",
+    "redis_multiple_streams": "Read more than one stream in a single command.",
+    "redis_count": "Bound the number of returned or claimed entries for an operation.",
+    "redis_consumer_group": "Read stream events in the context of a named consumer group.",
+    "redis_pending": "Inspect or track entries pending acknowledgment in a consumer group.",
+    "redis_ack": "Document explicit acknowledgment that removes a pending entry.",
+    "redis_bounded_id": "Query stream entries or pending records within an ID range.",
+    "redis_reverse": "Read the ID range starting at the highest ID.",
+    "redis_claim": "Transfer an idle pending message to a different consumer."
+  },
+  "cases": [
+    {
+      "id": "2c0078e0e0e4",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nLior: We need this capability. Allow fitting across multiple workers.\nAmir: For my part, this is essential. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "importance"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "42804615cff0",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: Please include this. Predict discrete class labels with a classifier.\nDana: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nNoa: We need this capability. Estimate a generalization score from out-of-bag samples.",
+      "requirements": [
+        "classifier",
+        "importance",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "b7f1d8790ccb",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: We need this capability. Accept user-specified weights per class.\nNoa: Please include this. Expose impurity-based feature importances on the fitted classifier.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "importance"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "557f87b8db3d",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nLior: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nMaya: We need this capability. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "importance",
+        "monotone"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "585421d79148",
+      "dialogue": "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: We need this capability. Estimate a generalization score from out-of-bag samples.\nNoa: For my part, this is essential. Allow fitting across multiple workers.\nLior: We need this capability. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "3ac13260a494",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "b3931b0ea574",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: Please include this. Constrain the binary positive-class probability monotonically for a feature.\nDana: Please include this. Allow fitting across multiple workers.\nLior: Please include this. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "monotone"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "ac086079fdee",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: We need this capability. Predict discrete class labels with a classifier.\nLior: Please include this. Allow fitting across multiple workers.\nDana: Please include this. Expose minimal cost-complexity pruning.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "65369c1f3ce1",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Estimate a generalization score from out-of-bag samples.\nNoa: Please include this. Predict discrete class labels with a classifier.\nDana: Please include this. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "9f6797b4a095",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: For my part, this is essential. Estimate a generalization score from out-of-bag samples.\nMaya: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: Please include this. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "f1fe2f86de61",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Predict discrete class labels with a classifier.\nAmir: Please include this. Estimate a generalization score from out-of-bag samples.\nNoa: We need this capability. Expose minimal cost-complexity pruning.",
+      "requirements": [
+        "classifier",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "d052f889eb83",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: Please include this. Constrain the binary positive-class probability monotonically for a feature.\nNoa: For my part, this is essential. Predict discrete class labels with a classifier.\nLior: We need this capability. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "monotone"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "a53d6479a191",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: We need this capability. Accept sparse feature input for fitting.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: We need this capability. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "sparse_input"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "9724e7f5c712",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: Please include this. Optimize a native multinomial multiclass loss.\nMaya: Please include this. Accept user-specified weights per class.\nAmir: For my part, this is essential. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "multinomial"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "3efb7cc3cf76",
+      "dialogue": "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: We need this capability. Predict discrete class labels with a classifier.\nNoa: For my part, this is essential. Accept user-specified weights per class.\nDana: Please include this. Expose minimal cost-complexity pruning.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "d0b1048d3f15",
+      "dialogue": "Amir: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: Please include this. Predict discrete class labels with a classifier.\nMaya: We need this capability. Constrain the binary positive-class probability monotonically for a feature.\nLior: For my part, this is essential. Expose minimal cost-complexity pruning.",
+      "requirements": [
+        "classifier",
+        "monotone",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "6f4fccf666a5",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: Please include this. Optimize a native multinomial multiclass loss.\nMaya: We need this capability. Predict discrete class labels with a classifier.\nAmir: For my part, this is essential. Accept sparse feature input for fitting.",
+      "requirements": [
+        "classifier",
+        "multinomial",
+        "sparse_input"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "1fc6a7febf4e",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: Please include this. Accept user-specified weights per class.\nMaya: Please include this. Allow fitting across multiple workers.\nNoa: For my part, this is essential. Expose impurity-based feature importances on the fitted classifier.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "importance"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "a649054fa735",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: For my part, this is essential. Allow fitting across multiple workers.\nNoa: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: Please include this. Predict discrete class labels with a classifier.\nMaya: Please include this. Expose impurity-based feature importances on the fitted classifier.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "importance",
+        "monotone"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "1a3257598c93",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Allow fitting across multiple workers.\nNoa: For my part, this is essential. Expose impurity-based feature importances on the fitted classifier.\nDana: We need this capability. Expose minimal cost-complexity pruning.\nAmir: We need this capability. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "importance",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "ab5027a7682e",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: Please include this. Estimate a generalization score from out-of-bag samples.\nAmir: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nNoa: For my part, this is essential. Predict discrete class labels with a classifier.\nMaya: For my part, this is essential. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "importance",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "5bf06214cfdb",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: For my part, this is essential. Estimate a generalization score from out-of-bag samples.\nNoa: We need this capability. Constrain the binary positive-class probability monotonically for a feature.\nLior: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nAmir: We need this capability. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "classifier",
+        "importance",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "9e939ec06cba",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: We need this capability. Expose minimal cost-complexity pruning.\nLior: We need this capability. Estimate a generalization score from out-of-bag samples.\nMaya: Please include this. Predict discrete class labels with a classifier.\nDana: We need this capability. Expose impurity-based feature importances on the fitted classifier.",
+      "requirements": [
+        "classifier",
+        "importance",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "db3a1a2e4218",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: Please include this. Expose minimal cost-complexity pruning.\nMaya: We need this capability. Expose impurity-based feature importances on the fitted classifier.\nLior: For my part, this is essential. Accept user-specified weights per class.\nAmir: Please include this. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "importance",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "294aba61ee5a",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: We need this capability. Expose minimal cost-complexity pruning.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Expose impurity-based feature importances on the fitted classifier.\nMaya: Please include this. Constrain the binary positive-class probability monotonically for a feature.",
+      "requirements": [
+        "classifier",
+        "importance",
+        "monotone",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "5e14ea256464",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: Please include this. Predict discrete class labels with a classifier.\nDana: We need this capability. Accept user-specified weights per class.\nMaya: Please include this. Estimate a generalization score from out-of-bag samples.\nNoa: We need this capability. Allow fitting across multiple workers.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "6d24f5ebc823",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: We need this capability. Estimate a generalization score from out-of-bag samples.\nAmir: Please include this. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.\nDana: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "e46a83b7f1c3",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: We need this capability. Predict discrete class labels with a classifier.\nDana: For my part, this is essential. Estimate a generalization score from out-of-bag samples.\nLior: Please include this. Expose minimal cost-complexity pruning.\nNoa: For my part, this is essential. Allow fitting across multiple workers.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "4591c4707835",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: Please include this. Allow fitting across multiple workers.\nNoa: We need this capability. Predict discrete class labels with a classifier.\nDana: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: For my part, this is essential. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "monotone"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "48dd6e8680f1",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: Please include this. Predict discrete class labels with a classifier.\nMaya: Please include this. Expose minimal cost-complexity pruning.\nAmir: For my part, this is essential. Allow fitting across multiple workers.\nNoa: We need this capability. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "fit_parallel",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "9caa658995a2",
+      "dialogue": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: For my part, this is essential. Predict discrete class labels with a classifier.\nDana: For my part, this is essential. Allow fitting across multiple workers.\nMaya: Please include this. Expose minimal cost-complexity pruning.\nAmir: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.",
+      "requirements": [
+        "classifier",
+        "fit_parallel",
+        "monotone",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "1f6a007d6024",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nNoa: We need this capability. Estimate a generalization score from out-of-bag samples.\nDana: Please include this. Constrain the binary positive-class probability monotonically for a feature.\nLior: We need this capability. Predict discrete class labels with a classifier.\nAmir: For my part, this is essential. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "monotone",
+        "oob_accuracy"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "d4b0444e0cdd",
+      "dialogue": "Dana: Our team is choosing a scikit-learn model for a tabular prediction service.\nMaya: Please include this. Accept user-specified weights per class.\nLior: We need this capability. Estimate a generalization score from out-of-bag samples.\nAmir: Please include this. Expose minimal cost-complexity pruning.\nNoa: Please include this. Predict discrete class labels with a classifier.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "0de341bee45d",
+      "dialogue": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: We need this capability. Expose minimal cost-complexity pruning.\nNoa: Please include this. Predict discrete class labels with a classifier.\nLior: We need this capability. Estimate a generalization score from out-of-bag samples.",
+      "requirements": [
+        "classifier",
+        "monotone",
+        "oob_accuracy",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "4cf53c27a3cb",
+      "dialogue": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: For my part, this is essential. Expose minimal cost-complexity pruning.\nLior: We need this capability. Predict discrete class labels with a classifier.\nMaya: We need this capability. Accept user-specified weights per class.",
+      "requirements": [
+        "class_weight",
+        "classifier",
+        "monotone",
+        "pruning"
+      ],
+      "candidate_ids": [
+        "BaggingClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "SVC"
+      ]
+    },
+    {
+      "id": "7d2ccbe0eb9e",
+      "dialogue": "Lior: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: Please include this. Recommend building a usable approximate index before loading rows.",
+      "requirements": [
+        "ann_half",
+        "empty_index"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "4d0e402897e0",
+      "dialogue": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nMaya: We need this capability. Offer an approximate Hamming index over bit signatures.",
+      "requirements": [
+        "ann_hamming",
+        "empty_index"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "d92feede4dd8",
+      "dialogue": "Dana: We are choosing how to index embeddings in pgvector.\nMaya: For my part, this is essential. Document faster approximate-index builds than HNSW.\nAmir: For my part, this is essential. Provide approximate indexing for half-precision vectors.",
+      "requirements": [
+        "ann_half",
+        "faster_build"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "54641901d2db",
+      "dialogue": "Amir: We are choosing how to index embeddings in pgvector.\nNoa: For my part, this is essential. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Document faster approximate-index builds than HNSW.",
+      "requirements": [
+        "ann_hamming",
+        "faster_build"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "1d7db809e4bb",
+      "dialogue": "Dana: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide approximate indexing for half-precision vectors.\nMaya: Please include this. Offer an approximate Jaccard index over bit signatures.",
+      "requirements": [
+        "ann_half",
+        "ann_jaccard"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "414da0e2dccc",
+      "dialogue": "Maya: We are choosing how to index embeddings in pgvector.\nDana: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nAmir: Please include this. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Provide an approximate index for cosine distance.",
+      "requirements": [
+        "ann_cosine",
+        "ann_hamming",
+        "empty_index"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "0bd757839b29",
+      "dialogue": "Lior: We are choosing how to index embeddings in pgvector.\nNoa: Please include this. Provide approximate indexing for half-precision vectors.\nDana: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nAmir: We need this capability. Offer an approximate Hamming index over bit signatures.",
+      "requirements": [
+        "ann_half",
+        "ann_hamming",
+        "empty_index"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "852fbdbf2494",
+      "dialogue": "Amir: We are choosing how to index embeddings in pgvector.\nLior: Please include this. Provide approximate indexing for half-precision vectors.\nNoa: Please include this. Offer an approximate Jaccard index over bit signatures.\nMaya: For my part, this is essential. Recommend building a usable approximate index before loading rows.",
+      "requirements": [
+        "ann_half",
+        "ann_jaccard",
+        "empty_index"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "5e2db1c30395",
+      "dialogue": "Maya: We are choosing how to index embeddings in pgvector.\nDana: Please include this. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Offer an approximate Jaccard index over bit signatures.\nAmir: Please include this. Recommend building a usable approximate index before loading rows.",
+      "requirements": [
+        "ann_hamming",
+        "ann_jaccard",
+        "empty_index"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "d7659fd5b675",
+      "dialogue": "Lior: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Offer an approximate Hamming index over bit signatures.\nMaya: Please include this. Provide an approximate index for cosine distance.\nNoa: For my part, this is essential. Document faster approximate-index builds than HNSW.",
+      "requirements": [
+        "ann_cosine",
+        "ann_hamming",
+        "faster_build"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "805dc1193595",
+      "dialogue": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nLior: Please include this. Offer an approximate Hamming index over bit signatures.\nDana: For my part, this is essential. Document faster approximate-index builds than HNSW.",
+      "requirements": [
+        "ann_half",
+        "ann_hamming",
+        "faster_build"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "3286ac07a3a4",
+      "dialogue": "Dana: We are choosing how to index embeddings in pgvector.\nNoa: Please include this. Provide an approximate index for cosine distance.\nLior: We need this capability. Provide approximate indexing for half-precision vectors.\nAmir: We need this capability. Offer an approximate Jaccard index over bit signatures.",
+      "requirements": [
+        "ann_cosine",
+        "ann_half",
+        "ann_jaccard"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "51b0cb5776d4",
+      "dialogue": "Amir: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide an approximate index for cosine distance.\nMaya: Please include this. Offer an approximate Jaccard index over bit signatures.\nLior: Please include this. Offer an approximate Hamming index over bit signatures.",
+      "requirements": [
+        "ann_cosine",
+        "ann_hamming",
+        "ann_jaccard"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "544828082ab1",
+      "dialogue": "Maya: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: For my part, this is essential. Offer an approximate Jaccard index over bit signatures.\nDana: We need this capability. Offer an approximate Hamming index over bit signatures.",
+      "requirements": [
+        "ann_half",
+        "ann_hamming",
+        "ann_jaccard"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "91c8054f3414",
+      "dialogue": "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: Please include this. Explain how to derive cosine similarity from cosine distance.",
+      "requirements": [
+        "cosine_query",
+        "neighbor_query"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "58f8d2feee61",
+      "dialogue": "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Explain how to recover a positive inner product from the distance operator.\nDana: Please include this. Provide a limited nearest-neighbor query over floating-point vectors.",
+      "requirements": [
+        "ip_similarity",
+        "neighbor_query"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "c5b78b727992",
+      "dialogue": "Lior: We need reliable SQL for a pgvector nearest-neighbor service.\nDana: For my part, this is essential. Document that filtering is applied after the approximate index scan.\nAmir: We need this capability. Provide a limited nearest-neighbor query over floating-point vectors.",
+      "requirements": [
+        "neighbor_query",
+        "post_filter"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "cd1533bd32a4",
+      "dialogue": "Amir: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: We need this capability. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: We need this capability. Automatically continue approximate index scanning for additional filtered hits.",
+      "requirements": [
+        "auto_scan",
+        "neighbor_query"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "0cf1b95cb855",
+      "dialogue": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+      "requirements": [
+        "neighbor_query",
+        "strict_hnsw"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "e56aec142d8b",
+      "dialogue": "Dana: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: Please include this. Automatically continue approximate index scanning for additional filtered hits.\nLior: Please include this. Document that filtering is applied after the approximate index scan.\nMaya: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+      "requirements": [
+        "auto_scan",
+        "neighbor_query",
+        "post_filter"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "92c5db7695a9",
+      "dialogue": "Dana: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nMaya: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.\nLior: We need this capability. Document that filtering is applied after the approximate index scan.",
+      "requirements": [
+        "neighbor_query",
+        "post_filter",
+        "strict_hnsw"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "0ac34b46c726",
+      "dialogue": "Noa: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.\nMaya: For my part, this is essential. Automatically continue approximate index scanning for additional filtered hits.\nLior: Please include this. Allow strict distance ordering in iterative HNSW scans.",
+      "requirements": [
+        "auto_scan",
+        "neighbor_query",
+        "strict_hnsw"
+      ],
+      "candidate_ids": [
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-filtering",
+        "pg-half-precision-indexing",
+        "pg-half-precision-vectors",
+        "pg-hnsw",
+        "pg-hybrid-search",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "pg-ivfflat",
+        "pg-querying",
+        "pg-sparse-vectors"
+      ]
+    },
+    {
+      "id": "redis-3822c1bb42",
+      "dialogue": "Lior: A stream worker should sleep during idle periods but avoid taking more work than it can process.\nNoa: For my part, this is essential. Wait for work when no new stream items are available.\nAmir: Please include this. Bound the number of returned or claimed entries for an operation.",
+      "requirements": [
+        "redis_block",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-15196f471b",
+      "dialogue": "Dana: The troubleshooting UI needs to bound an inspection to an interval and limit its size.\nNoa: Please include this. Query stream entries or pending records within an ID range.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.",
+      "requirements": [
+        "redis_bounded_id",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "postgresql-9bc3b925b4",
+      "dialogue": "Dana: We are choosing a PostgreSQL index strategy for the reporting database.\nMaya: For my part, this is essential. Summarize consecutive physical block ranges when values follow row order.\nNoa: For my part, this is essential. Use an index for ordinary less-than and greater-than range comparisons.\nLior: Please include this. Index simple equality comparisons on scalar data.",
+      "requirements": [
+        "pg_brin_summary",
+        "pg_equality",
+        "pg_range"
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ]
+    },
+    {
+      "id": "postgresql-e9a4dba521",
+      "dialogue": "Noa: We are choosing a PostgreSQL index strategy for the reporting database.\nLior: For my part, this is essential. Use an index for a text pattern anchored at the beginning.\nAmir: We need this capability. Use an index for ordinary less-than and greater-than range comparisons.\nDana: We need this capability. Index simple equality comparisons on scalar data.",
+      "requirements": [
+        "pg_equality",
+        "pg_left_prefix",
+        "pg_range"
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ]
+    },
+    {
+      "id": "postgresql-03f19a87e0",
+      "dialogue": "Maya: We are choosing a PostgreSQL index strategy for the reporting database.\nLior: We need this capability. Index simple equality comparisons on scalar data.\nAmir: We need this capability. Use an index for ordinary less-than and greater-than range comparisons.\nDana: Please include this. Use the index to search for null indexed column values.",
+      "requirements": [
+        "pg_equality",
+        "pg_null",
+        "pg_range"
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ]
+    },
+    {
+      "id": "postgresql-2fff5aa8bf",
+      "dialogue": "Noa: We are choosing a PostgreSQL index strategy for the reporting database.\nMaya: We need this capability. Retrieve rows in sorted order via the index.\nAmir: We need this capability. Index simple equality comparisons on scalar data.\nLior: Please include this. Use an index for ordinary less-than and greater-than range comparisons.",
+      "requirements": [
+        "pg_equality",
+        "pg_range",
+        "pg_sorted"
+      ],
+      "candidate_ids": [
+        "pg17-brin",
+        "pg17-btree",
+        "pg17-gin",
+        "pg17-gist",
+        "pg17-hash",
+        "pg17-spgist"
+      ]
+    },
+    {
+      "id": "redis-acce6a41f1",
+      "dialogue": "Dana: We are building a Redis stream consumer for an event pipeline.\nNoa: For my part, this is essential. Wait for work when no new stream items are available.\nLior: Please include this. Document explicit acknowledgment that removes a pending entry.",
+      "requirements": [
+        "redis_ack",
+        "redis_block"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-f49fc9eb1d",
+      "dialogue": "Dana: We are building a Redis stream consumer for an event pipeline.\nNoa: We need this capability. Document explicit acknowledgment that removes a pending entry.\nLior: Please include this. Query stream entries or pending records within an ID range.",
+      "requirements": [
+        "redis_ack",
+        "redis_bounded_id"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-f69cc6a2f8",
+      "dialogue": "Dana: We are building a Redis stream consumer for an event pipeline.\nLior: Please include this. Document explicit acknowledgment that removes a pending entry.\nMaya: Please include this. Bound the number of returned or claimed entries for an operation.",
+      "requirements": [
+        "redis_ack",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-69a0227fbc",
+      "dialogue": "Noa: We are building a Redis stream consumer for an event pipeline.\nAmir: We need this capability. Wait for work when no new stream items are available.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.",
+      "requirements": [
+        "redis_block",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-c9234ee899",
+      "dialogue": "Lior: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.",
+      "requirements": [
+        "redis_bounded_id",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-5555c1abd2",
+      "dialogue": "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: For my part, this is essential. Wait for work when no new stream items are available.\nLior: For my part, this is essential. Document explicit acknowledgment that removes a pending entry.\nNoa: We need this capability. Read stream events in the context of a named consumer group.",
+      "requirements": [
+        "redis_ack",
+        "redis_block",
+        "redis_consumer_group"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-838ad2bf8a",
+      "dialogue": "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nNoa: Please include this. Wait for work when no new stream items are available.",
+      "requirements": [
+        "redis_ack",
+        "redis_block",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-3e61ba02e2",
+      "dialogue": "Noa: We are building a Redis stream consumer for an event pipeline.\nLior: Please include this. Wait for work when no new stream items are available.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nAmir: We need this capability. Document explicit acknowledgment that removes a pending entry.",
+      "requirements": [
+        "redis_ack",
+        "redis_block",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-9eb20910c5",
+      "dialogue": "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Query stream entries or pending records within an ID range.\nNoa: Please include this. Document explicit acknowledgment that removes a pending entry.\nLior: Please include this. Bound the number of returned or claimed entries for an operation.",
+      "requirements": [
+        "redis_ack",
+        "redis_bounded_id",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-bf86542489",
+      "dialogue": "Lior: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Document explicit acknowledgment that removes a pending entry.\nAmir: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.\nNoa: We need this capability. Query stream entries or pending records within an ID range.",
+      "requirements": [
+        "redis_ack",
+        "redis_bounded_id",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-3d1c3181f6",
+      "dialogue": "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Bound the number of returned or claimed entries for an operation.\nAmir: We need this capability. Read stream events in the context of a named consumer group.\nNoa: For my part, this is essential. Document explicit acknowledgment that removes a pending entry.",
+      "requirements": [
+        "redis_ack",
+        "redis_consumer_group",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-25643cc037",
+      "dialogue": "Amir: We are building a Redis stream consumer for an event pipeline.\nNoa: We need this capability. Read stream events in the context of a named consumer group.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.",
+      "requirements": [
+        "redis_ack",
+        "redis_consumer_group",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-c015a44085",
+      "dialogue": "Noa: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nAmir: Please include this. Bound the number of returned or claimed entries for an operation.\nDana: Please include this. Inspect or track entries pending acknowledgment in a consumer group.",
+      "requirements": [
+        "redis_ack",
+        "redis_count",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-68c40cf495",
+      "dialogue": "Dana: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Bound the number of returned or claimed entries for an operation.\nNoa: Please include this. Read stream events in the context of a named consumer group.\nAmir: Please include this. Wait for work when no new stream items are available.",
+      "requirements": [
+        "redis_block",
+        "redis_consumer_group",
+        "redis_count"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-f4a5387d5e",
+      "dialogue": "Amir: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Wait for work when no new stream items are available.\nNoa: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nDana: Please include this. Read stream events in the context of a named consumer group.",
+      "requirements": [
+        "redis_block",
+        "redis_consumer_group",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-a5e1c344b0",
+      "dialogue": "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Read more than one stream in a single command.\nNoa: For my part, this is essential. Wait for work when no new stream items are available.",
+      "requirements": [
+        "redis_block",
+        "redis_count",
+        "redis_multiple_streams"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-11fa02bdcd",
+      "dialogue": "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Wait for work when no new stream items are available.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.",
+      "requirements": [
+        "redis_block",
+        "redis_count",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-ba7c03b27a",
+      "dialogue": "Noa: We are building a Redis stream consumer for an event pipeline.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nAmir: We need this capability. Query stream entries or pending records within an ID range.\nLior: For my part, this is essential. Bound the number of returned or claimed entries for an operation.",
+      "requirements": [
+        "redis_bounded_id",
+        "redis_count",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-6d5fbe5df1",
+      "dialogue": "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Read the ID range starting at the highest ID.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.",
+      "requirements": [
+        "redis_bounded_id",
+        "redis_count",
+        "redis_reverse"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    },
+    {
+      "id": "redis-b215cd2992",
+      "dialogue": "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Read stream events in the context of a named consumer group.",
+      "requirements": [
+        "redis_consumer_group",
+        "redis_count",
+        "redis_pending"
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ]
+    }
+  ],
+  "status": "awaiting blind review"
+}

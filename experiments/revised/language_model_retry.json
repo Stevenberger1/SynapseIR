@@ -1,0 +1,188 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "scenarios": {
+    "forest-oob": {
+      "dialogue_prompt": "Turn the technical brief into a short chat. Use 5–9 messages and three or more people. The speakers should ask questions, clarify or revise something, and express every requirement. Use this line format and write an original chat for the brief below.\n\nDana: The checkout team wants this by Friday. Can we roll out in stages?\nAmir: Yes. Do they need the old flow during rollout?\nNoa: For existing customers, yes. Add a toggle so we can switch them back.\n\nBrief: We need to choose a scikit-learn classifier for structured telemetry.\nPredict discrete class labels with a classifier. Expose impurity-based feature importances on the fitted classifier. Allow fitting across multiple workers. Estimate a generalization score from out-of-bag samples.\nChat:\n",
+      "dialogue_raw": "Dana: The checkout team wants this by Friday. Can we roll out in stages?  \nAmir: Yes. Do they need the old flow during rollout?  \nNoa: For existing customers, yes. Add a toggle so we can switch them back.",
+      "dialogue": null,
+      "rewrite_prompt": "Rewrite the discussion as one precise web search query. Preserve all requirements. Output the query only.\n\nDana: Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?\nAmir: The serial fit took all night on the last dataset. We have eight workers this time.\nDana: Does that help while learning? Faster predictions would not fix the overnight job.\nAmir: Right, fitting needs to spread the work.\nNoa: When this goes to ops they want a built-in importance ranking based on how the splits improve.\nLior: Can we get a sanity-check score from the training rows each tree never saw?\nDana: Yes, we need that and the importance numbers in the handoff.",
+      "rewrite": "Predicting a fault category from telemetry using scikit-learn and ensuring efficient training across multiple workers with a focus on importance ranking and sanity-check scores.",
+      "decomposition_prompt": "Extract 2–5 distinct, self-contained technical search queries covering the requirements in this discussion. Use one short query per line and no commentary.\n\nDana: Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?\nAmir: The serial fit took all night on the last dataset. We have eight workers this time.\nDana: Does that help while learning? Faster predictions would not fix the overnight job.\nAmir: Right, fitting needs to spread the work.\nNoa: When this goes to ops they want a built-in importance ranking based on how the splits improve.\nLior: Can we get a sanity-check score from the training rows each tree never saw?\nDana: Yes, we need that and the importance numbers in the handoff.",
+      "subquery_raw": "- Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?  \n- The serial fit took all night on the last dataset. We have eight workers this time.  \n- Does that help while learning? Faster predictions would not fix the overnight job.  \n- Right, fitting needs to spread the work.  \n- When this goes to ops they want a built-in importance ranking based on how the splits improve.",
+      "subqueries": [
+        "Predicting a fault category from telemetry is the next ticket. Can we do it in scikit-learn?",
+        "The serial fit took all night on the last dataset. We have eight workers this time.",
+        "Does that help while learning? Faster predictions would not fix the overnight job.",
+        "Right, fitting needs to spread the work.",
+        "When this goes to ops they want a built-in importance ranking based on how the splits improve."
+      ],
+      "semantically_reviewed": false
+    },
+    "tree-monotone": {
+      "dialogue_prompt": "Turn the technical brief into a short chat. Use 5–9 messages and three or more people. The speakers should ask questions, clarify or revise something, and express every requirement. Use this line format and write an original chat for the brief below.\n\nDana: The checkout team wants this by Friday. Can we roll out in stages?\nAmir: Yes. Do they need the old flow during rollout?\nNoa: For existing customers, yes. Add a toggle so we can switch them back.\n\nBrief: We are picking a scikit-learn classifier for complete binary tabular data.\nPredict discrete class labels with a classifier. Expose impurity-based feature importances on the fitted classifier. Constrain the binary positive-class probability monotonically for a feature. Accept user-specified weights per class.\nChat:\n",
+      "dialogue_raw": "Dana: The checkout team wants this by Friday. Can we roll out in stages?  \nAmir: Yes. Do they need the old flow during rollout?  \nNoa: For existing customers, yes. Add a toggle so we can switch them back.",
+      "dialogue": null,
+      "rewrite_prompt": "Rewrite the discussion as one precise web search query. Preserve all requirements. Output the query only.\n\nDana: We are picking a scikit-learn classifier for complete binary tabular data.\nAmir: We need a score for feature importance straight from the model.\nNoa: For one field the positive-class probability must be monotone.\nLior: I need to pass my own per-class weights.",
+      "rewrite": "\"Scikit-learn classifier for complete binary tabular data, score for feature importance, monotonicity in positive-class probability, and per-class weights\"",
+      "decomposition_prompt": "Extract 2–5 distinct, self-contained technical search queries covering the requirements in this discussion. Use one short query per line and no commentary.\n\nDana: We are picking a scikit-learn classifier for complete binary tabular data.\nAmir: We need a score for feature importance straight from the model.\nNoa: For one field the positive-class probability must be monotone.\nLior: I need to pass my own per-class weights.",
+      "subquery_raw": "- \"Scikit-learn classifier for complete binary tabular data\"  \n- \"Feature importance score from model\"  \n- \"Monotonic positive-class probability for a field\"  \n- \"Per-class weights for classification\"",
+      "subqueries": [
+        "\"Scikit-learn classifier for complete binary tabular data\"",
+        "\"Feature importance score from model\"",
+        "\"Monotonic positive-class probability for a field\"",
+        "\"Per-class weights for classification\""
+      ],
+      "semantically_reviewed": false
+    }
+  },
+  "metrics": [
+    {
+      "method": "bm25-generated-rewrite",
+      "variant": "multi",
+      "scenarios": 2,
+      "full_at_1": 0.5,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.125,
+      "recall_at_3": 0.375,
+      "recall_at_5": 1.0,
+      "partial_accuracy": 0.7648809523809523,
+      "coverage_at_1": 0.625,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.7783279531092856,
+      "mean_ms": 0.22976519539952278,
+      "top_misses": {
+        "importance:unknown": 1,
+        "fit_parallel:unknown": 1,
+        "oob_accuracy:unknown": 1
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "method": "bm25-generated-rewrite",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "scores": {
+        "RandomForestClassifier": 7.446746160325292,
+        "ExtraTreesClassifier": 6.948957846884928,
+        "RandomForestRegressor": 7.9765791384653415,
+        "GradientBoostingClassifier": 9.947591581412272,
+        "DecisionTreeClassifier": 6.204484747927685,
+        "ExtraTreeClassifier": 4.707115864407732,
+        "LogisticRegression": 5.193830004996273,
+        "GaussianNB": 2.2667306414276656,
+        "MultinomialNB": 4.464310440769957,
+        "KNeighborsClassifier": 6.914662996959684,
+        "SVC": 10.745097741540762,
+        "LinearSVC": 6.520347155178718,
+        "pg-querying": 1.9345762409367175,
+        "pg-hnsw": 4.781889735552341,
+        "pg-ivfflat": 3.6722114083022204,
+        "pg-filtering": 5.993768996303993,
+        "pg-iterative-index-scans": 2.028490244734941,
+        "pg-half-precision-vectors": 0.0,
+        "pg-half-precision-indexing": 1.7132872080668242,
+        "pg-binary-vectors": 0.24056941549380395,
+        "pg-binary-quantization": 1.7095618844983105,
+        "pg-sparse-vectors": 0.7077248493965796,
+        "pg-hybrid-search": 1.3570104184848906,
+        "pg-indexing-subvectors": 1.6846757508592698
+      },
+      "ranking": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "DecisionTreeClassifier",
+        "pg-filtering",
+        "LogisticRegression"
+      ],
+      "elapsed_ms": 0.23615825921297073,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.5714285714285714,
+        "partial_pairs": 14,
+        "coverage_at_1": 0.25,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5722851876964072,
+        "top_misses": {
+          "importance": "unknown",
+          "fit_parallel": "unknown",
+          "oob_accuracy": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bm25-generated-rewrite",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "scores": {
+        "RandomForestClassifier": 12.236719105372622,
+        "ExtraTreesClassifier": 12.458785095147457,
+        "RandomForestRegressor": 9.201200599854138,
+        "GradientBoostingClassifier": 10.843612727476414,
+        "DecisionTreeClassifier": 11.93815316898366,
+        "ExtraTreeClassifier": 13.08098018370974,
+        "LogisticRegression": 11.544691011700904,
+        "GaussianNB": 11.063374704804955,
+        "MultinomialNB": 10.800604009025214,
+        "KNeighborsClassifier": 8.129551803807772,
+        "SVC": 12.183067301055821,
+        "LinearSVC": 9.554214092186257,
+        "pg-querying": 3.0513009529629436,
+        "pg-hnsw": 2.3600424607329282,
+        "pg-ivfflat": 2.219450216969768,
+        "pg-filtering": 1.3377106145837703,
+        "pg-iterative-index-scans": 1.2536294470719391,
+        "pg-half-precision-vectors": 0.0,
+        "pg-half-precision-indexing": 0.24557763351706913,
+        "pg-binary-vectors": 2.491151567554764,
+        "pg-binary-quantization": 2.7464552446872403,
+        "pg-sparse-vectors": 0.4715343255699335,
+        "pg-hybrid-search": 0.23683716730974047,
+        "pg-indexing-subvectors": 0.2332189558153805
+      },
+      "ranking": [
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "RandomForestClassifier",
+        "SVC",
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "GaussianNB",
+        "GradientBoostingClassifier",
+        "MultinomialNB",
+        "LinearSVC"
+      ],
+      "elapsed_ms": 0.22337213158607483,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.75,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.9583333333333334,
+        "partial_pairs": 24,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.984370718522164,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    }
+  ]
+}

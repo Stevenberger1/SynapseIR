@@ -1,0 +1,457 @@
+{
+  "model": "BAAI/bge-reranker-base",
+  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+  "seed": 36,
+  "batch_size": 4,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.8.0",
+  "load_seconds": 15.903097853064537,
+  "index_seconds": 0,
+  "max_input_tokens": 512,
+  "truncated_inputs": 67,
+  "peak_allocated_mib": 581.154296875,
+  "peak_reserved_mib": 596.0,
+  "metrics": [
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenarios": 9,
+      "full_at_1": 0.3333333333333333,
+      "full_hit_at_5": 0.7777777777777778,
+      "candidate_recall": 1.0,
+      "partial_accuracy": 0.6071428571428571,
+      "coverage_at_1": 0.4074074074074074,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.6485741930852871,
+      "mean_ms": 82.22289548979865,
+      "top_misses": {
+        "importance:unknown": 2,
+        "fit_parallel:unknown": 1,
+        "oob_accuracy:unknown": 1,
+        "monotone:unknown": 1,
+        "class_weight:unknown": 2,
+        "sparse_csr:unknown": 1,
+        "multinomial:unknown": 1,
+        "empty_index:unknown": 1,
+        "ann_cosine:unknown": 1,
+        "ann_half:unknown": 1,
+        "ann_hamming:unknown": 1,
+        "ann_jaccard:unknown": 1,
+        "faster_build:unknown": 1
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "SVC",
+        "KNeighborsClassifier",
+        "LogisticRegression",
+        "LinearSVC",
+        "RandomForestClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreesClassifier",
+        "ExtraTreeClassifier",
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "scores": {
+        "ExtraTreesClassifier": -9.15625,
+        "RandomForestClassifier": -8.9609375,
+        "RandomForestRegressor": -10.1953125,
+        "GradientBoostingClassifier": -9.9609375,
+        "ExtraTreeClassifier": -9.8046875,
+        "DecisionTreeClassifier": -9.078125,
+        "LinearSVC": -8.453125,
+        "LogisticRegression": -8.34375,
+        "SVC": -6.57421875,
+        "KNeighborsClassifier": -8.265625
+      },
+      "elapsed_ms": 265.1330819353461,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.8333333333333334,
+        "partial_pairs": 6,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.4567424424929165,
+        "top_misses": {
+          "importance": "unknown",
+          "fit_parallel": "unknown",
+          "oob_accuracy": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "GaussianNB",
+        "KNeighborsClassifier",
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "SVC",
+        "DecisionTreeClassifier",
+        "ExtraTreesClassifier",
+        "RandomForestClassifier",
+        "ExtraTreeClassifier",
+        "LinearSVC"
+      ],
+      "scores": {
+        "SVC": -6.94921875,
+        "GradientBoostingClassifier": -6.44921875,
+        "LinearSVC": -9.1484375,
+        "ExtraTreeClassifier": -8.1328125,
+        "LogisticRegression": -6.359375,
+        "ExtraTreesClassifier": -7.78515625,
+        "RandomForestClassifier": -8.0390625,
+        "DecisionTreeClassifier": -7.359375,
+        "GaussianNB": -5.73828125,
+        "KNeighborsClassifier": -5.74609375
+      },
+      "elapsed_ms": 59.879882261157036,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 0,
+        "full_hit_at_5": 0,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.25,
+        "partial_pairs": 16,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5323776916588675,
+        "top_misses": {
+          "importance": "unknown",
+          "monotone": "unknown",
+          "class_weight": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "sparse-linear",
+      "ranking": [
+        "MultinomialNB",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "SVC",
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreesClassifier",
+        "RandomForestClassifier"
+      ],
+      "scores": {
+        "LogisticRegression": -6.078125,
+        "LinearSVC": -5.26171875,
+        "SVC": -5.94140625,
+        "MultinomialNB": -4.66796875,
+        "KNeighborsClassifier": -4.91796875,
+        "GradientBoostingClassifier": -7.8984375,
+        "DecisionTreeClassifier": -9.296875,
+        "RandomForestClassifier": -9.8046875,
+        "ExtraTreeClassifier": -9.1640625,
+        "ExtraTreesClassifier": -9.46875
+      },
+      "elapsed_ms": 63.6998419649899,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 6,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.45199919841927555,
+        "top_misses": {
+          "sparse_csr": "unknown",
+          "multinomial": "unknown",
+          "class_weight": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "forest-prune",
+      "ranking": [
+        "ExtraTreesClassifier",
+        "DecisionTreeClassifier",
+        "SVC",
+        "RandomForestClassifier",
+        "KNeighborsClassifier",
+        "ExtraTreeClassifier",
+        "LogisticRegression",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "RandomForestRegressor"
+      ],
+      "scores": {
+        "RandomForestClassifier": -7.27734375,
+        "ExtraTreesClassifier": -5.86328125,
+        "RandomForestRegressor": -10.1171875,
+        "ExtraTreeClassifier": -8.15625,
+        "DecisionTreeClassifier": -6.1953125,
+        "GradientBoostingClassifier": -9.125,
+        "SVC": -7.22265625,
+        "LogisticRegression": -8.234375,
+        "LinearSVC": -9.859375,
+        "KNeighborsClassifier": -7.36328125
+      },
+      "elapsed_ms": 61.62812886759639,
+      "metrics": {
+        "known_positives": 5,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9270192549176082,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "preload-vector-index",
+      "ranking": [
+        "pg-querying",
+        "pg-half-precision-indexing",
+        "pg-indexing-subvectors",
+        "pg-half-precision-vectors",
+        "pg-filtering",
+        "pg-binary-vectors",
+        "pg-hnsw",
+        "pg-ivfflat",
+        "KNeighborsClassifier",
+        "pg-iterative-index-scans"
+      ],
+      "scores": {
+        "pg-half-precision-indexing": -1.07421875,
+        "pg-indexing-subvectors": -1.1005859375,
+        "pg-querying": 0.345703125,
+        "pg-hnsw": -3.93359375,
+        "pg-ivfflat": -4.0859375,
+        "pg-filtering": -3.083984375,
+        "pg-half-precision-vectors": -1.7197265625,
+        "pg-binary-vectors": -3.2265625,
+        "pg-iterative-index-scans": -7.31640625,
+        "KNeighborsClassifier": -6.65625
+      },
+      "elapsed_ms": 78.12737999483943,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 0,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.378163863503196,
+        "top_misses": {
+          "empty_index": "unknown",
+          "ann_cosine": "unknown",
+          "ann_half": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "binary-ann",
+      "ranking": [
+        "pg-binary-vectors",
+        "pg-hnsw",
+        "pg-binary-quantization",
+        "pg-filtering",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "ExtraTreesClassifier",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "scores": {
+        "pg-filtering": -7.00390625,
+        "pg-binary-quantization": -6.28515625,
+        "pg-binary-vectors": -3.6640625,
+        "ExtraTreeClassifier": -10.1953125,
+        "pg-hnsw": -5.6328125,
+        "DecisionTreeClassifier": -10.1953125,
+        "RandomForestClassifier": -10.1953125,
+        "ExtraTreesClassifier": -10.1953125,
+        "KNeighborsClassifier": -10.1953125,
+        "GradientBoostingClassifier": -10.1953125
+      },
+      "elapsed_ms": 62.347847037017345,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6046674149214804,
+        "top_misses": {
+          "ann_hamming": "unknown",
+          "ann_jaccard": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "vector-distance",
+      "ranking": [
+        "pg-querying",
+        "pg-indexing-subvectors",
+        "pg-binary-quantization",
+        "pg-binary-vectors",
+        "pg-sparse-vectors",
+        "KNeighborsClassifier",
+        "pg-ivfflat",
+        "pg-hybrid-search",
+        "pg-hnsw",
+        "SVC"
+      ],
+      "scores": {
+        "pg-querying": 4.421875,
+        "pg-ivfflat": -5.08203125,
+        "pg-binary-vectors": -0.6845703125,
+        "pg-hnsw": -5.6875,
+        "pg-indexing-subvectors": 0.042449951171875,
+        "pg-binary-quantization": -0.509765625,
+        "pg-sparse-vectors": -1.580078125,
+        "KNeighborsClassifier": -2.041015625,
+        "SVC": -6.5234375,
+        "pg-hybrid-search": -5.46484375
+      },
+      "elapsed_ms": 47.32088232412934,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 1,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9438051756236342,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "vector-filtered",
+      "ranking": [
+        "pg-filtering",
+        "pg-iterative-index-scans",
+        "pg-hnsw",
+        "pg-querying",
+        "pg-ivfflat",
+        "pg-binary-vectors",
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "scores": {
+        "pg-filtering": 4.54296875,
+        "pg-iterative-index-scans": -0.82958984375,
+        "KNeighborsClassifier": -6.24609375,
+        "pg-ivfflat": -4.609375,
+        "pg-hnsw": -2.638671875,
+        "pg-querying": -2.884765625,
+        "pg-binary-vectors": -4.75390625,
+        "LogisticRegression": -10.1953125,
+        "ExtraTreeClassifier": -10.1953125,
+        "DecisionTreeClassifier": -10.1953125
+      },
+      "elapsed_ms": 51.6297179274261,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "bge-reranker",
+      "variant": "multi",
+      "scenario": "preload-vector-index-counterfactual",
+      "ranking": [
+        "pg-hnsw",
+        "pg-half-precision-indexing",
+        "pg-querying",
+        "pg-filtering",
+        "pg-ivfflat",
+        "pg-indexing-subvectors",
+        "pg-iterative-index-scans",
+        "LinearSVC",
+        "LogisticRegression",
+        "RandomForestRegressor"
+      ],
+      "scores": {
+        "pg-ivfflat": -0.50927734375,
+        "pg-hnsw": 1.1298828125,
+        "pg-half-precision-indexing": 0.568359375,
+        "pg-querying": 0.01529693603515625,
+        "LogisticRegression": -10.1953125,
+        "pg-indexing-subvectors": -1.31640625,
+        "pg-iterative-index-scans": -7.47265625,
+        "LinearSVC": -7.69921875,
+        "pg-filtering": -0.292236328125,
+        "RandomForestRegressor": -10.1953125
+      },
+      "elapsed_ms": 50.2392970956862,
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "partial_accuracy": 0,
+        "partial_pairs": 2,
+        "coverage_at_1": 0.6666666666666666,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5423926962306052,
+        "top_misses": {
+          "faster_build": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    }
+  ],
+  "direct_queries_per_second": 12.162062574457373
+}

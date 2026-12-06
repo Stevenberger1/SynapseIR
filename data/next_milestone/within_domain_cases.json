@@ -1,0 +1,2399 @@
+{
+  "cases": [
+    {
+      "id": "within-ml-01",
+      "requirements": [
+        "classifier",
+        "importance"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Amir: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: For my part, this is essential. Predict discrete labels with a classifier.\nDana: We need this capability. Expose impurity-based feature importance on the fitted estimator."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "AdaBoostClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "importance": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 2582,
+                "end": 2612,
+                "text": "feature_importances_ : ndarray"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "importance": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 2410,
+                "end": 2440,
+                "text": "feature_importances_ : ndarray"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-02",
+      "requirements": [
+        "classifier",
+        "importance",
+        "random_state"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: For my part, this is essential. Expose impurity-based feature importance on the fitted estimator.\nMaya: For my part, this is essential. Predict discrete labels with a classifier.\nLior: We need this capability. Allow setting a random seed for repeatable training."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "AdaBoostClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "importance": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 2582,
+                "end": 2612,
+                "text": "feature_importances_ : ndarray"
+              }
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 1666,
+                "end": 1706,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "importance": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 2410,
+                "end": 2440,
+                "text": "feature_importances_ : ndarray"
+              }
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 1494,
+                "end": 1534,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 8991,
+                "end": 9031,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 9162,
+                "end": 9202,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 3678,
+                "end": 3718,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "importance": {
+              "label": "unknown"
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 4058,
+                "end": 4098,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-03",
+      "requirements": [
+        "classifier",
+        "missing"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nMaya: Please include this. Support missing feature values natively."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "missing": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 213,
+                "end": 273,
+                "text": "This estimator has native support for missing values (NaNs)."
+              }
+            }
+          },
+          "joint": true,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "missing": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 207,
+                "end": 267,
+                "text": "This estimator has native support for missing values (NaNs)."
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-04",
+      "requirements": [
+        "classifier",
+        "missing",
+        "categories"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: We need this capability. Predict discrete labels with a classifier.\nMaya: Please include this. Specify categorical input features.\nLior: We need this capability. Support missing feature values natively."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "missing": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 213,
+                "end": 273,
+                "text": "This estimator has native support for missing values (NaNs)."
+              }
+            },
+            "categories": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 3645,
+                "end": 3678,
+                "text": "categorical_features : array-like"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "missing": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 207,
+                "end": 267,
+                "text": "This estimator has native support for missing values (NaNs)."
+              }
+            },
+            "categories": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 3790,
+                "end": 3823,
+                "text": "categorical_features : array-like"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "missing": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-05",
+      "requirements": [
+        "classifier",
+        "weights",
+        "missing"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nDana: For my part, this is essential. Support missing feature values natively.\nMaya: We need this capability. Permit user-specified weights for classes."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "weights": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 9327,
+                "end": 9360,
+                "text": "class_weight : dict or 'balanced'"
+              }
+            },
+            "missing": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 213,
+                "end": 273,
+                "text": "This estimator has native support for missing values (NaNs)."
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "missing": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 207,
+                "end": 267,
+                "text": "This estimator has native support for missing values (NaNs)."
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "missing": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-06",
+      "requirements": [
+        "classifier",
+        "weights",
+        "categories"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: We need this capability. Predict discrete labels with a classifier.\nDana: Please include this. Specify categorical input features.\nMaya: We need this capability. Permit user-specified weights for classes."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "weights": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 9327,
+                "end": 9360,
+                "text": "class_weight : dict or 'balanced'"
+              }
+            },
+            "categories": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 3645,
+                "end": 3678,
+                "text": "categorical_features : array-like"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 3790,
+                "end": 3823,
+                "text": "categorical_features : array-like"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "categories": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-07",
+      "requirements": [
+        "classifier",
+        "weights",
+        "early"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nLior: For my part, this is essential. Stop training early based on held-out validation performance.\nAmir: For my part, this is essential. Permit user-specified weights for classes.\nMaya: We need this capability. Predict discrete labels with a classifier."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "weights": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 9327,
+                "end": 9360,
+                "text": "class_weight : dict or 'balanced'"
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 7851,
+                "end": 7893,
+                "text": "validation_fraction : int or float or None"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [
+            "early_stopping=True,validation_fraction>0"
+          ],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 8000,
+                "end": 8042,
+                "text": "validation_fraction : int or float or None"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 4875,
+                "end": 4911,
+                "text": "early_stopping : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "weights": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 5255,
+                "end": 5291,
+                "text": "early_stopping : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-08",
+      "requirements": [
+        "classifier",
+        "layers"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Maya: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: We need this capability. Predict discrete labels with a classifier.\nLior: Please include this. Specify the widths of the hidden layers."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "MLPClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "layers": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 170,
+                "end": 210,
+                "text": "hidden_layer_sizes : array-like of shape"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "layers": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 680,
+                "end": 720,
+                "text": "hidden_layer_sizes : array-like of shape"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-09",
+      "requirements": [
+        "classifier",
+        "layers",
+        "early"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nDana: We need this capability. Stop training early based on held-out validation performance.\nMaya: Please include this. Specify the widths of the hidden layers.\nLior: For my part, this is essential. Predict discrete labels with a classifier."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "MLPClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 7851,
+                "end": 7893,
+                "text": "validation_fraction : int or float or None"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 8000,
+                "end": 8042,
+                "text": "validation_fraction : int or float or None"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "layers": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 170,
+                "end": 210,
+                "text": "hidden_layer_sizes : array-like of shape"
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 4875,
+                "end": 4911,
+                "text": "early_stopping : bool, default=False"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [
+            "early_stopping=True,solver=adam|sgd"
+          ],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "layers": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 680,
+                "end": 720,
+                "text": "hidden_layer_sizes : array-like of shape"
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 5255,
+                "end": 5291,
+                "text": "early_stopping : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-10",
+      "requirements": [
+        "classifier",
+        "layers",
+        "warm"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Amir: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nMaya: We need this capability. Predict discrete labels with a classifier.\nNoa: Please include this. Specify the widths of the hidden layers.\nLior: Please include this. Reuse the previous fitted solution in a subsequent fit."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "MLPClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "warm": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "warm": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 6807,
+                "end": 6839,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "layers": {
+              "label": "unknown"
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 6918,
+                "end": 6950,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "layers": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 170,
+                "end": 210,
+                "text": "hidden_layer_sizes : array-like of shape"
+              }
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 4397,
+                "end": 4429,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "layers": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 680,
+                "end": 720,
+                "text": "hidden_layer_sizes : array-like of shape"
+              }
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 4777,
+                "end": 4809,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-11",
+      "requirements": [
+        "classifier",
+        "early",
+        "warm"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Maya: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: Please include this. Stop training early based on held-out validation performance.\nDana: For my part, this is essential. Predict discrete labels with a classifier.\nLior: We need this capability. Reuse the previous fitted solution in a subsequent fit."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "early": {
+              "label": "unknown"
+            },
+            "warm": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "early": {
+              "label": "unknown"
+            },
+            "warm": {
+              "label": "unknown"
+            }
+          },
+          "joint": false,
+          "supported": 0,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 7851,
+                "end": 7893,
+                "text": "validation_fraction : int or float or None"
+              }
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 6807,
+                "end": 6839,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [
+            "early_stopping=True,validation_fraction>0"
+          ],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 8000,
+                "end": 8042,
+                "text": "validation_fraction : int or float or None"
+              }
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 6918,
+                "end": 6950,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 4875,
+                "end": 4911,
+                "text": "early_stopping : bool, default=False"
+              }
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 4397,
+                "end": 4429,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [
+            "early_stopping=True,solver=adam|sgd"
+          ],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 5255,
+                "end": 5291,
+                "text": "early_stopping : bool, default=False"
+              }
+            },
+            "warm": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 4777,
+                "end": 4809,
+                "text": "warm_start : bool, default=False"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    },
+    {
+      "id": "within-ml-12",
+      "requirements": [
+        "classifier",
+        "early",
+        "random_state"
+      ],
+      "topic": "We need a documented scikit-learn estimator for a new tabular prediction workflow.",
+      "queries": [
+        "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: Please include this. Stop training early based on held-out validation performance.\nAmir: We need this capability. Predict discrete labels with a classifier.\nMaya: Please include this. Allow setting a random seed for repeatable training."
+      ],
+      "candidate_ids": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "positive_ids": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier"
+      ],
+      "judgments": {
+        "AdaBoostClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 23,
+                "text": "An AdaBoost classifier."
+              }
+            },
+            "early": {
+              "label": "unknown"
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 1666,
+                "end": 1706,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "AdaBoostRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 22,
+                "text": "An AdaBoost regressor."
+              }
+            },
+            "early": {
+              "label": "unknown"
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 1494,
+                "end": 1534,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 1,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "HistGradientBoostingClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 54,
+                "text": "Histogram-based Gradient Boosting Classification Tree."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 7851,
+                "end": 7893,
+                "text": "validation_fraction : int or float or None"
+              }
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 8991,
+                "end": 9031,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [
+            "early_stopping=True,validation_fraction>0"
+          ],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "HistGradientBoostingRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 50,
+                "text": "Histogram-based Gradient Boosting Regression Tree."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,validation_fraction>0"
+              ],
+              "evidence": {
+                "start": 8000,
+                "end": 8042,
+                "text": "validation_fraction : int or float or None"
+              }
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 9162,
+                "end": 9202,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        },
+        "MLPClassifier": {
+          "cells": {
+            "classifier": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 34,
+                "text": "Multi-layer Perceptron classifier."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 4875,
+                "end": 4911,
+                "text": "early_stopping : bool, default=False"
+              }
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 3678,
+                "end": 3718,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": true,
+          "supported": 3,
+          "joint_scopes": [
+            "early_stopping=True,solver=adam|sgd"
+          ],
+          "contradicted": 0,
+          "same_domain": true
+        },
+        "MLPRegressor": {
+          "cells": {
+            "classifier": {
+              "label": "contradicted",
+              "scopes": [],
+              "evidence": {
+                "start": 0,
+                "end": 33,
+                "text": "Multi-layer Perceptron regressor."
+              }
+            },
+            "early": {
+              "label": "supported",
+              "scopes": [
+                "early_stopping=True,solver=adam|sgd"
+              ],
+              "evidence": {
+                "start": 5255,
+                "end": 5291,
+                "text": "early_stopping : bool, default=False"
+              }
+            },
+            "random_state": {
+              "label": "supported",
+              "scopes": [],
+              "evidence": {
+                "start": 4058,
+                "end": 4098,
+                "text": "random_state : int, RandomState instance"
+              }
+            }
+          },
+          "joint": false,
+          "supported": 2,
+          "joint_scopes": [],
+          "contradicted": 1,
+          "same_domain": true
+        }
+      },
+      "label_origin": "provisional source profiles"
+    }
+  ],
+  "requirements": {
+    "classifier": "Predict discrete labels with a classifier.",
+    "importance": "Expose impurity-based feature importance on the fitted estimator.",
+    "random_state": "Allow setting a random seed for repeatable training.",
+    "missing": "Support missing feature values natively.",
+    "categories": "Specify categorical input features.",
+    "weights": "Permit user-specified weights for classes.",
+    "early": "Stop training early based on held-out validation performance.",
+    "warm": "Reuse the previous fitted solution in a subsequent fit.",
+    "layers": "Specify the widths of the hidden layers."
+  },
+  "test": []
+}

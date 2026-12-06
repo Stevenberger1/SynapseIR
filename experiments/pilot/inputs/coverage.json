@@ -1,0 +1,95 @@
+{
+  "importance": {
+    "RandomForestClassifier": "feature_importances_ : ndarray",
+    "ExtraTreesClassifier": "feature_importances_ : ndarray",
+    "GradientBoostingClassifier": "feature_importances_ : ndarray",
+    "DecisionTreeClassifier": "feature_importances_ : ndarray",
+    "ExtraTreeClassifier": "feature_importances_ : ndarray"
+  },
+  "fit_parallel": {
+    "RandomForestClassifier": "The number of jobs to run in parallel. :meth:`fit`, :meth:`predict`, :meth:`decision_path` and :meth:`apply` are all parallelized over the trees.",
+    "ExtraTreesClassifier": "The number of jobs to run in parallel. :meth:`fit`, :meth:`predict`, :meth:`decision_path` and :meth:`apply` are all parallelized over the trees."
+  },
+  "oob_accuracy": {
+    "RandomForestClassifier": "Score of the training dataset obtained using an out-of-bag estimate.",
+    "ExtraTreesClassifier": "Score of the training dataset obtained using an out-of-bag estimate."
+  },
+  "class_weight": {
+    "RandomForestClassifier": "Weights associated with classes in the form",
+    "ExtraTreesClassifier": "Weights associated with classes in the form",
+    "DecisionTreeClassifier": "Weights associated with classes in the form",
+    "ExtraTreeClassifier": "Weights associated with classes in the form",
+    "SVC": "Set the parameter C of class i to class_weight[i]*C",
+    "LinearSVC": "class_weight : dict or 'balanced'",
+    "LogisticRegression": "Weights associated with classes in the form"
+  },
+  "monotone": {
+    "RandomForestClassifier": "The constraints hold over the probability of the positive class.",
+    "ExtraTreesClassifier": "The constraints hold over the probability of the positive class.",
+    "DecisionTreeClassifier": "The constraints hold over the probability of the positive class.",
+    "ExtraTreeClassifier": "The constraints hold over the probability of the positive class."
+  },
+  "sparse_csr": {
+    "LogisticRegression": "and sparse input. Use C-ordered arrays or CSR matrices"
+  },
+  "multinomial": {
+    "LogisticRegression": "For :term:`multiclass` problems, all solvers but 'liblinear' optimize the",
+    "LinearSVC": ["contradicted", "loss : {'hinge', 'squared_hinge'}"],
+    "SVC": ["contradicted", "The multiclass support is handled according to a one-vs-one scheme."]
+  },
+  "pruning": {
+    "RandomForestClassifier": "Complexity parameter used for Minimal Cost-Complexity Pruning.",
+    "ExtraTreesClassifier": "Complexity parameter used for Minimal Cost-Complexity Pruning.",
+    "DecisionTreeClassifier": "Complexity parameter used for Minimal Cost-Complexity Pruning.",
+    "ExtraTreeClassifier": "Complexity parameter used for Minimal Cost-Complexity Pruning.",
+    "GradientBoostingClassifier": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+  },
+  "empty_index": {
+    "pg-hnsw": "an index can be created without any data in the table",
+    "pg-ivfflat": ["contradicted", "Create the index *after* the table has some data"]
+  },
+  "faster_build": {
+    "pg-ivfflat": "It has faster build times and uses less memory than HNSW"
+  },
+  "ann_cosine": {
+    "pg-hnsw": "CREATE INDEX ON items USING hnsw (embedding vector_cosine_ops);",
+    "pg-ivfflat": "embedding vector_cosine_ops"
+  },
+  "ann_half": {
+    "pg-hnsw": "Use `halfvec_l2_ops` for `halfvec`",
+    "pg-ivfflat": "Use `halfvec_l2_ops` for `halfvec`",
+    "pg-half-precision-indexing": "CREATE INDEX ON items USING hnsw ((embedding::halfvec(3)) halfvec_l2_ops);"
+  },
+  "ann_hamming": {
+    "pg-hnsw": "CREATE INDEX ON items USING hnsw (embedding bit_hamming_ops);",
+    "pg-ivfflat": "USING ivfflat (embedding bit_hamming_ops)",
+    "pg-binary-quantization": "USING hnsw ((binary_quantize(embedding)::bit(3)) bit_hamming_ops);"
+  },
+  "ann_jaccard": {
+    "pg-hnsw": "CREATE INDEX ON items USING hnsw (embedding bit_jaccard_ops);"
+  },
+  "cosine_query": {
+    "pg-querying": "For cosine similarity, use 1 - cosine distance"
+  },
+  "ip_similarity": {
+    "pg-querying": "For inner product, multiply by -1"
+  },
+  "neighbor_query": {
+    "pg-querying": "SELECT * FROM items ORDER BY embedding <-> '[3,1,2]' LIMIT 5;",
+    "pg-indexing-subvectors": "SELECT * FROM items ORDER BY subvector(embedding, 1, 3)::vector(3)",
+    "pg-filtering": "SELECT * FROM items WHERE category_id = 123 ORDER BY embedding",
+    "pg-half-precision-indexing": "SELECT * FROM items ORDER BY embedding::halfvec(3)"
+  },
+  "post_filter": {
+    "pg-iterative-index-scans": "filtering is applied *after* the index is scanned",
+    "pg-filtering": "filtering is applied *after* the index is scanned"
+  },
+  "auto_scan": {
+    "pg-iterative-index-scans": "automatically scan more of the index until enough results are found",
+    "pg-filtering": "which will automatically scan more of the index when needed."
+  },
+  "strict_hnsw": {
+    "pg-iterative-index-scans": "Strict ensures results are in the exact order by distance",
+    "pg-filtering": "SET hnsw.iterative_scan = strict_order;"
+  }
+}

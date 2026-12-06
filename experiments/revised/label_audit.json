@@ -1,0 +1,380 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+  "agreement": 0.7142857142857143,
+  "cells": 28,
+  "confusion": {
+    "supported -> supported": 8,
+    "supported -> unknown": 4,
+    "contradicted -> unknown": 3,
+    "contradicted -> supported": 1,
+    "unknown -> unknown": 12
+  },
+  "records": [
+    {
+      "requirement": "pruning",
+      "document": "DecisionTreeClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can expose minimal cost-complexity pruning.",
+      "nli": "supported",
+      "source_excerpt": " (n_classes * np.bincount(y))``\n\n    For multi-output, the weights of each column of y will be multiplied.\n\n    Note that these weights will be multiplied with sample_weight (passed\n    through the fit method) if sample_weight is specified.\n\nccp_alpha : non-negative float, default=0.0\n    Complexity parameter used for Minimal Cost-Complexity Pruning. The\n    subtree with the largest cost complexity that is smaller than\n    ``ccp_alpha`` will be chosen. By default, no pruning is performed. See\n    :ref:`minimal_cost_complexity_pruning` for details. See\n    :ref:`sphx_glr_auto_examples_tree_plot_cost_complexity_pruning.py`\n    for an ex",
+      "probabilities": {
+        "supported": 0.9531742334365845,
+        "unknown": 0.045726973563432693,
+        "contradicted": 0.0010987494606524706
+      }
+    },
+    {
+      "requirement": "oob_accuracy",
+      "document": "ExtraTreesClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can estimate a generalization score from out-of-bag samples.",
+      "nli": "unknown",
+      "source_excerpt": "ature_names_in_ : ndarray of shape (`n_features_in_`,)\n    Names of features seen during :term:`fit`. Defined only when `X`\n    has feature names that are all strings.\n\n    .. versionadded:: 1.0\n\nn_outputs_ : int\n    The number of outputs when ``fit`` is performed.\n\noob_score_ : float\n    Score of the training dataset obtained using an out-of-bag estimate.\n    This attribute exists only when ``oob_score`` is True.\n\noob_decision_function_ : ndarray of shape (n_samples, n_classes) or             (n_samples, n_classes, n_outputs)\n    Decision function computed with out-of-bag estimate on the training\n    set. If n_estimators is small it might ",
+      "probabilities": {
+        "supported": 0.4540259838104248,
+        "unknown": 0.5433979630470276,
+        "contradicted": 0.002576107159256935
+      }
+    },
+    {
+      "requirement": "fit_parallel",
+      "document": "RandomForestClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can allow fitting across multiple workers.",
+      "nli": "unknown",
+      "source_excerpt": " callable with signature `metric(y_true, y_pred)` to use a\n    custom metric. Only available if `bootstrap=True`.\n\n    For an illustration of out-of-bag (OOB) error estimation, see the example\n    :ref:`sphx_glr_auto_examples_ensemble_plot_ensemble_oob.py`.\n\nn_jobs : int, default=None\n    The number of jobs to run in parallel. :meth:`fit`, :meth:`predict`,\n    :meth:`decision_path` and :meth:`apply` are all parallelized over the\n    trees. ``None`` means 1 unless in a :obj:`joblib.parallel_backend`\n    context. ``-1`` means using all processors. See :term:`Glossary\n    <n_jobs>` for more details.\n\nrandom_state : int, RandomState instance or None, default=None\n    Controls both the randomness of the bootstrapping of the samp",
+      "probabilities": {
+        "supported": 0.15497545897960663,
+        "unknown": 0.8312696218490601,
+        "contradicted": 0.013754853047430515
+      }
+    },
+    {
+      "requirement": "sparse_input",
+      "document": "KNeighborsClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can accept sparse feature input for fitting.",
+      "nli": "supported",
+      "source_excerpt": " the nearest neighbors:\n\n    - 'ball_tree' will use :class:`BallTree`\n    - 'kd_tree' will use :class:`KDTree`\n    - 'brute' will use a brute-force search.\n    - 'auto' will attempt to decide the most appropriate algorithm\n      based on the values passed to :meth:`fit` method.\n\n    Note: fitting on sparse input will override the setting of\n    this parameter, using brute force.\n\nleaf_size : int, default=30\n    Leaf size passed to BallTree or KDTree.  This can affect the\n    speed of the construction and query, as well as the memory\n    required to store the tree.  The optimal value depends on the\n    nature of the proble",
+      "probabilities": {
+        "supported": 0.9770550727844238,
+        "unknown": 0.020597465336322784,
+        "contradicted": 0.002347364090383053
+      }
+    },
+    {
+      "requirement": "oob_accuracy",
+      "document": "RandomForestRegressor",
+      "curated": "supported",
+      "hypothesis": "The documented solution can estimate a generalization score from out-of-bag samples.",
+      "nli": "supported",
+      "source_excerpt": "ature_names_in_ : ndarray of shape (`n_features_in_`,)\n    Names of features seen during :term:`fit`. Defined only when `X`\n    has feature names that are all strings.\n\n    .. versionadded:: 1.0\n\nn_outputs_ : int\n    The number of outputs when ``fit`` is performed.\n\noob_score_ : float\n    Score of the training dataset obtained using an out-of-bag estimate.\n    This attribute exists only when ``oob_score`` is True.\n\noob_prediction_ : ndarray of shape (n_samples,) or (n_samples, n_outputs)\n    Prediction computed with out-of-bag estimate on the training set.\n    This attribute exists only when ``oob_score`` is True.\n\nestimators_samples_ : lis",
+      "probabilities": {
+        "supported": 0.867046594619751,
+        "unknown": 0.1288749724626541,
+        "contradicted": 0.004078452941030264
+      }
+    },
+    {
+      "requirement": "classifier",
+      "document": "RandomForestClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can predict discrete class labels with a classifier.",
+      "nli": "supported",
+      "source_excerpt": "A random forest classifier.\n\nA random forest is a meta estimator that fits a number of decision tree\nclassifiers on various sub-samples of the dataset and uses averaging to\nimprove the predictive accuracy and control over-fitting.\nTrees in the forest use the best split strategy, i.e. equivalent to passing\n`splitter=",
+      "probabilities": {
+        "supported": 0.4948805868625641,
+        "unknown": 0.3824140727519989,
+        "contradicted": 0.12270525842905045
+      }
+    },
+    {
+      "requirement": "classifier",
+      "document": "LinearSVC",
+      "curated": "supported",
+      "hypothesis": "The documented solution can predict discrete class labels with a classifier.",
+      "nli": "unknown",
+      "source_excerpt": "Linear Support Vector Classification.\n\nSimilar to SVC with parameter kernel='linear', but implemented in terms of\nliblinear rather than libsvm, so it has more flexibility in the choice of\npenalties and loss functions and should scale better to large numbers of\nsamples.\n\nThe main differences between :class:`~sklearn.svm.Linear",
+      "probabilities": {
+        "supported": 0.2673628330230713,
+        "unknown": 0.7183004021644592,
+        "contradicted": 0.014336738735437393
+      }
+    },
+    {
+      "requirement": "classifier",
+      "document": "ExtraTreeClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can predict discrete class labels with a classifier.",
+      "nli": "supported",
+      "source_excerpt": "An extremely randomized tree classifier.\n\nExtra-trees differ from classic decision trees in the way they are built.\nWhen looking for the best split to separate the samples of a node into two\ngroups, random splits are drawn for each of the `max_features` randomly\nselected features and the best split among those is chosen. When\n`m",
+      "probabilities": {
+        "supported": 0.8464757204055786,
+        "unknown": 0.13994883000850677,
+        "contradicted": 0.013575531542301178
+      }
+    },
+    {
+      "requirement": "classifier",
+      "document": "LogisticRegression",
+      "curated": "supported",
+      "hypothesis": "The documented solution can predict discrete class labels with a classifier.",
+      "nli": "supported",
+      "source_excerpt": "Logistic Regression (aka logit, MaxEnt) classifier.\n\nThis class implements regularized logistic regression using the\n'liblinear' library, 'newton-cg', 'sag', 'saga' and 'lbfgs' solvers. **Note\nthat regularization is applied by default**. It can handle both dense\nand sparse input. Use C-ordered arrays or CSR matrices containing 64-bit\nfloat",
+      "probabilities": {
+        "supported": 0.7863783836364746,
+        "unknown": 0.13453347980976105,
+        "contradicted": 0.07908815145492554
+      }
+    },
+    {
+      "requirement": "ann_half",
+      "document": "pg-hnsw",
+      "curated": "supported",
+      "hypothesis": "The documented solution can provide approximate indexing for half-precision vectors.",
+      "nli": "supported",
+      "source_excerpt": "ild times and uses more memory. Also, an index can be created without any data in the table since there isn’t a training step like IVFFlat.\n\nAdd an index for each distance function you want to use.\n\nL2 distance\n\n```sql\nCREATE INDEX ON items USING hnsw (embedding vector_l2_ops);\n```\n\nNote: Use `halfvec_l2_ops` for `halfvec` and `sparsevec_l2_ops` for `sparsevec` (and similar with the other distance functions)\n\nInner product\n\n```sql\nCREATE INDEX ON items USING hnsw (embedding vector_ip_ops);\n```\n\nCosine distance\n\n```sql\nCREATE INDEX ON items USING hnsw (embedding vector_cosine_ops);\n```\n\nL1 distance\n\n```sql\nC",
+      "probabilities": {
+        "supported": 0.7047550678253174,
+        "unknown": 0.24690957367420197,
+        "contradicted": 0.04833533242344856
+      }
+    },
+    {
+      "requirement": "pruning",
+      "document": "GradientBoostingClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can expose minimal cost-complexity pruning.",
+      "nli": "supported",
+      "source_excerpt": "Tolerance for the early stopping. When the loss is not improving\n    by at least tol for ``n_iter_no_change`` iterations (if set to a\n    number), the training stops.\n    Values must be in the range `[0.0, inf)`.\n\n    .. versionadded:: 0.20\n\nccp_alpha : non-negative float, default=0.0\n    Complexity parameter used for Minimal Cost-Complexity Pruning. The\n    subtree with the largest cost complexity that is smaller than\n    ``ccp_alpha`` will be chosen. By default, no pruning is performed.\n    Values must be in the range `[0.0, inf)`.\n    See :ref:`minimal_cost_complexity_pruning` for details. See\n    :ref:`sphx_glr_auto_examples_tree_",
+      "probabilities": {
+        "supported": 0.7308336496353149,
+        "unknown": 0.26676639914512634,
+        "contradicted": 0.002399920951575041
+      }
+    },
+    {
+      "requirement": "monotone",
+      "document": "DecisionTreeClassifier",
+      "curated": "supported",
+      "hypothesis": "The documented solution can constrain the binary positive-class probability monotonically for a feature.",
+      "nli": "unknown",
+      "source_excerpt": "cst is None, no constraints are applied.\n\n    Monotonicity constraints are not supported for:\n      - multiclass classifications (i.e. when `n_classes > 2`),\n      - multioutput classifications (i.e. when `n_outputs_ > 1`),\n      - classifications trained on data with missing values.\n\n    The constraints hold over the probability of the positive class.\n\n    Read more in the :ref:`User Guide <monotonic_cst_gbdt>`.\n\n    .. versionadded:: 1.4\n\nAttributes\n----------\nclasses_ : ndarray of shape (n_classes,) or list of ndarray\n    The classes labels (single output problem),\n    or a list of arrays of class labels (multi-output problem).\n\nfeat",
+      "probabilities": {
+        "supported": 0.2799341082572937,
+        "unknown": 0.5111203193664551,
+        "contradicted": 0.20894557237625122
+      }
+    },
+    {
+      "requirement": "multinomial",
+      "document": "LinearSVC",
+      "curated": "contradicted",
+      "hypothesis": "The documented solution can optimize a native multinomial multiclass loss.",
+      "nli": "unknown",
+      "source_excerpt": "\n    Regularization parameter. The strength of the regularization is\n    inversely proportional to C. Must be strictly positive.\n    For an intuitive visualization of the effects of scaling\n    the regularization parameter C, see\n    :ref:`sphx_glr_auto_examples_svm_plot_svm_scale_c.py`.\n\nmulti_class : {'ovr', 'crammer_singer'}, default='ovr'\n    Determines the multi-class strategy if `y` contains more than\n    two classes.\n    ``\"ovr\"`` trains n_classes one-vs-rest classifiers, while\n    ``\"crammer_singer\"`` optimizes a joint objective over all classes.\n    While `crammer_singer` is interesting from a theoretic",
+      "probabilities": {
+        "supported": 0.0018287051934748888,
+        "unknown": 0.9927542805671692,
+        "contradicted": 0.0054170191287994385
+      }
+    },
+    {
+      "requirement": "empty_index",
+      "document": "pg-ivfflat",
+      "curated": "contradicted",
+      "hypothesis": "The documented solution can recommend building a usable approximate index before loading rows.",
+      "nli": "supported",
+      "source_excerpt": "at index divides vectors into lists, and then searches a subset of those lists that are closest to the query vector. It has faster build times and uses less memory than HNSW, but has lower query performance (in terms of speed-recall tradeoff).\n\nThree keys to achieving good recall are:\n\n1. Create the index *after* the table has some data\n2. Choose an appropriate number of lists - a good place to start is `rows / 1000` for up to 1M rows and `sqrt(rows)` for over 1M rows\n3. When querying, specify an appropriate number of [probes](#query-options) (higher is better for recall, lower is better for speed) - a good place to star",
+      "probabilities": {
+        "supported": 0.8765319585800171,
+        "unknown": 0.029993273317813873,
+        "contradicted": 0.09347479790449142
+      }
+    },
+    {
+      "requirement": "multinomial",
+      "document": "SVC",
+      "curated": "contradicted",
+      "hypothesis": "The documented solution can optimize a native multinomial multiclass loss.",
+      "nli": "unknown",
+      "source_excerpt": "e impractical\nbeyond tens of thousands of samples. For large datasets\nconsider using :class:`~sklearn.svm.LinearSVC` or\n:class:`~sklearn.linear_model.SGDClassifier` instead, possibly after a\n:class:`~sklearn.kernel_approximation.Nystroem` transformer or\nother :ref:`kernel_approximation`.\n\nThe multiclass support is handled according to a one-vs-one scheme.\n\nFor details on the precise mathematical formulation of the provided\nkernel functions and how `gamma`, `coef0` and `degree` affect each\nother, see the corresponding section in the narrative documentation:\n:ref:`svm_kernels`.\n\nTo learn how to tune SVC's hyperparameters, see the following e",
+      "probabilities": {
+        "supported": 0.007299621123820543,
+        "unknown": 0.9560617208480835,
+        "contradicted": 0.03663865104317665
+      }
+    },
+    {
+      "requirement": "classifier",
+      "document": "RandomForestRegressor",
+      "curated": "contradicted",
+      "hypothesis": "The documented solution can predict discrete class labels with a classifier.",
+      "nli": "unknown",
+      "source_excerpt": "A random forest regressor.\n\nA random forest is a meta estimator that fits a number of decision tree\nregressors on various sub-samples of the dataset and uses averaging to\nimprove the predictive accuracy and control over-fitting.\nTrees in the forest use the best split strategy, i.e. equivalent to passing\n`splitter=\"",
+      "probabilities": {
+        "supported": 0.02076338604092598,
+        "unknown": 0.9696558117866516,
+        "contradicted": 0.009580728597939014
+      }
+    },
+    {
+      "requirement": "auto_scan",
+      "document": "pg-ivfflat",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can automatically continue approximate index scanning for additional filtered hits.",
+      "nli": "unknown",
+      "source_excerpt": "Add an index for each distance function you want to use.",
+      "probabilities": {
+        "supported": 0.002341960556805134,
+        "unknown": 0.9901570081710815,
+        "contradicted": 0.007501109968870878
+      }
+    },
+    {
+      "requirement": "ann_hamming",
+      "document": "pg-sparse-vectors",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can offer an approximate Hamming index over bit signatures.",
+      "nli": "unknown",
+      "source_excerpt": "Use the `sparsevec` type to store sparse vectors",
+      "probabilities": {
+        "supported": 0.0031679351814091206,
+        "unknown": 0.9953356385231018,
+        "contradicted": 0.0014964265283197165
+      }
+    },
+    {
+      "requirement": "solver_lbfgs",
+      "document": "KNeighborsClassifier",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can use the L-BFGS solver for fitting the same model.",
+      "nli": "unknown",
+      "source_excerpt": "    Note: fitting on sparse input will override the setting of\n    this parameter, using brute force.",
+      "probabilities": {
+        "supported": 0.005457483232021332,
+        "unknown": 0.8356732726097107,
+        "contradicted": 0.15886923670768738
+      }
+    },
+    {
+      "requirement": "ip_similarity",
+      "document": "pg-half-precision-indexing",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can explain how to recover a positive inner product from the distance operator.",
+      "nli": "unknown",
+      "source_excerpt": "Get the nearest neighbors",
+      "probabilities": {
+        "supported": 0.14083686470985413,
+        "unknown": 0.7855249047279358,
+        "contradicted": 0.07363825291395187
+      }
+    },
+    {
+      "requirement": "ann_hamming",
+      "document": "pg-half-precision-indexing",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can offer an approximate Hamming index over bit signatures.",
+      "nli": "unknown",
+      "source_excerpt": "Index vectors at half precision for smaller indexes",
+      "probabilities": {
+        "supported": 0.022517267614603043,
+        "unknown": 0.9725363254547119,
+        "contradicted": 0.004946386907249689
+      }
+    },
+    {
+      "requirement": "ann_cosine",
+      "document": "pg-indexing-subvectors",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can provide an approximate index for cosine distance.",
+      "nli": "unknown",
+      "source_excerpt": "Get the nearest neighbors by cosine distance",
+      "probabilities": {
+        "supported": 0.05781238526105881,
+        "unknown": 0.9385277628898621,
+        "contradicted": 0.003659905632957816
+      }
+    },
+    {
+      "requirement": "elastic_net",
+      "document": "GaussianNB",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can support Elastic Net regularization.",
+      "nli": "unknown",
+      "source_excerpt": "Gaussian Naive Bayes (GaussianNB).",
+      "probabilities": {
+        "supported": 0.017867982387542725,
+        "unknown": 0.9755586981773376,
+        "contradicted": 0.006573263090103865
+      }
+    },
+    {
+      "requirement": "solver_lbfgs",
+      "document": "GradientBoostingClassifier",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can use the L-BFGS solver for fitting the same model.",
+      "nli": "unknown",
+      "source_excerpt": "Notes\n-----\nThe features are always randomly permuted at each split. Therefore,\nthe best found split may vary, even with the same training data and\n``max_features=n_features``, if the improvement of the criterion is\nidentical for several splits enumerated during the search of the best\nsplit. To obtain a deterministic behaviour during fitting,\n``random_state`` has to be fixed.",
+      "probabilities": {
+        "supported": 0.0023910002782940865,
+        "unknown": 0.9952179789543152,
+        "contradicted": 0.0023910002782940865
+      }
+    },
+    {
+      "requirement": "ann_hamming",
+      "document": "pg-binary-vectors",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can offer an approximate Hamming index over bit signatures.",
+      "nli": "unknown",
+      "source_excerpt": "Get the nearest neighbors by Hamming distance",
+      "probabilities": {
+        "supported": 0.12670375406742096,
+        "unknown": 0.8610145449638367,
+        "contradicted": 0.012281712144613266
+      }
+    },
+    {
+      "requirement": "ann_cosine",
+      "document": "pg-querying",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can provide an approximate index for cosine distance.",
+      "nli": "unknown",
+      "source_excerpt": "For cosine similarity, use 1 - cosine distance",
+      "probabilities": {
+        "supported": 0.2224561870098114,
+        "unknown": 0.7734212875366211,
+        "contradicted": 0.004122455138713121
+      }
+    },
+    {
+      "requirement": "ann_jaccard",
+      "document": "pg-half-precision-indexing",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can offer an approximate Jaccard index over bit signatures.",
+      "nli": "unknown",
+      "source_excerpt": "Index vectors at half precision for smaller indexes",
+      "probabilities": {
+        "supported": 0.024991054087877274,
+        "unknown": 0.9713376760482788,
+        "contradicted": 0.003671312239021063
+      }
+    },
+    {
+      "requirement": "multinomial",
+      "document": "RandomForestRegressor",
+      "curated": "unknown",
+      "hypothesis": "The documented solution can optimize a native multinomial multiclass loss.",
+      "nli": "unknown",
+      "source_excerpt": "criterion : {\"squared_error\", \"absolute_error\", \"friedman_mse\", \"poisson\"},             default=\"squared_error\"\n    The function to measure the quality of a split. Supported criteria\n    are \"squared_error\" for the mean squared error, which is equal to\n    variance reduction as feature selection criterion and minimizes the L2\n    loss using the mean of each terminal node, \"friedman_mse\", which uses\n    mean squared error with Friedman's improvement score for potential\n    splits, \"absolute_error\" for the mean absolute error, which minimizes\n    the L1 loss using the median of each terminal node, and \"poisson\" which\n    uses reduction in Poisson deviance to find splits.\n    Training using \"absolute_error\" is significantly slower\n    than when using \"squared_error\".",
+      "probabilities": {
+        "supported": 0.0006452708621509373,
+        "unknown": 0.9979118704795837,
+        "contradicted": 0.0014428242575377226
+      }
+    }
+  ],
+  "method": "Stratified excerpt-level screening. Curated labels supply evidence excerpts when available."
+}

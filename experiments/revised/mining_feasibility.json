@@ -1,0 +1,773 @@
+{
+  "seed_pilot": [
+    {
+      "scenario": "forest-oob",
+      "budget": 2,
+      "n2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "n3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      "n2_exposure": {
+        "fit_parallel": 1,
+        "oob_accuracy": 1,
+        "classifier": 1
+      },
+      "n3_exposure": {
+        "fit_parallel": 1,
+        "oob_accuracy": 1,
+        "classifier": 1
+      }
+    },
+    {
+      "scenario": "forest-oob",
+      "budget": 4,
+      "n2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "n3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression"
+      ],
+      "n2_exposure": {
+        "fit_parallel": 3,
+        "oob_accuracy": 3,
+        "classifier": 1,
+        "importance": 1
+      },
+      "n3_exposure": {
+        "fit_parallel": 3,
+        "oob_accuracy": 3,
+        "classifier": 1,
+        "importance": 1
+      }
+    },
+    {
+      "scenario": "forest-oob",
+      "budget": 6,
+      "n2": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression",
+        "DecisionTreeClassifier",
+        "SVC"
+      ],
+      "n3": [
+        "GradientBoostingClassifier",
+        "RandomForestRegressor",
+        "ExtraTreeClassifier",
+        "LogisticRegression",
+        "DecisionTreeClassifier",
+        "SVC"
+      ],
+      "n2_exposure": {
+        "fit_parallel": 5,
+        "oob_accuracy": 5,
+        "classifier": 1,
+        "importance": 2
+      },
+      "n3_exposure": {
+        "fit_parallel": 5,
+        "oob_accuracy": 5,
+        "classifier": 1,
+        "importance": 2
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "budget": 2,
+      "n2": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "n3": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "n2_exposure": {
+        "importance": 1,
+        "monotone": 2,
+        "class_weight": 1
+      },
+      "n3_exposure": {
+        "importance": 1,
+        "monotone": 2,
+        "class_weight": 1
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "budget": 4,
+      "n2": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression"
+      ],
+      "n3": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression"
+      ],
+      "n2_exposure": {
+        "importance": 3,
+        "monotone": 4,
+        "class_weight": 1
+      },
+      "n3_exposure": {
+        "importance": 3,
+        "monotone": 4,
+        "class_weight": 1
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "budget": 6,
+      "n2": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "GaussianNB",
+        "KNeighborsClassifier"
+      ],
+      "n3": [
+        "SVC",
+        "GradientBoostingClassifier",
+        "LinearSVC",
+        "LogisticRegression",
+        "GaussianNB",
+        "KNeighborsClassifier"
+      ],
+      "n2_exposure": {
+        "importance": 5,
+        "monotone": 6,
+        "class_weight": 3
+      },
+      "n3_exposure": {
+        "importance": 5,
+        "monotone": 6,
+        "class_weight": 3
+      }
+    },
+    {
+      "scenario": "sparse-linear",
+      "budget": 2,
+      "n2": [
+        "LinearSVC",
+        "SVC"
+      ],
+      "n3": [
+        "LinearSVC",
+        "SVC"
+      ],
+      "n2_exposure": {
+        "multinomial": 2,
+        "sparse_input": 1
+      },
+      "n3_exposure": {
+        "multinomial": 2,
+        "sparse_input": 1
+      }
+    },
+    {
+      "scenario": "sparse-linear",
+      "budget": 4,
+      "n2": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "n3": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      "n2_exposure": {
+        "multinomial": 4,
+        "sparse_input": 2,
+        "class_weight": 2
+      },
+      "n3_exposure": {
+        "multinomial": 4,
+        "sparse_input": 2,
+        "class_weight": 2
+      }
+    },
+    {
+      "scenario": "sparse-linear",
+      "budget": 6,
+      "n2": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier",
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "n3": [
+        "LinearSVC",
+        "SVC",
+        "MultinomialNB",
+        "KNeighborsClassifier",
+        "GradientBoostingClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "n2_exposure": {
+        "multinomial": 6,
+        "sparse_input": 4,
+        "class_weight": 3
+      },
+      "n3_exposure": {
+        "multinomial": 6,
+        "sparse_input": 4,
+        "class_weight": 3
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "budget": 2,
+      "n2": [
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "n3": [
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "n2_exposure": {
+        "classifier": 1,
+        "importance": 1,
+        "pruning": 1
+      },
+      "n3_exposure": {
+        "classifier": 1,
+        "importance": 1,
+        "pruning": 1
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "budget": 4,
+      "n2": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "n3": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC"
+      ],
+      "n2_exposure": {
+        "classifier": 1,
+        "importance": 3,
+        "pruning": 3
+      },
+      "n3_exposure": {
+        "classifier": 1,
+        "importance": 3,
+        "pruning": 3
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "budget": 6,
+      "n2": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "MultinomialNB"
+      ],
+      "n3": [
+        "RandomForestRegressor",
+        "SVC",
+        "LogisticRegression",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "MultinomialNB"
+      ],
+      "n2_exposure": {
+        "classifier": 1,
+        "importance": 5,
+        "pruning": 5
+      },
+      "n3_exposure": {
+        "classifier": 1,
+        "importance": 5,
+        "pruning": 5
+      }
+    },
+    {
+      "scenario": "preload-vector-index",
+      "budget": 2,
+      "n2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "n3_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      }
+    },
+    {
+      "scenario": "preload-vector-index",
+      "budget": 4,
+      "n2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "n3_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      }
+    },
+    {
+      "scenario": "preload-vector-index",
+      "budget": 6,
+      "n2": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-ivfflat",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "n3_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      }
+    },
+    {
+      "scenario": "binary-ann",
+      "budget": 2,
+      "n2": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "n3": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "n2_exposure": {
+        "ann_jaccard": 2
+      },
+      "n3_exposure": {
+        "ann_jaccard": 2
+      }
+    },
+    {
+      "scenario": "binary-ann",
+      "budget": 4,
+      "n2": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "n3": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "n2_exposure": {
+        "ann_jaccard": 2
+      },
+      "n3_exposure": {
+        "ann_jaccard": 2
+      }
+    },
+    {
+      "scenario": "binary-ann",
+      "budget": 6,
+      "n2": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "n3": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "n2_exposure": {
+        "ann_jaccard": 2
+      },
+      "n3_exposure": {
+        "ann_jaccard": 2
+      }
+    },
+    {
+      "scenario": "vector-distance",
+      "budget": 2,
+      "n2": [
+        "pg-indexing-subvectors",
+        "pg-filtering"
+      ],
+      "n3": [
+        "pg-indexing-subvectors",
+        "pg-filtering"
+      ],
+      "n2_exposure": {
+        "cosine_query": 2,
+        "ip_similarity": 2
+      },
+      "n3_exposure": {
+        "cosine_query": 2,
+        "ip_similarity": 2
+      }
+    },
+    {
+      "scenario": "vector-distance",
+      "budget": 4,
+      "n2": [
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "cosine_query": 3,
+        "ip_similarity": 3
+      },
+      "n3_exposure": {
+        "cosine_query": 3,
+        "ip_similarity": 3
+      }
+    },
+    {
+      "scenario": "vector-distance",
+      "budget": 6,
+      "n2": [
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-indexing-subvectors",
+        "pg-filtering",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "cosine_query": 3,
+        "ip_similarity": 3
+      },
+      "n3_exposure": {
+        "cosine_query": 3,
+        "ip_similarity": 3
+      }
+    },
+    {
+      "scenario": "vector-filtered",
+      "budget": 2,
+      "n2": [],
+      "n3": [],
+      "n2_exposure": {},
+      "n3_exposure": {}
+    },
+    {
+      "scenario": "vector-filtered",
+      "budget": 4,
+      "n2": [],
+      "n3": [],
+      "n2_exposure": {},
+      "n3_exposure": {}
+    },
+    {
+      "scenario": "vector-filtered",
+      "budget": 6,
+      "n2": [],
+      "n3": [],
+      "n2_exposure": {},
+      "n3_exposure": {}
+    },
+    {
+      "scenario": "preload-vector-index-counterfactual",
+      "budget": 2,
+      "n2": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "n3_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      }
+    },
+    {
+      "scenario": "preload-vector-index-counterfactual",
+      "budget": 4,
+      "n2": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "n3_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      }
+    },
+    {
+      "scenario": "preload-vector-index-counterfactual",
+      "budget": 6,
+      "n2": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "n3": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "n2_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "n3_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      }
+    },
+    {
+      "scenario": "solver-saga-elastic",
+      "budget": 2,
+      "n2": [
+        "SVC",
+        "LinearSVC"
+      ],
+      "n3": [
+        "SVC",
+        "LinearSVC"
+      ],
+      "n2_exposure": {
+        "elastic_net": 2,
+        "solver_saga": 2
+      },
+      "n3_exposure": {
+        "elastic_net": 2,
+        "solver_saga": 2
+      }
+    },
+    {
+      "scenario": "solver-saga-elastic",
+      "budget": 4,
+      "n2": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "n3": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "n2_exposure": {
+        "elastic_net": 4,
+        "solver_saga": 4
+      },
+      "n3_exposure": {
+        "elastic_net": 4,
+        "solver_saga": 4
+      }
+    },
+    {
+      "scenario": "solver-saga-elastic",
+      "budget": 6,
+      "n2": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "n3": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "n2_exposure": {
+        "elastic_net": 6,
+        "solver_saga": 6
+      },
+      "n3_exposure": {
+        "elastic_net": 6,
+        "solver_saga": 6
+      }
+    },
+    {
+      "scenario": "solver-lbfgs-elastic",
+      "budget": 2,
+      "n2": [
+        "SVC",
+        "LinearSVC"
+      ],
+      "n3": [
+        "SVC",
+        "LinearSVC"
+      ],
+      "n2_exposure": {
+        "elastic_net": 2,
+        "solver_lbfgs": 2
+      },
+      "n3_exposure": {
+        "elastic_net": 2,
+        "solver_lbfgs": 2
+      }
+    },
+    {
+      "scenario": "solver-lbfgs-elastic",
+      "budget": 4,
+      "n2": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "n3": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier"
+      ],
+      "n2_exposure": {
+        "elastic_net": 4,
+        "solver_lbfgs": 4
+      },
+      "n3_exposure": {
+        "elastic_net": 4,
+        "solver_lbfgs": 4
+      }
+    },
+    {
+      "scenario": "solver-lbfgs-elastic",
+      "budget": 6,
+      "n2": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "n3": [
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "n2_exposure": {
+        "elastic_net": 6,
+        "solver_lbfgs": 6
+      },
+      "n3_exposure": {
+        "elastic_net": 6,
+        "solver_lbfgs": 6
+      }
+    }
+  ],
+  "freshstack_revision": "023ac3a14caf9d6ebb13d01adcfb8fa05e5a9630",
+  "freshstack": {
+    "angular": {
+      "queries_eligible_by_nugget_count_and_full_chunk": 76,
+      "has_2_fully_judged_partial_candidates": 53,
+      "different_at_2": 19,
+      "has_4_fully_judged_partial_candidates": 38,
+      "different_at_4": 21,
+      "has_6_fully_judged_partial_candidates": 31,
+      "different_at_6": 14
+    },
+    "godot": {
+      "queries_eligible_by_nugget_count_and_full_chunk": 58,
+      "has_2_fully_judged_partial_candidates": 36,
+      "different_at_2": 11,
+      "has_4_fully_judged_partial_candidates": 19,
+      "different_at_4": 6,
+      "has_6_fully_judged_partial_candidates": 9,
+      "different_at_6": 2
+    },
+    "langchain": {
+      "queries_eligible_by_nugget_count_and_full_chunk": 124,
+      "has_2_fully_judged_partial_candidates": 94,
+      "different_at_2": 25,
+      "has_4_fully_judged_partial_candidates": 74,
+      "different_at_4": 24,
+      "has_6_fully_judged_partial_candidates": 63,
+      "different_at_6": 25
+    },
+    "laravel": {
+      "queries_eligible_by_nugget_count_and_full_chunk": 110,
+      "has_2_fully_judged_partial_candidates": 70,
+      "different_at_2": 20,
+      "has_4_fully_judged_partial_candidates": 42,
+      "different_at_4": 13,
+      "has_6_fully_judged_partial_candidates": 26,
+      "different_at_6": 7
+    },
+    "yolo": {
+      "queries_eligible_by_nugget_count_and_full_chunk": 28,
+      "has_2_fully_judged_partial_candidates": 16,
+      "different_at_2": 3,
+      "has_4_fully_judged_partial_candidates": 11,
+      "different_at_4": 6,
+      "has_6_fully_judged_partial_candidates": 8,
+      "different_at_6": 4
+    }
+  },
+  "freshstack_control": "Seeded document order and fully judged missing nuggets, no learned difficulty score."
+}

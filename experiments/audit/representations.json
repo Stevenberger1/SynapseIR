@@ -1,0 +1,228 @@
+{
+  "positive_pairs": 18,
+  "all_evidence_retained": {
+    "single_800_char_chunk": 4,
+    "full_parent": 18,
+    "single_paragraph_section_1600_chars": 7,
+    "parent_with_top_two_1600_char_sections": 13,
+    "parent_prefix_2000_chars": 6
+  },
+  "predictions": [
+    {
+      "scenario": "forest-oob",
+      "document": "RandomForestClassifier",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 2,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 2,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "forest-oob",
+      "document": "ExtraTreesClassifier",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "document": "RandomForestClassifier",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "document": "ExtraTreesClassifier",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "document": "DecisionTreeClassifier",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 2,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 2,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "tree-monotone",
+      "document": "ExtraTreeClassifier",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 2,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 2,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "sparse-linear",
+      "document": "LogisticRegression",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 2,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 2
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "document": "RandomForestClassifier",
+      "requirements": 2,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 2,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "document": "ExtraTreesClassifier",
+      "requirements": 2,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 2,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "document": "GradientBoostingClassifier",
+      "requirements": 2,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 2,
+        "single_paragraph_section_1600_chars": 2,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "document": "DecisionTreeClassifier",
+      "requirements": 2,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 2,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "forest-prune",
+      "document": "ExtraTreeClassifier",
+      "requirements": 2,
+      "retained": {
+        "single_800_char_chunk": 1,
+        "full_parent": 2,
+        "single_paragraph_section_1600_chars": 1,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 0
+      }
+    },
+    {
+      "scenario": "preload-vector-index",
+      "document": "pg-hnsw",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 3,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 3,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 3
+      }
+    },
+    {
+      "scenario": "binary-ann",
+      "document": "pg-hnsw",
+      "requirements": 2,
+      "retained": {
+        "single_800_char_chunk": 2,
+        "full_parent": 2,
+        "single_paragraph_section_1600_chars": 2,
+        "parent_with_top_two_1600_char_sections": 2,
+        "parent_prefix_2000_chars": 2
+      }
+    },
+    {
+      "scenario": "vector-distance",
+      "document": "pg-querying",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 2,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 3,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 3
+      }
+    },
+    {
+      "scenario": "vector-filtered",
+      "document": "pg-filtering",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 3,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 3,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 3
+      }
+    },
+    {
+      "scenario": "vector-filtered",
+      "document": "pg-iterative-index-scans",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 3,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 3,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 3
+      }
+    },
+    {
+      "scenario": "preload-vector-index-counterfactual",
+      "document": "pg-ivfflat",
+      "requirements": 3,
+      "retained": {
+        "single_800_char_chunk": 2,
+        "full_parent": 3,
+        "single_paragraph_section_1600_chars": 3,
+        "parent_with_top_two_1600_char_sections": 3,
+        "parent_prefix_2000_chars": 3
+      }
+    }
+  ]
+}

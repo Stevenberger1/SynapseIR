@@ -1,0 +1,534 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "seed": 42,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "seconds_including_load": 36.02087779017165,
+  "development_case_ids": [
+    "b3eb1e6b80b9",
+    "856000aa22c1",
+    "02ddfcfaf92e",
+    "9373db3c3ccb",
+    "ea3102ad1add",
+    "3727e82ee113",
+    "694434f21d19",
+    "735aa30b1ad5",
+    "9e1352403a24",
+    "43f0b210b689"
+  ],
+  "dataset_sha256": "c957f812345f609bcdd53011a0b780165400c8edad1560e5eed6855564d8cbdc",
+  "peak_allocated_mib": 7794.10302734375,
+  "summary": {
+    "denominators": {
+      "full_at_1": 10,
+      "partial_accuracy": 2,
+      "ndcg_at_10": 10,
+      "coverage_at_1": 10,
+      "contradiction_at_1": 10
+    },
+    "full_at_1": 0.8,
+    "partial_accuracy": 0.16666666666666666,
+    "ndcg_at_10": 0.9190938757903713,
+    "coverage_at_1": 0.85,
+    "contradiction_at_1": 0
+  },
+  "predictions": [
+    {
+      "scenario": "b3eb1e6b80b9",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -12.234375,
+        "kube-replicaset": -9.65625,
+        "kube-statefulset": 0.0625,
+        "kube-daemonset": -16.625,
+        "kube-job": -18.25,
+        "kube-cron-jobs": -22.453125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.3333333333333333,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6495984642601907,
+        "top_misses": {
+          "replicas": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "856000aa22c1",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -19.46875,
+        "kube-replicaset": -11.59375,
+        "kube-statefulset": 6.375,
+        "kube-daemonset": -14.140625,
+        "kube-job": -20.71875,
+        "kube-cron-jobs": -21.859375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "02ddfcfaf92e",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -21.953125,
+        "kube-replicaset": -19.09375,
+        "kube-statefulset": -6.625,
+        "kube-daemonset": 4.0,
+        "kube-job": -20.734375,
+        "kube-cron-jobs": -21.6875
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "9373db3c3ccb",
+      "ranking": [
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -21.625,
+        "kube-replicaset": -16.84375,
+        "kube-statefulset": -20.9375,
+        "kube-daemonset": -19.359375,
+        "kube-job": -1.1875,
+        "kube-cron-jobs": -8.25
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "ea3102ad1add",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset"
+      ],
+      "scores": {
+        "kube-deployment": -22.453125,
+        "kube-replicaset": -23.140625,
+        "kube-statefulset": -21.921875,
+        "kube-daemonset": -19.078125,
+        "kube-job": -10.8125,
+        "kube-cron-jobs": 0.09375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "3727e82ee113",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-job",
+        "kube-daemonset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -16.71875,
+        "kube-replicaset": -9.1875,
+        "kube-statefulset": -7.875,
+        "kube-daemonset": -19.328125,
+        "kube-job": -18.421875,
+        "kube-cron-jobs": -19.78125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0,
+        "partial_pairs": 1,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5413402936435214,
+        "top_misses": {
+          "replicas": "unknown",
+          "rollback": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "694434f21d19",
+      "ranking": [
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -14.578125,
+        "kube-replicaset": -14.6875,
+        "kube-statefulset": 4.84375,
+        "kube-daemonset": -12.9375,
+        "kube-job": -18.34375,
+        "kube-cron-jobs": -21.234375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "735aa30b1ad5",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-job",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -22.1875,
+        "kube-replicaset": -18.046875,
+        "kube-statefulset": -14.09375,
+        "kube-daemonset": -7.1875,
+        "kube-job": -14.40625,
+        "kube-cron-jobs": -23.09375
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "9e1352403a24",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-statefulset"
+      ],
+      "scores": {
+        "kube-deployment": -16.921875,
+        "kube-replicaset": -11.96875,
+        "kube-statefulset": -18.171875,
+        "kube-daemonset": -17.015625,
+        "kube-job": -8.8125,
+        "kube-cron-jobs": -14.03125
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "43f0b210b689",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset"
+      ],
+      "scores": {
+        "kube-deployment": -20.609375,
+        "kube-replicaset": -23.078125,
+        "kube-statefulset": -20.109375,
+        "kube-daemonset": -17.046875,
+        "kube-job": -11.109375,
+        "kube-cron-jobs": -2.40625
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    }
+  ],
+  "dialogues": [
+    {
+      "scenario": "b3eb1e6b80b9",
+      "prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nRequirements:\n- Keep a specified number of interchangeable service pods running.\n- Roll out workload updates gradually.",
+      "generated": "Dana: How do we ensure that the specified number of pods remains available during updates?  \nAmir: Can we use the existing Kubernetes deployment mechanism for this purpose?  \nNoa: What defines \"interchangeable\" in this context?  \nLior: Should the rolling update strategy prioritize availability over speed?  \nDana: Do we need to track pod health separately from the update process?  \nLior: Can you summarize the key requirements for the controller design?",
+      "tokens": 96,
+      "issues": [
+        "mentions_positive:deployment"
+      ],
+      "template_metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7281387876745827,
+        "top_misses": {
+          "replicas": "unknown"
+        },
+        "top_joint_failure": false
+      },
+      "generated_metrics": null,
+      "semantic_validation": "pending"
+    },
+    {
+      "scenario": "856000aa22c1",
+      "prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We need to host database replicas as a Kubernetes workload.\nRequirements:\n- Maintain a stable, unique network identity per replica.\n- Keep persistent storage attached to each replica across replacement.",
+      "generated": "Dana: How do we ensure each replica has a stable, unique network identity?  \nAmir: Can we use the same IP address for all replicas, or is each one required to have its own?  \nNoa: What happens if a replica is replaced? How do we maintain the persistent storage attachment?  \nLior: Are there any existing technologies or methods we can leverage for this setup?  \nDana: We need to make sure that storage is not lost when a replica is replaced.  \nAmir: Should the storage be tied to the replica's identity or to the underlying infrastructure?  \nNoa: Can we document the requirements clearly so that the next steps are aligned?",
+      "tokens": 140,
+      "issues": [],
+      "template_metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      },
+      "generated_metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      },
+      "semantic_validation": "pending"
+    },
+    {
+      "scenario": "02ddfcfaf92e",
+      "prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nRequirements:\n- Run one pod on each eligible node.\n- Automatically start a pod when an eligible node joins.",
+      "generated": "Dana: How do we determine which nodes are eligible for the monitoring agent?  \nAmir: Should the agent be deployed as a DaemonSet or a Deployment?  \nNoa: Do we need to handle node upgrades or reboots when the agent starts?  \nLior: What happens if a node is removed from the cluster?  \nDana: Can the agent communicate with other agents on the same node?  \nLior: Do we need to document the criteria for node eligibility?",
+      "tokens": 100,
+      "issues": [
+        "mentions_positive:daemon set"
+      ],
+      "template_metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 0.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5,
+        "top_misses": {
+          "every_node": "unknown",
+          "join_node": "unknown"
+        },
+        "top_joint_failure": false
+      },
+      "generated_metrics": null,
+      "semantic_validation": "pending"
+    },
+    {
+      "scenario": "9373db3c3ccb",
+      "prompt": "Write six short, natural workplace chat messages about an unresolved technical decision. Use at least three of the speakers Dana, Amir, Noa, and Lior. Start each line with the speaker's actual first name, followed by a colon and their complete message. Use one message per line. Output only those six lines, without a heading, examples, bullets, or placeholders.\n\nThe speakers are gathering requirements before anyone proposes an answer. Include every listed requirement through questions and clarifications. Do not propose or name a solution, algorithm, estimator, API, index type, product, or document. A technology already in the situation may be mentioned as context. Never claim that a solution satisfies a requirement, and do not invent new requirements or facts. End with a request for documentation or a recap of the needs.\n\nSituation: We need Kubernetes to run a bounded data export workload.\nRequirements:\n- Stop when the requested number of pods succeed.\n- Retry pod execution after a failure until the target is met.",
+      "generated": "Dana: How do we determine when the requested number of pods have succeeded?  \nAmir: Should we consider pods as successful only after they complete without error?  \nNoa: What if some pods fail but others succeed—do we stop when the target is met or when all are successful?  \nLior: Are there any constraints on how many retries we can perform before stopping?  \nDana: Can we use the existing Kubernetes event logs to track pod statuses?  \nLior: Could we need a way to document the exact conditions under which the process stops?",
+      "tokens": 116,
+      "issues": [],
+      "template_metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      },
+      "generated_metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": null,
+        "partial_pairs": 0,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      },
+      "semantic_validation": "pending"
+    }
+  ]
+}

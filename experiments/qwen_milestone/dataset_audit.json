@@ -1,0 +1,50 @@
+{
+  "training_scenarios": 83,
+  "generation": {
+    "positive_document_first:scenarios": 57,
+    "positive_document_first:multimatch": 33,
+    "positive_document_first:two_failure_patterns": 48,
+    "positive_document_first:partial_documents": 427,
+    "task_first:scenarios": 2,
+    "task_first:multimatch": 2,
+    "task_first:two_failure_patterns": 0,
+    "task_first:partial_documents": 7,
+    "candidate_set_first:scenarios": 24,
+    "candidate_set_first:multimatch": 2,
+    "candidate_set_first:two_failure_patterns": 24,
+    "candidate_set_first:partial_documents": 92
+  },
+  "new_generation_examined": {
+    "task_first": 3,
+    "candidate_set_first": 153
+  },
+  "new_generation_rejected": {
+    "task_first": 1,
+    "candidate_set_first": 129
+  },
+  "development": {
+    "unseen_kubernetes": 38,
+    "within_scikit_learn": 12
+  },
+  "capability_cells": 361,
+  "training_candidate_documents": 39,
+  "training_domains": {
+    "ml": 35,
+    "vector": 22,
+    "redis": 22,
+    "postgresql": 4
+  },
+  "proposals_audited": 240,
+  "proposal_unique_requirement_sets": 240,
+  "proposals_without_labels": 240,
+  "proposal_sources": {
+    "scikit_learn": 40,
+    "postgresql": 40,
+    "redis": 40,
+    "qdrant": 40,
+    "kubernetes": 40,
+    "transformers": 40
+  },
+  "proposal_shortlists_under_six": 40,
+  "human_validated": 0
+}

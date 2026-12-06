@@ -1,0 +1,6 @@
+# Use a CUDA 13 system or the verified university worker container.
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.11.0+cu130
+transformers==5.8.0
+peft==0.22.0
+sentencepiece==0.2.1

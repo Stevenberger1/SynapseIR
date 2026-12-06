@@ -1,0 +1,2137 @@
+{
+  "reference": "Q0 multiparty",
+  "method": "Paired percentile bootstrap over development topic groups. Few correlated provisional groups; descriptive only.",
+  "measurements": {
+    "Q0-consolidated-first": {
+      "recovered": [
+        "b3eb1e6b80b9",
+        "14aff233cfdc",
+        "e986c498d587"
+      ],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0.06,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0.12903225806451613
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.9,
+        "partial_accuracy": 0.9747474747474747,
+        "ndcg_at_10": 0.9644351925837225,
+        "coverage_at_1": 0.9166666666666666,
+        "contradiction_at_1": 0
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.868421052631579,
+          "partial_accuracy": 0.9603174603174603,
+          "ndcg_at_10": 0.9535701409168422,
+          "coverage_at_1": 0.8903508771929824,
+          "contradiction_at_1": 0
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9988411895288433,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8947368421052632,
+        "partial_accuracy": 0.8939393939393939,
+        "ndcg_at_10": 0.9677893236673387,
+        "coverage_at_1": 0.9473684210526315,
+        "contradiction_at_1": 0
+      }
+    },
+    "Q0-decomposition-first": {
+      "recovered": [
+        "b3eb1e6b80b9",
+        "e986c498d587"
+      ],
+      "regressions": [
+        "876082430e81",
+        "within-ml-08",
+        "within-ml-09",
+        "within-ml-10"
+      ],
+      "group_count": 6,
+      "rank_one_delta": -0.04,
+      "descriptive_cluster_bootstrap_95": [
+        -0.15,
+        0.05555555555555555
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.8,
+        "partial_accuracy": 0.8560606060606061,
+        "ndcg_at_10": 0.9295231615824409,
+        "coverage_at_1": 0.8666666666666667,
+        "contradiction_at_1": 0
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.8157894736842105,
+          "partial_accuracy": 0.8253968253968254,
+          "ndcg_at_10": 0.9293226127389792,
+          "coverage_at_1": 0.8552631578947368,
+          "contradiction_at_1": 0
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 0.75,
+          "partial_accuracy": 0.9097222222222222,
+          "ndcg_at_10": 0.9301582329200695,
+          "coverage_at_1": 0.9027777777777778,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "876082430e81": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "within-ml-08": {
+          "top_document": "HistGradientBoostingClassifier",
+          "positive_documents": [
+            "MLPClassifier"
+          ],
+          "unsatisfied_requirements": [
+            "layers"
+          ]
+        },
+        "within-ml-09": {
+          "top_document": "HistGradientBoostingClassifier",
+          "positive_documents": [
+            "MLPClassifier"
+          ],
+          "unsatisfied_requirements": [
+            "layers"
+          ]
+        },
+        "within-ml-10": {
+          "top_document": "HistGradientBoostingClassifier",
+          "positive_documents": [
+            "MLPClassifier"
+          ],
+          "unsatisfied_requirements": [
+            "layers"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8421052631578947,
+        "partial_accuracy": 0.8106060606060606,
+        "ndcg_at_10": 0.9455324275109016,
+        "coverage_at_1": 0.9210526315789473,
+        "contradiction_at_1": 0
+      }
+    },
+    "Q0-multiparty-first": {
+      "recovered": [],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.8762626262626263,
+        "ndcg_at_10": 0.9366341629954203,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8174603174603174,
+          "ndcg_at_10": 0.919617740540477,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.05263157894736842
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 0.9791666666666666,
+          "ndcg_at_10": 0.9905195007694076,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.7803030303030303,
+        "ndcg_at_10": 0.9340110206703641,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.05263157894736842
+      }
+    },
+    "Q0-noisy-first": {
+      "recovered": [],
+      "regressions": [
+        "47f028997e6a",
+        "9373db3c3ccb",
+        "within-ml-02",
+        "within-ml-08"
+      ],
+      "group_count": 6,
+      "rank_one_delta": -0.08,
+      "descriptive_cluster_bootstrap_95": [
+        -0.15,
+        -0.018518518518518517
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.76,
+        "partial_accuracy": 0.8449494949494949,
+        "ndcg_at_10": 0.9115823796661191,
+        "coverage_at_1": 0.8266666666666667,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7368421052631579,
+          "partial_accuracy": 0.8095238095238095,
+          "ndcg_at_10": 0.9012666831021353,
+          "coverage_at_1": 0.793859649122807,
+          "contradiction_at_1": 0.02631578947368421
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 0.8333333333333334,
+          "partial_accuracy": 0.9069444444444444,
+          "ndcg_at_10": 0.9442487521187344,
+          "coverage_at_1": 0.9305555555555556,
+          "contradiction_at_1": 0.08333333333333333
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "47f028997e6a": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "surge"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-daemonset",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        },
+        "9373db3c3ccb": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-job"
+          ],
+          "unsatisfied_requirements": [
+            "batch_finish",
+            "batch_retry"
+          ]
+        },
+        "within-ml-02": {
+          "top_document": "AdaBoostRegressor",
+          "positive_documents": [
+            "AdaBoostClassifier"
+          ],
+          "unsatisfied_requirements": [
+            "classifier"
+          ]
+        },
+        "within-ml-08": {
+          "top_document": "HistGradientBoostingClassifier",
+          "positive_documents": [
+            "MLPClassifier"
+          ],
+          "unsatisfied_requirements": [
+            "layers"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.7631578947368421,
+        "partial_accuracy": 0.7727272727272727,
+        "ndcg_at_10": 0.9164660620546466,
+        "coverage_at_1": 0.8508771929824561,
+        "contradiction_at_1": 0.02631578947368421
+      }
+    },
+    "Q0-single_speaker-first": {
+      "recovered": [],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.898989898989899,
+        "ndcg_at_10": 0.9426598286555647,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8412698412698413,
+          "ndcg_at_10": 0.9252923515913434,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.05263157894736842
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9976568393589322,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.803030303030303,
+        "ndcg_at_10": 0.9396863329593713,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.05263157894736842
+      }
+    },
+    "Q1-first": {
+      "recovered": [],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.8838383838383839,
+        "ndcg_at_10": 0.9394022013670631,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8174603174603174,
+          "ndcg_at_10": 0.9203356887749454,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.05263157894736842
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9997794912421023,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.7803030303030303,
+        "ndcg_at_10": 0.9347371739105896,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.05263157894736842
+      }
+    },
+    "Q1-nested-50": {
+      "recovered": [],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.898989898989899,
+        "ndcg_at_10": 0.9404673221938603,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.02
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8412698412698413,
+          "ndcg_at_10": 0.9222899641541249,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.02631578947368421
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9980289559863558,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.803030303030303,
+        "ndcg_at_10": 0.9366898500609394,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.02631578947368421
+      }
+    },
+    "Q2-first": {
+      "recovered": [],
+      "regressions": [
+        "within-ml-08"
+      ],
+      "group_count": 6,
+      "rank_one_delta": -0.02,
+      "descriptive_cluster_bootstrap_95": [
+        -0.05,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.82,
+        "partial_accuracy": 0.8699494949494949,
+        "ndcg_at_10": 0.9335292126047875,
+        "coverage_at_1": 0.8733333333333333,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8333333333333334,
+          "ndcg_at_10": 0.923261228418048,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.05263157894736842
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 0.9166666666666666,
+          "partial_accuracy": 0.9340277777777778,
+          "ndcg_at_10": 0.9660444958627957,
+          "coverage_at_1": 0.9583333333333334,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-daemonset",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        },
+        "within-ml-08": {
+          "top_document": "HistGradientBoostingClassifier",
+          "positive_documents": [
+            "MLPClassifier"
+          ],
+          "unsatisfied_requirements": [
+            "layers"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.7954545454545454,
+        "ndcg_at_10": 0.9377339889353847,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.05263157894736842
+      }
+    },
+    "Q3-first": {
+      "recovered": [],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.8901515151515151,
+        "ndcg_at_10": 0.9406859708343225,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8333333333333334,
+          "ndcg_at_10": 0.9235718041600115,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.05263157894736842
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 0.9895833333333334,
+          "ndcg_at_10": 0.9948808319696407,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-daemonset",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.7954545454545454,
+        "ndcg_at_10": 0.9379650842898987,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.05263157894736842
+      }
+    },
+    "Q3-first-consolidated": {
+      "recovered": [
+        "14aff233cfdc",
+        "e986c498d587"
+      ],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0.04,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0.08333333333333333
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.88,
+        "partial_accuracy": 0.9343434343434344,
+        "ndcg_at_10": 0.9575146313587682,
+        "coverage_at_1": 0.9066666666666666,
+        "contradiction_at_1": 0.02
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.8421052631578947,
+          "partial_accuracy": 0.8968253968253969,
+          "ndcg_at_10": 0.9442807435690224,
+          "coverage_at_1": 0.8771929824561403,
+          "contradiction_at_1": 0.02631578947368421
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9994219426929637,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.868421052631579,
+        "partial_accuracy": 0.8560606060606061,
+        "ndcg_at_10": 0.9586665199312933,
+        "coverage_at_1": 0.9342105263157895,
+        "contradiction_at_1": 0.02631578947368421
+      },
+      "against_pretrained_consolidation": {
+        "recovered": [],
+        "regressions": [
+          "b3eb1e6b80b9"
+        ],
+        "group_count": 6,
+        "rank_one_delta": -0.02,
+        "descriptive_cluster_bootstrap_95": [
+          -0.05555555555555555,
+          0
+        ]
+      }
+    },
+    "Q4-first": {
+      "recovered": [
+        "14aff233cfdc"
+      ],
+      "regressions": [
+        "876082430e81"
+      ],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.8888888888888888,
+        "ndcg_at_10": 0.9436561504061026,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.02
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8253968253968254,
+          "ndcg_at_10": 0.9258633557975035,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.02631578947368421
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 1.0,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "876082430e81": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.7878787878787878,
+        "ndcg_at_10": 0.9419811329844917,
+        "coverage_at_1": 0.9122807017543859,
+        "contradiction_at_1": 0.02631578947368421
+      }
+    },
+    "Q4-first-consolidated": {
+      "recovered": [
+        "b3eb1e6b80b9",
+        "3dc99afdd2ed",
+        "14aff233cfdc",
+        "e986c498d587"
+      ],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0.08,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0.17857142857142858
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.92,
+        "partial_accuracy": 0.98989898989899,
+        "ndcg_at_10": 0.9701439330266105,
+        "coverage_at_1": 0.9266666666666666,
+        "contradiction_at_1": 0
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.8947368421052632,
+          "partial_accuracy": 0.9841269841269841,
+          "ndcg_at_10": 0.9609633123803192,
+          "coverage_at_1": 0.9035087719298246,
+          "contradiction_at_1": 0
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9992158984065332,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8947368421052632,
+        "partial_accuracy": 0.8939393939393939,
+        "ndcg_at_10": 0.9680155103944774,
+        "coverage_at_1": 0.9473684210526315,
+        "contradiction_at_1": 0
+      },
+      "against_pretrained_consolidation": {
+        "recovered": [
+          "3dc99afdd2ed"
+        ],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0.02,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0.05555555555555555
+        ]
+      }
+    },
+    "Q4-seed-7": {
+      "recovered": [],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.84,
+        "partial_accuracy": 0.8939393939393939,
+        "ndcg_at_10": 0.9406102978427967,
+        "coverage_at_1": 0.8833333333333333,
+        "contradiction_at_1": 0.04
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7894736842105263,
+          "partial_accuracy": 0.8333333333333334,
+          "ndcg_at_10": 0.9226606671386793,
+          "coverage_at_1": 0.8464912280701754,
+          "contradiction_at_1": 0.05263157894736842
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9974507950725018,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollout",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "e986c498d587": {
+          "top_document": "kube-deployment",
+          "positive_documents": [
+            "kube-statefulset"
+          ],
+          "unsatisfied_requirements": [
+            "ordered"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.8157894736842105,
+        "partial_accuracy": 0.7954545454545454,
+        "ndcg_at_10": 0.9370500611156843,
+        "coverage_at_1": 0.9035087719298246,
+        "contradiction_at_1": 0.05263157894736842
+      }
+    },
+    "Q4-seed-7-consolidated": {
+      "recovered": [
+        "b3eb1e6b80b9",
+        "3dc99afdd2ed",
+        "a1e47d2d63d0",
+        "14aff233cfdc",
+        "e57463bf206b",
+        "e986c498d587"
+      ],
+      "regressions": [],
+      "group_count": 6,
+      "rank_one_delta": 0.12,
+      "descriptive_cluster_bootstrap_95": [
+        0,
+        0.2833333333333333
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.96,
+        "partial_accuracy": 1,
+        "ndcg_at_10": 0.9831205532696887,
+        "coverage_at_1": 0.96,
+        "contradiction_at_1": 0
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.9473684210526315,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9780378127001589,
+          "coverage_at_1": 0.9473684210526315,
+          "contradiction_at_1": 0
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9992158984065332,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.9473684210526315,
+        "partial_accuracy": 0.9318181818181818,
+        "ndcg_at_10": 0.9825315347101335,
+        "coverage_at_1": 0.9736842105263158,
+        "contradiction_at_1": 0
+      },
+      "against_pretrained_consolidation": {
+        "recovered": [
+          "3dc99afdd2ed",
+          "a1e47d2d63d0",
+          "e57463bf206b"
+        ],
+        "regressions": [],
+        "group_count": 6,
+        "rank_one_delta": 0.06,
+        "descriptive_cluster_bootstrap_95": [
+          0,
+          0.16666666666666666
+        ]
+      }
+    },
+    "prompted_reference": {
+      "recovered": [
+        "e986c498d587"
+      ],
+      "regressions": [
+        "47f028997e6a",
+        "10c21c4b1277",
+        "876082430e81",
+        "9e1352403a24"
+      ],
+      "group_count": 6,
+      "rank_one_delta": -0.06,
+      "descriptive_cluster_bootstrap_95": [
+        -0.19047619047619047,
+        0.04
+      ],
+      "metrics": {
+        "denominators": {
+          "full_at_1": 50,
+          "partial_accuracy": 33,
+          "ndcg_at_10": 50,
+          "coverage_at_1": 50,
+          "contradiction_at_1": 50
+        },
+        "full_at_1": 0.78,
+        "partial_accuracy": 0.9242424242424242,
+        "ndcg_at_10": 0.9260276650063463,
+        "coverage_at_1": 0.83,
+        "contradiction_at_1": 0
+      },
+      "groups": {
+        "unseen_kubernetes": {
+          "denominators": {
+            "full_at_1": 38,
+            "partial_accuracy": 21,
+            "ndcg_at_10": 38,
+            "coverage_at_1": 38,
+            "contradiction_at_1": 38
+          },
+          "full_at_1": 0.7105263157894737,
+          "partial_accuracy": 0.8809523809523809,
+          "ndcg_at_10": 0.9038975080037378,
+          "coverage_at_1": 0.7763157894736842,
+          "contradiction_at_1": 0
+        },
+        "within_scikit_learn": {
+          "denominators": {
+            "full_at_1": 12,
+            "partial_accuracy": 12,
+            "ndcg_at_10": 12,
+            "coverage_at_1": 12,
+            "contradiction_at_1": 12
+          },
+          "full_at_1": 1,
+          "partial_accuracy": 1,
+          "ndcg_at_10": 0.9961064955146063,
+          "coverage_at_1": 1.0,
+          "contradiction_at_1": 0
+        }
+      },
+      "errors": {
+        "b3eb1e6b80b9": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas"
+          ]
+        },
+        "3727e82ee113": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "47f028997e6a": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "surge"
+          ]
+        },
+        "3dc99afdd2ed": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback"
+          ]
+        },
+        "10c21c4b1277": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "surge"
+          ]
+        },
+        "f589eae8a7ff": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "a1e47d2d63d0": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback"
+          ]
+        },
+        "14aff233cfdc": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "surge"
+          ]
+        },
+        "e57463bf206b": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "replicas",
+            "rollback",
+            "surge"
+          ]
+        },
+        "876082430e81": {
+          "top_document": "kube-statefulset",
+          "positive_documents": [
+            "kube-deployment"
+          ],
+          "unsatisfied_requirements": [
+            "rollback",
+            "surge"
+          ]
+        },
+        "9e1352403a24": {
+          "top_document": "kube-replicaset",
+          "positive_documents": [
+            "kube-job"
+          ],
+          "unsatisfied_requirements": [
+            "batch_finish",
+            "batch_parallel"
+          ]
+        }
+      },
+      "kubernetes_with_rollback_evidence": {
+        "denominators": {
+          "full_at_1": 38,
+          "partial_accuracy": 22,
+          "ndcg_at_10": 38,
+          "coverage_at_1": 38,
+          "contradiction_at_1": 38
+        },
+        "full_at_1": 0.7368421052631579,
+        "partial_accuracy": 0.8181818181818181,
+        "ndcg_at_10": 0.91991634934591,
+        "coverage_at_1": 0.8421052631578947,
+        "contradiction_at_1": 0
+      }
+    }
+  }
+}

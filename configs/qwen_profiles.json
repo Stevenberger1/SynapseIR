@@ -1,0 +1,76 @@
+{
+  "topics": {
+    "postgresql": "We are choosing a PostgreSQL index strategy for the reporting database.",
+    "redis": "We are building a Redis stream consumer for an event pipeline."
+  },
+  "requirements": {
+    "pg_equality": "Index simple equality comparisons on scalar data.",
+    "pg_range": "Use an index for ordinary less-than and greater-than range comparisons.",
+    "pg_sorted": "Retrieve rows in sorted order via the index.",
+    "pg_left_prefix": "Use an index for a text pattern anchored at the beginning.",
+    "pg_brin_summary": "Summarize consecutive physical block ranges when values follow row order.",
+    "pg_null": "Use the index to search for null indexed column values.",
+    "redis_block": "Wait for work when no new stream items are available.",
+    "redis_multiple_streams": "Read more than one stream in a single command.",
+    "redis_count": "Bound the number of returned or claimed entries for an operation.",
+    "redis_consumer_group": "Read stream events in the context of a named consumer group.",
+    "redis_pending": "Inspect or track entries pending acknowledgment in a consumer group.",
+    "redis_ack": "Document explicit acknowledgment that removes a pending entry.",
+    "redis_bounded_id": "Query stream entries or pending records within an ID range.",
+    "redis_reverse": "Read the ID range starting at the highest ID.",
+    "redis_claim": "Transfer an idle pending message to a different consumer."
+  },
+  "coverage": {
+    "pg_equality": {
+      "pg17-btree": "B-trees can handle equality and range queries",
+      "pg17-hash": "can only handle simple equality comparisons",
+      "pg17-brin": "This supports indexed queries using these operators: < <= = >= >"
+    },
+    "pg_range": {
+      "pg17-btree": "B-trees can handle equality and range queries",
+      "pg17-hash": ["contradicted", "can only handle simple equality comparisons"],
+      "pg17-brin": "This supports indexed queries using these operators: < <= = >= >"
+    },
+    "pg_sorted": {"pg17-btree": "B-tree indexes can also be used to retrieve data in sorted order"},
+    "pg_left_prefix": {"pg17-btree": "the pattern is a constant and is anchored to the beginning of the string"},
+    "pg_brin_summary": {"pg17-brin": "store summaries about the values stored in consecutive physical block ranges"},
+    "pg_null": {"pg17-btree": "an IS NULL or IS NOT NULL condition on an index column can be used"},
+    "redis_block": {
+      "redis-xread": "This command has an option to block if items are not available",
+      "redis-xreadgroup": "the `XREADGROUP` command can be used in a blocking way"
+    },
+    "redis_multiple_streams": {"redis-xread": "Read data from one or multiple streams"},
+    "redis_count": {
+      "redis-xread": "the call will return at maximum two elements per stream",
+      "redis-xreadgroup": "entries = XREADGROUP GROUP $GroupName $ConsumerName BLOCK 2000 COUNT 10 STREAMS mystream >",
+      "redis-xrange": "Using the **COUNT** option it is possible to reduce the number of entries",
+      "redis-xpending": "and a non optional *count* argument, to limit the number",
+      "redis-xautoclaim": "is the upper limit of the number of entries that the command attempts to claim",
+      "redis-xrevrange": "XREVRANGE somestream + - COUNT 1"
+    },
+    "redis_consumer_group": {"redis-xreadgroup": "with support for consumer groups"},
+    "redis_pending": {
+      "redis-xreadgroup": "a list of message IDs delivered but not yet acknowledged",
+      "redis-xpending": "The `XPENDING` command is the interface to inspect the list of pending"
+    },
+    "redis_ack": {
+      "redis-xreadgroup": "in order for the pending entry to be removed from the PEL",
+      "redis-xpending": "will immediately remove the pending entry from the Pending Entries List",
+      "redis-xack": "The `XACK` command removes one or multiple messages"
+    },
+    "redis_bounded_id": {
+      "redis-xrange": "The command returns the stream entries matching a given range of IDs",
+      "redis-xrevrange": "returning the entries in reverse order, and also taking the start-end",
+      "redis-xpending": "information we need to also pass a range of IDs"
+    },
+    "redis_reverse": {
+      "redis-xrevrange": "returning the entries in reverse order"
+    },
+    "redis_claim": {"redis-xautoclaim": "It transfers ownership to `<consumer>` of messages pending for more than"}
+  },
+  "task_first": [
+    {"domain": "postgresql", "topic": "Reports should keep sorting costs predictable when users query an interval.", "requirements": ["pg_range", "pg_sorted"]},
+    {"domain": "redis", "topic": "A stream worker should sleep during idle periods but avoid taking more work than it can process.", "requirements": ["redis_block", "redis_count"]},
+    {"domain": "redis", "topic": "The troubleshooting UI needs to bound an inspection to an interval and limit its size.", "requirements": ["redis_bounded_id", "redis_count"]}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "bge": {
+    "model": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "known_positive_pairs": 19,
+    "all_evidence_visible": {
+      "prefix_256": 2,
+      "prefix_512": 6,
+      "prefix_1024": 7,
+      "prefix_2048": 12,
+      "prefix_4096": 19,
+      "retrieved_two_256_token_passages": 4
+    }
+  },
+  "qwen-reranker": {
+    "model": "Qwen/Qwen3-Reranker-0.6B",
+    "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+    "known_positive_pairs": 19,
+    "all_evidence_visible": {
+      "prefix_256": 3,
+      "prefix_512": 6,
+      "prefix_1024": 7,
+      "prefix_2048": 12,
+      "prefix_4096": 19,
+      "retrieved_two_256_token_passages": 6
+    }
+  }
+}

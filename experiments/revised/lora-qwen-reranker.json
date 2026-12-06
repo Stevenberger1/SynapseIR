@@ -1,0 +1,42 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 36,
+  "scenario": "forest-oob",
+  "pair": [
+    "RandomForestClassifier",
+    "RandomForestRegressor"
+  ],
+  "positive_then_negative": true,
+  "updates": 12,
+  "max_input": 512,
+  "truncated_inputs": 2,
+  "sequence_lengths": [
+    512,
+    512
+  ],
+  "adapter_targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "trainable_parameters": 1146880,
+  "initial_scores": [
+    -1.8125,
+    -1.75
+  ],
+  "final_scores": [
+    8.125,
+    -6.6875
+  ],
+  "adapter_reload_verified": true,
+  "initial_loss": 0.7248854041099548,
+  "final_loss": 3.689885659241554e-07,
+  "training_seconds": 1.3441314501687884,
+  "updates_per_second": 8.927698253391146,
+  "peak_allocated_mib": 2812.345703125,
+  "peak_reserved_mib": 2842.0,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.8.0",
+  "peft": "0.22.0"
+}

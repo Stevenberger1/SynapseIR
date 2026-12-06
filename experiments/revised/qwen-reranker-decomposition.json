@@ -1,0 +1,371 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 36,
+  "batch_size": 2,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.8.0",
+  "load_seconds": 7.534238887019455,
+  "index_seconds": 0,
+  "max_input_tokens": 1024,
+  "truncated_inputs": 181,
+  "inputs_sha256": {
+    "configs/pilot.json": "4d2bda5786231675355714c7a44a76aa71b2e17ce0d3d6840446769b2ce8eab2",
+    "configs/coverage.json": "4107c98c4be3113033411600f6e0522d6dc96f9c6c8b8f14b381bf6a9590e8c8",
+    "experiments/revised/candidates.json": "2ef5f1bbe1fd9ce32bbfed2ab288eb6b0ac42cc93579010a94436d608097b8d5",
+    "experiments/revised/language_model.json": "f578fae8401848e8d99824eb56f9aa34c5c6d77fedb77100014e7b3ae1b1c0a7"
+  },
+  "peak_allocated_mib": 1205.0322265625,
+  "peak_reserved_mib": 1226.0,
+  "metrics": [
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenarios": 2,
+      "full_at_1": 0.5,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.125,
+      "recall_at_3": 0.25,
+      "recall_at_5": 0.625,
+      "partial_accuracy": 0.6666666666666667,
+      "coverage_at_1": 0.75,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.7579378975054231,
+      "mean_ms": 516.75780932419,
+      "top_misses": {
+        "fit_parallel:unknown": 1,
+        "oob_accuracy:unknown": 1
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenarios": 2,
+      "full_at_1": 0,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.0,
+      "recall_at_3": 0.375,
+      "recall_at_5": 0.375,
+      "partial_accuracy": 0.4479166666666667,
+      "coverage_at_1": 0.5,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.6705103371158723,
+      "mean_ms": 1506.3902528490871,
+      "top_misses": {
+        "fit_parallel:unknown": 1,
+        "oob_accuracy:unknown": 1,
+        "importance:unknown": 1,
+        "monotone:unknown": 1
+      }
+    },
+    {
+      "method": "qwen-reranker-generated-rrf",
+      "variant": "multi",
+      "scenarios": 2,
+      "full_at_1": 1,
+      "full_hit_at_5": 1,
+      "candidate_recall": 1.0,
+      "recall_at_1": 0.375,
+      "recall_at_3": 0.375,
+      "recall_at_5": 0.5,
+      "partial_accuracy": 0.65625,
+      "coverage_at_1": 1.0,
+      "contradiction_at_1": 0,
+      "ndcg_at_10": 0.8509351263054261,
+      "mean_ms": 1688.3806737605482,
+      "top_misses": {}
+    }
+  ],
+  "predictions": [
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestRegressor",
+        "ExtraTreesClassifier",
+        "RandomForestClassifier",
+        "LogisticRegression",
+        "KNeighborsClassifier",
+        "LinearSVC",
+        "SVC"
+      ],
+      "scores": {
+        "GradientBoostingClassifier": -0.4140625,
+        "ExtraTreesClassifier": -1.7890625,
+        "RandomForestRegressor": -1.765625,
+        "RandomForestClassifier": -1.8203125,
+        "ExtraTreeClassifier": -1.71875,
+        "LogisticRegression": -3.1796875,
+        "DecisionTreeClassifier": 0.40625,
+        "SVC": -4.15625,
+        "LinearSVC": -3.3984375,
+        "KNeighborsClassifier": -3.3828125
+      },
+      "elapsed_ms": 618.5483299195766,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 0.5,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 16,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.5726265482628348,
+        "top_misses": {
+          "fit_parallel": "unknown",
+          "oob_accuracy": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "RandomForestClassifier",
+        "RandomForestRegressor",
+        "LogisticRegression",
+        "KNeighborsClassifier",
+        "ExtraTreesClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "LinearSVC",
+        "SVC"
+      ],
+      "scores": {
+        "LogisticRegression": 0.06162184606030949,
+        "KNeighborsClassifier": 0.061300942789918024,
+        "DecisionTreeClassifier": 0.06426850662704708,
+        "LinearSVC": 0.059768111790170615,
+        "SVC": 0.059289133713686146,
+        "RandomForestClassifier": 0.06255457315908136,
+        "GradientBoostingClassifier": 0.06040111940298508,
+        "ExtraTreesClassifier": 0.060952668234194096,
+        "ExtraTreeClassifier": 0.06003609916653395,
+        "RandomForestRegressor": 0.06167237780141006
+      },
+      "elapsed_ms": 1493.313105776906,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "recall_at_5": 0.5,
+        "partial_accuracy": 0.6875,
+        "partial_pairs": 16,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6877933240751541,
+        "top_misses": {
+          "fit_parallel": "unknown",
+          "oob_accuracy": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-generated-rrf",
+      "variant": "multi",
+      "scenario": "forest-oob",
+      "ranking": [
+        "RandomForestClassifier",
+        "DecisionTreeClassifier",
+        "RandomForestRegressor",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "SVC",
+        "ExtraTreesClassifier",
+        "LogisticRegression",
+        "ExtraTreeClassifier",
+        "LinearSVC"
+      ],
+      "scores": {
+        "DecisionTreeClassifier": 0.07946629063829451,
+        "RandomForestClassifier": 0.07990150713907986,
+        "GradientBoostingClassifier": 0.07818720441671262,
+        "LogisticRegression": 0.07492049576532056,
+        "ExtraTreeClassifier": 0.07466013964658848,
+        "ExtraTreesClassifier": 0.07516764281470163,
+        "RandomForestRegressor": 0.07944989614642407,
+        "KNeighborsClassifier": 0.07519549486461251,
+        "LinearSVC": 0.07270845096932053,
+        "SVC": 0.07517460103061507
+      },
+      "elapsed_ms": 1857.9770918004215,
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.5,
+        "recall_at_3": 0.5,
+        "recall_at_5": 0.5,
+        "partial_accuracy": 0.6875,
+        "partial_pairs": 16,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.854637039182873,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "GradientBoostingClassifier",
+        "RandomForestClassifier",
+        "LogisticRegression",
+        "GaussianNB",
+        "ExtraTreesClassifier",
+        "SVC",
+        "LinearSVC",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "SVC": -3.9296875,
+        "GradientBoostingClassifier": -1.9375,
+        "LinearSVC": -4.3828125,
+        "ExtraTreeClassifier": -1.125,
+        "LogisticRegression": -3.3984375,
+        "ExtraTreesClassifier": -3.75,
+        "RandomForestClassifier": -3.2578125,
+        "DecisionTreeClassifier": -0.9296875,
+        "GaussianNB": -3.546875,
+        "KNeighborsClassifier": -5.0859375
+      },
+      "elapsed_ms": 414.9672887288034,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.5,
+        "recall_at_5": 0.75,
+        "partial_accuracy": 0.8333333333333334,
+        "partial_pairs": 24,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9432492467480114,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-oracle-rrf",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "LogisticRegression",
+        "DecisionTreeClassifier",
+        "GaussianNB",
+        "SVC",
+        "LinearSVC",
+        "GradientBoostingClassifier",
+        "KNeighborsClassifier",
+        "ExtraTreeClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "scores": {
+        "LogisticRegression": 0.06430053288858155,
+        "GaussianNB": 0.06253817866721093,
+        "KNeighborsClassifier": 0.06031746031746031,
+        "DecisionTreeClassifier": 0.06279495777446598,
+        "LinearSVC": 0.06086701288907172,
+        "SVC": 0.06115791641738346,
+        "RandomForestClassifier": 0.05974900911045795,
+        "GradientBoostingClassifier": 0.06073058046316153,
+        "ExtraTreesClassifier": 0.059400253790155615,
+        "ExtraTreeClassifier": 0.060009476427386875
+      },
+      "elapsed_ms": 1519.4673999212682,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.25,
+        "recall_at_5": 0.25,
+        "partial_accuracy": 0.20833333333333334,
+        "partial_pairs": 24,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6532273501565903,
+        "top_misses": {
+          "importance": "unknown",
+          "monotone": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "method": "qwen-reranker-generated-rrf",
+      "variant": "multi",
+      "scenario": "tree-monotone",
+      "ranking": [
+        "DecisionTreeClassifier",
+        "LogisticRegression",
+        "SVC",
+        "RandomForestClassifier",
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier",
+        "LinearSVC",
+        "ExtraTreesClassifier",
+        "GaussianNB",
+        "KNeighborsClassifier"
+      ],
+      "scores": {
+        "DecisionTreeClassifier": 0.06332086388835957,
+        "ExtraTreeClassifier": 0.06071228361880949,
+        "LogisticRegression": 0.06328259554066006,
+        "SVC": 0.06166271139765438,
+        "ExtraTreesClassifier": 0.06003609916653395,
+        "KNeighborsClassifier": 0.05959595959595959,
+        "RandomForestClassifier": 0.06164969811022035,
+        "LinearSVC": 0.06018162862159789,
+        "GaussianNB": 0.05996786674536035,
+        "GradientBoostingClassifier": 0.06145567206018025
+      },
+      "elapsed_ms": 1518.784255720675,
+      "metrics": {
+        "known_positives": 4,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.25,
+        "recall_at_3": 0.25,
+        "recall_at_5": 0.5,
+        "partial_accuracy": 0.625,
+        "partial_pairs": 24,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.8472332134279791,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    }
+  ],
+  "direct_queries_per_second": 1.9351425018768242
+}

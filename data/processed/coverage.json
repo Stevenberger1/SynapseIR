@@ -1,0 +1,5894 @@
+{
+  "forest-oob": {
+    "RandomForestClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A random forest classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 10521,
+            "end": 10551,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "fit_parallel": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 5639,
+            "end": 5792,
+            "text": "The number of jobs to run in parallel. :meth:`fit`, :meth:`predict`,\n    :meth:`decision_path` and :meth:`apply` are all parallelized over the\n    trees."
+          }
+        },
+        "oob_accuracy": {
+          "label": "supported",
+          "scopes": [
+            "bootstrap=True;oob_score=True"
+          ],
+          "evidence": {
+            "start": 11063,
+            "end": 11131,
+            "text": "Score of the training dataset obtained using an out-of-bag estimate."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [
+        "bootstrap=True;oob_score=True"
+      ],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "An extra-trees classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9750,
+            "end": 9780,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "fit_parallel": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 5169,
+            "end": 5322,
+            "text": "The number of jobs to run in parallel. :meth:`fit`, :meth:`predict`,\n    :meth:`decision_path` and :meth:`apply` are all parallelized over the\n    trees."
+          }
+        },
+        "oob_accuracy": {
+          "label": "supported",
+          "scopes": [
+            "bootstrap=True;oob_score=True"
+          ],
+          "evidence": {
+            "start": 10659,
+            "end": 10727,
+            "text": "Score of the training dataset obtained using an out-of-bag estimate."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [
+        "bootstrap=True;oob_score=True"
+      ],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "classifier": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "A random forest regressor."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9180,
+            "end": 9210,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "fit_parallel": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6357,
+            "end": 6510,
+            "text": "The number of jobs to run in parallel. :meth:`fit`, :meth:`predict`,\n    :meth:`decision_path` and :meth:`apply` are all parallelized over the\n    trees."
+          }
+        },
+        "oob_accuracy": {
+          "label": "supported",
+          "scopes": [
+            "bootstrap=True;oob_score=True"
+          ],
+          "evidence": {
+            "start": 10089,
+            "end": 10157,
+            "text": "Score of the training dataset obtained using an out-of-bag estimate."
+          }
+        }
+      },
+      "joint": false,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Gradient Boosting for classification."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9473,
+            "end": 9503,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A decision tree classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6861,
+            "end": 6891,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 40,
+            "text": "An extremely randomized tree classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 7065,
+            "end": 7095,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LogisticRegression": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 51,
+            "text": "Logistic Regression (aka logit, MaxEnt) classifier."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "GaussianNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 34,
+            "text": "Gaussian Naive Bayes (GaussianNB)."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "MultinomialNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 46,
+            "text": "Naive Bayes classifier for multinomial models."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 53,
+            "text": "Classifier implementing the k-nearest neighbors vote."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "SVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 32,
+            "text": "C-Support Vector Classification."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LinearSVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Linear Support Vector Classification."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-querying": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hnsw": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-filtering": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "fit_parallel": {
+          "label": "unknown"
+        },
+        "oob_accuracy": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    }
+  },
+  "tree-monotone": {
+    "RandomForestClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A random forest classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 10521,
+            "end": 10551,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "monotone": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9309,
+            "end": 9373,
+            "text": "The constraints hold over the probability of the positive class."
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6795,
+            "end": 6838,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "An extra-trees classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9750,
+            "end": 9780,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "monotone": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 8908,
+            "end": 8972,
+            "text": "The constraints hold over the probability of the positive class."
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6396,
+            "end": 6439,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "classifier": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "A random forest regressor."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9180,
+            "end": 9210,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Gradient Boosting for classification."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9473,
+            "end": 9503,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A decision tree classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6861,
+            "end": 6891,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "monotone": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6511,
+            "end": 6575,
+            "text": "The constraints hold over the probability of the positive class."
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 4570,
+            "end": 4613,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 40,
+            "text": "An extremely randomized tree classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 7065,
+            "end": 7095,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "monotone": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6469,
+            "end": 6533,
+            "text": "The constraints hold over the probability of the positive class."
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 4528,
+            "end": 4571,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LogisticRegression": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 51,
+            "text": "Logistic Regression (aka logit, MaxEnt) classifier."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 3018,
+            "end": 3061,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "GaussianNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 34,
+            "text": "Gaussian Naive Bayes (GaussianNB)."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "MultinomialNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 46,
+            "text": "Naive Bayes classifier for multinomial models."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 53,
+            "text": "Classifier implementing the k-nearest neighbors vote."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "SVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 32,
+            "text": "C-Support Vector Classification."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 3109,
+            "end": 3160,
+            "text": "Set the parameter C of class i to class_weight[i]*C"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LinearSVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Linear Support Vector Classification."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 4123,
+            "end": 4156,
+            "text": "class_weight : dict or 'balanced'"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-querying": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hnsw": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-filtering": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "monotone": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    }
+  },
+  "sparse-linear": {
+    "RandomForestClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A random forest classifier."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6795,
+            "end": 6838,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "An extra-trees classifier."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6396,
+            "end": 6439,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "classifier": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "A random forest regressor."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Gradient Boosting for classification."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A decision tree classifier."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 4570,
+            "end": 4613,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 40,
+            "text": "An extremely randomized tree classifier."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 4528,
+            "end": 4571,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LogisticRegression": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 51,
+            "text": "Logistic Regression (aka logit, MaxEnt) classifier."
+          }
+        },
+        "sparse_input": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 263,
+            "end": 317,
+            "text": "and sparse input. Use C-ordered arrays or CSR matrices"
+          }
+        },
+        "multinomial": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 730,
+            "end": 803,
+            "text": "For :term:`multiclass` problems, all solvers but 'liblinear' optimize the"
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 3018,
+            "end": 3061,
+            "text": "Weights associated with classes in the form"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 4,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "GaussianNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 34,
+            "text": "Gaussian Naive Bayes (GaussianNB)."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "MultinomialNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 46,
+            "text": "Naive Bayes classifier for multinomial models."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 53,
+            "text": "Classifier implementing the k-nearest neighbors vote."
+          }
+        },
+        "sparse_input": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 1384,
+            "end": 1433,
+            "text": "fitting on sparse input will override the setting"
+          }
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "SVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 32,
+            "text": "C-Support Vector Classification."
+          }
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 442,
+            "end": 509,
+            "text": "The multiclass support is handled according to a one-vs-one scheme."
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 3109,
+            "end": 3160,
+            "text": "Set the parameter C of class i to class_weight[i]*C"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "LinearSVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Linear Support Vector Classification."
+          }
+        },
+        "sparse_input": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 488,
+            "end": 535,
+            "text": "This class supports both dense and sparse input"
+          }
+        },
+        "multinomial": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 2198,
+            "end": 2237,
+            "text": "multi_class : {'ovr', 'crammer_singer'}"
+          }
+        },
+        "class_weight": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 4123,
+            "end": 4156,
+            "text": "class_weight : dict or 'balanced'"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "pg-querying": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hnsw": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-filtering": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "sparse_input": {
+          "label": "unknown"
+        },
+        "multinomial": {
+          "label": "unknown"
+        },
+        "class_weight": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    }
+  },
+  "forest-prune": {
+    "RandomForestClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A random forest classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 10521,
+            "end": 10551,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "pruning": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 7957,
+            "end": 8019,
+            "text": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "An extra-trees classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9750,
+            "end": 9780,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "pruning": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 7558,
+            "end": 7620,
+            "text": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "classifier": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "A random forest regressor."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9180,
+            "end": 9210,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "pruning": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 7458,
+            "end": 7520,
+            "text": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Gradient Boosting for classification."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 9473,
+            "end": 9503,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "pruning": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 8641,
+            "end": 8703,
+            "text": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A decision tree classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 6861,
+            "end": 6891,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "pruning": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 5573,
+            "end": 5635,
+            "text": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 40,
+            "text": "An extremely randomized tree classifier."
+          }
+        },
+        "importance": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 7065,
+            "end": 7095,
+            "text": "feature_importances_ : ndarray"
+          }
+        },
+        "pruning": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 5531,
+            "end": 5593,
+            "text": "Complexity parameter used for Minimal Cost-Complexity Pruning."
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LogisticRegression": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 51,
+            "text": "Logistic Regression (aka logit, MaxEnt) classifier."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "GaussianNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 34,
+            "text": "Gaussian Naive Bayes (GaussianNB)."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "MultinomialNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 46,
+            "text": "Naive Bayes classifier for multinomial models."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 53,
+            "text": "Classifier implementing the k-nearest neighbors vote."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "SVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 32,
+            "text": "C-Support Vector Classification."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LinearSVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Linear Support Vector Classification."
+          }
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-querying": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hnsw": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-filtering": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "importance": {
+          "label": "unknown"
+        },
+        "pruning": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    }
+  },
+  "preload-vector-index": {
+    "RandomForestClassifier": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LogisticRegression": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GaussianNB": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "MultinomialNB": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "SVC": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LinearSVC": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-querying": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hnsw": {
+      "cells": {
+        "empty_index": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 179,
+            "end": 232,
+            "text": "an index can be created without any data in the table"
+          }
+        },
+        "ann_cosine": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 665,
+            "end": 728,
+            "text": "CREATE INDEX ON items USING hnsw (embedding vector_cosine_ops);"
+          }
+        },
+        "ann_half": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 431,
+            "end": 465,
+            "text": "Use `halfvec_l2_ops` for `halfvec`"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "empty_index": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 298,
+            "end": 346,
+            "text": "Create the index *after* the table has some data"
+          }
+        },
+        "ann_cosine": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 1081,
+            "end": 1108,
+            "text": "embedding vector_cosine_ops"
+          }
+        },
+        "ann_half": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 827,
+            "end": 861,
+            "text": "Use `halfvec_l2_ops` for `halfvec`"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "pg-filtering": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 60,
+            "end": 134,
+            "text": "CREATE INDEX ON items USING hnsw ((embedding::halfvec(3)) halfvec_l2_ops);"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "empty_index": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    }
+  },
+  "binary-ann": {
+    "RandomForestClassifier": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LogisticRegression": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GaussianNB": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "MultinomialNB": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "SVC": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LinearSVC": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-querying": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hnsw": {
+      "cells": {
+        "ann_hamming": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 844,
+            "end": 905,
+            "text": "CREATE INDEX ON items USING hnsw (embedding bit_hamming_ops);"
+          }
+        },
+        "ann_jaccard": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 936,
+            "end": 997,
+            "text": "CREATE INDEX ON items USING hnsw (embedding bit_jaccard_ops);"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "ann_hamming": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 1182,
+            "end": 1223,
+            "text": "USING ivfflat (embedding bit_hamming_ops)"
+          }
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-filtering": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "ann_hamming": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 78,
+            "end": 144,
+            "text": "USING hnsw ((binary_quantize(embedding)::bit(3)) bit_hamming_ops);"
+          }
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "ann_hamming": {
+          "label": "unknown"
+        },
+        "ann_jaccard": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    }
+  },
+  "vector-distance": {
+    "RandomForestClassifier": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LogisticRegression": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GaussianNB": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "MultinomialNB": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "SVC": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LinearSVC": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-querying": {
+      "cells": {
+        "cosine_query": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 926,
+            "end": 972,
+            "text": "For cosine similarity, use 1 - cosine distance"
+          }
+        },
+        "ip_similarity": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 762,
+            "end": 795,
+            "text": "For inner product, multiply by -1"
+          }
+        },
+        "neighbor_query": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 46,
+            "end": 107,
+            "text": "SELECT * FROM items ORDER BY embedding <-> '[3,1,2]' LIMIT 5;"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hnsw": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-filtering": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 86,
+            "end": 148,
+            "text": "SELECT * FROM items WHERE category_id = 123 ORDER BY embedding"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 174,
+            "end": 224,
+            "text": "SELECT * FROM items ORDER BY embedding::halfvec(3)"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "cosine_query": {
+          "label": "unknown"
+        },
+        "ip_similarity": {
+          "label": "unknown"
+        },
+        "neighbor_query": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 204,
+            "end": 270,
+            "text": "SELECT * FROM items ORDER BY subvector(embedding, 1, 3)::vector(3)"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    }
+  },
+  "vector-filtered": {
+    "RandomForestClassifier": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LogisticRegression": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GaussianNB": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "MultinomialNB": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "SVC": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LinearSVC": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-querying": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hnsw": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-filtering": {
+      "cells": {
+        "post_filter": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 942,
+            "end": 991,
+            "text": "filtering is applied *after* the index is scanned"
+          }
+        },
+        "auto_scan": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 1280,
+            "end": 1340,
+            "text": "which will automatically scan more of the index when needed."
+          }
+        },
+        "strict_hnsw": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 1349,
+            "end": 1388,
+            "text": "SET hnsw.iterative_scan = strict_order;"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "post_filter": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 79,
+            "end": 128,
+            "text": "filtering is applied *after* the index is scanned"
+          }
+        },
+        "auto_scan": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 200,
+            "end": 267,
+            "text": "automatically scan more of the index until enough results are found"
+          }
+        },
+        "strict_hnsw": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 386,
+            "end": 443,
+            "text": "Strict ensures results are in the exact order by distance"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "post_filter": {
+          "label": "unknown"
+        },
+        "auto_scan": {
+          "label": "unknown"
+        },
+        "strict_hnsw": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    }
+  },
+  "preload-vector-index-counterfactual": {
+    "RandomForestClassifier": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LogisticRegression": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "GaussianNB": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "MultinomialNB": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "SVC": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "LinearSVC": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-querying": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hnsw": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 665,
+            "end": 728,
+            "text": "CREATE INDEX ON items USING hnsw (embedding vector_cosine_ops);"
+          }
+        },
+        "ann_half": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 431,
+            "end": 465,
+            "text": "Use `halfvec_l2_ops` for `halfvec`"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 2,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "faster_build": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 125,
+            "end": 181,
+            "text": "It has faster build times and uses less memory than HNSW"
+          }
+        },
+        "ann_cosine": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 1081,
+            "end": 1108,
+            "text": "embedding vector_cosine_ops"
+          }
+        },
+        "ann_half": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 827,
+            "end": 861,
+            "text": "Use `halfvec_l2_ops` for `halfvec`"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-filtering": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 60,
+            "end": 134,
+            "text": "CREATE INDEX ON items USING hnsw ((embedding::halfvec(3)) halfvec_l2_ops);"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "faster_build": {
+          "label": "unknown"
+        },
+        "ann_cosine": {
+          "label": "unknown"
+        },
+        "ann_half": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    }
+  },
+  "solver-saga-elastic": {
+    "RandomForestClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A random forest classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "An extra-trees classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "classifier": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "A random forest regressor."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Gradient Boosting for classification."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A decision tree classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 40,
+            "text": "An extremely randomized tree classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LogisticRegression": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 51,
+            "text": "Logistic Regression (aka logit, MaxEnt) classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "supported",
+          "scopes": [
+            "solver=saga"
+          ],
+          "evidence": {
+            "start": 5445,
+            "end": 5497,
+            "text": "'saga'            'elasticnet', 'l1', 'l2', None yes"
+          }
+        },
+        "solver_saga": {
+          "label": "supported",
+          "scopes": [
+            "solver=saga"
+          ],
+          "evidence": {
+            "start": 5445,
+            "end": 5497,
+            "text": "'saga'            'elasticnet', 'l1', 'l2', None yes"
+          }
+        }
+      },
+      "joint": true,
+      "supported": 3,
+      "joint_scopes": [
+        "solver=saga"
+      ],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "GaussianNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 34,
+            "text": "Gaussian Naive Bayes (GaussianNB)."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "MultinomialNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 46,
+            "text": "Naive Bayes classifier for multinomial models."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 53,
+            "text": "Classifier implementing the k-nearest neighbors vote."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "SVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 32,
+            "text": "C-Support Vector Classification."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LinearSVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Linear Support Vector Classification."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-querying": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hnsw": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-filtering": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_saga": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    }
+  },
+  "solver-lbfgs-elastic": {
+    "RandomForestClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A random forest classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreesClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "An extra-trees classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "RandomForestRegressor": {
+      "cells": {
+        "classifier": {
+          "label": "contradicted",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 26,
+            "text": "A random forest regressor."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 1,
+      "same_domain": true
+    },
+    "GradientBoostingClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Gradient Boosting for classification."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "DecisionTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 27,
+            "text": "A decision tree classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "ExtraTreeClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 40,
+            "text": "An extremely randomized tree classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LogisticRegression": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 51,
+            "text": "Logistic Regression (aka logit, MaxEnt) classifier."
+          }
+        },
+        "elastic_net": {
+          "label": "supported",
+          "scopes": [
+            "solver=saga"
+          ],
+          "evidence": {
+            "start": 5445,
+            "end": 5497,
+            "text": "'saga'            'elasticnet', 'l1', 'l2', None yes"
+          }
+        },
+        "solver_lbfgs": {
+          "label": "supported",
+          "scopes": [
+            "solver=lbfgs"
+          ],
+          "evidence": {
+            "start": 5146,
+            "end": 5198,
+            "text": "'lbfgs'           'l2', None                     yes"
+          }
+        }
+      },
+      "joint": false,
+      "supported": 3,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "GaussianNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 34,
+            "text": "Gaussian Naive Bayes (GaussianNB)."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "MultinomialNB": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 46,
+            "text": "Naive Bayes classifier for multinomial models."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "KNeighborsClassifier": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 53,
+            "text": "Classifier implementing the k-nearest neighbors vote."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "SVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 32,
+            "text": "C-Support Vector Classification."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "LinearSVC": {
+      "cells": {
+        "classifier": {
+          "label": "supported",
+          "scopes": [],
+          "evidence": {
+            "start": 0,
+            "end": 37,
+            "text": "Linear Support Vector Classification."
+          }
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 1,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": true
+    },
+    "pg-querying": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hnsw": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-ivfflat": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-filtering": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-iterative-index-scans": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-half-precision-indexing": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-binary-quantization": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-sparse-vectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-hybrid-search": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    },
+    "pg-indexing-subvectors": {
+      "cells": {
+        "classifier": {
+          "label": "unknown"
+        },
+        "elastic_net": {
+          "label": "unknown"
+        },
+        "solver_lbfgs": {
+          "label": "unknown"
+        }
+      },
+      "joint": false,
+      "supported": 0,
+      "joint_scopes": [],
+      "contradicted": 0,
+      "same_domain": false
+    }
+  }
+}

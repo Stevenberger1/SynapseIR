@@ -1,0 +1,20 @@
+# Data methodology
+
+The initial data design below predates the revised labels, human-review packet and model-generated prompt diagnostics. [Current implementation review](review_response.md)
+
+The technical pilot uses eight authored development scenarios across scikit-learn and pgvector, plus one counterfactual. Five base prompts were written from known documentation and three from task descriptions before selecting support. Both sets were authored and annotated in one initialization pass. The task-first cases exercise a separate workflow without qualifying as independent evaluation. A seed controls random comparison negatives and reviewer candidate order. Scenario requirements, speaker utterances, evidence anchors and corpus revisions are editable inputs.
+
+A candidate label concerns evidence in the supplied document. **Supported** identifies evidence for the requirement in scope. **Contradicted** requires an explicit incompatible behavior or documented practice. For example, IVFFlat's recommendation to build after loading data contradicts the specified pre-load deployment workflow. **Unknown** covers absence, mention without support, and insufficient detail. Every supported or contradicted cell links to a verified substring with offsets into the versioned document. Full satisfaction requires a common solution scope across the essential requirements. The seed uses the configuration-compatible interpretation of each selected API or subsection. The schema allows explicit scopes, and a test exercises the case where all requirements have evidence but no common configuration exists.
+
+The human-review file supplies conversations, requirements and shuffled candidate IDs without judgments. Reviewers should see the actual document text, annotate each evidence span and scope independently, and record a separate joint-satisfaction decision. Double-code a stratified sample with two reviewers, including partial and contradictory examples. Report per-label agreement, joint agreement, disagreement categories, yield and time per accepted scenario. Adjudicate on evidence and retain the original reviewer decisions. Treat the seed labels as provisional until this happens.
+
+| Strategy | Initial use | Main risk |
+|---|---|---|
+| Document-first | Draft requirements from a known positive and paraphrase them across speakers. Source anchors make technical validation tractable. | Lexical leakage and overly tidy joint requirements. |
+| Task-first | Draft a genuine deployment or modeling need, then search for satisfying and partial candidates. | Higher annotation effort and cases without a known complete match. Keep the latter explicit. |
+
+All existing artifacts are development-only. Before making a training or final-test split, group by scenario parent, source-page family and near-duplicate content. Assign entire groups together, hold out technologies and requirement combinations, and allow evaluation documents to appear in the retrieval index. Exclude those held-out families from training supervision. Freeze final human-authored conversations and judgments before model or prompt selection. Public documents may have appeared in model pretraining.
+
+For reproducible comparisons, keep positive documents and scenario IDs paired across conditions. Match the number of negatives, missing-count and contradiction-count strata between N2 and N3, then measure differences in semantic score and length. Use a held-out annotated pool to measure ranking under label disagreement. Unknowns are provisional evidence labels and need false-negative review before training. Report coverage over all observed requirements alongside which missed requirements each intervention exposes.
+
+The current renderer changes speaker attribution while holding wording and turn order fixed. The noisy variant inserts two unrelated messages by the first speaker. A single noise pattern cannot isolate length, position and participation effects. The next round needs crossed perturbations and a reviewer assessment of requirement expression and realism.

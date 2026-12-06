@@ -1,0 +1,452 @@
+{
+  "summary": {
+    "denominators": {
+      "full_at_1": 12,
+      "partial_accuracy": 12,
+      "ndcg_at_10": 12,
+      "coverage_at_1": 12,
+      "contradiction_at_1": 12
+    },
+    "full_at_1": 0.5,
+    "partial_accuracy": 0.7638888888888888,
+    "ndcg_at_10": 0.8303735669986881,
+    "coverage_at_1": 0.75,
+    "contradiction_at_1": 0.16666666666666666
+  },
+  "predictions": [
+    {
+      "scenario": "within-ml-01",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 8.89660815156785,
+        "AdaBoostRegressor": 6.19318268629271,
+        "HistGradientBoostingClassifier": 3.901235764988027,
+        "HistGradientBoostingRegressor": 3.594897459839315,
+        "MLPClassifier": 2.959066010885121,
+        "MLPRegressor": 2.3518114551839897
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9948813634680624,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-02",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 10.245598366428858,
+        "AdaBoostRegressor": 7.634995227024675,
+        "HistGradientBoostingClassifier": 4.793834586161475,
+        "HistGradientBoostingRegressor": 4.493023134409131,
+        "MLPClassifier": 5.389197034746456,
+        "MLPRegressor": 3.3015067231588815
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 5,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 1.0,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-03",
+      "ranking": [
+        "AdaBoostClassifier",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 8.88730202469764,
+        "AdaBoostRegressor": 4.970379712903326,
+        "HistGradientBoostingClassifier": 6.40323677862123,
+        "HistGradientBoostingRegressor": 6.118315737091138,
+        "MLPClassifier": 2.247825612011112,
+        "MLPRegressor": 1.4833976833804057
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7362358011792002,
+        "top_misses": {
+          "missing": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-04",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 8.870318730977479,
+        "AdaBoostRegressor": 4.952948197257794,
+        "HistGradientBoostingClassifier": 10.799730147804253,
+        "HistGradientBoostingRegressor": 10.325895508540597,
+        "MLPClassifier": 2.1929872875771563,
+        "MLPRegressor": 1.4279403828201205
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9975412329294194,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-05",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 9.556029256578348,
+        "AdaBoostRegressor": 4.341772278555639,
+        "HistGradientBoostingClassifier": 10.283475418878515,
+        "HistGradientBoostingRegressor": 8.340415388443516,
+        "MLPClassifier": 2.346485746596665,
+        "MLPRegressor": 1.5957608896555306
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9973538949052279,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-06",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 10.05241123004654,
+        "AdaBoostRegressor": 5.4038211005401084,
+        "HistGradientBoostingClassifier": 11.632792104209683,
+        "HistGradientBoostingRegressor": 9.475871716933138,
+        "MLPClassifier": 2.150185253406902,
+        "MLPRegressor": 1.4017228285114782
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 3,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9973538949052279,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-07",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 8.82759694250999,
+        "AdaBoostRegressor": 4.449233070598366,
+        "HistGradientBoostingClassifier": 11.129112910795614,
+        "HistGradientBoostingRegressor": 9.82056965054221,
+        "MLPClassifier": 5.76415247713056,
+        "MLPRegressor": 4.962750957621292
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 1,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 1.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 1,
+        "partial_pairs": 4,
+        "coverage_at_1": 1.0,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.9780066236499668,
+        "top_misses": {},
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-08",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 7.947423025191617,
+        "AdaBoostRegressor": 4.871132407302715,
+        "HistGradientBoostingClassifier": 4.405013947551082,
+        "HistGradientBoostingRegressor": 4.114291215531575,
+        "MLPClassifier": 4.624559841694365,
+        "MLPRegressor": 3.8239334869208026
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.6666666666666666,
+        "partial_pairs": 3,
+        "coverage_at_1": 0.5,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.6175107278631341,
+        "top_misses": {
+          "layers": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-09",
+      "ranking": [
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "HistGradientBoostingClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 8.476438693586681,
+        "AdaBoostRegressor": 5.394310798784053,
+        "HistGradientBoostingClassifier": 8.453308360191764,
+        "HistGradientBoostingRegressor": 8.821830622572625,
+        "MLPClassifier": 8.337187200003575,
+        "MLPRegressor": 7.482211512712724
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.25,
+        "partial_pairs": 4,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 1,
+        "ndcg_at_10": 0.5596802820236311,
+        "top_misses": {
+          "classifier": "contradicted",
+          "layers": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-10",
+      "ranking": [
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "HistGradientBoostingClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 9.321981906198086,
+        "AdaBoostRegressor": 6.317412145920915,
+        "HistGradientBoostingClassifier": 6.37068442639927,
+        "HistGradientBoostingRegressor": 6.106765962208848,
+        "MLPClassifier": 6.917304078827212,
+        "MLPRegressor": 6.246959229496618
+      },
+      "metrics": {
+        "known_positives": 1,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.75,
+        "partial_pairs": 4,
+        "coverage_at_1": 0.3333333333333333,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7017432753105163,
+        "top_misses": {
+          "layers": "unknown",
+          "warm": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-11",
+      "ranking": [
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "HistGradientBoostingClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 9.693015544527244,
+        "AdaBoostRegressor": 6.683522713395118,
+        "HistGradientBoostingClassifier": 9.375085244370629,
+        "HistGradientBoostingRegressor": 9.751362481805627,
+        "MLPClassifier": 8.118485711350209,
+        "MLPRegressor": 7.43370585222463
+      },
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.3333333333333333,
+        "partial_pairs": 6,
+        "coverage_at_1": 0.6666666666666666,
+        "contradiction_at_1": 1,
+        "ndcg_at_10": 0.6783544727713707,
+        "top_misses": {
+          "classifier": "contradicted"
+        },
+        "top_joint_failure": false
+      }
+    },
+    {
+      "scenario": "within-ml-12",
+      "ranking": [
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "HistGradientBoostingClassifier",
+        "MLPClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 9.35501239110596,
+        "AdaBoostRegressor": 6.369459502101459,
+        "HistGradientBoostingClassifier": 7.1571952632712605,
+        "HistGradientBoostingRegressor": 7.508359102609567,
+        "MLPClassifier": 7.05297634578142,
+        "MLPRegressor": 4.7669709343956574
+      },
+      "metrics": {
+        "known_positives": 2,
+        "full_at_1": 0,
+        "full_hit_at_5": 1,
+        "candidate_recall": 1.0,
+        "recall_at_1": 0.0,
+        "recall_at_3": 0.5,
+        "recall_at_5": 1.0,
+        "partial_accuracy": 0.5,
+        "partial_pairs": 8,
+        "coverage_at_1": 0.6666666666666666,
+        "contradiction_at_1": 0,
+        "ndcg_at_10": 0.7058212349785006,
+        "top_misses": {
+          "early": "unknown"
+        },
+        "top_joint_failure": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "revision": "6071ea28a64745a46a7f4572dd9a9ad1dba48aac",
+  "viewer_config": "default",
+  "dataset_size": [
+    {
+      "dataset": "nuhmanpk/dev-knowledge-base",
+      "config": "default",
+      "split": "train",
+      "num_bytes_parquet_files": 179676582,
+      "num_bytes_memory": 356264489,
+      "num_rows": 426107,
+      "num_columns": 9,
+      "estimated_num_rows": null
+    },
+    {
+      "dataset": "nuhmanpk/dev-knowledge-base",
+      "config": "default",
+      "split": "test",
+      "num_bytes_parquet_files": 430807,
+      "num_bytes_memory": 827853,
+      "num_rows": 1000,
+      "num_columns": 9,
+      "estimated_num_rows": null
+    }
+  ],
+  "sample_windows": [
+    [
+      "train",
+      292260
+    ],
+    [
+      "train",
+      410340
+    ],
+    [
+      "train",
+      34230
+    ],
+    [
+      "train",
+      372390
+    ],
+    [
+      "train",
+      133290
+    ],
+    [
+      "train",
+      321630
+    ],
+    [
+      "train",
+      425760
+    ],
+    [
+      "train",
+      156300
+    ],
+    [
+      "train",
+      267630
+    ],
+    [
+      "train",
+      397770
+    ],
+    [
+      "test",
+      660
+    ],
+    [
+      "test",
+      720
+    ],
+    [
+      "test",
+      690
+    ],
+    [
+      "test",
+      210
+    ],
+    [
+      "test",
+      0
+    ],
+    [
+      "test",
+      420
+    ],
+    [
+      "test",
+      600
+    ],
+    [
+      "test",
+      270
+    ],
+    [
+      "test",
+      30
+    ],
+    [
+      "test",
+      810
+    ]
+  ],
+  "sample_rows": 600,
+  "unique_urls": 502,
+  "columns": [
+    "split",
+    "row",
+    "title",
+    "source",
+    "url",
+    "category",
+    "language",
+    "content",
+    "chunk_id",
+    "chunk_length",
+    "last_updated"
+  ],
+  "same_url_groups": 59,
+  "same_url_groups_with_index_gaps": 56,
+  "urls_in_both_sampled_splits": 42,
+  "exact_duplicate_excess_rows": 24,
+  "near_duplicate_pairs_same_source": 9,
+  "chars_min_median_p95_max": [
+    155,
+    800.0,
+    800,
+    800
+  ],
+  "under_100_chars": 0,
+  "code_like_proxy_rows": 124,
+  "timestamps_min_max": [
+    "2026-03-23T10:49:56.000334",
+    "2026-03-23T11:43:51.484388"
+  ],
+  "sources": {
+    "langfuse": 6,
+    "tanstack_start": 12,
+    "opentelemetry": 166,
+    "kubernetes": 25,
+    "pydantic_ai": 9,
+    "redis": 34,
+    "biome": 9,
+    "firebase": 7,
+    "expo": 3,
+    "neon": 11,
+    "terraform": 13,
+    "nextjs": 3,
+    "pytorch": 12,
+    "drizzle_orm": 2,
+    "langchain": 7,
+    "transformers": 17,
+    "tailwind": 2,
+    "sqlite": 5,
+    "numpy": 1,
+    "tanstack_router": 9,
+    "git": 14,
+    "llamaindex": 1,
+    "django": 5,
+    "bun": 7,
+    "tauri": 6,
+    "mui": 6,
+    "supabase": 18,
+    "planetscale": 9,
+    "deno": 1,
+    "express": 1,
+    "dart": 9,
+    "vue": 2,
+    "javascript": 8,
+    "postgresql": 5,
+    "scikit_learn": 4,
+    "chakra_ui": 6,
+    "github_actions": 9,
+    "react": 3,
+    "gitlab_ci": 12,
+    "mcp": 5,
+    "mastra": 7,
+    "python": 19,
+    "flutter": 16,
+    "nestjs": 1,
+    "csharp": 4,
+    "go": 10,
+    "qdrant": 7,
+    "turso": 4,
+    "nx": 4,
+    "flask": 3,
+    "svelte": 5,
+    "shadcn_ui": 2,
+    "webpack": 3,
+    "ansible": 1,
+    "electron": 2,
+    "angular": 7,
+    "tensorflow": 2,
+    "xgboost": 4,
+    "inngest": 3,
+    "docker": 8,
+    "esbuild": 1,
+    "java": 1,
+    "convex": 1,
+    "temporal": 1
+  },
+  "categories": {
+    "ai": 52,
+    "framework": 51,
+    "devops": 252,
+    "database": 103,
+    "tooling": 17,
+    "mobile": 19,
+    "ml": 23,
+    "library": 16,
+    "runtime": 8,
+    "desktop": 8,
+    "language": 51
+  },
+  "technology": {
+    "random forest": {
+      "content_matches": 0,
+      "source_or_host_matches": 0
+    },
+    "scikit-learn": {
+      "content_matches": 7,
+      "source_or_host_matches": 4
+    },
+    "xgboost": {
+      "content_matches": 4,
+      "source_or_host_matches": 4
+    },
+    "lightgbm": {
+      "content_matches": 0,
+      "source_or_host_matches": 0
+    },
+    "postgresql": {
+      "content_matches": 15,
+      "source_or_host_matches": 5
+    },
+    "pgvector": {
+      "content_matches": 1,
+      "source_or_host_matches": 0
+    },
+    "redis": {
+      "content_matches": 18,
+      "source_or_host_matches": 34
+    },
+    "qdrant": {
+      "content_matches": 6,
+      "source_or_host_matches": 7
+    },
+    "transformers": {
+      "content_matches": 1,
+      "source_or_host_matches": 17
+    },
+    "ollama": {
+      "content_matches": 3,
+      "source_or_host_matches": 0
+    },
+    "vllm": {
+      "content_matches": 3,
+      "source_or_host_matches": 0
+    }
+  },
+  "examples": [
+    {
+      "technology": "scikit-learn",
+      "attributed": true,
+      "split": "train",
+      "row": 34243,
+      "title": "v1.3.html",
+      "source": "scikit_learn",
+      "url": "https://scikit-learn.org/stable/whats_new/v1.3.html",
+      "category": "ml",
+      "language": "python",
+      "chunk_id": 0,
+      "chunk_length": 800,
+      "last_updated": "2026-03-23T10:55:47.244014"
+    },
+    {
+      "technology": "xgboost",
+      "attributed": true,
+      "split": "train",
+      "row": 267648,
+      "title": "c__api_8h.html",
+      "source": "xgboost",
+      "url": "https://xgboost.readthedocs.io/en/stable/dev/c__api_8h.html",
+      "category": "ml",
+      "language": "python",
+      "chunk_id": 0,
+      "chunk_length": 800,
+      "last_updated": "2026-03-23T11:13:09.881962"
+    },
+    {
+      "technology": "postgresql",
+      "attributed": true,
+      "split": "train",
+      "row": 34241,
+      "title": "postgresql",
+      "source": "postgresql",
+      "url": "https://www.postgresql.org/docs/release/12.13/",
+      "category": "database",
+      "language": "sql",
+      "chunk_id": 3,
+      "chunk_length": 800,
+      "last_updated": "2026-03-23T11:31:43.413399"
+    },
+    {
+      "technology": "pgvector",
+      "attributed": false,
+      "split": "test",
+      "row": 4,
+      "title": "pgvector",
+      "source": "neon",
+      "url": "https://neon.tech/docs/extensions/pgvector",
+      "category": "database",
+      "language": "sql",
+      "chunk_id": 0,
+      "chunk_length": 799,
+      "last_updated": "2026-03-23T11:01:45.772420"
+    },
+    {
+      "technology": "redis",
+      "attributed": true,
+      "split": "train",
+      "row": 292267,
+      "title": "redis",
+      "source": "redis",
+      "url": "https://redis.io/docs/latest/develop/data-types/streams/",
+      "category": "database",
+      "language": "bash",
+      "chunk_id": 945,
+      "chunk_length": 800,
+      "last_updated": "2026-03-23T11:04:07.560958"
+    },
+    {
+      "technology": "qdrant",
+      "attributed": true,
+      "split": "train",
+      "row": 133316,
+      "title": "result-2022-08-10.json",
+      "source": "qdrant",
+      "url": "https://qdrant.tech/benchmarks/result-2022-08-10.json",
+      "category": "database",
+      "language": "python",
+      "chunk_id": 2108,
+      "chunk_length": 546,
+      "last_updated": "2026-03-23T11:15:13.617744"
+    },
+    {
+      "technology": "transformers",
+      "attributed": true,
+      "split": "train",
+      "row": 292283,
+      "title": "fineweb-2",
+      "source": "transformers",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+      "category": "ai",
+      "language": "python",
+      "chunk_id": 54,
+      "chunk_length": 799,
+      "last_updated": "2026-03-23T11:23:24.988455"
+    },
+    {
+      "technology": "ollama",
+      "attributed": false,
+      "split": "train",
+      "row": 133303,
+      "title": "?s=nso",
+      "source": "opentelemetry",
+      "url": "https://opentelemetry.io/ecosystem/registry//?s=nso",
+      "category": "devops",
+      "language": "python",
+      "chunk_id": 328,
+      "chunk_length": 799,
+      "last_updated": "2026-03-23T11:27:30.315009"
+    },
+    {
+      "technology": "vllm",
+      "attributed": false,
+      "split": "train",
+      "row": 156300,
+      "title": "Qwen3.5-397B-A17B",
+      "source": "transformers",
+      "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+      "category": "ai",
+      "language": "python",
+      "chunk_id": 24,
+      "chunk_length": 754,
+      "last_updated": "2026-03-23T10:51:26.547517"
+    }
+  ]
+}

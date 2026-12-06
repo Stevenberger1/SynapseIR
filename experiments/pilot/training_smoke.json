@@ -1,0 +1,24 @@
+{
+  "device": "cuda",
+  "torch": "2.11.0+cu130",
+  "seed": 36,
+  "model_initialization": "random-tiny",
+  "results": {
+    "deberta": {
+      "initial_loss": 0.6931410431861877,
+      "final_loss": 3.113828199730051e-07,
+      "updates": 25,
+      "positive_score_after": 7.256836891174316,
+      "negative_score_after": -7.725405693054199,
+      "peak_allocated_mib": 17.56103515625
+    },
+    "qwen": {
+      "initial_loss": 0.685692310333252,
+      "final_loss": 1.2089585652574897e-05,
+      "updates": 25,
+      "positive_score_after": 5.624296188354492,
+      "negative_score_after": -5.698864459991455,
+      "peak_allocated_mib": 17.78369140625
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "method": "Paired candidate withholding on fixed provisional judgments, using zero as an uncalibrated yes/no threshold. Ranks are unchanged for the retained candidates. These derived cases are not an independent no-answer split.",
+  "measurements": {
+    "Q0-consolidated-first": {
+      "paired_cases": 50,
+      "accept_full_pool_at_positive_logit_gap": 50,
+      "accept_after_removing_every_known_positive": 42
+    },
+    "Q0-multiparty-first": {
+      "paired_cases": 50,
+      "accept_full_pool_at_positive_logit_gap": 50,
+      "accept_after_removing_every_known_positive": 25
+    },
+    "Q4-first": {
+      "paired_cases": 50,
+      "accept_full_pool_at_positive_logit_gap": 46,
+      "accept_after_removing_every_known_positive": 14
+    },
+    "Q4-first-consolidated": {
+      "paired_cases": 50,
+      "accept_full_pool_at_positive_logit_gap": 50,
+      "accept_after_removing_every_known_positive": 41
+    }
+  }
+}

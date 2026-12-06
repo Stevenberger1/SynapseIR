@@ -1,0 +1,1854 @@
+{
+  "model": "Qwen/Qwen3-Reranker-0.6B",
+  "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+  "seed": 42,
+  "arms": {
+    "pretrained": {
+      "ordinary_prefixes": {
+        "cases": 14,
+        "ndcg_at_5": 0.5783693880897749,
+        "rank_one": 0.2857142857142857,
+        "predictions": [
+          {
+            "case": "ctte7",
+            "ranking": [
+              "creationism",
+              "wayne gretzky",
+              "alan turing",
+              "articles of confederation",
+              "league of nations",
+              "john lee hooker",
+              "graviton",
+              "epr paradox"
+            ],
+            "scores": {
+              "creationism": -5.9375,
+              "league of nations": -10.8125,
+              "wayne gretzky": -7.75,
+              "articles of confederation": -10.625,
+              "graviton": -12.125,
+              "alan turing": -8.5625,
+              "epr paradox": -12.390625,
+              "john lee hooker": -11.4375
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "diauv",
+            "ranking": [
+              "thomas pynchon",
+              "the shining (novel)",
+              "ray kurzweil",
+              "the doors",
+              "mercury (planet)",
+              "epr paradox",
+              "affidavit",
+              "american shot"
+            ],
+            "scores": {
+              "the shining (novel)": -5.8125,
+              "american shot": -15.09375,
+              "thomas pynchon": -3.9375,
+              "epr paradox": -13.21875,
+              "ray kurzweil": -6.0,
+              "the doors": -10.0625,
+              "mercury (planet)": -12.640625,
+              "affidavit": -13.46875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          },
+          {
+            "case": "d8zi6",
+            "ranking": [
+              "apple inc.",
+              "utf-8",
+              "architect",
+              "steganography",
+              "amino acid",
+              "mac address",
+              "cyrillic script",
+              "argot"
+            ],
+            "scores": {
+              "cyrillic script": -13.625,
+              "utf-8": -7.1875,
+              "mac address": -13.25,
+              "steganography": -9.375,
+              "apple inc.": -6.25,
+              "argot": -14.46875,
+              "architect": -9.1875,
+              "amino acid": -11.09375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "f0jva",
+            "ranking": [
+              "woodworking",
+              "great pyramid of giza",
+              "the doors",
+              "expected value",
+              "natural logarithm",
+              "one-time pad",
+              "epr paradox",
+              "american shot"
+            ],
+            "scores": {
+              "woodworking": 0.875,
+              "expected value": -13.25,
+              "american shot": -15.015625,
+              "epr paradox": -14.078125,
+              "the doors": -12.625,
+              "natural logarithm": -13.515625,
+              "great pyramid of giza": -12.25,
+              "one-time pad": -13.921875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "fnmv1",
+            "ranking": [
+              "capitalism",
+              "gross domestic product",
+              "marriage",
+              "corporation",
+              "monopoly",
+              "life expectancy",
+              "religion",
+              "traditional chinese medicine"
+            ],
+            "scores": {
+              "gross domestic product": -3.6875,
+              "life expectancy": -10.1875,
+              "monopoly": -10.0,
+              "corporation": -9.875,
+              "traditional chinese medicine": -13.25,
+              "religion": -11.03125,
+              "marriage": -9.40625,
+              "capitalism": -1.0
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.3868528072345416
+          },
+          {
+            "case": "fgd2i",
+            "ranking": [
+              "evolution",
+              "natural selection",
+              "scientific method",
+              "meme",
+              "ludwig wittgenstein",
+              "milgram experiment",
+              "astronomer",
+              "responsible government"
+            ],
+            "scores": {
+              "evolution": -5.375,
+              "natural selection": -5.875,
+              "scientific method": -9.71875,
+              "milgram experiment": -12.28125,
+              "meme": -10.90625,
+              "responsible government": -14.390625,
+              "ludwig wittgenstein": -11.28125,
+              "astronomer": -12.453125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "gyxlf",
+            "ranking": [
+              "mass",
+              "dark matter",
+              "black hole",
+              "spacetime",
+              "graviton",
+              "quantum gravity",
+              "string theory",
+              "multiverse"
+            ],
+            "scores": {
+              "quantum gravity": -4.1875,
+              "string theory": -5.375,
+              "spacetime": -2.875,
+              "graviton": -4.125,
+              "black hole": -2.75,
+              "mass": 2.75,
+              "multiverse": -8.375,
+              "dark matter": -2.3125
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "h7hwm",
+            "ranking": [
+              "michael jordan",
+              "babe ruth",
+              "andre agassi",
+              "wayne gretzky",
+              "super bowl",
+              "meme",
+              "life",
+              "american shot"
+            ],
+            "scores": {
+              "super bowl": -11.625,
+              "michael jordan": 4.4375,
+              "wayne gretzky": -3.25,
+              "babe ruth": 1.375,
+              "meme": -12.0625,
+              "life": -13.109375,
+              "american shot": -14.09375,
+              "andre agassi": -2.5625
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.38685280723454163
+          },
+          {
+            "case": "hv8bc",
+            "ranking": [
+              "guitar",
+              "reggae",
+              "christmas",
+              "piano",
+              "keanu reeves",
+              "andré gide",
+              "alan turing",
+              "logo (programming language)"
+            ],
+            "scores": {
+              "piano": -7.375,
+              "logo (programming language)": -10.40625,
+              "reggae": -5.5,
+              "guitar": -1.25,
+              "christmas": -6.3125,
+              "keanu reeves": -8.15625,
+              "alan turing": -10.28125,
+              "andré gide": -9.5
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.4306765580733931
+          },
+          {
+            "case": "ly8os",
+            "ranking": [
+              "ore",
+              "role-playing game",
+              "herbert hoover",
+              "scientific method",
+              "music",
+              "logo (programming language)",
+              "hyperinflation",
+              "graviton"
+            ],
+            "scores": {
+              "ore": -2.25,
+              "role-playing game": -6.75,
+              "herbert hoover": -7.0625,
+              "scientific method": -10.0625,
+              "hyperinflation": -14.546875,
+              "music": -12.9375,
+              "logo (programming language)": -13.53125,
+              "graviton": -14.78125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "ncedq",
+            "ranking": [
+              "firearm",
+              "video game",
+              "second amendment to the united states constitution",
+              "asteroids (video game)",
+              "cat",
+              "yule",
+              "architect",
+              "oligarchy"
+            ],
+            "scores": {
+              "video game": -3.9375,
+              "yule": -10.46875,
+              "oligarchy": -11.875,
+              "cat": -9.125,
+              "asteroids (video game)": -8.1875,
+              "architect": -10.75,
+              "second amendment to the united states constitution": -6.5625,
+              "firearm": -0.125
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714575
+          },
+          {
+            "case": "p6xos",
+            "ranking": [
+              "wayne gretzky",
+              "ludwig wittgenstein",
+              "acid rain",
+              "the doors",
+              "carl von clausewitz",
+              "andrei tarkovsky",
+              "anaximander",
+              "axiom of choice"
+            ],
+            "scores": {
+              "acid rain": -9.375,
+              "ludwig wittgenstein": -6.25,
+              "andrei tarkovsky": -10.65625,
+              "anaximander": -12.828125,
+              "the doors": -9.90625,
+              "carl von clausewitz": -10.375,
+              "axiom of choice": -12.921875,
+              "wayne gretzky": -5.9375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "prs5o",
+            "ranking": [
+              "streaming media",
+              "free software",
+              "copyright",
+              "crony capitalism",
+              "mystery science theater 3000",
+              "scientific method",
+              "epr paradox",
+              "american shot"
+            ],
+            "scores": {
+              "copyright": -9.46875,
+              "american shot": -14.65625,
+              "streaming media": -3.5,
+              "epr paradox": -13.296875,
+              "free software": -8.875,
+              "mystery science theater 3000": -12.0,
+              "scientific method": -13.25,
+              "crony capitalism": -9.78125
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "silsn",
+            "ranking": [
+              "science fiction",
+              "neal stephenson",
+              "mystery science theater 3000",
+              "allen ginsberg",
+              "albert camus",
+              "space",
+              "spacetime",
+              "amplitude modulation"
+            ],
+            "scores": {
+              "neal stephenson": -6.875,
+              "mystery science theater 3000": -7.125,
+              "science fiction": -0.75,
+              "space": -10.71875,
+              "spacetime": -11.9375,
+              "allen ginsberg": -10.3125,
+              "albert camus": -10.625,
+              "amplitude modulation": -12.6875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          }
+        ]
+      },
+      "collective_challenge": {
+        "cases": 4,
+        "ndcg_at_5": 1.0,
+        "rank_one": 1,
+        "predictions": [
+          {
+            "case": "collective-4",
+            "ranking": [
+              "moon",
+              "mercury (planet)",
+              "algorithm",
+              "aluminium"
+            ],
+            "scores": {
+              "moon": 6.75,
+              "mercury (planet)": -5.3125,
+              "algorithm": -11.03125,
+              "aluminium": -11.484375
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-5",
+            "ranking": [
+              "mercury (planet)",
+              "moon",
+              "silicon",
+              "aluminium"
+            ],
+            "scores": {
+              "mercury (planet)": 7.5,
+              "moon": -2.75,
+              "aluminium": -11.625,
+              "silicon": -11.4375
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-6",
+            "ranking": [
+              "aluminium",
+              "silicon",
+              "mercury (planet)",
+              "moon"
+            ],
+            "scores": {
+              "aluminium": 6.0625,
+              "silicon": -4.4375,
+              "moon": -7.0,
+              "mercury (planet)": -6.8125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-7",
+            "ranking": [
+              "silicon",
+              "aluminium",
+              "moon",
+              "mercury (planet)"
+            ],
+            "scores": {
+              "silicon": 7.0,
+              "aluminium": -2.875,
+              "moon": -7.5,
+              "mercury (planet)": -7.5625
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          }
+        ]
+      }
+    },
+    "P1": {
+      "ordinary_prefixes": {
+        "cases": 14,
+        "ndcg_at_5": 0.5469183845204973,
+        "rank_one": 0.2857142857142857,
+        "predictions": [
+          {
+            "case": "ctte7",
+            "ranking": [
+              "wayne gretzky",
+              "creationism",
+              "alan turing",
+              "john lee hooker",
+              "epr paradox",
+              "league of nations",
+              "articles of confederation",
+              "graviton"
+            ],
+            "scores": {
+              "creationism": -10.125,
+              "league of nations": -13.90625,
+              "wayne gretzky": -9.46875,
+              "articles of confederation": -13.9375,
+              "graviton": -14.078125,
+              "alan turing": -12.125,
+              "epr paradox": -13.6484375,
+              "john lee hooker": -12.9375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          },
+          {
+            "case": "diauv",
+            "ranking": [
+              "thomas pynchon",
+              "ray kurzweil",
+              "the shining (novel)",
+              "the doors",
+              "affidavit",
+              "epr paradox",
+              "mercury (planet)",
+              "american shot"
+            ],
+            "scores": {
+              "the shining (novel)": -9.0625,
+              "american shot": -15.20703125,
+              "thomas pynchon": -4.5,
+              "epr paradox": -14.6875,
+              "ray kurzweil": -7.6875,
+              "the doors": -13.125,
+              "mercury (planet)": -14.828125,
+              "affidavit": -13.6640625
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "d8zi6",
+            "ranking": [
+              "apple inc.",
+              "utf-8",
+              "architect",
+              "steganography",
+              "mac address",
+              "amino acid",
+              "cyrillic script",
+              "argot"
+            ],
+            "scores": {
+              "cyrillic script": -13.703125,
+              "utf-8": -9.125,
+              "mac address": -13.015625,
+              "steganography": -11.65625,
+              "apple inc.": -8.625,
+              "argot": -14.171875,
+              "architect": -10.96875,
+              "amino acid": -13.09375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "f0jva",
+            "ranking": [
+              "woodworking",
+              "expected value",
+              "natural logarithm",
+              "the doors",
+              "one-time pad",
+              "epr paradox",
+              "great pyramid of giza",
+              "american shot"
+            ],
+            "scores": {
+              "woodworking": 0.3125,
+              "expected value": -13.41552734375,
+              "american shot": -14.646484375,
+              "epr paradox": -14.47265625,
+              "the doors": -14.375,
+              "natural logarithm": -13.8828125,
+              "great pyramid of giza": -14.5390625,
+              "one-time pad": -14.421875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "fnmv1",
+            "ranking": [
+              "gross domestic product",
+              "capitalism",
+              "marriage",
+              "life expectancy",
+              "corporation",
+              "monopoly",
+              "religion",
+              "traditional chinese medicine"
+            ],
+            "scores": {
+              "gross domestic product": -3.625,
+              "life expectancy": -11.640625,
+              "monopoly": -12.296875,
+              "corporation": -11.8125,
+              "traditional chinese medicine": -13.21484375,
+              "religion": -12.328125,
+              "marriage": -11.40625,
+              "capitalism": -5.6875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 0.8772153153380493
+          },
+          {
+            "case": "fgd2i",
+            "ranking": [
+              "evolution",
+              "natural selection",
+              "milgram experiment",
+              "astronomer",
+              "ludwig wittgenstein",
+              "scientific method",
+              "meme",
+              "responsible government"
+            ],
+            "scores": {
+              "evolution": -9.09375,
+              "natural selection": -9.65625,
+              "scientific method": -13.421875,
+              "milgram experiment": -12.453125,
+              "meme": -13.828125,
+              "responsible government": -14.8359375,
+              "ludwig wittgenstein": -12.78125,
+              "astronomer": -12.46875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "gyxlf",
+            "ranking": [
+              "mass",
+              "black hole",
+              "dark matter",
+              "spacetime",
+              "graviton",
+              "quantum gravity",
+              "multiverse",
+              "string theory"
+            ],
+            "scores": {
+              "quantum gravity": -7.0625,
+              "string theory": -8.8125,
+              "spacetime": -6.6875,
+              "graviton": -6.8125,
+              "black hole": -4.25,
+              "mass": 2.0,
+              "multiverse": -8.53125,
+              "dark matter": -4.25
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "h7hwm",
+            "ranking": [
+              "michael jordan",
+              "babe ruth",
+              "andre agassi",
+              "wayne gretzky",
+              "super bowl",
+              "american shot",
+              "life",
+              "meme"
+            ],
+            "scores": {
+              "super bowl": -13.828125,
+              "michael jordan": 4.5,
+              "wayne gretzky": -3.9375,
+              "babe ruth": 1.125,
+              "meme": -15.90625,
+              "life": -14.171875,
+              "american shot": -13.96484375,
+              "andre agassi": -3.9375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.38685280723454163
+          },
+          {
+            "case": "hv8bc",
+            "ranking": [
+              "guitar",
+              "keanu reeves",
+              "andré gide",
+              "reggae",
+              "christmas",
+              "logo (programming language)",
+              "piano",
+              "alan turing"
+            ],
+            "scores": {
+              "piano": -12.125,
+              "logo (programming language)": -11.71875,
+              "reggae": -10.59375,
+              "guitar": -4.375,
+              "christmas": -11.3125,
+              "keanu reeves": -9.59375,
+              "alan turing": -12.15625,
+              "andré gide": -10.09375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "ly8os",
+            "ranking": [
+              "ore",
+              "herbert hoover",
+              "role-playing game",
+              "scientific method",
+              "music",
+              "logo (programming language)",
+              "hyperinflation",
+              "graviton"
+            ],
+            "scores": {
+              "ore": -4.1875,
+              "role-playing game": -9.125,
+              "herbert hoover": -8.90625,
+              "scientific method": -13.21875,
+              "hyperinflation": -14.96875,
+              "music": -13.859375,
+              "logo (programming language)": -14.1875,
+              "graviton": -16.15625
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "ncedq",
+            "ranking": [
+              "firearm",
+              "video game",
+              "second amendment to the united states constitution",
+              "yule",
+              "asteroids (video game)",
+              "oligarchy",
+              "architect",
+              "cat"
+            ],
+            "scores": {
+              "video game": -5.0,
+              "yule": -11.0,
+              "oligarchy": -11.390625,
+              "cat": -12.78125,
+              "asteroids (video game)": -11.125,
+              "architect": -11.96875,
+              "second amendment to the united states constitution": -9.0,
+              "firearm": -2.375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714575
+          },
+          {
+            "case": "p6xos",
+            "ranking": [
+              "wayne gretzky",
+              "ludwig wittgenstein",
+              "acid rain",
+              "andrei tarkovsky",
+              "carl von clausewitz",
+              "anaximander",
+              "the doors",
+              "axiom of choice"
+            ],
+            "scores": {
+              "acid rain": -9.9375,
+              "ludwig wittgenstein": -7.8125,
+              "andrei tarkovsky": -11.46875,
+              "anaximander": -12.34375,
+              "the doors": -12.65625,
+              "carl von clausewitz": -11.71875,
+              "axiom of choice": -14.0859375,
+              "wayne gretzky": -7.625
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "prs5o",
+            "ranking": [
+              "streaming media",
+              "crony capitalism",
+              "copyright",
+              "free software",
+              "scientific method",
+              "epr paradox",
+              "american shot",
+              "mystery science theater 3000"
+            ],
+            "scores": {
+              "copyright": -11.609375,
+              "american shot": -14.625,
+              "streaming media": -6.25,
+              "epr paradox": -13.4921875,
+              "free software": -11.828125,
+              "mystery science theater 3000": -14.953125,
+              "scientific method": -13.22265625,
+              "crony capitalism": -11.515625
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "silsn",
+            "ranking": [
+              "science fiction",
+              "neal stephenson",
+              "albert camus",
+              "mystery science theater 3000",
+              "amplitude modulation",
+              "space",
+              "spacetime",
+              "allen ginsberg"
+            ],
+            "scores": {
+              "neal stephenson": -8.75,
+              "mystery science theater 3000": -11.875,
+              "science fiction": -1.9375,
+              "space": -12.40625,
+              "spacetime": -12.7578125,
+              "allen ginsberg": -14.171875,
+              "albert camus": -10.8125,
+              "amplitude modulation": -11.953125
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          }
+        ]
+      },
+      "collective_challenge": {
+        "cases": 4,
+        "ndcg_at_5": 1.0,
+        "rank_one": 1,
+        "predictions": [
+          {
+            "case": "collective-4",
+            "ranking": [
+              "moon",
+              "mercury (planet)",
+              "aluminium",
+              "algorithm"
+            ],
+            "scores": {
+              "moon": 6.8125,
+              "mercury (planet)": -7.8125,
+              "algorithm": -11.953125,
+              "aluminium": -11.78125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-5",
+            "ranking": [
+              "mercury (planet)",
+              "moon",
+              "aluminium",
+              "silicon"
+            ],
+            "scores": {
+              "mercury (planet)": 7.3125,
+              "moon": -4.5625,
+              "aluminium": -12.03125,
+              "silicon": -13.890625
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-6",
+            "ranking": [
+              "aluminium",
+              "silicon",
+              "moon",
+              "mercury (planet)"
+            ],
+            "scores": {
+              "aluminium": 6.0625,
+              "silicon": -6.125,
+              "moon": -10.4375,
+              "mercury (planet)": -10.5625
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-7",
+            "ranking": [
+              "silicon",
+              "aluminium",
+              "moon",
+              "mercury (planet)"
+            ],
+            "scores": {
+              "silicon": 6.6875,
+              "aluminium": -4.3125,
+              "moon": -12.15625,
+              "mercury (planet)": -12.203125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          }
+        ]
+      },
+      "steps": 28,
+      "losses": [
+        0.14267505705356598,
+        0.6325990557670593,
+        0.28115013241767883,
+        0.13458654284477234,
+        0.009167530573904514,
+        1.9369088411331177,
+        3.1082098484039307,
+        9.875051498413086,
+        0.00023785032681189477,
+        5.594353751803283e-06,
+        1.0783370271383319e-05,
+        5.203572754908237e-07,
+        0.6399542689323425,
+        0.006021689623594284,
+        1.550844430923462,
+        0.00109933502972126,
+        5.955157121206867e-06,
+        1.6701560525689274e-05,
+        0.12692801654338837,
+        3.4691390991210938,
+        1.0844812393188477,
+        0.000911466486286372,
+        1.013437271118164,
+        1.1039089258702006e-05,
+        3.88318658224307e-05,
+        0.0010408599628135562,
+        0.000296000944217667,
+        0.0018693121382966638
+      ],
+      "train_seconds": 5.1170225837267935,
+      "peak_allocated_mib": 3432.71435546875,
+      "adapter": "data/raw/procis_qwen_adapters/P1",
+      "sha256": "563c3b81d1adb1cec680c18de505890ca8b7f29367c75a63332a82ef1afdc889"
+    },
+    "P2": {
+      "ordinary_prefixes": {
+        "cases": 14,
+        "ndcg_at_5": 0.5192860411466016,
+        "rank_one": 0.2857142857142857,
+        "predictions": [
+          {
+            "case": "ctte7",
+            "ranking": [
+              "wayne gretzky",
+              "creationism",
+              "alan turing",
+              "john lee hooker",
+              "epr paradox",
+              "articles of confederation",
+              "graviton",
+              "league of nations"
+            ],
+            "scores": {
+              "creationism": -10.09375,
+              "league of nations": -14.21875,
+              "wayne gretzky": -9.8125,
+              "articles of confederation": -14.015625,
+              "graviton": -14.03125,
+              "alan turing": -12.375,
+              "epr paradox": -13.75,
+              "john lee hooker": -12.875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          },
+          {
+            "case": "diauv",
+            "ranking": [
+              "thomas pynchon",
+              "ray kurzweil",
+              "the shining (novel)",
+              "the doors",
+              "affidavit",
+              "mercury (planet)",
+              "epr paradox",
+              "american shot"
+            ],
+            "scores": {
+              "the shining (novel)": -9.53125,
+              "american shot": -15.3359375,
+              "thomas pynchon": -4.5,
+              "epr paradox": -14.8203125,
+              "ray kurzweil": -8.5,
+              "the doors": -13.0,
+              "mercury (planet)": -14.578125,
+              "affidavit": -13.5859375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "d8zi6",
+            "ranking": [
+              "apple inc.",
+              "utf-8",
+              "architect",
+              "steganography",
+              "mac address",
+              "amino acid",
+              "cyrillic script",
+              "argot"
+            ],
+            "scores": {
+              "cyrillic script": -13.71875,
+              "utf-8": -8.96875,
+              "mac address": -12.9375,
+              "steganography": -11.4375,
+              "apple inc.": -8.875,
+              "argot": -13.953125,
+              "architect": -11.15625,
+              "amino acid": -13.265625
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "f0jva",
+            "ranking": [
+              "woodworking",
+              "expected value",
+              "natural logarithm",
+              "the doors",
+              "great pyramid of giza",
+              "one-time pad",
+              "epr paradox",
+              "american shot"
+            ],
+            "scores": {
+              "woodworking": 0.1875,
+              "expected value": -13.4111328125,
+              "american shot": -14.5546875,
+              "epr paradox": -14.3984375,
+              "the doors": -14.296875,
+              "natural logarithm": -13.828125,
+              "great pyramid of giza": -14.34375,
+              "one-time pad": -14.3671875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "fnmv1",
+            "ranking": [
+              "gross domestic product",
+              "capitalism",
+              "marriage",
+              "life expectancy",
+              "corporation",
+              "monopoly",
+              "religion",
+              "traditional chinese medicine"
+            ],
+            "scores": {
+              "gross domestic product": -3.6875,
+              "life expectancy": -11.71875,
+              "monopoly": -12.09375,
+              "corporation": -11.96875,
+              "traditional chinese medicine": -13.3916015625,
+              "religion": -12.34375,
+              "marriage": -11.34375,
+              "capitalism": -5.9375
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 0.8772153153380493
+          },
+          {
+            "case": "fgd2i",
+            "ranking": [
+              "evolution",
+              "natural selection",
+              "milgram experiment",
+              "astronomer",
+              "ludwig wittgenstein",
+              "scientific method",
+              "meme",
+              "responsible government"
+            ],
+            "scores": {
+              "evolution": -9.21875,
+              "natural selection": -9.8125,
+              "scientific method": -13.4140625,
+              "milgram experiment": -12.3125,
+              "meme": -13.9375,
+              "responsible government": -14.796875,
+              "ludwig wittgenstein": -12.78125,
+              "astronomer": -12.3359375
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "gyxlf",
+            "ranking": [
+              "mass",
+              "dark matter",
+              "black hole",
+              "spacetime",
+              "graviton",
+              "quantum gravity",
+              "multiverse",
+              "string theory"
+            ],
+            "scores": {
+              "quantum gravity": -7.3125,
+              "string theory": -9.125,
+              "spacetime": -6.625,
+              "graviton": -7.0,
+              "black hole": -4.625,
+              "mass": 1.75,
+              "multiverse": -8.75,
+              "dark matter": -4.5
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "h7hwm",
+            "ranking": [
+              "michael jordan",
+              "babe ruth",
+              "wayne gretzky",
+              "andre agassi",
+              "american shot",
+              "super bowl",
+              "life",
+              "meme"
+            ],
+            "scores": {
+              "super bowl": -13.921875,
+              "michael jordan": 4.25,
+              "wayne gretzky": -4.125,
+              "babe ruth": 0.875,
+              "meme": -15.75,
+              "life": -14.140625,
+              "american shot": -13.81689453125,
+              "andre agassi": -4.375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "hv8bc",
+            "ranking": [
+              "guitar",
+              "keanu reeves",
+              "andré gide",
+              "reggae",
+              "christmas",
+              "logo (programming language)",
+              "alan turing",
+              "piano"
+            ],
+            "scores": {
+              "piano": -12.4375,
+              "logo (programming language)": -11.75,
+              "reggae": -10.96875,
+              "guitar": -4.5,
+              "christmas": -11.34375,
+              "keanu reeves": -9.6875,
+              "alan turing": -12.3125,
+              "andré gide": -10.25
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "ly8os",
+            "ranking": [
+              "ore",
+              "herbert hoover",
+              "role-playing game",
+              "scientific method",
+              "music",
+              "logo (programming language)",
+              "hyperinflation",
+              "graviton"
+            ],
+            "scores": {
+              "ore": -4.125,
+              "role-playing game": -9.46875,
+              "herbert hoover": -9.03125,
+              "scientific method": -13.234375,
+              "hyperinflation": -14.96875,
+              "music": -13.6875,
+              "logo (programming language)": -13.984375,
+              "graviton": -16.1328125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "ncedq",
+            "ranking": [
+              "firearm",
+              "video game",
+              "second amendment to the united states constitution",
+              "yule",
+              "asteroids (video game)",
+              "oligarchy",
+              "architect",
+              "cat"
+            ],
+            "scores": {
+              "video game": -4.875,
+              "yule": -11.015625,
+              "oligarchy": -11.34375,
+              "cat": -13.125,
+              "asteroids (video game)": -11.1875,
+              "architect": -12.0,
+              "second amendment to the united states constitution": -9.09375,
+              "firearm": -2.25
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714575
+          },
+          {
+            "case": "p6xos",
+            "ranking": [
+              "ludwig wittgenstein",
+              "wayne gretzky",
+              "acid rain",
+              "andrei tarkovsky",
+              "carl von clausewitz",
+              "anaximander",
+              "the doors",
+              "axiom of choice"
+            ],
+            "scores": {
+              "acid rain": -9.8125,
+              "ludwig wittgenstein": -7.875,
+              "andrei tarkovsky": -11.53125,
+              "anaximander": -12.328125,
+              "the doors": -12.9375,
+              "carl von clausewitz": -11.625,
+              "axiom of choice": -14.0625,
+              "wayne gretzky": -7.875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "prs5o",
+            "ranking": [
+              "streaming media",
+              "crony capitalism",
+              "copyright",
+              "free software",
+              "scientific method",
+              "epr paradox",
+              "american shot",
+              "mystery science theater 3000"
+            ],
+            "scores": {
+              "copyright": -11.546875,
+              "american shot": -14.6875,
+              "streaming media": -6.1875,
+              "epr paradox": -13.3125,
+              "free software": -11.703125,
+              "mystery science theater 3000": -15.03125,
+              "scientific method": -13.1484375,
+              "crony capitalism": -11.28125
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "silsn",
+            "ranking": [
+              "science fiction",
+              "neal stephenson",
+              "albert camus",
+              "amplitude modulation",
+              "mystery science theater 3000",
+              "space",
+              "spacetime",
+              "allen ginsberg"
+            ],
+            "scores": {
+              "neal stephenson": -9.0,
+              "mystery science theater 3000": -11.9375,
+              "science fiction": -2.25,
+              "space": -12.3125,
+              "spacetime": -12.84375,
+              "allen ginsberg": -14.0,
+              "albert camus": -10.8125,
+              "amplitude modulation": -11.8359375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          }
+        ]
+      },
+      "collective_challenge": {
+        "cases": 4,
+        "ndcg_at_5": 1.0,
+        "rank_one": 1,
+        "predictions": [
+          {
+            "case": "collective-4",
+            "ranking": [
+              "moon",
+              "mercury (planet)",
+              "aluminium",
+              "algorithm"
+            ],
+            "scores": {
+              "moon": 6.75,
+              "mercury (planet)": -8.3125,
+              "algorithm": -12.03125,
+              "aluminium": -12.01953125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-5",
+            "ranking": [
+              "mercury (planet)",
+              "moon",
+              "aluminium",
+              "silicon"
+            ],
+            "scores": {
+              "mercury (planet)": 7.375,
+              "moon": -4.625,
+              "aluminium": -11.984375,
+              "silicon": -13.984375
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-6",
+            "ranking": [
+              "aluminium",
+              "silicon",
+              "moon",
+              "mercury (planet)"
+            ],
+            "scores": {
+              "aluminium": 6.0625,
+              "silicon": -6.3125,
+              "moon": -10.65625,
+              "mercury (planet)": -10.8125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-7",
+            "ranking": [
+              "silicon",
+              "aluminium",
+              "mercury (planet)",
+              "moon"
+            ],
+            "scores": {
+              "silicon": 6.75,
+              "aluminium": -4.1875,
+              "moon": -12.3125,
+              "mercury (planet)": -12.1875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          }
+        ]
+      },
+      "steps": 28,
+      "losses": [
+        0.14267505705356598,
+        0.6180708408355713,
+        0.3132617175579071,
+        0.1468869298696518,
+        0.007146906573325396,
+        2.099454879760742,
+        3.0485873222351074,
+        9.7500581741333,
+        0.00030539557337760925,
+        5.594353751803283e-06,
+        1.260702538274927e-05,
+        4.888303806183103e-07,
+        0.6180708408355713,
+        0.005399488843977451,
+        1.5019291639328003,
+        0.001811851398088038,
+        4.785106284543872e-06,
+        1.750308001646772e-05,
+        0.07428313046693802,
+        3.773245334625244,
+        1.094851016998291,
+        0.0008834360050968826,
+        0.9356346130371094,
+        1.0867945093195885e-05,
+        7.734421814120651e-08,
+        2.952466271466392e-09,
+        7.539386892574385e-09,
+        7.901209464478143e-09
+      ],
+      "train_seconds": 4.815286234952509,
+      "peak_allocated_mib": 3432.08935546875,
+      "adapter": "data/raw/procis_qwen_adapters/P2",
+      "sha256": "2683a21b9d793897cba774148533507948bf36dd6ab44dec8f9253ab0ff41e44"
+    },
+    "P3": {
+      "ordinary_prefixes": {
+        "cases": 14,
+        "ndcg_at_5": 0.5469183845204973,
+        "rank_one": 0.2857142857142857,
+        "predictions": [
+          {
+            "case": "ctte7",
+            "ranking": [
+              "wayne gretzky",
+              "creationism",
+              "alan turing",
+              "john lee hooker",
+              "epr paradox",
+              "articles of confederation",
+              "graviton",
+              "league of nations"
+            ],
+            "scores": {
+              "creationism": -10.0,
+              "league of nations": -13.90625,
+              "wayne gretzky": -9.65625,
+              "articles of confederation": -13.78125,
+              "graviton": -13.90625,
+              "alan turing": -12.125,
+              "epr paradox": -13.53125,
+              "john lee hooker": -12.71875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          },
+          {
+            "case": "diauv",
+            "ranking": [
+              "thomas pynchon",
+              "ray kurzweil",
+              "the shining (novel)",
+              "the doors",
+              "affidavit",
+              "epr paradox",
+              "mercury (planet)",
+              "american shot"
+            ],
+            "scores": {
+              "the shining (novel)": -9.3125,
+              "american shot": -15.0654296875,
+              "thomas pynchon": -4.5625,
+              "epr paradox": -14.6015625,
+              "ray kurzweil": -8.0625,
+              "the doors": -13.03125,
+              "mercury (planet)": -14.703125,
+              "affidavit": -13.4609375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "d8zi6",
+            "ranking": [
+              "apple inc.",
+              "utf-8",
+              "architect",
+              "steganography",
+              "mac address",
+              "amino acid",
+              "cyrillic script",
+              "argot"
+            ],
+            "scores": {
+              "cyrillic script": -13.484375,
+              "utf-8": -8.90625,
+              "mac address": -12.921875,
+              "steganography": -11.09375,
+              "apple inc.": -8.5625,
+              "argot": -13.96875,
+              "architect": -11.03125,
+              "amino acid": -13.140625
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "f0jva",
+            "ranking": [
+              "woodworking",
+              "expected value",
+              "natural logarithm",
+              "the doors",
+              "one-time pad",
+              "great pyramid of giza",
+              "epr paradox",
+              "american shot"
+            ],
+            "scores": {
+              "woodworking": 0.3125,
+              "expected value": -13.3408203125,
+              "american shot": -14.32421875,
+              "epr paradox": -14.275390625,
+              "the doors": -13.9921875,
+              "natural logarithm": -13.6640625,
+              "great pyramid of giza": -14.25,
+              "one-time pad": -14.13671875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "fnmv1",
+            "ranking": [
+              "gross domestic product",
+              "capitalism",
+              "marriage",
+              "life expectancy",
+              "corporation",
+              "monopoly",
+              "religion",
+              "traditional chinese medicine"
+            ],
+            "scores": {
+              "gross domestic product": -3.5625,
+              "life expectancy": -11.484375,
+              "monopoly": -12.15625,
+              "corporation": -11.9375,
+              "traditional chinese medicine": -12.9736328125,
+              "religion": -12.15625,
+              "marriage": -11.390625,
+              "capitalism": -6.0625
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 0.8772153153380493
+          },
+          {
+            "case": "fgd2i",
+            "ranking": [
+              "evolution",
+              "natural selection",
+              "astronomer",
+              "milgram experiment",
+              "ludwig wittgenstein",
+              "scientific method",
+              "meme",
+              "responsible government"
+            ],
+            "scores": {
+              "evolution": -9.09375,
+              "natural selection": -9.59375,
+              "scientific method": -13.265625,
+              "milgram experiment": -12.28125,
+              "meme": -13.78125,
+              "responsible government": -14.796875,
+              "ludwig wittgenstein": -12.5625,
+              "astronomer": -12.125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "gyxlf",
+            "ranking": [
+              "mass",
+              "dark matter",
+              "black hole",
+              "spacetime",
+              "graviton",
+              "quantum gravity",
+              "multiverse",
+              "string theory"
+            ],
+            "scores": {
+              "quantum gravity": -7.4375,
+              "string theory": -8.875,
+              "spacetime": -6.4375,
+              "graviton": -6.9375,
+              "black hole": -4.4375,
+              "mass": 1.875,
+              "multiverse": -8.625,
+              "dark matter": -4.375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "h7hwm",
+            "ranking": [
+              "michael jordan",
+              "babe ruth",
+              "wayne gretzky",
+              "andre agassi",
+              "super bowl",
+              "american shot",
+              "life",
+              "meme"
+            ],
+            "scores": {
+              "super bowl": -13.59375,
+              "michael jordan": 4.25,
+              "wayne gretzky": -4.0625,
+              "babe ruth": 0.625,
+              "meme": -15.609375,
+              "life": -13.9140625,
+              "american shot": -13.693359375,
+              "andre agassi": -4.375
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.38685280723454163
+          },
+          {
+            "case": "hv8bc",
+            "ranking": [
+              "guitar",
+              "keanu reeves",
+              "andré gide",
+              "reggae",
+              "christmas",
+              "logo (programming language)",
+              "piano",
+              "alan turing"
+            ],
+            "scores": {
+              "piano": -12.0,
+              "logo (programming language)": -11.578125,
+              "reggae": -10.59375,
+              "guitar": -4.1875,
+              "christmas": -11.46875,
+              "keanu reeves": -9.25,
+              "alan turing": -12.0625,
+              "andré gide": -9.96875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.0
+          },
+          {
+            "case": "ly8os",
+            "ranking": [
+              "ore",
+              "herbert hoover",
+              "role-playing game",
+              "scientific method",
+              "music",
+              "logo (programming language)",
+              "hyperinflation",
+              "graviton"
+            ],
+            "scores": {
+              "ore": -4.0625,
+              "role-playing game": -9.21875,
+              "herbert hoover": -8.8125,
+              "scientific method": -13.15625,
+              "hyperinflation": -14.703125,
+              "music": -13.46875,
+              "logo (programming language)": -13.75,
+              "graviton": -16.0078125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "ncedq",
+            "ranking": [
+              "firearm",
+              "video game",
+              "second amendment to the united states constitution",
+              "yule",
+              "asteroids (video game)",
+              "oligarchy",
+              "architect",
+              "cat"
+            ],
+            "scores": {
+              "video game": -4.8125,
+              "yule": -10.84375,
+              "oligarchy": -11.28125,
+              "cat": -13.0,
+              "asteroids (video game)": -11.125,
+              "architect": -11.84375,
+              "second amendment to the united states constitution": -9.4375,
+              "firearm": -2.1875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714575
+          },
+          {
+            "case": "p6xos",
+            "ranking": [
+              "wayne gretzky",
+              "ludwig wittgenstein",
+              "acid rain",
+              "andrei tarkovsky",
+              "carl von clausewitz",
+              "anaximander",
+              "the doors",
+              "axiom of choice"
+            ],
+            "scores": {
+              "acid rain": -9.875,
+              "ludwig wittgenstein": -7.75,
+              "andrei tarkovsky": -11.28125,
+              "anaximander": -12.296875,
+              "the doors": -12.65625,
+              "carl von clausewitz": -11.53125,
+              "axiom of choice": -13.890625,
+              "wayne gretzky": -7.6875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "prs5o",
+            "ranking": [
+              "streaming media",
+              "crony capitalism",
+              "copyright",
+              "free software",
+              "scientific method",
+              "epr paradox",
+              "american shot",
+              "mystery science theater 3000"
+            ],
+            "scores": {
+              "copyright": -11.359375,
+              "american shot": -14.4296875,
+              "streaming media": -6.25,
+              "epr paradox": -13.2734375,
+              "free software": -11.65625,
+              "mystery science theater 3000": -14.859375,
+              "scientific method": -12.96484375,
+              "crony capitalism": -11.1875
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.5
+          },
+          {
+            "case": "silsn",
+            "ranking": [
+              "science fiction",
+              "neal stephenson",
+              "albert camus",
+              "amplitude modulation",
+              "mystery science theater 3000",
+              "space",
+              "spacetime",
+              "allen ginsberg"
+            ],
+            "scores": {
+              "neal stephenson": -8.875,
+              "mystery science theater 3000": -11.90625,
+              "science fiction": -2.25,
+              "space": -12.0625,
+              "spacetime": -12.58984375,
+              "allen ginsberg": -14.0625,
+              "albert camus": -10.71875,
+              "amplitude modulation": -11.78125
+            },
+            "relevant_at_1": 0,
+            "ndcg_at_5": 0.6309297535714574
+          }
+        ]
+      },
+      "collective_challenge": {
+        "cases": 4,
+        "ndcg_at_5": 1.0,
+        "rank_one": 1,
+        "predictions": [
+          {
+            "case": "collective-4",
+            "ranking": [
+              "moon",
+              "mercury (planet)",
+              "aluminium",
+              "algorithm"
+            ],
+            "scores": {
+              "moon": 6.6875,
+              "mercury (planet)": -8.1875,
+              "algorithm": -11.859375,
+              "aluminium": -11.78515625
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-5",
+            "ranking": [
+              "mercury (planet)",
+              "moon",
+              "aluminium",
+              "silicon"
+            ],
+            "scores": {
+              "mercury (planet)": 7.375,
+              "moon": -4.5625,
+              "aluminium": -11.875,
+              "silicon": -13.71875
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-6",
+            "ranking": [
+              "aluminium",
+              "silicon",
+              "moon",
+              "mercury (planet)"
+            ],
+            "scores": {
+              "aluminium": 6.0625,
+              "silicon": -6.25,
+              "moon": -10.1875,
+              "mercury (planet)": -10.75
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          },
+          {
+            "case": "collective-7",
+            "ranking": [
+              "silicon",
+              "aluminium",
+              "moon",
+              "mercury (planet)"
+            ],
+            "scores": {
+              "silicon": 6.6875,
+              "aluminium": -4.1875,
+              "moon": -12.171875,
+              "mercury (planet)": -12.28125
+            },
+            "relevant_at_1": 1,
+            "ndcg_at_5": 1.0
+          }
+        ]
+      },
+      "steps": 28,
+      "losses": [
+        0.14267505705356598,
+        0.8259393572807312,
+        0.2968331575393677,
+        0.16022413969039917,
+        0.010381858795881271,
+        2.2378222942352295,
+        2.9891414642333984,
+        10.125040054321289,
+        0.0002453995984978974,
+        4.785106284543872e-06,
+        1.5206955140456557e-05,
+        4.888303806183103e-07,
+        0.7088942527770996,
+        0.006509409751743078,
+        1.6004126071929932,
+        0.0011342120124027133,
+        4.637883648683783e-06,
+        1.952607635757886e-05,
+        0.07428313046693802,
+        3.712226152420044,
+        1.2567548751831055,
+        0.000804409384727478,
+        0.9167617559432983,
+        1.1843208994832821e-05,
+        4.222842107992619e-06,
+        2.6882511772186035e-09,
+        3.889111610533291e-08,
+        4.546832244045618e-08
+      ],
+      "train_seconds": 4.825155667029321,
+      "peak_allocated_mib": 3432.08935546875,
+      "adapter": "data/raw/procis_qwen_adapters/P3",
+      "sha256": "df057a835067ef14542a921f3f7a255c917efafb99dc5f77033f2066efcb155a"
+    }
+  },
+  "runtime_seconds": 34.36918097222224,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "context_tokens": 640,
+  "query_token_limit": 280,
+  "distinct_queries_tail_truncated": 14,
+  "protocol": "Fixed-pool reranking of labeled ProCIS prefixes plus a distinct provisional Wikipedia collective challenge."
+}

@@ -1,0 +1,686 @@
+{
+  "forest-oob": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "requirement_exposure": {
+        "importance": 2,
+        "fit_parallel": 2,
+        "oob_accuracy": 2
+      },
+      "bm25": [
+        8.185906458113395,
+        1.335868268015
+      ],
+      "word_counts": [
+        172,
+        76
+      ]
+    },
+    "N1": {
+      "ids": [
+        "RandomForestRegressor",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "importance": 1,
+        "fit_parallel": 2,
+        "oob_accuracy": 2
+      },
+      "bm25": [
+        26.031977635178347,
+        22.80806469339153
+      ],
+      "word_counts": [
+        1708,
+        1905
+      ]
+    },
+    "N2": {
+      "ids": [
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "fit_parallel": 2,
+        "oob_accuracy": 2
+      },
+      "bm25": [
+        22.80806469339153,
+        21.304304616665448
+      ],
+      "word_counts": [
+        1905,
+        1311
+      ]
+    },
+    "N3": {
+      "ids": [
+        "GradientBoostingClassifier",
+        "ExtraTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "fit_parallel": 2,
+        "oob_accuracy": 2
+      },
+      "bm25": [
+        22.80806469339153,
+        21.304304616665448
+      ],
+      "word_counts": [
+        1905,
+        1311
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "tree-monotone": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "requirement_exposure": {
+        "importance": 2,
+        "monotone": 2,
+        "class_weight": 2
+      },
+      "bm25": [
+        3.4178561633026243,
+        3.1527036493435583
+      ],
+      "word_counts": [
+        172,
+        76
+      ]
+    },
+    "N1": {
+      "ids": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "importance": 1,
+        "monotone": 2,
+        "class_weight": 1
+      },
+      "bm25": [
+        20.638300729542753,
+        19.023904128758865
+      ],
+      "word_counts": [
+        1246,
+        1905
+      ]
+    },
+    "N2": {
+      "ids": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "importance": 1,
+        "monotone": 2,
+        "class_weight": 1
+      },
+      "bm25": [
+        20.638300729542753,
+        19.023904128758865
+      ],
+      "word_counts": [
+        1246,
+        1905
+      ]
+    },
+    "N3": {
+      "ids": [
+        "SVC",
+        "GradientBoostingClassifier"
+      ],
+      "requirement_exposure": {
+        "importance": 1,
+        "monotone": 2,
+        "class_weight": 1
+      },
+      "bm25": [
+        20.638300729542753,
+        19.023904128758865
+      ],
+      "word_counts": [
+        1246,
+        1905
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "sparse-linear": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "requirement_exposure": {
+        "sparse_csr": 2,
+        "multinomial": 2,
+        "class_weight": 2
+      },
+      "bm25": [
+        3.9253585433710056,
+        0.38999111680011533
+      ],
+      "word_counts": [
+        172,
+        76
+      ]
+    },
+    "N1": {
+      "ids": [
+        "LinearSVC",
+        "SVC"
+      ],
+      "requirement_exposure": {
+        "sparse_csr": 2,
+        "multinomial": 2
+      },
+      "bm25": [
+        26.80436138698695,
+        23.55045636098682
+      ],
+      "word_counts": [
+        1160,
+        1246
+      ]
+    },
+    "N2": {
+      "ids": [
+        "LinearSVC",
+        "SVC"
+      ],
+      "requirement_exposure": {
+        "sparse_csr": 2,
+        "multinomial": 2
+      },
+      "bm25": [
+        26.80436138698695,
+        23.55045636098682
+      ],
+      "word_counts": [
+        1160,
+        1246
+      ]
+    },
+    "N3": {
+      "ids": [
+        "LinearSVC",
+        "SVC"
+      ],
+      "requirement_exposure": {
+        "sparse_csr": 2,
+        "multinomial": 2
+      },
+      "bm25": [
+        26.80436138698695,
+        23.55045636098682
+      ],
+      "word_counts": [
+        1160,
+        1246
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "forest-prune": {
+    "N0": {
+      "ids": [
+        "pg-hnsw",
+        "pg-binary-quantization"
+      ],
+      "requirement_exposure": {
+        "importance": 2,
+        "pruning": 2
+      },
+      "bm25": [
+        3.856615992049642,
+        0.38999111680011533
+      ],
+      "word_counts": [
+        172,
+        76
+      ]
+    },
+    "N1": {
+      "ids": [
+        "RandomForestRegressor",
+        "SVC"
+      ],
+      "requirement_exposure": {
+        "importance": 2,
+        "pruning": 2
+      },
+      "bm25": [
+        19.191115958555326,
+        10.595168603531377
+      ],
+      "word_counts": [
+        1708,
+        1246
+      ]
+    },
+    "N2": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    },
+    "N3": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "preload-vector-index": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 2,
+        "ann_half": 2
+      },
+      "bm25": [
+        8.826590377155718,
+        4.894960184321315
+      ],
+      "word_counts": [
+        743,
+        1350
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-half-precision-indexing",
+        "pg-indexing-subvectors"
+      ],
+      "requirement_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 2,
+        "ann_half": 1
+      },
+      "bm25": [
+        14.109916007775933,
+        11.678478381349244
+      ],
+      "word_counts": [
+        37,
+        94
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "requirement_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "bm25": [
+        14.109916007775933,
+        11.129449997301657
+      ],
+      "word_counts": [
+        37,
+        217
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-half-precision-indexing",
+        "pg-ivfflat"
+      ],
+      "requirement_exposure": {
+        "empty_index": 2,
+        "ann_cosine": 1
+      },
+      "bm25": [
+        14.109916007775933,
+        11.129449997301657
+      ],
+      "word_counts": [
+        37,
+        217
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "binary-ann": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "ann_hamming": 2,
+        "ann_jaccard": 2
+      },
+      "bm25": [
+        9.305762146093407,
+        10.429138081184254
+      ],
+      "word_counts": [
+        743,
+        1350
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-filtering",
+        "pg-binary-quantization"
+      ],
+      "requirement_exposure": {
+        "ann_hamming": 1,
+        "ann_jaccard": 2
+      },
+      "bm25": [
+        13.32803793816036,
+        13.267726338586801
+      ],
+      "word_counts": [
+        275,
+        76
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "requirement_exposure": {
+        "ann_jaccard": 2
+      },
+      "bm25": [
+        13.267726338586801,
+        8.462910868247036
+      ],
+      "word_counts": [
+        76,
+        217
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-binary-quantization",
+        "pg-ivfflat"
+      ],
+      "requirement_exposure": {
+        "ann_jaccard": 2
+      },
+      "bm25": [
+        13.267726338586801,
+        8.462910868247036
+      ],
+      "word_counts": [
+        76,
+        217
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "vector-distance": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 2,
+        "ip_similarity": 2,
+        "neighbor_query": 2
+      },
+      "bm25": [
+        12.425287810226056,
+        4.4136741916402435
+      ],
+      "word_counts": [
+        743,
+        1350
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-binary-vectors"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 2,
+        "ip_similarity": 2,
+        "neighbor_query": 2
+      },
+      "bm25": [
+        18.03871952605731,
+        17.99795453023108
+      ],
+      "word_counts": [
+        217,
+        60
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-indexing-subvectors",
+        "pg-filtering"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 2,
+        "ip_similarity": 2
+      },
+      "bm25": [
+        16.591971615441388,
+        8.725313710791376
+      ],
+      "word_counts": [
+        94,
+        275
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-indexing-subvectors",
+        "pg-filtering"
+      ],
+      "requirement_exposure": {
+        "cosine_query": 2,
+        "ip_similarity": 2
+      },
+      "bm25": [
+        16.591971615441388,
+        8.725313710791376
+      ],
+      "word_counts": [
+        94,
+        275
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "vector-filtered": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "post_filter": 2,
+        "auto_scan": 2,
+        "strict_hnsw": 2
+      },
+      "bm25": [
+        16.02311498180251,
+        8.501965791591275
+      ],
+      "word_counts": [
+        743,
+        1350
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-ivfflat",
+        "pg-hnsw"
+      ],
+      "requirement_exposure": {
+        "post_filter": 2,
+        "auto_scan": 2,
+        "strict_hnsw": 2
+      },
+      "bm25": [
+        13.538038520343576,
+        10.047399515461644
+      ],
+      "word_counts": [
+        217,
+        172
+      ]
+    },
+    "N2": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    },
+    "N3": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  },
+  "preload-vector-index-counterfactual": {
+    "N0": {
+      "ids": [
+        "KNeighborsClassifier",
+        "DecisionTreeClassifier"
+      ],
+      "requirement_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 2,
+        "ann_half": 2
+      },
+      "bm25": [
+        9.46750834715703,
+        7.771313150914617
+      ],
+      "word_counts": [
+        743,
+        1350
+      ]
+    },
+    "N1": {
+      "ids": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "bm25": [
+        19.412602711932028,
+        14.94166872147273
+      ],
+      "word_counts": [
+        172,
+        37
+      ]
+    },
+    "N2": {
+      "ids": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "bm25": [
+        19.412602711932028,
+        14.94166872147273
+      ],
+      "word_counts": [
+        172,
+        37
+      ]
+    },
+    "N3": {
+      "ids": [
+        "pg-hnsw",
+        "pg-half-precision-indexing"
+      ],
+      "requirement_exposure": {
+        "faster_build": 2,
+        "ann_cosine": 1
+      },
+      "bm25": [
+        19.412602711932028,
+        14.94166872147273
+      ],
+      "word_counts": [
+        172,
+        37
+      ]
+    },
+    "N4": {
+      "ids": [],
+      "requirement_exposure": {},
+      "bm25": [],
+      "word_counts": []
+    }
+  }
+}
