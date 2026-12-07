@@ -1,10 +1,35 @@
 # SynapseIR
 
-SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest experiments compare complete, matched learning schedules for both Qwen rerankers and use the full-section index on an expanded development benchmark. [Learning results](reports/learning_milestone.md) · [Accuracy results](reports/accuracy_milestone.md) · [Optimization results](reports/optimization_milestone.md)
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The completion study evaluates larger verified training schedules, source and sampling interventions, contextual evidence, open recommendation and ProCIS. [Completion results](reports/completion_milestone.md) · [Learning results](reports/learning_milestone.md) · [Accuracy results](reports/accuracy_milestone.md)
 
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.
+
+## Reproduce the completion study
+
+Start with the saved learning and accuracy datasets on the PC. Rebuild the corrected supervision and shared candidate plans with their pinned source versions before using a single visible GPU. The completion adapters live in `data/raw/completion_adapters/`. Experiments and checkpoints use fresh tags.
+
+```text
+python -m scripts.audit_completion_labels
+python -m scripts.audit_completion_sources
+python -m src.completion audit
+python -m scripts.prepare_completion_evaluation
+python -m scripts.build_completion_diagnostics
+python -m scripts.build_completion_procis
+python -m scripts.build_completion_behavior
+python -m scripts.build_completion_task_first
+python -m scripts.build_completion_passages
+python -m scripts.completion_context_visibility
+python -m src.completion train --model qwen-reranker-4b --tag reproduced-all-4b --max-updates 45
+python -m src.completion train --model qwen-reranker-4b --tag reproduced-all-4b --max-updates 45 --resume
+python -m src.completion_eval --model qwen-reranker-4b --adapter data/raw/completion_adapters/reproduced-all-4b/50 --tag reproduced-fixed-4b
+python -m scripts.summarize_completion
+python -m scripts.render_completion_tables
+python -m scripts.plot_completion
+```
+
+Resume uses the saved optimizer, random states and adapter. Repeat the resume command until the scheduled pass completes. For the open evaluation, use `--scope open` with `--offset` and `--limit` to bound each run. Preserve each slice's settings and use a shared candidate depth policy. The report distinguishes reference hits, source-checked alternatives and remaining independent judgments.
 
 ## Reproduce the substantial learning experiments
 

@@ -1,0 +1,11 @@
+{
+  "interruption": "The connection to the worker dropped during the full 4B technical pass. The durable checkpoint at update 125 remained available.",
+  "recovery": "Resumed with the stored adapter, optimizer, and random-number states. The worker completed all 137 updates.",
+  "completed_4b_scale_updates": 137,
+  "completed_4b_scale_training_seconds": 361.51523538073525,
+  "reproduced_training_schedules": 27,
+  "verified_adapter_checkpoints": 67,
+  "worker_files_verified_on_pc": 304,
+  "worker_bytes_verified_on_pc": 591184239,
+  "verification": "Every copied worker file was checked against its SHA-256 digest. The private worker directory was then removed and its absence checked from a fresh connection."
+}

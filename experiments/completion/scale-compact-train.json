@@ -1,0 +1,7746 @@
+{
+  "revision": [
+    "Qwen/Qwen3-Reranker-0.6B",
+    "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+  ],
+  "config": {
+    "action": "train",
+    "model": "qwen-reranker",
+    "source": "technical",
+    "policy": "verified",
+    "variant": "standard",
+    "groups": 0,
+    "epochs": 1,
+    "seed": 42,
+    "max_updates": 0,
+    "resume": false,
+    "tag": "scale-compact"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "loss": 0.3405596613883972,
+      "gradient_norm": 7.223878383636475
+    },
+    {
+      "step": 2,
+      "loss": 0.22015788778662682,
+      "gradient_norm": 6.558738708496094
+    },
+    {
+      "step": 3,
+      "loss": 0.14637311920523643,
+      "gradient_norm": 2.9924209117889404
+    },
+    {
+      "step": 4,
+      "loss": 1.4872533082962036,
+      "gradient_norm": 27.835134506225586
+    },
+    {
+      "step": 5,
+      "loss": 0.4587579248473048,
+      "gradient_norm": 6.503878116607666
+    },
+    {
+      "step": 6,
+      "loss": 1.0051064100116491,
+      "gradient_norm": 20.16632843017578
+    },
+    {
+      "step": 7,
+      "loss": 0.19600012520095333,
+      "gradient_norm": 6.138337135314941
+    },
+    {
+      "step": 8,
+      "loss": 0.21062089130282402,
+      "gradient_norm": 6.581719875335693
+    },
+    {
+      "step": 9,
+      "loss": 1.3749744892120361,
+      "gradient_norm": 21.636526107788086
+    },
+    {
+      "step": 10,
+      "loss": 1.766115811187774,
+      "gradient_norm": 33.370235443115234
+    },
+    {
+      "step": 11,
+      "loss": 0.09934966781293042,
+      "gradient_norm": 3.8310954570770264
+    },
+    {
+      "step": 12,
+      "loss": 0.17370068305172026,
+      "gradient_norm": 8.120316505432129
+    },
+    {
+      "step": 13,
+      "loss": 0.5703697800636292,
+      "gradient_norm": 12.247169494628906
+    },
+    {
+      "step": 14,
+      "loss": 0.017334276344627142,
+      "gradient_norm": 0.6655581593513489
+    },
+    {
+      "step": 15,
+      "loss": 0.0641998965293169,
+      "gradient_norm": 2.5232646465301514
+    },
+    {
+      "step": 16,
+      "loss": 0.94043830037117,
+      "gradient_norm": 20.341474533081055
+    },
+    {
+      "step": 17,
+      "loss": 2.2573485672473907,
+      "gradient_norm": 33.919857025146484
+    },
+    {
+      "step": 18,
+      "loss": 0.21870094537734985,
+      "gradient_norm": 7.528000831604004
+    },
+    {
+      "step": 19,
+      "loss": 0.04414924792945385,
+      "gradient_norm": 1.5731245279312134
+    },
+    {
+      "step": 20,
+      "loss": 0.9361178129911423,
+      "gradient_norm": 10.364463806152344
+    },
+    {
+      "step": 21,
+      "loss": 0.05300780571997166,
+      "gradient_norm": 1.6205310821533203
+    },
+    {
+      "step": 22,
+      "loss": 1.6989210890606046,
+      "gradient_norm": 23.542436599731445
+    },
+    {
+      "step": 23,
+      "loss": 1.2395397424697876,
+      "gradient_norm": 11.6603364944458
+    },
+    {
+      "step": 24,
+      "loss": 0.41519878804683685,
+      "gradient_norm": 8.814312934875488
+    },
+    {
+      "step": 25,
+      "loss": 0.04418701305985451,
+      "gradient_norm": 1.2898584604263306
+    },
+    {
+      "step": 26,
+      "loss": 0.41546933352947235,
+      "gradient_norm": 14.4957275390625
+    },
+    {
+      "step": 27,
+      "loss": 0.1866371501237154,
+      "gradient_norm": 5.88340950012207
+    },
+    {
+      "step": 28,
+      "loss": 0.34900665655732155,
+      "gradient_norm": 6.144711971282959
+    },
+    {
+      "step": 29,
+      "loss": 3.455244615674019,
+      "gradient_norm": 26.314489364624023
+    },
+    {
+      "step": 30,
+      "loss": 0.013117424910888076,
+      "gradient_norm": 0.4861566722393036
+    },
+    {
+      "step": 31,
+      "loss": 1.0427368390373886,
+      "gradient_norm": 22.00649070739746
+    },
+    {
+      "step": 32,
+      "loss": 0.4319129962241277,
+      "gradient_norm": 8.174774169921875
+    },
+    {
+      "step": 33,
+      "loss": 0.725348012521863,
+      "gradient_norm": 18.786577224731445
+    },
+    {
+      "step": 34,
+      "loss": 0.06231149286031723,
+      "gradient_norm": 1.7151445150375366
+    },
+    {
+      "step": 35,
+      "loss": 0.005576196126639843,
+      "gradient_norm": 0.2903200685977936
+    },
+    {
+      "step": 36,
+      "loss": 0.139815216884017,
+      "gradient_norm": 5.624514102935791
+    },
+    {
+      "step": 37,
+      "loss": 0.16954012494534254,
+      "gradient_norm": 8.69803237915039
+    },
+    {
+      "step": 38,
+      "loss": 3.118506172671914,
+      "gradient_norm": 32.94153594970703
+    },
+    {
+      "step": 39,
+      "loss": 0.012337004533037543,
+      "gradient_norm": 0.46436139941215515
+    },
+    {
+      "step": 40,
+      "loss": 1.4932126998901367,
+      "gradient_norm": 22.3177547454834
+    },
+    {
+      "step": 41,
+      "loss": 1.05634006857872,
+      "gradient_norm": 27.100919723510742
+    },
+    {
+      "step": 42,
+      "loss": 1.308816097676754,
+      "gradient_norm": 20.774044036865234
+    },
+    {
+      "step": 43,
+      "loss": 0.09818549267947674,
+      "gradient_norm": 3.202894449234009
+    },
+    {
+      "step": 44,
+      "loss": 0.027462665922939777,
+      "gradient_norm": 1.3965967893600464
+    },
+    {
+      "step": 45,
+      "loss": 0.0020255714771337807,
+      "gradient_norm": 0.10874313861131668
+    },
+    {
+      "step": 46,
+      "loss": 0.3958781394176185,
+      "gradient_norm": 10.969314575195312
+    },
+    {
+      "step": 47,
+      "loss": 0.7037915587425232,
+      "gradient_norm": 11.982796669006348
+    },
+    {
+      "step": 48,
+      "loss": 0.005758634768426418,
+      "gradient_norm": 0.26081764698028564
+    },
+    {
+      "step": 49,
+      "loss": 0.5050664748996496,
+      "gradient_norm": 17.225400924682617
+    },
+    {
+      "step": 50,
+      "loss": 0.9093340411782265,
+      "gradient_norm": 27.84801483154297
+    },
+    {
+      "step": 51,
+      "loss": 0.0017285952417296357,
+      "gradient_norm": 0.09847766906023026
+    },
+    {
+      "step": 52,
+      "loss": 0.603254854970146,
+      "gradient_norm": 19.988826751708984
+    },
+    {
+      "step": 53,
+      "loss": 0.052822283236309886,
+      "gradient_norm": 2.97759747505188
+    },
+    {
+      "step": 54,
+      "loss": 2.7423744816333055,
+      "gradient_norm": 33.77799987792969
+    },
+    {
+      "step": 55,
+      "loss": 3.768182396888733,
+      "gradient_norm": 46.78225326538086
+    },
+    {
+      "step": 56,
+      "loss": 1.4069110746822844,
+      "gradient_norm": 33.038700103759766
+    },
+    {
+      "step": 57,
+      "loss": 0.5539366006851196,
+      "gradient_norm": 16.912372589111328
+    },
+    {
+      "step": 58,
+      "loss": 0.009216437814757228,
+      "gradient_norm": 0.5257611870765686
+    },
+    {
+      "step": 59,
+      "loss": 2.2576656226883642,
+      "gradient_norm": 34.465599060058594
+    },
+    {
+      "step": 60,
+      "loss": 0.8988907337188721,
+      "gradient_norm": 23.426870346069336
+    },
+    {
+      "step": 61,
+      "loss": 0.8866186384111643,
+      "gradient_norm": 25.235816955566406
+    },
+    {
+      "step": 62,
+      "loss": 1.6552699729800224,
+      "gradient_norm": 38.202003479003906
+    },
+    {
+      "step": 63,
+      "loss": 0.08214383572340012,
+      "gradient_norm": 2.850294351577759
+    },
+    {
+      "step": 64,
+      "loss": 0.02007372071966529,
+      "gradient_norm": 0.9521777629852295
+    },
+    {
+      "step": 65,
+      "loss": 0.03279766486957669,
+      "gradient_norm": 1.4813958406448364
+    },
+    {
+      "step": 66,
+      "loss": 2.1633048915246036,
+      "gradient_norm": 31.124248504638672
+    },
+    {
+      "step": 67,
+      "loss": 0.67825872823596,
+      "gradient_norm": 17.023757934570312
+    },
+    {
+      "step": 68,
+      "loss": 0.4584660045802593,
+      "gradient_norm": 13.810074806213379
+    },
+    {
+      "step": 69,
+      "loss": 0.2905149394646287,
+      "gradient_norm": 11.255483627319336
+    },
+    {
+      "step": 70,
+      "loss": 0.8347137868404388,
+      "gradient_norm": 16.04267120361328
+    },
+    {
+      "step": 71,
+      "loss": 0.07065699703525752,
+      "gradient_norm": 3.7153160572052
+    },
+    {
+      "step": 72,
+      "loss": 0.05140239524189383,
+      "gradient_norm": 2.2491767406463623
+    },
+    {
+      "step": 73,
+      "loss": 0.38835781067609787,
+      "gradient_norm": 13.272560119628906
+    },
+    {
+      "step": 74,
+      "loss": 0.8325944035314023,
+      "gradient_norm": 24.01024627685547
+    },
+    {
+      "step": 75,
+      "loss": 0.6338021345436573,
+      "gradient_norm": 16.584182739257812
+    },
+    {
+      "step": 76,
+      "loss": 0.9777179509401321,
+      "gradient_norm": 31.951215744018555
+    },
+    {
+      "step": 77,
+      "loss": 1.204410582780838,
+      "gradient_norm": 26.168142318725586
+    },
+    {
+      "step": 78,
+      "loss": 0.02190921106375754,
+      "gradient_norm": 1.3071930408477783
+    },
+    {
+      "step": 79,
+      "loss": 0.05239064828492701,
+      "gradient_norm": 2.359567403793335
+    },
+    {
+      "step": 80,
+      "loss": 0.005450580385513604,
+      "gradient_norm": 0.40484413504600525
+    },
+    {
+      "step": 81,
+      "loss": 0.8887483440339565,
+      "gradient_norm": 26.14205551147461
+    },
+    {
+      "step": 82,
+      "loss": 0.6217505261301994,
+      "gradient_norm": 12.046952247619629
+    },
+    {
+      "step": 83,
+      "loss": 0.297622948884964,
+      "gradient_norm": 7.818558216094971
+    },
+    {
+      "step": 84,
+      "loss": 0.08355870353989303,
+      "gradient_norm": 3.9742982387542725
+    },
+    {
+      "step": 85,
+      "loss": 0.36892690509557724,
+      "gradient_norm": 20.206111907958984
+    },
+    {
+      "step": 86,
+      "loss": 0.6360731022432446,
+      "gradient_norm": 21.654836654663086
+    },
+    {
+      "step": 87,
+      "loss": 0.6716837752610445,
+      "gradient_norm": 20.262290954589844
+    },
+    {
+      "step": 88,
+      "loss": 0.04748276534519391,
+      "gradient_norm": 2.8528852462768555
+    },
+    {
+      "step": 89,
+      "loss": 0.003398627683054656,
+      "gradient_norm": 0.2367352992296219
+    },
+    {
+      "step": 90,
+      "loss": 3.254129886860028,
+      "gradient_norm": 37.18710708618164
+    },
+    {
+      "step": 91,
+      "loss": 0.042202278040349483,
+      "gradient_norm": 1.893811821937561
+    },
+    {
+      "step": 92,
+      "loss": 0.02243155986070633,
+      "gradient_norm": 1.0734244585037231
+    },
+    {
+      "step": 93,
+      "loss": 0.8427792433649302,
+      "gradient_norm": 20.3581600189209
+    },
+    {
+      "step": 94,
+      "loss": 0.32140742847695947,
+      "gradient_norm": 16.254520416259766
+    },
+    {
+      "step": 95,
+      "loss": 1.2001128494739532,
+      "gradient_norm": 25.40460777282715
+    },
+    {
+      "step": 96,
+      "loss": 0.0035859986674040556,
+      "gradient_norm": 0.19926704466342926
+    },
+    {
+      "step": 97,
+      "loss": 0.3518438604660332,
+      "gradient_norm": 17.6391544342041
+    },
+    {
+      "step": 98,
+      "loss": 0.7981997132301331,
+      "gradient_norm": 21.35910415649414
+    },
+    {
+      "step": 99,
+      "loss": 0.41680149734020233,
+      "gradient_norm": 15.515707015991211
+    },
+    {
+      "step": 100,
+      "loss": 0.6663852632045746,
+      "gradient_norm": 19.695066452026367
+    },
+    {
+      "step": 101,
+      "loss": 0.4778283219784498,
+      "gradient_norm": 18.44965171813965
+    },
+    {
+      "step": 102,
+      "loss": 0.011032937560230494,
+      "gradient_norm": 0.591520369052887
+    },
+    {
+      "step": 103,
+      "loss": 1.4388105273246765,
+      "gradient_norm": 25.050615310668945
+    },
+    {
+      "step": 104,
+      "loss": 0.0347365397028625,
+      "gradient_norm": 1.7628259658813477
+    },
+    {
+      "step": 105,
+      "loss": 2.2493371665477753,
+      "gradient_norm": 20.411272048950195
+    },
+    {
+      "step": 106,
+      "loss": 0.5744232460856438,
+      "gradient_norm": 23.779293060302734
+    },
+    {
+      "step": 107,
+      "loss": 0.3199447249644436,
+      "gradient_norm": 10.071197509765625
+    },
+    {
+      "step": 108,
+      "loss": 0.006817604880779982,
+      "gradient_norm": 0.36429211497306824
+    },
+    {
+      "step": 109,
+      "loss": 0.7164773941040039,
+      "gradient_norm": 24.330026626586914
+    },
+    {
+      "step": 110,
+      "loss": 3.2524686455726624,
+      "gradient_norm": 44.78620529174805
+    },
+    {
+      "step": 111,
+      "loss": 0.0960027341498062,
+      "gradient_norm": 3.522446632385254
+    },
+    {
+      "step": 112,
+      "loss": 1.1271929889917374,
+      "gradient_norm": 25.742971420288086
+    },
+    {
+      "step": 113,
+      "loss": 1.8495746850967407,
+      "gradient_norm": 26.62957763671875
+    },
+    {
+      "step": 114,
+      "loss": 0.16723425686359406,
+      "gradient_norm": 6.3275017738342285
+    },
+    {
+      "step": 115,
+      "loss": 2.155592918395996,
+      "gradient_norm": 44.50165557861328
+    },
+    {
+      "step": 116,
+      "loss": 0.05554701015353203,
+      "gradient_norm": 3.5367836952209473
+    },
+    {
+      "step": 117,
+      "loss": 1.059042657725513,
+      "gradient_norm": 21.437660217285156
+    },
+    {
+      "step": 118,
+      "loss": 2.5651367008686066,
+      "gradient_norm": 38.378173828125
+    },
+    {
+      "step": 119,
+      "loss": 2.4337648451328278,
+      "gradient_norm": 42.53518295288086
+    },
+    {
+      "step": 120,
+      "loss": 0.3646141340723261,
+      "gradient_norm": 15.446125984191895
+    },
+    {
+      "step": 121,
+      "loss": 0.00480788922868669,
+      "gradient_norm": 0.2543066442012787
+    },
+    {
+      "step": 122,
+      "loss": 0.4076130773173645,
+      "gradient_norm": 4.382237911224365
+    },
+    {
+      "step": 123,
+      "loss": 1.092339896276826,
+      "gradient_norm": 22.50261688232422
+    },
+    {
+      "step": 124,
+      "loss": 0.4869067296385765,
+      "gradient_norm": 6.132298469543457
+    },
+    {
+      "step": 125,
+      "loss": 0.08009916727314703,
+      "gradient_norm": 4.076622486114502
+    },
+    {
+      "step": 126,
+      "loss": 0.010953091317787766,
+      "gradient_norm": 0.6680572032928467
+    },
+    {
+      "step": 127,
+      "loss": 1.0715174674987793,
+      "gradient_norm": 11.77171516418457
+    },
+    {
+      "step": 128,
+      "loss": 0.011905567720532417,
+      "gradient_norm": 0.844869077205658
+    },
+    {
+      "step": 129,
+      "loss": 0.048543479410000145,
+      "gradient_norm": 3.9029085636138916
+    },
+    {
+      "step": 130,
+      "loss": 0.07382902782410383,
+      "gradient_norm": 4.630787372589111
+    },
+    {
+      "step": 131,
+      "loss": 0.16598026623250917,
+      "gradient_norm": 6.364780902862549
+    },
+    {
+      "step": 132,
+      "loss": 0.2403961676172912,
+      "gradient_norm": 9.594597816467285
+    },
+    {
+      "step": 133,
+      "loss": 0.03962341860460583,
+      "gradient_norm": 1.8055272102355957
+    },
+    {
+      "step": 134,
+      "loss": 0.4544064924120903,
+      "gradient_norm": 12.641914367675781
+    },
+    {
+      "step": 135,
+      "loss": 0.26735370233654976,
+      "gradient_norm": 9.508468627929688
+    },
+    {
+      "step": 136,
+      "loss": 0.30547838285565376,
+      "gradient_norm": 16.15163803100586
+    },
+    {
+      "step": 137,
+      "loss": 0.575939416885376,
+      "gradient_norm": 26.759737014770508
+    }
+  ],
+  "checkpoints": [
+    {
+      "step": 25,
+      "adapter": "data/raw/completion_adapters/scale-compact/25",
+      "sha256": "497ee7c28de0448f2b18e645ecc17e541c04c5069ec98868334d830897b549dc",
+      "counts": {
+        "update_count": 25,
+        "groups": 50,
+        "distinct_scenarios": 50,
+        "documents": 136,
+        "exposures": 150,
+        "positives": 51,
+        "verified_negatives": 99,
+        "weak_external_negatives": 0,
+        "families": {
+          "graph-serialization": 2,
+          "hierarchical-clustering": 1,
+          "We are building a Redis stream consumer for an event pipeline.": 2,
+          "graph-community": 2,
+          "preprocessing-encoding": 2,
+          "decomposition": 1,
+          "scalar-optimization": 1,
+          "fft-transform": 1,
+          "sparse-linear-solve": 1,
+          "graph-shortest-path": 1,
+          "pandas-frame-clean": 1,
+          "manifold": 1,
+          "neighbors": 1,
+          "signal-spectrum": 1,
+          "linear_model": 1,
+          "image-smoothing": 1,
+          "pandas-series-transform": 1,
+          "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+          "signal-window": 1,
+          "feature-selection": 1,
+          "scipy.stats": 1,
+          "svm": 1,
+          "pandas-reader": 1,
+          "stats-interval-testing": 1,
+          "multivariate-optimization": 1,
+          "graph-centrality": 1,
+          "graph-random": 1,
+          "archive-members": 1,
+          "symbolic-rewriting": 1,
+          "numpy-summary": 1,
+          "sparse-construction": 1,
+          "binary-region-morphology": 1,
+          "scipy.interpolate": 1,
+          "stats-variation": 1,
+          "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+          "json-serialization": 1,
+          "pandas-writer": 1,
+          "pandas-frame-shape": 1,
+          "We need a Python API to run a local tool and wait for completion.": 1,
+          "We need to arrange NumPy array data for downstream processing.": 1,
+          "classification-metrics": 1,
+          "cluster": 1,
+          "ensemble-meta-estimation": 1,
+          "stats-count-tests": 1,
+          "Our team is choosing a scikit-learn model for a tabular prediction service.": 1,
+          "scipy.integrate": 1
+        }
+      }
+    },
+    {
+      "step": 50,
+      "adapter": "data/raw/completion_adapters/scale-compact/50",
+      "sha256": "b79fe3b5b3513ebfd0b35c1108cf7682f19522f1eef2bd6956084bb6cf56a7ba",
+      "counts": {
+        "update_count": 50,
+        "groups": 100,
+        "distinct_scenarios": 100,
+        "documents": 180,
+        "exposures": 300,
+        "positives": 101,
+        "verified_negatives": 199,
+        "weak_external_negatives": 0,
+        "families": {
+          "graph-serialization": 3,
+          "hierarchical-clustering": 1,
+          "We are building a Redis stream consumer for an event pipeline.": 3,
+          "graph-community": 3,
+          "preprocessing-encoding": 2,
+          "decomposition": 2,
+          "scalar-optimization": 3,
+          "fft-transform": 3,
+          "sparse-linear-solve": 3,
+          "graph-shortest-path": 1,
+          "pandas-frame-clean": 3,
+          "manifold": 2,
+          "neighbors": 3,
+          "signal-spectrum": 3,
+          "linear_model": 3,
+          "image-smoothing": 3,
+          "pandas-series-transform": 3,
+          "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+          "signal-window": 3,
+          "feature-selection": 1,
+          "scipy.stats": 2,
+          "svm": 2,
+          "pandas-reader": 2,
+          "stats-interval-testing": 2,
+          "multivariate-optimization": 2,
+          "graph-centrality": 2,
+          "graph-random": 2,
+          "archive-members": 2,
+          "symbolic-rewriting": 2,
+          "numpy-summary": 2,
+          "sparse-construction": 2,
+          "binary-region-morphology": 2,
+          "scipy.interpolate": 2,
+          "stats-variation": 2,
+          "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+          "json-serialization": 2,
+          "pandas-writer": 2,
+          "pandas-frame-shape": 2,
+          "We need a Python API to run a local tool and wait for completion.": 2,
+          "We need to arrange NumPy array data for downstream processing.": 2,
+          "classification-metrics": 2,
+          "cluster": 2,
+          "ensemble-meta-estimation": 2,
+          "stats-count-tests": 2,
+          "Our team is choosing a scikit-learn model for a tabular prediction service.": 2,
+          "scipy.integrate": 1,
+          "We are choosing a PostgreSQL index strategy for the reporting database.": 1
+        }
+      }
+    },
+    {
+      "step": 100,
+      "adapter": "data/raw/completion_adapters/scale-compact/100",
+      "sha256": "aac5ae7b1d15a0a597d30396d30739ffe7c5f1cb0e27e2d170a58f738c6d07a1",
+      "counts": {
+        "update_count": 100,
+        "groups": 200,
+        "distinct_scenarios": 200,
+        "documents": 211,
+        "exposures": 600,
+        "positives": 201,
+        "verified_negatives": 399,
+        "weak_external_negatives": 0,
+        "families": {
+          "graph-serialization": 6,
+          "hierarchical-clustering": 1,
+          "We are building a Redis stream consumer for an event pipeline.": 9,
+          "graph-community": 4,
+          "preprocessing-encoding": 2,
+          "decomposition": 2,
+          "scalar-optimization": 6,
+          "fft-transform": 6,
+          "sparse-linear-solve": 6,
+          "graph-shortest-path": 1,
+          "pandas-frame-clean": 6,
+          "manifold": 2,
+          "neighbors": 3,
+          "signal-spectrum": 6,
+          "linear_model": 3,
+          "image-smoothing": 6,
+          "pandas-series-transform": 3,
+          "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+          "signal-window": 3,
+          "feature-selection": 1,
+          "scipy.stats": 2,
+          "svm": 2,
+          "pandas-reader": 6,
+          "stats-interval-testing": 6,
+          "multivariate-optimization": 6,
+          "graph-centrality": 2,
+          "graph-random": 6,
+          "archive-members": 3,
+          "symbolic-rewriting": 4,
+          "numpy-summary": 2,
+          "sparse-construction": 6,
+          "binary-region-morphology": 6,
+          "scipy.interpolate": 3,
+          "stats-variation": 6,
+          "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+          "json-serialization": 2,
+          "pandas-writer": 6,
+          "pandas-frame-shape": 6,
+          "We need a Python API to run a local tool and wait for completion.": 9,
+          "We need to arrange NumPy array data for downstream processing.": 8,
+          "classification-metrics": 6,
+          "cluster": 8,
+          "ensemble-meta-estimation": 2,
+          "stats-count-tests": 5,
+          "Our team is choosing a scikit-learn model for a tabular prediction service.": 8,
+          "scipy.integrate": 1,
+          "We are choosing a PostgreSQL index strategy for the reporting database.": 1
+        }
+      }
+    },
+    {
+      "step": 137,
+      "adapter": "data/raw/completion_adapters/scale-compact/137",
+      "sha256": "3dc531a97661e1311d6ab6b192b13dde0b8f5ed426f8c26419027c2b215f3d5d",
+      "counts": {
+        "update_count": 137,
+        "groups": 273,
+        "distinct_scenarios": 273,
+        "documents": 217,
+        "exposures": 806,
+        "positives": 280,
+        "verified_negatives": 526,
+        "weak_external_negatives": 0,
+        "families": {
+          "graph-serialization": 6,
+          "hierarchical-clustering": 1,
+          "We are building a Redis stream consumer for an event pipeline.": 20,
+          "graph-community": 4,
+          "preprocessing-encoding": 2,
+          "decomposition": 2,
+          "scalar-optimization": 6,
+          "fft-transform": 6,
+          "sparse-linear-solve": 6,
+          "graph-shortest-path": 1,
+          "pandas-frame-clean": 6,
+          "manifold": 2,
+          "neighbors": 3,
+          "signal-spectrum": 6,
+          "linear_model": 3,
+          "image-smoothing": 6,
+          "pandas-series-transform": 3,
+          "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+          "signal-window": 3,
+          "feature-selection": 1,
+          "scipy.stats": 2,
+          "svm": 2,
+          "pandas-reader": 6,
+          "stats-interval-testing": 6,
+          "multivariate-optimization": 6,
+          "graph-centrality": 2,
+          "graph-random": 6,
+          "archive-members": 3,
+          "symbolic-rewriting": 4,
+          "numpy-summary": 2,
+          "sparse-construction": 6,
+          "binary-region-morphology": 6,
+          "scipy.interpolate": 3,
+          "stats-variation": 6,
+          "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+          "json-serialization": 2,
+          "pandas-writer": 6,
+          "pandas-frame-shape": 6,
+          "We need a Python API to run a local tool and wait for completion.": 13,
+          "We need to arrange NumPy array data for downstream processing.": 24,
+          "classification-metrics": 6,
+          "cluster": 10,
+          "ensemble-meta-estimation": 2,
+          "stats-count-tests": 5,
+          "Our team is choosing a scikit-learn model for a tabular prediction service.": 35,
+          "scipy.integrate": 1,
+          "We are choosing a PostgreSQL index strategy for the reporting database.": 4,
+          "We are choosing how to index embeddings in pgvector.": 10
+        }
+      }
+    }
+  ],
+  "completed": true,
+  "planned_steps": 137,
+  "seconds": 111.87801623856649,
+  "peak_mib": 1387.72607421875,
+  "low_memory_4b": false,
+  "token_truncations": 142,
+  "schedule": [
+    [
+      {
+        "case": "learning-api:graph-serialization:encoding+nodetype+data",
+        "ids": [
+          "learning-api:networkx.readwrite::read_edgelist",
+          "learning-api:networkx.readwrite::read_weighted_edgelist",
+          "learning-api:networkx.readwrite::write_edgelist"
+        ],
+        "family": "graph-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:hierarchical-clustering:method+depth",
+        "ids": [
+          "learning-api:scipy.cluster.hierarchy::fclusterdata",
+          "learning-api:scipy.cluster.hierarchy::linkage",
+          "learning-api:scipy.cluster.hierarchy::fcluster"
+        ],
+        "family": "hierarchical-clustering",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-acce6a41f1",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xread",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-community:seed+k",
+        "ids": [
+          "learning-api:networkx.algorithms.community::asyn_fluidc",
+          "learning-api:networkx.algorithms.community::louvain_communities",
+          "learning-api:networkx.algorithms.community::k_clique_communities"
+        ],
+        "family": "graph-community",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-preprocessing-encoding-names-sparse",
+        "ids": [
+          "api19:OneHotEncoder",
+          "api19:OrdinalEncoder",
+          "api19:TargetEncoder"
+        ],
+        "family": "preprocessing-encoding",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-decomposition-inverse-seed",
+        "ids": [
+          "api19:KernelPCA",
+          "api19:FactorAnalysis",
+          "api19:IncrementalPCA"
+        ],
+        "family": "decomposition",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:scalar-optimization:xtol+disp",
+        "ids": [
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::minimize_scalar",
+          "learning-api:scipy.optimize::root_scalar"
+        ],
+        "family": "scalar-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+norm+type",
+        "ids": [
+          "learning-api:scipy.fft::dct",
+          "learning-api:scipy.fft::ifft2",
+          "learning-api:scipy.fft::fft"
+        ],
+        "family": "fft-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:sparse-linear-solve:rtol+atol",
+        "ids": [
+          "learning-api:scipy.sparse.linalg::lgmres",
+          "learning-api:scipy.sparse.linalg::lsqr",
+          "learning-api:scipy.sparse.linalg::lsmr"
+        ],
+        "family": "sparse-linear-solve",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-shortest-path:source+weight",
+        "ids": [
+          "learning-api:networkx.algorithms.shortest_paths.generic::shortest_path_length",
+          "learning-api:networkx.algorithms.shortest_paths.generic::all_pairs_all_shortest_paths",
+          "learning-api:networkx.algorithms.shortest_paths.generic::average_shortest_path_length"
+        ],
+        "family": "graph-shortest-path",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-clean:axis+inplace",
+        "ids": [
+          "learning-api:pandas:DataFrame:interpolate",
+          "learning-api:pandas:DataFrame:replace",
+          "learning-api:pandas:DataFrame:reindex"
+        ],
+        "family": "pandas-frame-clean",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-manifold-transform-seed",
+        "ids": [
+          "api19:LocallyLinearEmbedding",
+          "api19:TSNE",
+          "api19:Isomap"
+        ],
+        "family": "manifold",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-neighbors-probabilities-jobs",
+        "ids": [
+          "api19:RadiusNeighborsClassifier",
+          "api19:LocalOutlierFactor",
+          "api19:NearestNeighbors"
+        ],
+        "family": "neighbors",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:detrend+scaling",
+        "ids": [
+          "learning-api:scipy.signal::stft",
+          "learning-api:scipy.signal::istft",
+          "learning-api:scipy.signal::lombscargle"
+        ],
+        "family": "signal-spectrum",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-linear_model-weights-shuffle",
+        "ids": [
+          "api19:SGDRegressor",
+          "api19:HuberRegressor",
+          "api19:ElasticNet"
+        ],
+        "family": "linear_model",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axes+order",
+        "ids": [
+          "learning-api:scipy.ndimage::gaussian_filter",
+          "learning-api:scipy.ndimage::spline_filter",
+          "learning-api:scipy.ndimage::median_filter"
+        ],
+        "family": "image-smoothing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-series-transform:freq+axis",
+        "ids": [
+          "learning-api:pandas:Series:shift",
+          "learning-api:pandas:Series:aggregate",
+          "learning-api:pandas:Series:transform"
+        ],
+        "family": "pandas-series-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-3822c1bb42",
+        "ids": [
+          "redis-xread",
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "family": "A stream worker should sleep during idle periods but avoid taking more work than it can process.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:signal-window:fs+window",
+        "ids": [
+          "learning-api:scipy.signal::firwin",
+          "learning-api:scipy.signal::get_window",
+          "learning-api:scipy.signal::kaiserord"
+        ],
+        "family": "signal-window",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:feature-selection:step+cv",
+        "ids": [
+          "learning-api:sklearn.feature_selection::RFECV",
+          "learning-api:sklearn.feature_selection::VarianceThreshold",
+          "learning-api:sklearn.feature_selection::RFE"
+        ],
+        "family": "feature-selection",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numeric-scipy.stats-alternative-equal_var",
+        "ids": [
+          "numeric:scipy.stats.ttest_ind",
+          "numeric:scipy.stats.kruskal",
+          "numeric:scipy.stats.wilcoxon"
+        ],
+        "family": "scipy.stats",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-svm-decision-seed",
+        "ids": [
+          "api19:NuSVC",
+          "api19:OneClassSVM",
+          "api19:LinearSVR"
+        ],
+        "family": "svm",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-reader:usecols+compression",
+        "ids": [
+          "learning-api:pandas::read_csv",
+          "learning-api:pandas::read_html",
+          "learning-api:pandas::read_excel"
+        ],
+        "family": "pandas-reader",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:alternative+nan_policy",
+        "ids": [
+          "learning-api:scipy.stats::linregress",
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::bootstrap"
+        ],
+        "family": "stats-interval-testing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:multivariate-optimization:jac+workers",
+        "ids": [
+          "learning-api:scipy.optimize::least_squares",
+          "learning-api:scipy.optimize::differential_evolution",
+          "learning-api:scipy.optimize::shgo"
+        ],
+        "family": "multivariate-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-centrality:normalized+weight+max_iter",
+        "ids": [
+          "learning-api:networkx.algorithms.centrality::katz_centrality",
+          "learning-api:networkx.algorithms.centrality::betweenness_centrality",
+          "learning-api:networkx.algorithms.centrality::eigenvector_centrality"
+        ],
+        "family": "graph-centrality",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-random:n+p+directed",
+        "ids": [
+          "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+          "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+          "learning-api:networkx.generators.random_graphs::random_regular_graph"
+        ],
+        "family": "graph-random",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:archive-members:path+members",
+        "ids": [
+          "learning-api:tarfile:TarFile:extractall",
+          "learning-api:tarfile:TarFile:addfile",
+          "learning-api:tarfile:TarFile:extract"
+        ],
+        "family": "archive-members",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:symbolic-rewriting:force+measure",
+        "ids": [
+          "learning-api:sympy::powsimp",
+          "learning-api:sympy::simplify",
+          "learning-api:sympy::expand"
+        ],
+        "family": "symbolic-rewriting",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numeric-numpy-summary-weights-overwrite_input",
+        "ids": [
+          "numeric:numpy.nanquantile",
+          "numeric:numpy.nanmedian",
+          "numeric:numpy.median"
+        ],
+        "family": "numpy-summary",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:sparse-construction:n+density",
+        "ids": [
+          "learning-api:scipy.sparse::random",
+          "learning-api:scipy.sparse::diags",
+          "learning-api:scipy.sparse::random_array"
+        ],
+        "family": "sparse-construction",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:binary-region-morphology:output+origin",
+        "ids": [
+          "learning-api:scipy.ndimage::binary_fill_holes",
+          "learning-api:scipy.ndimage::iterate_structure",
+          "learning-api:scipy.ndimage::binary_hit_or_miss"
+        ],
+        "family": "binary-region-morphology",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numeric-scipy.interpolate-bc_type-check_finite",
+        "ids": [
+          "numeric:scipy.interpolate.make_interp_spline",
+          "numeric:scipy.interpolate.CubicSpline",
+          "numeric:scipy.interpolate.UnivariateSpline"
+        ],
+        "family": "scipy.interpolate",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:axis+ddof+keepdims",
+        "ids": [
+          "learning-api:scipy.stats::variation",
+          "learning-api:scipy.stats::moment",
+          "learning-api:scipy.stats::median_abs_deviation"
+        ],
+        "family": "stats-variation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-15196f471b",
+        "ids": [
+          "redis-xrange",
+          "redis-xautoclaim",
+          "redis-xread"
+        ],
+        "family": "The troubleshooting UI needs to bound an inspection to an interval and limit its size.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:json-serialization:cls+indent",
+        "ids": [
+          "learning-api:json::dump",
+          "learning-api:json::JSONEncoder",
+          "learning-api:json::load"
+        ],
+        "family": "json-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-writer:columns+compression",
+        "ids": [
+          "learning-api:pandas:DataFrame:to_csv",
+          "learning-api:pandas:DataFrame:to_stata",
+          "learning-api:pandas:DataFrame:to_parquet"
+        ],
+        "family": "pandas-writer",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-shape:fill_value+level",
+        "ids": [
+          "learning-api:pandas:DataFrame:unstack",
+          "learning-api:pandas:DataFrame:pivot",
+          "learning-api:pandas:DataFrame:pivot_table"
+        ],
+        "family": "pandas-frame-shape",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:call",
+          "cpython-subprocess-apis:check_output"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+        "ids": [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:classification-metrics:pos_label+zero_division",
+        "ids": [
+          "learning-api:sklearn.metrics::precision_score",
+          "learning-api:sklearn.metrics::roc_auc_score",
+          "learning-api:sklearn.metrics::classification_report"
+        ],
+        "family": "classification-metrics",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-cluster-seed-weights",
+        "ids": [
+          "api19:KMeans",
+          "api19:OPTICS",
+          "api19:DBSCAN"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:ensemble-meta-estimation:n_jobs+estimator",
+        "ids": [
+          "learning-api:sklearn.ensemble::BaggingRegressor",
+          "learning-api:sklearn.ensemble::StackingClassifier",
+          "learning-api:sklearn.ensemble::StackingRegressor"
+        ],
+        "family": "ensemble-meta-estimation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:axis+alternative",
+        "ids": [
+          "learning-api:scipy.stats::kstest",
+          "learning-api:scipy.stats::cramervonmises",
+          "learning-api:scipy.stats::chisquare"
+        ],
+        "family": "stats-count-tests",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "db3a1a2e4218",
+        "ids": [
+          "DecisionTreeClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numeric-scipy.integrate-epsabs-full_output",
+        "ids": [
+          "numeric:scipy.integrate.quad",
+          "numeric:scipy.integrate.dblquad",
+          "numeric:scipy.integrate.nquad"
+        ],
+        "family": "scipy.integrate",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-serialization:delimiter+data+create_using",
+        "ids": [
+          "learning-api:networkx.readwrite::read_edgelist",
+          "learning-api:networkx.readwrite::read_weighted_edgelist",
+          "learning-api:networkx.readwrite::write_edgelist"
+        ],
+        "family": "graph-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-11fa02bdcd",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-community:resolution+seed",
+        "ids": [
+          "learning-api:networkx.algorithms.community::louvain_communities",
+          "learning-api:networkx.algorithms.community::asyn_fluidc",
+          "learning-api:networkx.algorithms.community::greedy_modularity_communities"
+        ],
+        "family": "graph-community",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-preprocessing-encoding-inverse-names",
+        "ids": [
+          "api19:OrdinalEncoder",
+          "api19:TargetEncoder",
+          "api19:LabelBinarizer"
+        ],
+        "family": "preprocessing-encoding",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-decomposition-inverse-score_samples",
+        "ids": [
+          "api19:PCA",
+          "api19:FactorAnalysis",
+          "api19:KernelPCA"
+        ],
+        "family": "decomposition",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:rtol+full_output",
+        "ids": [
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::minimize_scalar",
+          "learning-api:scipy.optimize::root_scalar"
+        ],
+        "family": "scalar-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:fft-transform:s+plan",
+        "ids": [
+          "learning-api:scipy.fft::ifft2",
+          "learning-api:scipy.fft::ifft",
+          "learning-api:scipy.fft::dst"
+        ],
+        "family": "fft-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:atol+callback",
+        "ids": [
+          "learning-api:scipy.sparse.linalg::cg",
+          "learning-api:scipy.sparse.linalg::lsqr",
+          "learning-api:scipy.sparse.linalg::minres"
+        ],
+        "family": "sparse-linear-solve",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-clean:inplace+limit",
+        "ids": [
+          "learning-api:pandas:DataFrame:interpolate",
+          "learning-api:pandas:DataFrame:reindex",
+          "learning-api:pandas:DataFrame:rename"
+        ],
+        "family": "pandas-frame-clean",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-manifold-names-seed",
+        "ids": [
+          "api19:TSNE",
+          "api19:MDS",
+          "api19:Isomap"
+        ],
+        "family": "manifold",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-neighbors-jobs-classifier",
+        "ids": [
+          "api19:RadiusNeighborsClassifier",
+          "api19:LocalOutlierFactor",
+          "api19:KNeighborsRegressor"
+        ],
+        "family": "neighbors",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:scaling+axis",
+        "ids": [
+          "learning-api:scipy.signal::csd",
+          "learning-api:scipy.signal::istft",
+          "learning-api:scipy.signal::coherence"
+        ],
+        "family": "signal-spectrum",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-linear_model-seed-weights",
+        "ids": [
+          "api19:ElasticNet",
+          "api19:HuberRegressor",
+          "api19:PassiveAggressiveRegressor"
+        ],
+        "family": "linear_model",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axes+radius",
+        "ids": [
+          "learning-api:scipy.ndimage::gaussian_filter",
+          "learning-api:scipy.ndimage::spline_filter",
+          "learning-api:scipy.ndimage::prewitt"
+        ],
+        "family": "image-smoothing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-series-transform:axis+inplace",
+        "ids": [
+          "learning-api:pandas:Series:mask",
+          "learning-api:pandas:Series:map",
+          "learning-api:pandas:Series:pct_change"
+        ],
+        "family": "pandas-series-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-window:fs+width",
+        "ids": [
+          "learning-api:scipy.signal::firwin",
+          "learning-api:scipy.signal::firls",
+          "learning-api:scipy.signal::kaiserord"
+        ],
+        "family": "signal-window",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numeric-scipy.stats-method-equal_var",
+        "ids": [
+          "numeric:scipy.stats.ttest_ind",
+          "numeric:scipy.stats.kruskal",
+          "numeric:scipy.stats.wilcoxon"
+        ],
+        "family": "scipy.stats",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-svm-seed-regressor",
+        "ids": [
+          "api19:LinearSVR",
+          "api19:NuSVC",
+          "api19:OneClassSVM"
+        ],
+        "family": "svm",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-reader:dtype+compression",
+        "ids": [
+          "learning-api:pandas::read_csv",
+          "learning-api:pandas::read_html",
+          "learning-api:pandas::read_excel"
+        ],
+        "family": "pandas-reader",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:method+n_resamples",
+        "ids": [
+          "learning-api:scipy.stats::bootstrap",
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::monte_carlo_test"
+        ],
+        "family": "stats-interval-testing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:multivariate-optimization:jac+full_output",
+        "ids": [
+          "learning-api:scipy.optimize::curve_fit",
+          "learning-api:scipy.optimize::shgo",
+          "learning-api:scipy.optimize::minimize"
+        ],
+        "family": "multivariate-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-centrality:normalized+max_iter",
+        "ids": [
+          "learning-api:networkx.algorithms.centrality::katz_centrality",
+          "learning-api:networkx.algorithms.centrality::betweenness_centrality",
+          "learning-api:networkx.algorithms.centrality::eigenvector_centrality"
+        ],
+        "family": "graph-centrality",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "ids": [
+          "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+          "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+          "learning-api:networkx.generators.random_graphs::random_regular_graph"
+        ],
+        "family": "graph-random",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:archive-members:filter+members",
+        "ids": [
+          "learning-api:tarfile:TarFile:extractall",
+          "learning-api:tarfile:TarFile:addfile",
+          "learning-api:tarfile:TarFile:add"
+        ],
+        "family": "archive-members",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:symbolic-rewriting:deep+measure",
+        "ids": [
+          "learning-api:sympy::powsimp",
+          "learning-api:sympy::simplify",
+          "learning-api:sympy::expand"
+        ],
+        "family": "symbolic-rewriting",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numeric-numpy-summary-out-weights",
+        "ids": [
+          "numeric:numpy.nanquantile",
+          "numeric:numpy.nanmedian",
+          "numeric:numpy.median"
+        ],
+        "family": "numpy-summary",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:sparse-construction:shape+dtype+density",
+        "ids": [
+          "learning-api:scipy.sparse::random_array",
+          "learning-api:scipy.sparse::diags",
+          "learning-api:scipy.sparse::diags_array"
+        ],
+        "family": "sparse-construction",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:binary-region-morphology:structure+iterations+mask",
+        "ids": [
+          "learning-api:scipy.ndimage::binary_opening",
+          "learning-api:scipy.ndimage::binary_fill_holes",
+          "learning-api:scipy.ndimage::binary_propagation"
+        ],
+        "family": "binary-region-morphology",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numeric-scipy.interpolate-axis-check_finite",
+        "ids": [
+          "numeric:scipy.interpolate.make_interp_spline",
+          "numeric:scipy.interpolate.CubicSpline",
+          "numeric:scipy.interpolate.PchipInterpolator"
+        ],
+        "family": "scipy.interpolate",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:keepdims+center+scale",
+        "ids": [
+          "learning-api:scipy.stats::median_abs_deviation",
+          "learning-api:scipy.stats::moment",
+          "learning-api:scipy.stats::iqr"
+        ],
+        "family": "stats-variation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:json-serialization:cls+object_hook",
+        "ids": [
+          "learning-api:json::load",
+          "learning-api:json::dump",
+          "learning-api:json::dumps"
+        ],
+        "family": "json-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-writer:columns+encoding",
+        "ids": [
+          "learning-api:pandas:DataFrame:to_csv",
+          "learning-api:pandas:DataFrame:to_stata",
+          "learning-api:pandas:DataFrame:to_excel"
+        ],
+        "family": "pandas-writer",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-shape:index+dropna",
+        "ids": [
+          "learning-api:pandas:DataFrame:pivot_table",
+          "learning-api:pandas:DataFrame:stack",
+          "learning-api:pandas:DataFrame:pivot"
+        ],
+        "family": "pandas-frame-shape",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "ids": [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:labels+pos_label",
+        "ids": [
+          "learning-api:sklearn.metrics::brier_score_loss",
+          "learning-api:sklearn.metrics::roc_auc_score",
+          "learning-api:sklearn.metrics::classification_report"
+        ],
+        "family": "classification-metrics",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-cluster-jobs-weights",
+        "ids": [
+          "api19:DBSCAN",
+          "api19:OPTICS",
+          "api19:MeanShift"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:ensemble-meta-estimation:estimator+verbose",
+        "ids": [
+          "learning-api:sklearn.ensemble::BaggingRegressor",
+          "learning-api:sklearn.ensemble::StackingClassifier",
+          "learning-api:sklearn.ensemble::StackingRegressor"
+        ],
+        "family": "ensemble-meta-estimation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "ids": [
+          "learning-api:scipy.stats::kstest",
+          "learning-api:scipy.stats::goodness_of_fit",
+          "learning-api:scipy.stats::chisquare"
+        ],
+        "family": "stats-count-tests",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "e46a83b7f1c3",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-serialization:nodetype+data",
+        "ids": [
+          "learning-api:networkx.readwrite::read_edgelist",
+          "learning-api:networkx.readwrite::read_weighted_edgelist",
+          "learning-api:networkx.readwrite::write_edgelist"
+        ],
+        "family": "graph-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xread",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-community:weight+seed",
+        "ids": [
+          "learning-api:networkx.algorithms.community::louvain_communities",
+          "learning-api:networkx.algorithms.community::greedy_modularity_communities",
+          "learning-api:networkx.algorithms.community::asyn_fluidc"
+        ],
+        "family": "graph-community",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+rtol",
+        "ids": [
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::minimize_scalar",
+          "learning-api:scipy.optimize::golden"
+        ],
+        "family": "scalar-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:fft-transform:n+type",
+        "ids": [
+          "learning-api:scipy.fft::dct",
+          "learning-api:scipy.fft::ifft2",
+          "learning-api:scipy.fft::fft"
+        ],
+        "family": "fft-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:rtol+show",
+        "ids": [
+          "learning-api:scipy.sparse.linalg::minres",
+          "learning-api:scipy.sparse.linalg::lsqr",
+          "learning-api:scipy.sparse.linalg::lsmr"
+        ],
+        "family": "sparse-linear-solve",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-clean:columns+inplace",
+        "ids": [
+          "learning-api:pandas:DataFrame:drop",
+          "learning-api:pandas:DataFrame:interpolate",
+          "learning-api:pandas:DataFrame:clip"
+        ],
+        "family": "pandas-frame-clean",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-neighbors-predict-jobs",
+        "ids": [
+          "api19:KNeighborsRegressor",
+          "api19:LocalOutlierFactor",
+          "api19:NearestNeighbors"
+        ],
+        "family": "neighbors",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:signal-spectrum:nperseg+return_onesided",
+        "ids": [
+          "learning-api:scipy.signal::csd",
+          "learning-api:scipy.signal::istft",
+          "learning-api:scipy.signal::coherence"
+        ],
+        "family": "signal-spectrum",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "postgresql-2fff5aa8bf",
+        "ids": [
+          "pg17-btree",
+          "pg17-brin",
+          "pg17-hash"
+        ],
+        "family": "We are choosing a PostgreSQL index strategy for the reporting database.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-linear_model-incremental-weights",
+        "ids": [
+          "api19:SGDRegressor",
+          "api19:HuberRegressor",
+          "api19:Ridge"
+        ],
+        "family": "linear_model",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axis+order",
+        "ids": [
+          "learning-api:scipy.ndimage::gaussian_filter1d",
+          "learning-api:scipy.ndimage::spline_filter",
+          "learning-api:scipy.ndimage::gaussian_filter"
+        ],
+        "family": "image-smoothing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-series-transform:periods+axis",
+        "ids": [
+          "learning-api:pandas:Series:shift",
+          "learning-api:pandas:Series:pct_change",
+          "learning-api:pandas:Series:map"
+        ],
+        "family": "pandas-series-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-window:width+window",
+        "ids": [
+          "learning-api:scipy.signal::firwin",
+          "learning-api:scipy.signal::firls",
+          "learning-api:scipy.signal::kaiserord"
+        ],
+        "family": "signal-window",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-reader:usecols+encoding",
+        "ids": [
+          "learning-api:pandas::read_csv",
+          "learning-api:pandas::read_html",
+          "learning-api:pandas::read_xml"
+        ],
+        "family": "pandas-reader",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:axis+n_resamples",
+        "ids": [
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::spearmanr",
+          "learning-api:scipy.stats::power"
+        ],
+        "family": "stats-interval-testing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:multivariate-optimization:jac+args",
+        "ids": [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::curve_fit",
+          "learning-api:scipy.optimize::shgo"
+        ],
+        "family": "multivariate-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:n+m+directed",
+        "ids": [
+          "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+          "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+          "learning-api:networkx.generators.random_graphs::random_regular_graph"
+        ],
+        "family": "graph-random",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:archive-members:members+numeric_owner",
+        "ids": [
+          "learning-api:tarfile:TarFile:extractall",
+          "learning-api:tarfile:TarFile:addfile",
+          "learning-api:tarfile:TarFile:getmembers"
+        ],
+        "family": "archive-members",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:symbolic-rewriting:deep+gens",
+        "ids": [
+          "learning-api:sympy::factor",
+          "learning-api:sympy::expand",
+          "learning-api:sympy::simplify"
+        ],
+        "family": "symbolic-rewriting",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:sparse-construction:shape+density",
+        "ids": [
+          "learning-api:scipy.sparse::random_array",
+          "learning-api:scipy.sparse::random",
+          "learning-api:scipy.sparse::diags"
+        ],
+        "family": "sparse-construction",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:binary-region-morphology:structure+output",
+        "ids": [
+          "learning-api:scipy.ndimage::binary_fill_holes",
+          "learning-api:scipy.ndimage::binary_hit_or_miss",
+          "learning-api:scipy.ndimage::generate_binary_structure"
+        ],
+        "family": "binary-region-morphology",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numeric-scipy.interpolate-extrapolate-bc_type",
+        "ids": [
+          "numeric:scipy.interpolate.CubicSpline",
+          "numeric:scipy.interpolate.make_interp_spline",
+          "numeric:scipy.interpolate.UnivariateSpline"
+        ],
+        "family": "scipy.interpolate",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:axis+center+scale",
+        "ids": [
+          "learning-api:scipy.stats::median_abs_deviation",
+          "learning-api:scipy.stats::moment",
+          "learning-api:scipy.stats::zmap"
+        ],
+        "family": "stats-variation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-writer:index+compression",
+        "ids": [
+          "learning-api:pandas:DataFrame:to_csv",
+          "learning-api:pandas:DataFrame:to_stata",
+          "learning-api:pandas:DataFrame:to_html"
+        ],
+        "family": "pandas-writer",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-shape:index+sort",
+        "ids": [
+          "learning-api:pandas:DataFrame:pivot_table",
+          "learning-api:pandas:DataFrame:pivot",
+          "learning-api:pandas:DataFrame:explode"
+        ],
+        "family": "pandas-frame-shape",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+        "ids": [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:classification-metrics:average+pos_label",
+        "ids": [
+          "learning-api:sklearn.metrics::precision_score",
+          "learning-api:sklearn.metrics::roc_auc_score",
+          "learning-api:sklearn.metrics::brier_score_loss"
+        ],
+        "family": "classification-metrics",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-cluster-names-seed",
+        "ids": [
+          "api19:KMeans",
+          "api19:Birch",
+          "api19:MeanShift"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:stats-count-tests:alternative+nan_policy",
+        "ids": [
+          "learning-api:scipy.stats::kstest",
+          "learning-api:scipy.stats::chisquare",
+          "learning-api:scipy.stats::cramervonmises"
+        ],
+        "family": "stats-count-tests",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "1f6a007d6024",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-serialization:delimiter+nodetype+data",
+        "ids": [
+          "learning-api:networkx.readwrite::read_edgelist",
+          "learning-api:networkx.readwrite::read_weighted_edgelist",
+          "learning-api:networkx.readwrite::write_edgelist"
+        ],
+        "family": "graph-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-9eb20910c5",
+        "ids": [
+          "redis-xpending",
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-community:weight+resolution+seed",
+        "ids": [
+          "learning-api:networkx.algorithms.community::louvain_communities",
+          "learning-api:networkx.algorithms.community::asyn_fluidc",
+          "learning-api:networkx.algorithms.community::greedy_modularity_communities"
+        ],
+        "family": "graph-community",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+maxiter",
+        "ids": [
+          "learning-api:scipy.optimize::root_scalar",
+          "learning-api:scipy.optimize::minimize_scalar",
+          "learning-api:scipy.optimize::newton"
+        ],
+        "family": "scalar-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:fft-transform:n+norm+plan",
+        "ids": [
+          "learning-api:scipy.fft::ifft",
+          "learning-api:scipy.fft::dst",
+          "learning-api:scipy.fft::dct"
+        ],
+        "family": "fft-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:atol+M",
+        "ids": [
+          "learning-api:scipy.sparse.linalg::lgmres",
+          "learning-api:scipy.sparse.linalg::lsqr",
+          "learning-api:scipy.sparse.linalg::lsmr"
+        ],
+        "family": "sparse-linear-solve",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-clean:columns+method",
+        "ids": [
+          "learning-api:pandas:DataFrame:reindex",
+          "learning-api:pandas:DataFrame:interpolate",
+          "learning-api:pandas:DataFrame:replace"
+        ],
+        "family": "pandas-frame-clean",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:nperseg+detrend",
+        "ids": [
+          "learning-api:scipy.signal::csd",
+          "learning-api:scipy.signal::istft",
+          "learning-api:scipy.signal::periodogram"
+        ],
+        "family": "signal-spectrum",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:image-smoothing:axis+radius+output",
+        "ids": [
+          "learning-api:scipy.ndimage::gaussian_filter1d",
+          "learning-api:scipy.ndimage::gaussian_filter",
+          "learning-api:scipy.ndimage::spline_filter"
+        ],
+        "family": "image-smoothing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:usecols+chunksize",
+        "ids": [
+          "learning-api:pandas::read_table",
+          "learning-api:pandas::read_stata",
+          "learning-api:pandas::read_json"
+        ],
+        "family": "pandas-reader",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:stats-interval-testing:alternative+method",
+        "ids": [
+          "learning-api:scipy.stats::bootstrap",
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::monte_carlo_test"
+        ],
+        "family": "stats-interval-testing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+callback",
+        "ids": [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::differential_evolution",
+          "learning-api:scipy.optimize::curve_fit"
+        ],
+        "family": "multivariate-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-random:m+directed",
+        "ids": [
+          "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+          "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+          "learning-api:networkx.generators.random_graphs::random_regular_graph"
+        ],
+        "family": "graph-random",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:symbolic-rewriting:deep+force",
+        "ids": [
+          "learning-api:sympy::powsimp",
+          "learning-api:sympy::expand",
+          "learning-api:sympy::factor"
+        ],
+        "family": "symbolic-rewriting",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:sparse-construction:shape+format+density",
+        "ids": [
+          "learning-api:scipy.sparse::random_array",
+          "learning-api:scipy.sparse::random",
+          "learning-api:scipy.sparse::diags"
+        ],
+        "family": "sparse-construction",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:binary-region-morphology:iterations+output",
+        "ids": [
+          "learning-api:scipy.ndimage::binary_opening",
+          "learning-api:scipy.ndimage::binary_fill_holes",
+          "learning-api:scipy.ndimage::binary_propagation"
+        ],
+        "family": "binary-region-morphology",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:stats-variation:ddof+keepdims",
+        "ids": [
+          "learning-api:scipy.stats::sem",
+          "learning-api:scipy.stats::moment",
+          "learning-api:scipy.stats::median_abs_deviation"
+        ],
+        "family": "stats-variation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-writer:index+storage_options",
+        "ids": [
+          "learning-api:pandas:DataFrame:to_excel",
+          "learning-api:pandas:DataFrame:to_stata",
+          "learning-api:pandas:DataFrame:to_orc"
+        ],
+        "family": "pandas-writer",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-shape:index+fill_value",
+        "ids": [
+          "learning-api:pandas:DataFrame:pivot_table",
+          "learning-api:pandas:DataFrame:pivot",
+          "learning-api:pandas:DataFrame:explode"
+        ],
+        "family": "pandas-frame-shape",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:call",
+          "cpython-subprocess-apis:check_call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:labels+normalize",
+        "ids": [
+          "learning-api:sklearn.metrics::log_loss",
+          "learning-api:sklearn.metrics::accuracy_score",
+          "learning-api:sklearn.metrics::brier_score_loss"
+        ],
+        "family": "classification-metrics",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-cluster-predict-seed",
+        "ids": [
+          "api19:KMeans",
+          "api19:Birch",
+          "api19:MeanShift"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:method+nan_policy",
+        "ids": [
+          "learning-api:scipy.stats::kstest",
+          "learning-api:scipy.stats::chisquare",
+          "learning-api:scipy.stats::cramervonmises"
+        ],
+        "family": "stats-count-tests",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "d052f889eb83",
+        "ids": [
+          "ExtraTreesClassifier",
+          "MultinomialNB",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-serialization:data+create_using",
+        "ids": [
+          "learning-api:networkx.readwrite::read_edgelist",
+          "learning-api:networkx.readwrite::read_weighted_edgelist",
+          "learning-api:networkx.readwrite::write_gml"
+        ],
+        "family": "graph-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-a5e1c344b0",
+        "ids": [
+          "redis-xread",
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+full_output",
+        "ids": [
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::minimize_scalar",
+          "learning-api:scipy.optimize::golden"
+        ],
+        "family": "scalar-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:fft-transform:n+plan",
+        "ids": [
+          "learning-api:scipy.fft::ifft",
+          "learning-api:scipy.fft::dst",
+          "learning-api:scipy.fft::dct"
+        ],
+        "family": "fft-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:atol+maxiter",
+        "ids": [
+          "learning-api:scipy.sparse.linalg::lsmr",
+          "learning-api:scipy.sparse.linalg::lsqr",
+          "learning-api:scipy.sparse.linalg::minres"
+        ],
+        "family": "sparse-linear-solve",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-clean:columns+limit",
+        "ids": [
+          "learning-api:pandas:DataFrame:reindex",
+          "learning-api:pandas:DataFrame:interpolate",
+          "learning-api:pandas:DataFrame:rename"
+        ],
+        "family": "pandas-frame-clean",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:nperseg+scaling",
+        "ids": [
+          "learning-api:scipy.signal::stft",
+          "learning-api:scipy.signal::periodogram",
+          "learning-api:scipy.signal::lombscargle"
+        ],
+        "family": "signal-spectrum",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:image-smoothing:order+cval",
+        "ids": [
+          "learning-api:scipy.ndimage::gaussian_filter",
+          "learning-api:scipy.ndimage::spline_filter",
+          "learning-api:scipy.ndimage::prewitt"
+        ],
+        "family": "image-smoothing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:dtype+parse_dates",
+        "ids": [
+          "learning-api:pandas::read_xml",
+          "learning-api:pandas::read_html",
+          "learning-api:pandas::read_stata"
+        ],
+        "family": "pandas-reader",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:stats-interval-testing:alternative+n_resamples",
+        "ids": [
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::power",
+          "learning-api:scipy.stats::spearmanr"
+        ],
+        "family": "stats-interval-testing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+constraints",
+        "ids": [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::curve_fit",
+          "learning-api:scipy.optimize::shgo"
+        ],
+        "family": "multivariate-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-random:p+seed+directed",
+        "ids": [
+          "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+          "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+          "learning-api:networkx.generators.random_graphs::random_regular_graph"
+        ],
+        "family": "graph-random",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-construction:m+density",
+        "ids": [
+          "learning-api:scipy.sparse::random",
+          "learning-api:scipy.sparse::random_array",
+          "learning-api:scipy.sparse::diags"
+        ],
+        "family": "sparse-construction",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:binary-region-morphology:structure+iterations+output",
+        "ids": [
+          "learning-api:scipy.ndimage::binary_erosion",
+          "learning-api:scipy.ndimage::binary_fill_holes",
+          "learning-api:scipy.ndimage::iterate_structure"
+        ],
+        "family": "binary-region-morphology",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:ddof+nan_policy+keepdims",
+        "ids": [
+          "learning-api:scipy.stats::sem",
+          "learning-api:scipy.stats::moment",
+          "learning-api:scipy.stats::median_abs_deviation"
+        ],
+        "family": "stats-variation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-writer:columns+engine",
+        "ids": [
+          "learning-api:pandas:DataFrame:to_excel",
+          "learning-api:pandas:DataFrame:to_parquet",
+          "learning-api:pandas:DataFrame:to_stata"
+        ],
+        "family": "pandas-writer",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-shape:dropna+level",
+        "ids": [
+          "learning-api:pandas:DataFrame:stack",
+          "learning-api:pandas:DataFrame:pivot_table",
+          "learning-api:pandas:DataFrame:pivot"
+        ],
+        "family": "pandas-frame-shape",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:labels+average",
+        "ids": [
+          "learning-api:sklearn.metrics::roc_auc_score",
+          "learning-api:sklearn.metrics::brier_score_loss",
+          "learning-api:sklearn.metrics::classification_report"
+        ],
+        "family": "classification-metrics",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-cluster-names-weights",
+        "ids": [
+          "api19:KMeans",
+          "api19:DBSCAN",
+          "api19:MeanShift"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:axis+method",
+        "ids": [
+          "learning-api:scipy.stats::kstest",
+          "learning-api:scipy.stats::barnard_exact",
+          "learning-api:scipy.stats::cramervonmises"
+        ],
+        "family": "stats-count-tests",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "9caa658995a2",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:graph-serialization:encoding+data+create_using",
+        "ids": [
+          "learning-api:networkx.readwrite::read_edgelist",
+          "learning-api:networkx.readwrite::read_weighted_edgelist",
+          "learning-api:networkx.readwrite::write_gml"
+        ],
+        "family": "graph-serialization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-f49fc9eb1d",
+        "ids": [
+          "redis-xpending",
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+bracket",
+        "ids": [
+          "learning-api:scipy.optimize::root_scalar",
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::minimize_scalar"
+        ],
+        "family": "scalar-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:fft-transform:s+type",
+        "ids": [
+          "learning-api:scipy.fft::dctn",
+          "learning-api:scipy.fft::dct",
+          "learning-api:scipy.fft::dst"
+        ],
+        "family": "fft-transform",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:atol+show",
+        "ids": [
+          "learning-api:scipy.sparse.linalg::lsqr",
+          "learning-api:scipy.sparse.linalg::minres",
+          "learning-api:scipy.sparse.linalg::cg"
+        ],
+        "family": "sparse-linear-solve",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-frame-clean:axis+subset",
+        "ids": [
+          "learning-api:pandas:DataFrame:dropna",
+          "learning-api:pandas:DataFrame:reindex",
+          "learning-api:pandas:DataFrame:interpolate"
+        ],
+        "family": "pandas-frame-clean",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:fs+nperseg+detrend",
+        "ids": [
+          "learning-api:scipy.signal::stft",
+          "learning-api:scipy.signal::istft",
+          "learning-api:scipy.signal::periodogram"
+        ],
+        "family": "signal-spectrum",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:image-smoothing:axis+radius",
+        "ids": [
+          "learning-api:scipy.ndimage::gaussian_filter1d",
+          "learning-api:scipy.ndimage::gaussian_filter",
+          "learning-api:scipy.ndimage::spline_filter"
+        ],
+        "family": "image-smoothing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:dtype+chunksize",
+        "ids": [
+          "learning-api:pandas::read_csv",
+          "learning-api:pandas::read_html",
+          "learning-api:pandas::read_excel"
+        ],
+        "family": "pandas-reader",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:stats-interval-testing:alternative+keepdims",
+        "ids": [
+          "learning-api:scipy.stats::linregress",
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::bootstrap"
+        ],
+        "family": "stats-interval-testing",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+x0",
+        "ids": [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::differential_evolution",
+          "learning-api:scipy.optimize::curve_fit"
+        ],
+        "family": "multivariate-optimization",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:graph-random:p+directed",
+        "ids": [
+          "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+          "learning-api:networkx.generators.random_graphs::random_regular_graph",
+          "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph"
+        ],
+        "family": "graph-random",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:sparse-construction:format+m+density",
+        "ids": [
+          "learning-api:scipy.sparse::random",
+          "learning-api:scipy.sparse::random_array",
+          "learning-api:scipy.sparse::diags"
+        ],
+        "family": "sparse-construction",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:binary-region-morphology:iterations+mask",
+        "ids": [
+          "learning-api:scipy.ndimage::binary_erosion",
+          "learning-api:scipy.ndimage::binary_fill_holes",
+          "learning-api:scipy.ndimage::binary_propagation"
+        ],
+        "family": "binary-region-morphology",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:center+scale",
+        "ids": [
+          "learning-api:scipy.stats::median_abs_deviation",
+          "learning-api:scipy.stats::moment",
+          "learning-api:scipy.stats::iqr"
+        ],
+        "family": "stats-variation",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:pandas-writer:columns+storage_options",
+        "ids": [
+          "learning-api:pandas:DataFrame:to_csv",
+          "learning-api:pandas:DataFrame:to_stata",
+          "learning-api:pandas:DataFrame:to_parquet"
+        ],
+        "family": "pandas-writer",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-shape:fill_value+dropna",
+        "ids": [
+          "learning-api:pandas:DataFrame:pivot_table",
+          "learning-api:pandas:DataFrame:stack",
+          "learning-api:pandas:DataFrame:pivot"
+        ],
+        "family": "pandas-frame-shape",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:call",
+          "cpython-subprocess-apis:check_call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "learning-api:classification-metrics:average+zero_division",
+        "ids": [
+          "learning-api:sklearn.metrics::f1_score",
+          "learning-api:sklearn.metrics::classification_report",
+          "learning-api:sklearn.metrics::roc_auc_score"
+        ],
+        "family": "classification-metrics",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-cluster-predict-jobs",
+        "ids": [
+          "api19:MeanShift",
+          "api19:KMeans",
+          "api19:Birch"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "65369c1f3ce1",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-68c40cf495",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-cluster-incremental-seed",
+        "ids": [
+          "api19:MiniBatchKMeans",
+          "api19:Birch",
+          "api19:MeanShift"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "9724e7f5c712",
+        "ids": [
+          "LogisticRegression",
+          "LinearSVC",
+          "MultinomialNB"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-c015a44085",
+        "ids": [
+          "redis-xpending",
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_stable+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-cluster-incremental-weights",
+        "ids": [
+          "api19:MiniBatchKMeans",
+          "api19:MeanShift",
+          "api19:Birch"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "3efb7cc3cf76",
+        "ids": [
+          "DecisionTreeClassifier",
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-ba7c03b27a",
+        "ids": [
+          "redis-xpending",
+          "redis-xrange",
+          "redis-xreadgroup"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "api19-cluster-seed-jobs",
+        "ids": [
+          "api19:SpectralClustering",
+          "api19:OPTICS",
+          "api19:KMeans"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ac086079fdee",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-f69cc6a2f8",
+        "ids": [
+          "redis-xpending",
+          "redis-xautoclaim",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+        "ids": [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "api19-cluster-predict-weights",
+        "ids": [
+          "api19:KMeans",
+          "api19:MeanShift",
+          "api19:DBSCAN"
+        ],
+        "family": "cluster",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "a53d6479a191",
+        "ids": [
+          "LinearSVC",
+          "MultinomialNB",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-bf86542489",
+        "ids": [
+          "redis-xpending",
+          "redis-xreadgroup",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_failure",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:call",
+          "cpython-subprocess-apis:check_output"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2c0078e0e0e4",
+        "ids": [
+          "RandomForestClassifier",
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-3e61ba02e2",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "d0b1048d3f15",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-c9234ee899",
+        "ids": [
+          "redis-xpending",
+          "redis-xreadgroup",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+        "ids": [
+          "cpython-subprocess-apis:run",
+          "cpython-subprocess-apis:check_call",
+          "cpython-subprocess-apis:call"
+        ],
+        "family": "We need a Python API to run a local tool and wait for completion.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_kth+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "b7f1d8790ccb",
+        "ids": [
+          "DecisionTreeClassifier",
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-5555c1abd2",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xread",
+          "redis-xpending"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_indices+numpy_kth",
+        "ids": [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "4cf53c27a3cb",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "MultinomialNB"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-b215cd2992",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xautoclaim"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+        "ids": [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "9e939ec06cba",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "RandomForestClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-6d5fbe5df1",
+        "ids": [
+          "redis-xrevrange",
+          "redis-xrange",
+          "redis-xpending"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "1a3257598c93",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-25643cc037",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xrange"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+        "ids": [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:ndarray.partition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6f4fccf666a5",
+        "ids": [
+          "LogisticRegression",
+          "LinearSVC",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "redis-3d1c3181f6",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xautoclaim"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "numpy-array-ordering:numpy_kth+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "d4b0444e0cdd",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-69a0227fbc",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "3ac13260a494",
+        "ids": [
+          "RandomForestClassifier",
+          "MultinomialNB",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "redis-f4a5387d5e",
+        "ids": [
+          "redis-xreadgroup",
+          "redis-xpending",
+          "redis-xread"
+        ],
+        "family": "We are building a Redis stream consumer for an event pipeline.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_fields+numpy_indices",
+        "ids": [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "294aba61ee5a",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_stable+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "5e14ea256464",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6d24f5ebc823",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+        "ids": [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "9f6797b4a095",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+        "ids": [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "585421d79148",
+        "ids": [
+          "BaggingClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_fields+numpy_kth",
+        "ids": [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:ndarray.sort",
+          "numpy-array-ordering:argpartition"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "4591c4707835",
+        "ids": [
+          "ExtraTreesClassifier",
+          "SVC",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_stable+numpy_indices",
+        "ids": [
+          "numpy-array-ordering:argsort",
+          "numpy-array-ordering:sort",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        "family": "We need to arrange NumPy array data for downstream processing.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "5bf06214cfdb",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "b3931b0ea574",
+        "ids": [
+          "ExtraTreesClassifier",
+          "SVC",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "f1fe2f86de61",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "RandomForestClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "42804615cff0",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "RandomForestClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          true
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "557f87b8db3d",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "RandomForestRegressor"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "0de341bee45d",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "a649054fa735",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "48dd6e8680f1",
+        "ids": [
+          "ExtraTreesClassifier",
+          "GradientBoostingClassifier",
+          "DecisionTreeClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "1fc6a7febf4e",
+        "ids": [
+          "RandomForestClassifier",
+          "GradientBoostingClassifier",
+          "SVC"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ab5027a7682e",
+        "ids": [
+          "ExtraTreesClassifier",
+          "RandomForestRegressor",
+          "GradientBoostingClassifier"
+        ],
+        "family": "Our team is choosing a scikit-learn model for a tabular prediction service.",
+        "positives": [
+          true,
+          false,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "postgresql-9bc3b925b4",
+        "ids": [
+          "pg17-brin",
+          "pg17-hash"
+        ],
+        "family": "We are choosing a PostgreSQL index strategy for the reporting database.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "7d2ccbe0eb9e",
+        "ids": [
+          "pg-hnsw",
+          "pg-ivfflat"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "postgresql-03f19a87e0",
+        "ids": [
+          "pg17-btree",
+          "pg17-hash"
+        ],
+        "family": "We are choosing a PostgreSQL index strategy for the reporting database.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "54641901d2db",
+        "ids": [
+          "pg-ivfflat",
+          "pg-hnsw"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "postgresql-e9a4dba521",
+        "ids": [
+          "pg17-btree",
+          "pg17-hash"
+        ],
+        "family": "We are choosing a PostgreSQL index strategy for the reporting database.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5e2db1c30395",
+        "ids": [
+          "pg-hnsw",
+          "pg-ivfflat"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "805dc1193595",
+        "ids": [
+          "pg-ivfflat",
+          "pg-hnsw"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "4d0e402897e0",
+        "ids": [
+          "pg-hnsw",
+          "pg-ivfflat"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "852fbdbf2494",
+        "ids": [
+          "pg-hnsw",
+          "pg-ivfflat"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "0bd757839b29",
+        "ids": [
+          "pg-hnsw",
+          "pg-ivfflat"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "d92feede4dd8",
+        "ids": [
+          "pg-ivfflat",
+          "pg-hnsw"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "d7659fd5b675",
+        "ids": [
+          "pg-ivfflat",
+          "pg-hnsw"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "414da0e2dccc",
+        "ids": [
+          "pg-hnsw",
+          "pg-ivfflat"
+        ],
+        "family": "We are choosing how to index embeddings in pgvector.",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  ]
+}

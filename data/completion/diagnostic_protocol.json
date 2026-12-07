@@ -1,0 +1,114 @@
+{
+  "status": "Authored fixed-pool diagnostic. Independent human judgments pending.",
+  "cases": [
+    {
+      "family": "container-storage",
+      "background": "For this Docker container, use one mount for a working directory.",
+      "original": "Keep its data in RAM and discard it when the container stops.",
+      "reversal": "Connect it to the existing directory on the host so the host retains the data.",
+      "paraphrase": "The contents can vanish at shutdown, but the working directory should be memory-backed.",
+      "no_answer": "Make this very mount keep its authoritative contents only in memory and also preserve those contents across stops in the existing host directory.",
+      "sources": {
+        "https://docs.docker.com/engine/storage/tmpfs": [
+          "1e363cba113ace16:0",
+          "1e363cba113ace16:0"
+        ],
+        "https://docs.docker.com/engine/storage/bind-mounts": [
+          "3db617b7717cd5ef:0",
+          "3db617b7717cd5ef:4"
+        ]
+      }
+    },
+    {
+      "family": "redis-expiry",
+      "background": "Read timing information for one Redis key. Return it in milliseconds with one direct command.",
+      "original": "Give me the remaining duration relative to the current time.",
+      "reversal": "Give me the absolute Unix time at which this key will expire.",
+      "paraphrase": "Measure how long until the key expires, in milliseconds from now.",
+      "no_answer": "The same single unwrapped integer must denote the absolute UTC expiry timestamp and the time remaining relative to now.",
+      "sources": {
+        "https://redis.io/docs/latest/commands/pttl": [
+          "bf3b52c39f6338d8:1",
+          "bf3b52c39f6338d8:2"
+        ],
+        "https://redis.io/docs/latest/commands/pexpiretime": [
+          "1f9bc0b18161b8eb:2",
+          "1f9bc0b18161b8eb:1"
+        ]
+      }
+    },
+    {
+      "family": "sqlite-conflict",
+      "background": "A SQLite table has a unique key. Handle collisions directly in the insert.",
+      "original": "On collision update the existing row with the would-be inserted value and keep its row identity.",
+      "reversal": "On collision delete the conflicting row and perform the new insert.",
+      "paraphrase": "On a duplicate preserve the existing row and update it from the incoming row.",
+      "no_answer": "On the same collision, preserve the original row identity and also delete that exact original row before replacing it.",
+      "sources": {
+        "https://www.sqlite.org/lang_upsert.html": [
+          "dfce29f34a4ef2ae:3",
+          "dfce29f34a4ef2ae:4"
+        ],
+        "https://www.sqlite.org/lang_conflict.html": [
+          "6af82880e78f3c89:0",
+          "6af82880e78f3c89:3"
+        ]
+      }
+    },
+    {
+      "family": "go-driver",
+      "background": "Use a Go database/sql interface for these reads. Keep the call-site resource handling correct.",
+      "original": "Prepare a reusable statement and clean it up after repeated executions.",
+      "reversal": "The query must carry the HTTP request context and inherit its cancellation and timeout.",
+      "paraphrase": "Set up the repeated statement just once and close it when the batch is done.",
+      "no_answer": null,
+      "sources": {
+        "https://go.dev/doc/database/prepared-statements": [
+          "68e28be44b6b76ee:0",
+          "68e28be44b6b76ee:1"
+        ],
+        "https://go.dev/doc/database/cancel-operations": [
+          "4c4d1d90f67cea3f:1",
+          "4c4d1d90f67cea3f:1"
+        ]
+      }
+    },
+    {
+      "family": "workflow-trigger",
+      "background": "I need a GitHub Actions validation workflow. Choose one invocation style with typed inputs.",
+      "original": "A person should launch it on demand from the repository UI.",
+      "reversal": "Another workflow should call it as a reusable workflow and pass values.",
+      "paraphrase": "It should be runnable by an operator, with inputs chosen at launch.",
+      "no_answer": null,
+      "sources": {
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow": [
+          "2822f7dae321bf35:0",
+          "2822f7dae321bf35:1"
+        ],
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows": [
+          "1b44cf462238d1ce:0",
+          "1b44cf462238d1ce:0"
+        ]
+      }
+    },
+    {
+      "family": "python-parser",
+      "background": "We need one documented stdlib API for a Python CLI and have two candidate modules in the design.",
+      "original": "Require a named subcommand and assign that subcommand its own set of arguments.",
+      "reversal": "Keep the exact legacy OptionParser interface so existing code using add_option can remain unchanged.",
+      "paraphrase": "The application must have mandatory subcommands, each with separate flags.",
+      "no_answer": "Keep exactly the legacy OptionParser interface and require native argparse subparsers in that same parser object without an adapter.",
+      "sources": {
+        "https://docs.python.org/3/library/argparse.html": [
+          "49b35a1823d1a50c:6",
+          "49b35a1823d1a50c:20"
+        ],
+        "https://docs.python.org/3/library/optparse.html": [
+          "f59a69961850f0a7:2",
+          "f59a69961850f0a7:2"
+        ]
+      }
+    }
+  ],
+  "rejected": []
+}

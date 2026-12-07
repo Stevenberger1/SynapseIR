@@ -1,0 +1,124 @@
+{
+  "status": "Executable or pinned-source technical checks. Human review pending.",
+  "decisions": [
+    {
+      "document": "ExtraTreeClassifier",
+      "requirement": "fit_parallel",
+      "label": "contradicted",
+      "evidence": "The pinned ExtraTreeClassifier public constructor has no n_jobs control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L1453"
+    },
+    {
+      "document": "DecisionTreeClassifier",
+      "requirement": "fit_parallel",
+      "label": "contradicted",
+      "evidence": "The pinned DecisionTreeClassifier public constructor has no n_jobs control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L704"
+    },
+    {
+      "document": "GradientBoostingClassifier",
+      "requirement": "fit_parallel",
+      "label": "contradicted",
+      "evidence": "The pinned GradientBoostingClassifier public constructor has no n_jobs control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+    },
+    {
+      "document": "GradientBoostingClassifier",
+      "requirement": "class_weight",
+      "label": "contradicted",
+      "evidence": "The pinned GradientBoostingClassifier public constructor has no class_weight control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+    },
+    {
+      "document": "GradientBoostingClassifier",
+      "requirement": "monotone",
+      "label": "contradicted",
+      "evidence": "The pinned GradientBoostingClassifier public constructor has no monotonic_cst control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+    },
+    {
+      "document": "SVC",
+      "requirement": "fit_parallel",
+      "label": "contradicted",
+      "evidence": "The pinned SVC public constructor has no n_jobs control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L614"
+    },
+    {
+      "document": "LinearSVC",
+      "requirement": "fit_parallel",
+      "label": "contradicted",
+      "evidence": "The pinned LinearSVC public constructor has no n_jobs control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L35"
+    },
+    {
+      "document": "MultinomialNB",
+      "requirement": "fit_parallel",
+      "label": "contradicted",
+      "evidence": "The pinned MultinomialNB public constructor has no n_jobs control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/naive_bayes.py#L779"
+    },
+    {
+      "document": "MultinomialNB",
+      "requirement": "class_weight",
+      "label": "contradicted",
+      "evidence": "The pinned MultinomialNB public constructor has no class_weight control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/naive_bayes.py#L779"
+    },
+    {
+      "document": "LogisticRegression",
+      "requirement": "monotone",
+      "label": "contradicted",
+      "evidence": "The pinned LogisticRegression public constructor has no monotonic_cst control. The finding addresses this direct fit API and its documented configuration.",
+      "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/linear_model/_logistic.py#L829"
+    },
+    {
+      "document": "numpy-array-ordering:sort",
+      "requirement": "numpy_indices",
+      "label": "contradicted",
+      "evidence": "The call returns numeric input values. Index permutations use the separate arg-sort or arg-partition API.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html"
+    },
+    {
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_indices",
+      "label": "contradicted",
+      "evidence": "The call returns numeric input values. Index permutations use the separate arg-sort or arg-partition API.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_separate_errors",
+      "label": "contradicted",
+      "evidence": "The executable call returns an integer, including when separate streams are configured, so it cannot return both outputs.",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_separate_errors",
+      "label": "contradicted",
+      "evidence": "The executable call returns an integer, including when separate streams are configured, so it cannot return both outputs.",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "document": "pg-sparse-vectors",
+      "requirement": "neighbor_query",
+      "label": "supported",
+      "evidence": "The pinned example uses ORDER BY on sparse-vector L2 distance and LIMIT 5.",
+      "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors"
+    },
+    {
+      "document": "pg-hnsw",
+      "requirement": "faster_build",
+      "label": "contradicted",
+      "evidence": "The pinned comparison describes HNSW builds as slower than IVFFlat.",
+      "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw"
+    },
+    {
+      "document": "pg-iterative-index-scans",
+      "requirement": "neighbor_query",
+      "label": "supported",
+      "evidence": "The pinned filtered example contains a distance order and limit in its inner candidate query.",
+      "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#iterative-index-scans"
+    }
+  ]
+}

@@ -1,0 +1,4107 @@
+{
+  "revision": [
+    "Qwen/Qwen3-Reranker-0.6B",
+    "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+  ],
+  "config": {
+    "action": "train",
+    "model": "qwen-reranker",
+    "source": "procis-collective",
+    "policy": "verified",
+    "objective": "graded",
+    "variant": "standard",
+    "groups": 0,
+    "epochs": 1,
+    "seed": 42,
+    "max_updates": 0,
+    "resume": false,
+    "tag": "procis-collective"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "loss": 1.166477282841882,
+      "gradient_norm": 22.93710708618164
+    },
+    {
+      "step": 2,
+      "loss": 0.0,
+      "gradient_norm": 3.6323098129287246e-07
+    },
+    {
+      "step": 3,
+      "loss": 0.07728573871702338,
+      "gradient_norm": 5.686742782592773
+    },
+    {
+      "step": 4,
+      "loss": 0.01283842571609739,
+      "gradient_norm": 0.5314028859138489
+    },
+    {
+      "step": 5,
+      "loss": 0.13008484096866368,
+      "gradient_norm": 9.362377166748047
+    },
+    {
+      "step": 6,
+      "loss": 0.033560429990245666,
+      "gradient_norm": 2.1590051651000977
+    },
+    {
+      "step": 7,
+      "loss": 0.152421900536865,
+      "gradient_norm": 9.326044082641602
+    },
+    {
+      "step": 8,
+      "loss": 0.7108328586133794,
+      "gradient_norm": 11.768074989318848
+    },
+    {
+      "step": 9,
+      "loss": 0.15922584935708528,
+      "gradient_norm": 6.7742767333984375
+    },
+    {
+      "step": 10,
+      "loss": 0.03317831588265108,
+      "gradient_norm": 1.9200553894042969
+    },
+    {
+      "step": 11,
+      "loss": 0.18437773548066616,
+      "gradient_norm": 12.209174156188965
+    },
+    {
+      "step": 12,
+      "loss": 3.750475034738578,
+      "gradient_norm": 27.97101593017578
+    },
+    {
+      "step": 13,
+      "loss": 0.006689790810924023,
+      "gradient_norm": 0.32066911458969116
+    },
+    {
+      "step": 14,
+      "loss": 2.0622603983611043e-05,
+      "gradient_norm": 0.001528297201730311
+    },
+    {
+      "step": 15,
+      "loss": 1.9848278239369392,
+      "gradient_norm": 25.063539505004883
+    },
+    {
+      "step": 16,
+      "loss": 3.0949328689966933,
+      "gradient_norm": 33.14337158203125
+    },
+    {
+      "step": 17,
+      "loss": 2.3602602595929056e-05,
+      "gradient_norm": 0.0013388540828600526
+    },
+    {
+      "step": 18,
+      "loss": 1.5038999215285003,
+      "gradient_norm": 20.360992431640625
+    },
+    {
+      "step": 19,
+      "loss": 4.1548576429486275,
+      "gradient_norm": 31.732484817504883
+    },
+    {
+      "step": 20,
+      "loss": 0.2994275150618364,
+      "gradient_norm": 8.86876106262207
+    },
+    {
+      "step": 21,
+      "loss": 0.052855707705020905,
+      "gradient_norm": 2.196784019470215
+    },
+    {
+      "step": 22,
+      "loss": 1.012598971836269,
+      "gradient_norm": 26.22113609313965
+    },
+    {
+      "step": 23,
+      "loss": 0.0858162430390621,
+      "gradient_norm": 3.698420524597168
+    },
+    {
+      "step": 24,
+      "loss": 3.291684031486497,
+      "gradient_norm": 27.675941467285156
+    },
+    {
+      "step": 25,
+      "loss": 0.00634004528785681,
+      "gradient_norm": 0.449007123708725
+    },
+    {
+      "step": 26,
+      "loss": 0.0002767737623798894,
+      "gradient_norm": 0.017957955598831177
+    },
+    {
+      "step": 27,
+      "loss": 0.026666272431612015,
+      "gradient_norm": 1.3986923694610596
+    },
+    {
+      "step": 28,
+      "loss": 0.024921180709498003,
+      "gradient_norm": 1.4457758665084839
+    },
+    {
+      "step": 29,
+      "loss": 2.8874038060502016,
+      "gradient_norm": 28.80179214477539
+    },
+    {
+      "step": 30,
+      "loss": 3.3510471133049577,
+      "gradient_norm": 39.28248977661133
+    },
+    {
+      "step": 31,
+      "loss": 0.0016705747320884257,
+      "gradient_norm": 0.14227759838104248
+    },
+    {
+      "step": 32,
+      "loss": 0.03385825794732966,
+      "gradient_norm": 1.7319084405899048
+    },
+    {
+      "step": 33,
+      "loss": 0.006991126156208338,
+      "gradient_norm": 0.5054969787597656
+    },
+    {
+      "step": 34,
+      "loss": 0.0006985785906437059,
+      "gradient_norm": 0.04869541525840759
+    },
+    {
+      "step": 35,
+      "loss": 0.2102273715039047,
+      "gradient_norm": 9.583427429199219
+    },
+    {
+      "step": 36,
+      "loss": 2.777494415640831,
+      "gradient_norm": 30.095029830932617
+    },
+    {
+      "step": 37,
+      "loss": 1.541739089816474e-05,
+      "gradient_norm": 0.0011018499499186873
+    },
+    {
+      "step": 38,
+      "loss": 0.0534363252845651,
+      "gradient_norm": 2.6688506603240967
+    },
+    {
+      "step": 39,
+      "loss": 2.7224910755950873,
+      "gradient_norm": 21.27667236328125
+    },
+    {
+      "step": 40,
+      "loss": 0.7742448689241428,
+      "gradient_norm": 20.712467193603516
+    },
+    {
+      "step": 41,
+      "loss": 0.0021243675922306693,
+      "gradient_norm": 0.16940538585186005
+    },
+    {
+      "step": 42,
+      "loss": 0.006849923160871185,
+      "gradient_norm": 0.49982669949531555
+    },
+    {
+      "step": 43,
+      "loss": 0.030803527726675384,
+      "gradient_norm": 1.553809404373169
+    },
+    {
+      "step": 44,
+      "loss": 0.0018594891735119745,
+      "gradient_norm": 0.1129746064543724
+    },
+    {
+      "step": 45,
+      "loss": 1.351035962215974e-06,
+      "gradient_norm": 0.00011195350816706195
+    },
+    {
+      "step": 46,
+      "loss": 0.02344507448310651,
+      "gradient_norm": 1.5937904119491577
+    },
+    {
+      "step": 47,
+      "loss": 0.006508394930278882,
+      "gradient_norm": 0.431445449590683
+    },
+    {
+      "step": 48,
+      "loss": 2.4911288574221544,
+      "gradient_norm": 25.540145874023438
+    },
+    {
+      "step": 49,
+      "loss": 0.02424988305816811,
+      "gradient_norm": 1.1102882623672485
+    },
+    {
+      "step": 50,
+      "loss": 1.8542041219770908,
+      "gradient_norm": 23.306961059570312
+    },
+    {
+      "step": 51,
+      "loss": 0.039893308033541075,
+      "gradient_norm": 2.464900016784668
+    },
+    {
+      "step": 52,
+      "loss": 0.00236529519315809,
+      "gradient_norm": 0.13308222591876984
+    },
+    {
+      "step": 53,
+      "loss": 0.013785899616777897,
+      "gradient_norm": 0.8400389552116394
+    },
+    {
+      "step": 54,
+      "loss": 0.10484661661757855,
+      "gradient_norm": 5.945483684539795
+    },
+    {
+      "step": 55,
+      "loss": 2.1788973212242126,
+      "gradient_norm": 24.126375198364258
+    },
+    {
+      "step": 56,
+      "loss": 1.672864891588688e-05,
+      "gradient_norm": 0.0013318638084456325
+    },
+    {
+      "step": 57,
+      "loss": 0.10060983655625932,
+      "gradient_norm": 7.374846935272217
+    },
+    {
+      "step": 58,
+      "loss": 0.00643642945215106,
+      "gradient_norm": 0.3839879631996155
+    },
+    {
+      "step": 59,
+      "loss": 0.005344823313251368,
+      "gradient_norm": 0.38124021887779236
+    },
+    {
+      "step": 60,
+      "loss": 0.0937180146549963,
+      "gradient_norm": 4.058266639709473
+    }
+  ],
+  "checkpoints": [
+    {
+      "step": 25,
+      "adapter": "data/raw/completion_adapters/procis-collective/25",
+      "sha256": "ff585838650330a9665b14458f27b6c063473d30f5e87ca6629575b52855c9c0",
+      "counts": {
+        "update_count": 25,
+        "groups": 75,
+        "distinct_scenarios": 75,
+        "documents": 114,
+        "exposures": 150,
+        "positives": 75,
+        "verified_negatives": 0,
+        "weak_external_negatives": 75,
+        "families": {
+          "ProCIS": 75
+        }
+      }
+    },
+    {
+      "step": 50,
+      "adapter": "data/raw/completion_adapters/procis-collective/50",
+      "sha256": "e440b2209e1c149ab5ff9ab0ebf05a28775698253585797a67fc99651edbd0dc",
+      "counts": {
+        "update_count": 50,
+        "groups": 150,
+        "distinct_scenarios": 150,
+        "documents": 202,
+        "exposures": 300,
+        "positives": 150,
+        "verified_negatives": 0,
+        "weak_external_negatives": 150,
+        "families": {
+          "ProCIS": 150
+        }
+      }
+    },
+    {
+      "step": 60,
+      "adapter": "data/raw/completion_adapters/procis-collective/60",
+      "sha256": "61331e0d34feec58b23932787c1e4c83b7e38d99f4431891d6df77ae064e5601",
+      "counts": {
+        "update_count": 60,
+        "groups": 180,
+        "distinct_scenarios": 180,
+        "documents": 233,
+        "exposures": 360,
+        "positives": 180,
+        "verified_negatives": 0,
+        "weak_external_negatives": 180,
+        "families": {
+          "ProCIS": 180
+        }
+      }
+    }
+  ],
+  "completed": true,
+  "planned_steps": 60,
+  "seconds": 40.90993429394439,
+  "peak_mib": 1350.50830078125,
+  "low_memory_4b": false,
+  "token_truncations": 107,
+  "schedule": [
+    [
+      {
+        "case": "6t6d5",
+        "ids": [
+          "fair use",
+          "intellectual property"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "60uin",
+        "ids": [
+          "false dilemma",
+          "mathematics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "1d44p",
+        "ids": [
+          "lambdamoo",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2x82o",
+        "ids": [
+          "responsible government",
+          "abortion"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "zg2k",
+        "ids": [
+          "cobol",
+          "astronaut"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2udcs",
+        "ids": [
+          "esbat",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "61v4b",
+        "ids": [
+          "christianity",
+          "the church of jesus christ of latter-day saints"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6kruq",
+        "ids": [
+          "satyr",
+          "meta-ethics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "61wrb",
+        "ids": [
+          "self-reference",
+          "knapsack problem"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "1q7u4",
+        "ids": [
+          "jerry falwell",
+          "taxation in the united states"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "63dma",
+        "ids": [
+          "history of romania",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2n7ri",
+        "ids": [
+          "wedding",
+          "marriage"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6nw36",
+        "ids": [
+          "trojan war",
+          "alfred korzybski"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "9tf8",
+        "ids": [
+          "internet troll",
+          "troll"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6ezur",
+        "ids": [
+          "gnu debugger",
+          "machine code"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6ipir",
+        "ids": [
+          "cobol",
+          "machine code"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6g2m4",
+        "ids": [
+          "caste",
+          "john lee hooker"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6t3jf",
+        "ids": [
+          "0",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6toxz",
+        "ids": [
+          "hawaii",
+          "james randi"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "63ip7",
+        "ids": [
+          "problem of evil",
+          "meta-ethics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "67rre",
+        "ids": [
+          "prohibition",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6v5r1",
+        "ids": [
+          "jainism",
+          "unitarian universalism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "26tys",
+        "ids": [
+          "karl marx",
+          "united states declaration of independence"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "67u5d",
+        "ids": [
+          "politics",
+          "fair use"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6i8mr",
+        "ids": [
+          "lysergic acid diethylamide",
+          "one-time pad"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6lnl5",
+        "ids": [
+          "epicurus",
+          "problem of evil"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6vdpv",
+        "ids": [
+          "martin gardner",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "642hz",
+        "ids": [
+          "ultimate",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6owot",
+        "ids": [
+          "cocaine",
+          "artificial intelligence"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6mrv9",
+        "ids": [
+          "brainfuck",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "18km9",
+        "ids": [
+          "entscheidungsproblem",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5zou0",
+        "ids": [
+          "edlin",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6twuf",
+        "ids": [
+          "meet the feebles",
+          "meta-ethics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6d2bp",
+        "ids": [
+          "christmas tree",
+          "easter"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5ynm9",
+        "ids": [
+          "music",
+          "mathematics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6ai0r",
+        "ids": [
+          "standard oil",
+          "anarcho-capitalism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "62rpb",
+        "ids": [
+          "spirituality",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "673il",
+        "ids": [
+          "john hagelin",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6r7qa",
+        "ids": [
+          "william gibson",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "c06437",
+        "ids": [
+          "mere christianity",
+          "faith healing"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6eki4",
+        "ids": [
+          "agner krarup erlang",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "18m54",
+        "ids": [
+          "north america",
+          "monism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6mrhd",
+        "ids": [
+          "international court of justice",
+          "contras"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6i2ev",
+        "ids": [
+          "may 4",
+          "united states declaration of independence"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6b1al",
+        "ids": [
+          "ellipsis",
+          "0"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "631py",
+        "ids": [
+          "minimum wage",
+          "fourth amendment to the united states constitution"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6nqnc",
+        "ids": [
+          "konstantin chernenko",
+          "l. ron hubbard"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "64a25",
+        "ids": [
+          "sixteenth amendment to the united states constitution",
+          "taxation in the united states"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2plvk",
+        "ids": [
+          "lambda calculus",
+          "epr paradox"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6jpct",
+        "ids": [
+          "greg egan",
+          "password"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5ygug",
+        "ids": [
+          "mickey mouse",
+          "proportional representation"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "63uzm",
+        "ids": [
+          "mathematics",
+          "encyclopedia"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6jlec",
+        "ids": [
+          "euphemism",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "65ir3",
+        "ids": [
+          "doublespeak",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6b9f0",
+        "ids": [
+          "semantics",
+          "feminism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6rvbd",
+        "ids": [
+          "q",
+          "consonant"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6m0os",
+        "ids": [
+          "november 9",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "c09523",
+        "ids": [
+          "masada",
+          "hezbollah"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6orrm",
+        "ids": [
+          "corporation",
+          "socialism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "f8qq",
+        "ids": [
+          "plaintiff",
+          "answer (law)"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6kzkm",
+        "ids": [
+          "unitarian universalism",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2ofz4",
+        "ids": [
+          "disc golf",
+          "atomic orbital"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "66qsu",
+        "ids": [
+          "earley parser",
+          "semantics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "67m6s",
+        "ids": [
+          "chomsky hierarchy",
+          "acoustic theory"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6g2bw",
+        "ids": [
+          "godwin's law",
+          "big bang"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6rzcj",
+        "ids": [
+          "n.w.a",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "61qlt",
+        "ids": [
+          "bathyscaphe trieste",
+          "apollo 8"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6vxg3",
+        "ids": [
+          "media studies",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6krfw",
+        "ids": [
+          "killer poke",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6iz44",
+        "ids": [
+          "kilogram",
+          "big bang"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2ozzl",
+        "ids": [
+          "september 13",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "1jxq4",
+        "ids": [
+          "heapsort",
+          "quantum entanglement"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6e97j",
+        "ids": [
+          "akihabara",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6so3u",
+        "ids": [
+          "freemasonry",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "629m9",
+        "ids": [
+          "split infinitive",
+          "john lee hooker"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "66g53",
+        "ids": [
+          "religion",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6bhby",
+        "ids": [
+          "carl sagan",
+          "james randi"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "63nqp",
+        "ids": [
+          "delaunay triangulation",
+          "epr paradox"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2jaup",
+        "ids": [
+          "unified modeling language",
+          "auto racing"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6s1bg",
+        "ids": [
+          "knapsack problem",
+          "expected value"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6j3ls",
+        "ids": [
+          "alcohol",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "5zkpe",
+        "ids": [
+          "diagnostic and statistical manual of mental disorders",
+          "the doors of perception"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6oxeb",
+        "ids": [
+          "polyamory",
+          "marriage"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "c566",
+        "ids": [
+          "list of algorithms",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6grg3",
+        "ids": [
+          "quantum mechanics",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6rc2r",
+        "ids": [
+          "enlil",
+          "immaculate conception"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2u4vl",
+        "ids": [
+          "ad hominem",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6c6r6",
+        "ids": [
+          "friction",
+          "epr paradox"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6w61f",
+        "ids": [
+          "bassoon",
+          "azerbaijani armed forces"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6nrq7",
+        "ids": [
+          "quadratic equation",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6mwsq",
+        "ids": [
+          "stanisław lem",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6ar6p",
+        "ids": [
+          "black people",
+          "john lee hooker"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6fqgn",
+        "ids": [
+          "agnosticism",
+          "analog brothers"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6llli",
+        "ids": [
+          "tragedy of the commons",
+          "demographics of angola"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6w7e6",
+        "ids": [
+          "deism",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6g1hf",
+        "ids": [
+          "evolutionary psychology",
+          "skepticism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6l2f4",
+        "ids": [
+          "pushdown automaton",
+          "earley parser"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6afqo",
+        "ids": [
+          "transubstantiation",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "63z6f",
+        "ids": [
+          "theocracy",
+          "proportional representation"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "1wmzt",
+        "ids": [
+          "deconstruction",
+          "mathematics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6t6xo",
+        "ids": [
+          "article two of the united states constitution",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "668z1",
+        "ids": [
+          "recession",
+          "hyperinflation"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "p8te",
+        "ids": [
+          "arcology",
+          "asteroid"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "64cmg",
+        "ids": [
+          "plutocracy",
+          "brazil"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6nrkm",
+        "ids": [
+          "md5",
+          "bill gates"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "67ezk",
+        "ids": [
+          "false dilemma",
+          "zionism"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2p6ec",
+        "ids": [
+          "internet troll",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "66ayo",
+        "ids": [
+          "spoonerism",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6ssl5",
+        "ids": [
+          "computational complexity theory",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5ywdh",
+        "ids": [
+          "ayn rand",
+          "iain banks"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5z7el",
+        "ids": [
+          "kill file",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6klu9",
+        "ids": [
+          "pun",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5yp0s",
+        "ids": [
+          "brainfuck",
+          "answer (law)"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6di52",
+        "ids": [
+          "antisemitism",
+          "demographics of israel"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6496o",
+        "ids": [
+          "declaration of independence",
+          "atomic orbital"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "60bfl",
+        "ids": [
+          "slippery slope",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6umzd",
+        "ids": [
+          "helen keller",
+          "edlin"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2yaih",
+        "ids": [
+          "rosa parks",
+          "shock site"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "v461",
+        "ids": [
+          "caffeine",
+          "cocaine"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6fp04",
+        "ids": [
+          "miniature",
+          "anxiety"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6hty4",
+        "ids": [
+          "encyclopedia",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6fjwo",
+        "ids": [
+          "netherlands",
+          "hyperinflation"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "p7p0",
+        "ids": [
+          "karma",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2p8j7",
+        "ids": [
+          "one-time pad",
+          "expected value"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "69jjt",
+        "ids": [
+          "mathematics",
+          "epr paradox"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2n3io",
+        "ids": [
+          "hyperinflation",
+          "economy of azerbaijan"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "66771",
+        "ids": [
+          "krugerrand",
+          "coin"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6lsqa",
+        "ids": [
+          "world wide web",
+          "lynx (web browser)"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "1icas",
+        "ids": [
+          "tenth amendment to the united states constitution",
+          "fourth amendment to the united states constitution"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "5ybod",
+        "ids": [
+          "eliza",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "67tsh",
+        "ids": [
+          "ball",
+          "meta-ethics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "65aeq",
+        "ids": [
+          "punjab",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "1u8by",
+        "ids": [
+          "zx spectrum",
+          "knapsack problem"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "67ugh",
+        "ids": [
+          "lunar calendar",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2nyso",
+        "ids": [
+          "fibonacci number",
+          "meta-ethics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6eyfs",
+        "ids": [
+          "communist party of china",
+          "responsible government"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "usqe",
+        "ids": [
+          "encryption",
+          "password"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "63tg2",
+        "ids": [
+          "immaculate conception",
+          "christianity"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "67e9w",
+        "ids": [
+          "echelon",
+          "responsible government"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "67kie",
+        "ids": [
+          "iso 8601",
+          "demographics of israel"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2a63g",
+        "ids": [
+          "trillium",
+          "alkali metal"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "69fsv",
+        "ids": [
+          "drake equation",
+          "black hole"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6q6nl",
+        "ids": [
+          "flynn effect",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6u02c",
+        "ids": [
+          "korean language",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "66hta",
+        "ids": [
+          "utilitarianism",
+          "marriage"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6q25q",
+        "ids": [
+          "machine code",
+          "mips architecture"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2q35c",
+        "ids": [
+          "brainfuck",
+          "applet"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6oen6",
+        "ids": [
+          "wargames",
+          "one-time pad"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "675oj",
+        "ids": [
+          "pauli exclusion principle",
+          "electron"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6sb07",
+        "ids": [
+          "jainism",
+          "meta-ethics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "2sxl6",
+        "ids": [
+          "proportional representation",
+          "corporation"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "9cw1",
+        "ids": [
+          "foobar",
+          "prague spring"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "639yu",
+        "ids": [
+          "article one of the united states constitution",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6obz5",
+        "ids": [
+          "day of the tentacle",
+          "dungeons & dragons"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6grt0",
+        "ids": [
+          "american revolution",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5zvva",
+        "ids": [
+          "feminism",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6ax2i",
+        "ids": [
+          "generalissimo francisco franco is still dead",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6trmn",
+        "ids": [
+          "libertarian socialism",
+          "proportional representation"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "5zbqn",
+        "ids": [
+          "cumulative distribution function",
+          "gini coefficient"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6p45u",
+        "ids": [
+          "mos technology 6502",
+          "atomic orbital"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6w6rj",
+        "ids": [
+          "jihad",
+          "false dilemma"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6qogx",
+        "ids": [
+          "standard deviation",
+          "expected value"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6izzp",
+        "ids": [
+          "epr paradox",
+          "quantum entanglement"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "60d3t",
+        "ids": [
+          "marvin minsky",
+          "artificial intelligence"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "61sk1",
+        "ids": [
+          "mips architecture",
+          "control character"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "26paj",
+        "ids": [
+          "eugenics",
+          "hezbollah"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "kabj",
+        "ids": [
+          "john walker lindh",
+          "alien and sedition acts"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "p66e",
+        "ids": [
+          "category theory",
+          "mathematics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6epw2",
+        "ids": [
+          "age of enlightenment",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6obkv",
+        "ids": [
+          "alien and sedition acts",
+          "united states declaration of independence"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "25ict",
+        "ids": [
+          "theism",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "6nhve",
+        "ids": [
+          "karl popper",
+          "truth"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2dl36",
+        "ids": [
+          "shock site",
+          "epistemology"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2t2x8",
+        "ids": [
+          "indo-european languages",
+          "ruhollah khomeini"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "5zx2v",
+        "ids": [
+          "succubus",
+          "pope joan"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "622yi",
+        "ids": [
+          "positron emission tomography",
+          "epr paradox"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "639k1",
+        "ids": [
+          "sniper",
+          "advanced chemistry"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "gfy2",
+        "ids": [
+          "epistemology",
+          "mathematics"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "2ld0v",
+        "ids": [
+          "document object model",
+          "consciousness"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "6tvaz",
+        "ids": [
+          "california",
+          "marriage"
+        ],
+        "family": "ProCIS",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  ],
+  "input_sha256": "9baaf4b2f0daacdb8abf8dca8efc65550f448e620a2c92860d75949cc8f46938"
+}

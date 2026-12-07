@@ -1,0 +1,205 @@
+{
+  "status": "Executed on pinned runtime. No human labels implied.",
+  "cases": [
+    {
+      "id": "weighted-tied-paths",
+      "family": "networkx-path-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: The edge weights represent elapsed time. Enumerate every tied shortest route between the two nodes.",
+      "ids": [
+        "behavior:networkx-path-behavior:all_shortest_paths",
+        "behavior:networkx-path-behavior:shortest_path",
+        "behavior:networkx-path-behavior:shortest_path_length"
+      ],
+      "source_ids": [
+        "networkx.algorithms.shortest_paths.generic.all_shortest_paths",
+        "networkx.algorithms.shortest_paths.generic.shortest_path",
+        "networkx.algorithms.shortest_paths.generic.shortest_path_length"
+      ],
+      "evidence": "Enumerate weighted ties in the executable four-node graph."
+    },
+    {
+      "id": "weighted-distance",
+      "family": "networkx-path-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Compare routes by edge cost. Return only the numeric shortest distance for one source and one target.",
+      "ids": [
+        "behavior:networkx-path-behavior:shortest_path_length",
+        "behavior:networkx-path-behavior:shortest_path",
+        "behavior:networkx-path-behavior:all_shortest_paths"
+      ],
+      "source_ids": [
+        "networkx.algorithms.shortest_paths.generic.shortest_path_length",
+        "networkx.algorithms.shortest_paths.generic.shortest_path",
+        "networkx.algorithms.shortest_paths.generic.all_shortest_paths"
+      ],
+      "evidence": "The correct call returns the scalar total of 2."
+    },
+    {
+      "id": "partition-values",
+      "family": "numpy-order-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: I need the data values around an order statistic. Put that element in its final position without fully sorting the result.",
+      "ids": [
+        "behavior:numpy-order-behavior:partition",
+        "behavior:numpy-order-behavior:argpartition",
+        "behavior:numpy-order-behavior:sort"
+      ],
+      "source_ids": [
+        "numpy.partition",
+        "numpy.argpartition",
+        "numpy.sort"
+      ],
+      "evidence": "Partition places the selected value at the kth position and leaves the input unchanged."
+    },
+    {
+      "id": "sort-permutation",
+      "family": "numpy-order-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Sort by this one array. Return the full reordering permutation so I can apply it to a second array.",
+      "ids": [
+        "behavior:numpy-order-behavior:argsort",
+        "behavior:numpy-order-behavior:sort",
+        "behavior:numpy-order-behavior:argpartition"
+      ],
+      "source_ids": [
+        "numpy.argsort",
+        "numpy.sort",
+        "numpy.argpartition"
+      ],
+      "evidence": "Applying the returned indices yields an entirely sorted result."
+    },
+    {
+      "id": "lazy-stride",
+      "family": "iterator-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Process a stream without turning it into a list first. Skip the first item and take every second item after it.",
+      "ids": [
+        "behavior:iterator-behavior:islice",
+        "behavior:iterator-behavior:takewhile",
+        "behavior:iterator-behavior:dropwhile"
+      ],
+      "source_ids": [
+        "itertools.islice",
+        "itertools.takewhile",
+        "itertools.dropwhile"
+      ],
+      "evidence": "The consumed iterator yields B and D."
+    },
+    {
+      "id": "lazy-until",
+      "family": "iterator-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Read from a stream until a predicate first fails. Yield only the items strictly before that failure.",
+      "ids": [
+        "behavior:iterator-behavior:takewhile",
+        "behavior:iterator-behavior:dropwhile",
+        "behavior:iterator-behavior:islice"
+      ],
+      "source_ids": [
+        "itertools.takewhile",
+        "itertools.dropwhile",
+        "itertools.islice"
+      ],
+      "evidence": "The yielded prefix is A and B, stopping before C."
+    },
+    {
+      "id": "regex-offsets",
+      "family": "regex-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Find every nonoverlapping match and report the start and end offsets of each occurrence.",
+      "ids": [
+        "behavior:regex-behavior:finditer",
+        "behavior:regex-behavior:findall",
+        "behavior:regex-behavior:split"
+      ],
+      "source_ids": [
+        "re.finditer",
+        "re.findall",
+        "re.split"
+      ],
+      "evidence": "The iterator exposes the two tested span pairs."
+    },
+    {
+      "id": "regex-first-delimiter",
+      "family": "regex-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Split at the first run of spaces. Preserve the remainder as one string, even if it also contains spaces.",
+      "ids": [
+        "behavior:regex-behavior:split",
+        "behavior:regex-behavior:findall",
+        "behavior:regex-behavior:finditer"
+      ],
+      "source_ids": [
+        "re.split",
+        "re.findall",
+        "re.finditer"
+      ],
+      "evidence": "The direct bounded split returns a and b c."
+    },
+    {
+      "id": "list-zip",
+      "family": "pandas-shape-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Unpack two equal-length list fields at the same time. Keep their items aligned and preserve the original row label.",
+      "ids": [
+        "behavior:pandas-shape-behavior:explode",
+        "behavior:pandas-shape-behavior:melt",
+        "behavior:pandas-shape-behavior:stack"
+      ],
+      "source_ids": [
+        "pandas.core.frame.DataFrame.explode",
+        "pandas.core.frame.DataFrame.melt",
+        "pandas.core.frame.DataFrame.stack"
+      ],
+      "evidence": "The paired columns expand and row index 11 is retained twice."
+    },
+    {
+      "id": "wide-column-labels",
+      "family": "pandas-shape-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Turn named measurement columns into a variable-name column and a value column, with the old row index retained.",
+      "ids": [
+        "behavior:pandas-shape-behavior:melt",
+        "behavior:pandas-shape-behavior:explode",
+        "behavior:pandas-shape-behavior:stack"
+      ],
+      "source_ids": [
+        "pandas.core.frame.DataFrame.melt",
+        "pandas.core.frame.DataFrame.explode",
+        "pandas.core.frame.DataFrame.stack"
+      ],
+      "evidence": "The melted output retains the repeated index and its column-name field."
+    },
+    {
+      "id": "bounded-curve-covariance",
+      "family": "scipy-fit-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Fit a curve with coefficient bounds and return a covariance estimate directly, without a second calculation.",
+      "ids": [
+        "behavior:scipy-fit-behavior:curve_fit",
+        "behavior:scipy-fit-behavior:least_squares",
+        "behavior:scipy-fit-behavior:leastsq"
+      ],
+      "source_ids": [
+        "scipy.optimize._minpack_py.curve_fit",
+        "scipy.optimize._lsq.least_squares.least_squares",
+        "scipy.optimize._minpack_py.leastsq"
+      ],
+      "evidence": "The tested curve fit returns bounded coefficients and a covariance matrix."
+    },
+    {
+      "id": "robust-residual-fit",
+      "family": "scipy-fit-behavior",
+      "query": "Jo: We need one API in our implementation.\nMaya: Pass a residual-vector function directly, use a soft outlier-resistant loss and enforce coefficient bounds.",
+      "ids": [
+        "behavior:scipy-fit-behavior:least_squares",
+        "behavior:scipy-fit-behavior:leastsq",
+        "behavior:scipy-fit-behavior:curve_fit"
+      ],
+      "source_ids": [
+        "scipy.optimize._lsq.least_squares.least_squares",
+        "scipy.optimize._minpack_py.leastsq",
+        "scipy.optimize._minpack_py.curve_fit"
+      ],
+      "evidence": "The bounded residual fit succeeds with soft_l1."
+    }
+  ],
+  "non_python_probe": {
+    "version": "git version 2.45.0.windows.1",
+    "checks": [
+      "separate staged patch",
+      "separate unstaged patch",
+      "simultaneous index and working-tree status"
+    ]
+  }
+}

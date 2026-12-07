@@ -1,0 +1,583 @@
+{
+  "config": {
+    "scope": "contrast",
+    "model": "qwen-reranker-4b",
+    "tag": "contrast-pretrained-4b",
+    "adapter": null,
+    "context": 512,
+    "batch": 6,
+    "offset": 0,
+    "limit": 0,
+    "depth": 50
+  },
+  "revision": [
+    "Qwen/Qwen3-Reranker-4B",
+    "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+  ],
+  "plan_sha256": "c4a5cf0b46cce0362734b9aa47023c0fa2cf7b522724a79ad854511eca580a8b",
+  "candidates_scored": 60,
+  "truncated": 39,
+  "summary": {
+    "container-storage": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 3,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 3,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 3
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "contrast": {
+      "cases": 18,
+      "answerable": 18,
+      "candidate_has_positive": 18,
+      "known_full_at_1": 15,
+      "known_hit_at_5": 18,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 15,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 15,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 3,
+      "top_states": {
+        "positive": 15,
+        "incompatible": 3
+      },
+      "ndcg_at_10_retrievable": 0.9384882922619096
+    },
+    "go-driver": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 3,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 3,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 3
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "python-parser": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 3,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 3,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 3
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "redis-expiry": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 2,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 1,
+      "top_states": {
+        "positive": 2,
+        "incompatible": 1
+      },
+      "ndcg_at_10_retrievable": 0.8769765845238192
+    },
+    "sqlite-conflict": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 1,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 1,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 2,
+      "top_states": {
+        "incompatible": 2,
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 0.7539531690476383
+    },
+    "workflow-trigger": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 3,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 3,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 3
+      },
+      "ndcg_at_10_retrievable": 1.0
+    }
+  },
+  "evidence_visible": 0,
+  "evidence_total": 0,
+  "seconds": 7.857711310032755,
+  "predictions": [
+    {
+      "id": "container-storage-a",
+      "split": "contrast",
+      "family": "container-storage",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.docker.com/engine/storage/tmpfs",
+        "https://docs.docker.com/storage/volumes",
+        "https://docs.docker.com/engine/storage/bind-mounts"
+      ],
+      "scores": {
+        "https://docs.docker.com/engine/storage/tmpfs": 3.875,
+        "https://docs.docker.com/engine/storage/bind-mounts": 0.625,
+        "https://docs.docker.com/storage/volumes": 1.3125
+      }
+    },
+    {
+      "id": "container-storage-b",
+      "split": "contrast",
+      "family": "container-storage",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.docker.com/engine/storage/bind-mounts",
+        "https://docs.docker.com/storage/volumes",
+        "https://docs.docker.com/engine/storage/tmpfs"
+      ],
+      "scores": {
+        "https://docs.docker.com/engine/storage/tmpfs": -0.875,
+        "https://docs.docker.com/engine/storage/bind-mounts": 3.1875,
+        "https://docs.docker.com/storage/volumes": 2.5625
+      }
+    },
+    {
+      "id": "container-storage-paraphrase",
+      "split": "contrast",
+      "family": "container-storage",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.docker.com/engine/storage/tmpfs",
+        "https://docs.docker.com/storage/volumes",
+        "https://docs.docker.com/engine/storage/bind-mounts"
+      ],
+      "scores": {
+        "https://docs.docker.com/engine/storage/tmpfs": 3.625,
+        "https://docs.docker.com/engine/storage/bind-mounts": -0.5625,
+        "https://docs.docker.com/storage/volumes": 0.625
+      }
+    },
+    {
+      "id": "redis-expiry-a",
+      "split": "contrast",
+      "family": "redis-expiry",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://redis.io/docs/latest/commands/pttl",
+        "https://redis.io/docs/latest/commands/ttl",
+        "https://redis.io/docs/latest/commands/pexpiretime",
+        "https://redis.io/docs/latest/commands/pexpire"
+      ],
+      "scores": {
+        "https://redis.io/docs/latest/commands/pttl": 6.4375,
+        "https://redis.io/docs/latest/commands/pexpiretime": 3.625,
+        "https://redis.io/docs/latest/commands/ttl": 4.8125,
+        "https://redis.io/docs/latest/commands/pexpire": -0.9375
+      }
+    },
+    {
+      "id": "redis-expiry-b",
+      "split": "contrast",
+      "family": "redis-expiry",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "incompatible",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://redis.io/docs/latest/commands/pttl",
+        "https://redis.io/docs/latest/commands/pexpiretime",
+        "https://redis.io/docs/latest/commands/ttl",
+        "https://redis.io/docs/latest/commands/pexpire"
+      ],
+      "scores": {
+        "https://redis.io/docs/latest/commands/pttl": 5.1875,
+        "https://redis.io/docs/latest/commands/pexpiretime": 4.75,
+        "https://redis.io/docs/latest/commands/ttl": 4.5625,
+        "https://redis.io/docs/latest/commands/pexpire": -2.375
+      }
+    },
+    {
+      "id": "redis-expiry-paraphrase",
+      "split": "contrast",
+      "family": "redis-expiry",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://redis.io/docs/latest/commands/pttl",
+        "https://redis.io/docs/latest/commands/ttl",
+        "https://redis.io/docs/latest/commands/pexpiretime",
+        "https://redis.io/docs/latest/commands/pexpire"
+      ],
+      "scores": {
+        "https://redis.io/docs/latest/commands/pttl": 6.375,
+        "https://redis.io/docs/latest/commands/pexpiretime": 3.4375,
+        "https://redis.io/docs/latest/commands/ttl": 4.8125,
+        "https://redis.io/docs/latest/commands/pexpire": -3.125
+      }
+    },
+    {
+      "id": "sqlite-conflict-a",
+      "split": "contrast",
+      "family": "sqlite-conflict",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "incompatible",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://www.sqlite.org/lang_conflict.html",
+        "https://www.sqlite.org/lang_upsert.html",
+        "https://www.sqlite.org/foreignkeys.html"
+      ],
+      "scores": {
+        "https://www.sqlite.org/lang_upsert.html": 1.8125,
+        "https://www.sqlite.org/lang_conflict.html": 3.3125,
+        "https://www.sqlite.org/foreignkeys.html": -3.5
+      }
+    },
+    {
+      "id": "sqlite-conflict-b",
+      "split": "contrast",
+      "family": "sqlite-conflict",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://www.sqlite.org/lang_conflict.html",
+        "https://www.sqlite.org/lang_upsert.html",
+        "https://www.sqlite.org/foreignkeys.html"
+      ],
+      "scores": {
+        "https://www.sqlite.org/lang_upsert.html": 1.5625,
+        "https://www.sqlite.org/lang_conflict.html": 3.75,
+        "https://www.sqlite.org/foreignkeys.html": -4.6875
+      }
+    },
+    {
+      "id": "sqlite-conflict-paraphrase",
+      "split": "contrast",
+      "family": "sqlite-conflict",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "incompatible",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://www.sqlite.org/lang_conflict.html",
+        "https://www.sqlite.org/lang_upsert.html",
+        "https://www.sqlite.org/foreignkeys.html"
+      ],
+      "scores": {
+        "https://www.sqlite.org/lang_upsert.html": 1.1875,
+        "https://www.sqlite.org/lang_conflict.html": 2.75,
+        "https://www.sqlite.org/foreignkeys.html": -3.625
+      }
+    },
+    {
+      "id": "go-driver-a",
+      "split": "contrast",
+      "family": "go-driver",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/database/prepared-statements",
+        "https://go.dev/doc/database/querying",
+        "https://go.dev/doc/database/manage-connections",
+        "https://go.dev/doc/database/cancel-operations"
+      ],
+      "scores": {
+        "https://go.dev/doc/database/prepared-statements": 4.25,
+        "https://go.dev/doc/database/manage-connections": -1.1875,
+        "https://go.dev/doc/database/cancel-operations": -5.5625,
+        "https://go.dev/doc/database/querying": 2.625
+      }
+    },
+    {
+      "id": "go-driver-b",
+      "split": "contrast",
+      "family": "go-driver",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/database/cancel-operations",
+        "https://go.dev/doc/database/querying",
+        "https://go.dev/doc/database/manage-connections",
+        "https://go.dev/doc/database/prepared-statements"
+      ],
+      "scores": {
+        "https://go.dev/doc/database/prepared-statements": -1.8125,
+        "https://go.dev/doc/database/manage-connections": -1.4375,
+        "https://go.dev/doc/database/cancel-operations": 2.9375,
+        "https://go.dev/doc/database/querying": 1.25
+      }
+    },
+    {
+      "id": "go-driver-paraphrase",
+      "split": "contrast",
+      "family": "go-driver",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/database/prepared-statements",
+        "https://go.dev/doc/database/querying",
+        "https://go.dev/doc/database/manage-connections",
+        "https://go.dev/doc/database/cancel-operations"
+      ],
+      "scores": {
+        "https://go.dev/doc/database/prepared-statements": 3.8125,
+        "https://go.dev/doc/database/manage-connections": -1.6875,
+        "https://go.dev/doc/database/cancel-operations": -6.0625,
+        "https://go.dev/doc/database/querying": 2.25
+      }
+    },
+    {
+      "id": "workflow-trigger-a",
+      "split": "contrast",
+      "family": "workflow-trigger",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow",
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows"
+      ],
+      "scores": {
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows": 3.0,
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow": 3.625,
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows": 0.375
+      }
+    },
+    {
+      "id": "workflow-trigger-b",
+      "split": "contrast",
+      "family": "workflow-trigger",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows",
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow"
+      ],
+      "scores": {
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows": 0.8125,
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow": -0.125,
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows": 2.125
+      }
+    },
+    {
+      "id": "workflow-trigger-paraphrase",
+      "split": "contrast",
+      "family": "workflow-trigger",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow",
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows"
+      ],
+      "scores": {
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows": 2.0,
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow": 2.25,
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows": 0.75
+      }
+    },
+    {
+      "id": "python-parser-a",
+      "split": "contrast",
+      "family": "python-parser",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.python.org/3/library/argparse.html",
+        "https://docs.python.org/3/library/optparse.html",
+        "https://docs.python.org/3/library/getopt.html"
+      ],
+      "scores": {
+        "https://docs.python.org/3/library/argparse.html": 3.625,
+        "https://docs.python.org/3/library/optparse.html": 1.0,
+        "https://docs.python.org/3/library/getopt.html": 0.375
+      }
+    },
+    {
+      "id": "python-parser-b",
+      "split": "contrast",
+      "family": "python-parser",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.python.org/3/library/optparse.html",
+        "https://docs.python.org/3/library/argparse.html",
+        "https://docs.python.org/3/library/getopt.html"
+      ],
+      "scores": {
+        "https://docs.python.org/3/library/argparse.html": 2.875,
+        "https://docs.python.org/3/library/optparse.html": 3.75,
+        "https://docs.python.org/3/library/getopt.html": 2.5
+      }
+    },
+    {
+      "id": "python-parser-paraphrase",
+      "split": "contrast",
+      "family": "python-parser",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.python.org/3/library/argparse.html",
+        "https://docs.python.org/3/library/optparse.html",
+        "https://docs.python.org/3/library/getopt.html"
+      ],
+      "scores": {
+        "https://docs.python.org/3/library/argparse.html": 3.375,
+        "https://docs.python.org/3/library/optparse.html": 1.5625,
+        "https://docs.python.org/3/library/getopt.html": 1.125
+      }
+    }
+  ],
+  "peak_mib": 7969.8896484375
+}

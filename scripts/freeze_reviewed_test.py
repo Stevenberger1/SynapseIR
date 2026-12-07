@@ -109,6 +109,22 @@ def main():
             docs.update(source_key(url) for url in row["positive_ids"])
             if row.get("reference"):
                 docs.add(source_key(row["reference"]))
+    if (ROOT / "data/completion/diagnostic_protocol.json").is_file():
+        for row in load("data/completion/diagnostic_protocol.json")["cases"]:
+            docs.update(source_key(url) for url in row["sources"])
+            for key in ("original", "reversal", "paraphrase", "no_answer"):
+                if row[key]:
+                    speaker = "Jo" if key == "no_answer" else "Noa"
+                    queries.add(normalized(f"Dana: {row['background']}\n{speaker}: {row[key]}").casefold())
+    open_predictions = ROOT / "experiments/learning/retrieval.json"
+    if open_predictions.is_file():
+        for row in load(open_predictions)["predictions"]:
+            docs.update(source_key(url) for url in row["urls"][:50])
+    task_first = ROOT / "data/completion/task_first_non_python.json"
+    if task_first.is_file():
+        for row in load(task_first)["cases"]:
+            docs.update(source_key(candidate["url"]) for candidate in row["candidates"])
+            queries.add(normalized("\n".join(row["turns"])).casefold())
     ids = set()
     for case in cases:
         if not case["id"] or case["id"] in ids:

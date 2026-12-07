@@ -1,0 +1,1697 @@
+{
+  "hard-vs-partial": {
+    "cases": 100,
+    "changed_groups": 33,
+    "changed_negative_slots": 38,
+    "changes": [
+      {
+        "case": "redis-acce6a41f1",
+        "side": "removed",
+        "document": "redis-xrange",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "redis_ack",
+          "redis_block"
+        ]
+      },
+      {
+        "case": "redis-acce6a41f1",
+        "side": "added",
+        "document": "redis-xpending",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "redis_block"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+disp",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::minimize_scalar",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:disp",
+          "learning-api:xtol"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+disp",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::newton",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:xtol"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+norm+type",
+        "side": "removed",
+        "document": "learning-api:scipy.fft::ifft2",
+        "lexical_rank": 3,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "learning-api:n",
+          "learning-api:type"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+norm+type",
+        "side": "added",
+        "document": "learning-api:scipy.fft::ifft",
+        "lexical_rank": 5,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:type"
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:detrend+scaling",
+        "side": "removed",
+        "document": "learning-api:scipy.signal::lombscargle",
+        "lexical_rank": 6,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:detrend",
+          "learning-api:scaling"
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:detrend+scaling",
+        "side": "added",
+        "document": "learning-api:scipy.signal::coherence",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:scaling"
+        ]
+      },
+      {
+        "case": "learning-api:signal-window:fs+window",
+        "side": "removed",
+        "document": "learning-api:scipy.signal::kaiserord",
+        "lexical_rank": 4,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:fs",
+          "learning-api:window"
+        ]
+      },
+      {
+        "case": "learning-api:signal-window:fs+window",
+        "side": "added",
+        "document": "learning-api:scipy.signal::remez",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:window"
+        ]
+      },
+      {
+        "case": "learning-api:feature-selection:step+cv",
+        "side": "removed",
+        "document": "learning-api:sklearn.feature_selection::VarianceThreshold",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:cv",
+          "learning-api:step"
+        ]
+      },
+      {
+        "case": "learning-api:feature-selection:step+cv",
+        "side": "added",
+        "document": "learning-api:sklearn.feature_selection::SequentialFeatureSelector",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:step"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-alternative-equal_var",
+        "side": "removed",
+        "document": "numeric:scipy.stats.kruskal",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "numeric:alternative",
+          "numeric:equal_var"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-alternative-equal_var",
+        "side": "added",
+        "document": "numeric:scipy.stats.mannwhitneyu",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:equal_var"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:usecols+compression",
+        "side": "removed",
+        "document": "learning-api:pandas::read_html",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:compression",
+          "learning-api:usecols"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:usecols+compression",
+        "side": "added",
+        "document": "learning-api:pandas::read_xml",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:usecols"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:n+p+directed",
+        "side": "removed",
+        "document": "learning-api:networkx.generators.random_graphs::random_regular_graph",
+        "lexical_rank": 2,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "learning-api:directed",
+          "learning-api:p"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:n+p+directed",
+        "side": "added",
+        "document": "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph",
+        "lexical_rank": 5,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:directed"
+        ]
+      },
+      {
+        "case": "learning-api:archive-members:path+members",
+        "side": "removed",
+        "document": "learning-api:tarfile:TarFile:addfile",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:members",
+          "learning-api:path"
+        ]
+      },
+      {
+        "case": "learning-api:archive-members:path+members",
+        "side": "added",
+        "document": "learning-api:tarfile:TarFile:list",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:path"
+        ]
+      },
+      {
+        "case": "learning-api:symbolic-rewriting:force+measure",
+        "side": "removed",
+        "document": "learning-api:sympy::expand",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:force",
+          "learning-api:measure"
+        ]
+      },
+      {
+        "case": "learning-api:symbolic-rewriting:force+measure",
+        "side": "added",
+        "document": "learning-api:sympy::powdenest",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:measure"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-construction:n+density",
+        "side": "removed",
+        "document": "learning-api:scipy.sparse::diags",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:density",
+          "learning-api:n"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-construction:n+density",
+        "side": "added",
+        "document": "learning-api:scipy.sparse::identity",
+        "lexical_rank": 9,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:density"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-shape:fill_value+level",
+        "side": "removed",
+        "document": "learning-api:pandas:DataFrame:pivot",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:fill_value",
+          "learning-api:level"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-shape:fill_value+level",
+        "side": "added",
+        "document": "learning-api:pandas:DataFrame:stack",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:fill_value"
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:pos_label+zero_division",
+        "side": "removed",
+        "document": "learning-api:sklearn.metrics::roc_auc_score",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:pos_label",
+          "learning-api:zero_division"
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:pos_label+zero_division",
+        "side": "added",
+        "document": "learning-api:sklearn.metrics::brier_score_loss",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:zero_division"
+        ]
+      },
+      {
+        "case": "api19-cluster-seed-weights",
+        "side": "removed",
+        "document": "api19:OPTICS",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "api19:seed",
+          "api19:weights"
+        ]
+      },
+      {
+        "case": "api19-cluster-seed-weights",
+        "side": "added",
+        "document": "api19:SpectralClustering",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:weights"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:rtol+full_output",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::minimize_scalar",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:full_output",
+          "learning-api:rtol"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:rtol+full_output",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::fminbound",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:rtol"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:s+plan",
+        "side": "removed",
+        "document": "learning-api:scipy.fft::dst",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:plan",
+          "learning-api:s"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:s+plan",
+        "side": "added",
+        "document": "learning-api:scipy.fft::fft",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:s"
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axes+radius",
+        "side": "removed",
+        "document": "learning-api:scipy.ndimage::prewitt",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:axes",
+          "learning-api:radius"
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axes+radius",
+        "side": "removed",
+        "document": "learning-api:scipy.ndimage::spline_filter",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:axes",
+          "learning-api:radius"
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axes+radius",
+        "side": "added",
+        "document": "learning-api:scipy.ndimage::gaussian_filter1d",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:axes"
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axes+radius",
+        "side": "added",
+        "document": "learning-api:scipy.ndimage::minimum_filter",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:radius"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:axis+inplace",
+        "side": "removed",
+        "document": "learning-api:pandas:Series:map",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:axis",
+          "learning-api:inplace"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:axis+inplace",
+        "side": "removed",
+        "document": "learning-api:pandas:Series:pct_change",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:axis",
+          "learning-api:inplace"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:axis+inplace",
+        "side": "added",
+        "document": "learning-api:pandas:Series:aggregate",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:inplace"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:axis+inplace",
+        "side": "added",
+        "document": "learning-api:pandas:Series:replace",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:axis"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-method-equal_var",
+        "side": "removed",
+        "document": "numeric:scipy.stats.kruskal",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "numeric:equal_var",
+          "numeric:method"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-method-equal_var",
+        "side": "added",
+        "document": "numeric:scipy.stats.mannwhitneyu",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:equal_var"
+        ]
+      },
+      {
+        "case": "api19-svm-seed-regressor",
+        "side": "removed",
+        "document": "api19:OneClassSVM",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "api19:regressor",
+          "api19:seed"
+        ]
+      },
+      {
+        "case": "api19-svm-seed-regressor",
+        "side": "added",
+        "document": "api19:NuSVR",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:seed"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:dtype+compression",
+        "side": "removed",
+        "document": "learning-api:pandas::read_html",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:compression",
+          "learning-api:dtype"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-reader:dtype+compression",
+        "side": "added",
+        "document": "learning-api:pandas::read_pickle",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:dtype"
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+full_output",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::shgo",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:full_output",
+          "learning-api:jac"
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+full_output",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::least_squares",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:full_output"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "side": "removed",
+        "document": "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+        "lexical_rank": 1,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "learning-api:directed",
+          "learning-api:m"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "side": "removed",
+        "document": "learning-api:networkx.generators.random_graphs::random_regular_graph",
+        "lexical_rank": 2,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "learning-api:directed",
+          "learning-api:m"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "side": "added",
+        "document": "learning-api:networkx.generators.random_graphs::barabasi_albert_graph",
+        "lexical_rank": 3,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:directed"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "side": "added",
+        "document": "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph",
+        "lexical_rank": 7,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:directed"
+        ]
+      },
+      {
+        "case": "learning-api:archive-members:filter+members",
+        "side": "removed",
+        "document": "learning-api:tarfile:TarFile:addfile",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:filter",
+          "learning-api:members"
+        ]
+      },
+      {
+        "case": "learning-api:archive-members:filter+members",
+        "side": "added",
+        "document": "learning-api:tarfile:TarFile:list",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:filter"
+        ]
+      },
+      {
+        "case": "learning-api:binary-region-morphology:structure+iterations+mask",
+        "side": "removed",
+        "document": "learning-api:scipy.ndimage::binary_fill_holes",
+        "lexical_rank": 3,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "learning-api:iterations",
+          "learning-api:mask"
+        ]
+      },
+      {
+        "case": "learning-api:binary-region-morphology:structure+iterations+mask",
+        "side": "added",
+        "document": "learning-api:scipy.ndimage::iterate_structure",
+        "lexical_rank": 9,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:mask"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-writer:columns+encoding",
+        "side": "removed",
+        "document": "learning-api:pandas:DataFrame:to_stata",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:columns",
+          "learning-api:encoding"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-writer:columns+encoding",
+        "side": "added",
+        "document": "learning-api:pandas:DataFrame:to_xml",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:columns"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::chisquare",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:alternative",
+          "learning-api:method"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::goodness_of_fit",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:alternative",
+          "learning-api:method"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "side": "added",
+        "document": "learning-api:scipy.stats::barnard_exact",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:method"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "side": "added",
+        "document": "learning-api:scipy.stats::boschloo_exact",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:method"
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "side": "removed",
+        "document": "redis-xrange",
+        "lexical_rank": 3,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "redis_ack",
+          "redis_block"
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "side": "added",
+        "document": "redis-xpending",
+        "lexical_rank": 4,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "redis_block"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+rtol",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::golden",
+        "lexical_rank": 8,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:rtol",
+          "learning-api:xtol"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+rtol",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::minimize_scalar",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:rtol",
+          "learning-api:xtol"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+rtol",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::fminbound",
+        "lexical_rank": 10,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:rtol"
+        ]
+      },
+      {
+        "case": "learning-api:scalar-optimization:xtol+rtol",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::newton",
+        "lexical_rank": 9,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:xtol"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+type",
+        "side": "removed",
+        "document": "learning-api:scipy.fft::ifft2",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:n",
+          "learning-api:type"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+type",
+        "side": "added",
+        "document": "learning-api:scipy.fft::ifft",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:type"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:periods+axis",
+        "side": "removed",
+        "document": "learning-api:pandas:Series:map",
+        "lexical_rank": 2,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:axis",
+          "learning-api:periods"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:periods+axis",
+        "side": "added",
+        "document": "learning-api:pandas:Series:aggregate",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:periods"
+        ]
+      },
+      {
+        "case": "learning-api:signal-window:width+window",
+        "side": "removed",
+        "document": "learning-api:scipy.signal::firls",
+        "lexical_rank": 1,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "learning-api:width",
+          "learning-api:window"
+        ]
+      },
+      {
+        "case": "learning-api:signal-window:width+window",
+        "side": "added",
+        "document": "learning-api:scipy.signal::firwin2",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:width"
+        ]
+      }
+    ],
+    "difficulty": {
+      "added": {
+        "mean_lexical_rank": 5.7631578947368425,
+        "mean_supported_fraction": 0.5263157894736842
+      },
+      "removed": {
+        "mean_lexical_rank": 2.210526315789474,
+        "mean_supported_fraction": 0.05263157894736842
+      }
+    }
+  },
+  "partial-vs-balanced": {
+    "cases": 100,
+    "changed_groups": 38,
+    "changed_negative_slots": 38,
+    "changes": [
+      {
+        "case": "api19-preprocessing-encoding-names-sparse",
+        "side": "removed",
+        "document": "api19:TargetEncoder",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:sparse"
+        ]
+      },
+      {
+        "case": "api19-preprocessing-encoding-names-sparse",
+        "side": "added",
+        "document": "api19:LabelBinarizer",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:names"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+norm+type",
+        "side": "removed",
+        "document": "learning-api:scipy.fft::ifft",
+        "lexical_rank": 5,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:type"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+norm+type",
+        "side": "added",
+        "document": "learning-api:scipy.fft::dctn",
+        "lexical_rank": 11,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:n"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:rtol+atol",
+        "side": "removed",
+        "document": "learning-api:scipy.sparse.linalg::lsmr",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:rtol"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:rtol+atol",
+        "side": "added",
+        "document": "learning-api:scipy.sparse.linalg::minres",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:atol"
+        ]
+      },
+      {
+        "case": "learning-api:graph-shortest-path:source+weight",
+        "side": "removed",
+        "document": "learning-api:networkx.algorithms.shortest_paths.generic::average_shortest_path_length",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:source"
+        ]
+      },
+      {
+        "case": "learning-api:graph-shortest-path:source+weight",
+        "side": "added",
+        "document": "learning-api:networkx.algorithms.shortest_paths.generic::has_path",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:weight"
+        ]
+      },
+      {
+        "case": "api19-neighbors-probabilities-jobs",
+        "side": "removed",
+        "document": "api19:NearestNeighbors",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:probabilities"
+        ]
+      },
+      {
+        "case": "api19-neighbors-probabilities-jobs",
+        "side": "added",
+        "document": "api19:NearestCentroid",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:jobs"
+        ]
+      },
+      {
+        "case": "api19-linear_model-weights-shuffle",
+        "side": "removed",
+        "document": "api19:ElasticNet",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:shuffle"
+        ]
+      },
+      {
+        "case": "api19-linear_model-weights-shuffle",
+        "side": "added",
+        "document": "api19:PassiveAggressiveRegressor",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:weights"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:freq+axis",
+        "side": "removed",
+        "document": "learning-api:pandas:Series:transform",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:freq"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-series-transform:freq+axis",
+        "side": "added",
+        "document": "learning-api:pandas:Series:pct_change",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:axis"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-alternative-equal_var",
+        "side": "removed",
+        "document": "numeric:scipy.stats.mannwhitneyu",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:equal_var"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-alternative-equal_var",
+        "side": "added",
+        "document": "numeric:scipy.stats.f_oneway",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:alternative"
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:alternative+nan_policy",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::bootstrap",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:nan_policy"
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:alternative+nan_policy",
+        "side": "added",
+        "document": "learning-api:scipy.stats::theilslopes",
+        "lexical_rank": 9,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:alternative"
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+workers",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::shgo",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:jac"
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+workers",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::curve_fit",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:workers"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:n+p+directed",
+        "side": "removed",
+        "document": "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph",
+        "lexical_rank": 5,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:directed"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:n+p+directed",
+        "side": "added",
+        "document": "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "lexical_rank": 7,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:p"
+        ]
+      },
+      {
+        "case": "numeric-numpy-summary-weights-overwrite_input",
+        "side": "removed",
+        "document": "numeric:numpy.median",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:weights"
+        ]
+      },
+      {
+        "case": "numeric-numpy-summary-weights-overwrite_input",
+        "side": "added",
+        "document": "numeric:numpy.average",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:overwrite_input"
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:axis+ddof+keepdims",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::median_abs_deviation",
+        "lexical_rank": 2,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:ddof"
+        ]
+      },
+      {
+        "case": "learning-api:stats-variation:axis+ddof+keepdims",
+        "side": "added",
+        "document": "learning-api:scipy.stats::zscore",
+        "lexical_rank": 4,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:keepdims"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-writer:columns+compression",
+        "side": "removed",
+        "document": "learning-api:pandas:DataFrame:to_parquet",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:columns"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-writer:columns+compression",
+        "side": "added",
+        "document": "learning-api:pandas:DataFrame:to_html",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:compression"
+        ]
+      },
+      {
+        "case": "learning-api:ensemble-meta-estimation:n_jobs+estimator",
+        "side": "removed",
+        "document": "learning-api:sklearn.ensemble::StackingRegressor",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:estimator"
+        ]
+      },
+      {
+        "case": "learning-api:ensemble-meta-estimation:n_jobs+estimator",
+        "side": "added",
+        "document": "learning-api:sklearn.ensemble::AdaBoostClassifier",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:n_jobs"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:axis+alternative",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::chisquare",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:alternative"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:axis+alternative",
+        "side": "added",
+        "document": "learning-api:scipy.stats::boschloo_exact",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:axis"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:s+plan",
+        "side": "removed",
+        "document": "learning-api:scipy.fft::fft",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:s"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:s+plan",
+        "side": "added",
+        "document": "learning-api:scipy.fft::dctn",
+        "lexical_rank": 12,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:plan"
+        ]
+      },
+      {
+        "case": "api19-neighbors-jobs-classifier",
+        "side": "removed",
+        "document": "api19:KNeighborsRegressor",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:classifier"
+        ]
+      },
+      {
+        "case": "api19-neighbors-jobs-classifier",
+        "side": "added",
+        "document": "api19:NearestCentroid",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:jobs"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-method-equal_var",
+        "side": "removed",
+        "document": "numeric:scipy.stats.mannwhitneyu",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:equal_var"
+        ]
+      },
+      {
+        "case": "numeric-scipy.stats-method-equal_var",
+        "side": "added",
+        "document": "numeric:scipy.stats.f_oneway",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:method"
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:method+n_resamples",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::monte_carlo_test",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:method"
+        ]
+      },
+      {
+        "case": "learning-api:stats-interval-testing:method+n_resamples",
+        "side": "added",
+        "document": "learning-api:scipy.stats::pearsonr",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:n_resamples"
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+full_output",
+        "side": "removed",
+        "document": "learning-api:scipy.optimize::least_squares",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:full_output"
+        ]
+      },
+      {
+        "case": "learning-api:multivariate-optimization:jac+full_output",
+        "side": "added",
+        "document": "learning-api:scipy.optimize::leastsq",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:jac"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "side": "removed",
+        "document": "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph",
+        "lexical_rank": 7,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:directed"
+        ]
+      },
+      {
+        "case": "learning-api:graph-random:m+seed+directed",
+        "side": "added",
+        "document": "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph",
+        "lexical_rank": 8,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:m"
+        ]
+      },
+      {
+        "case": "numeric-numpy-summary-out-weights",
+        "side": "removed",
+        "document": "numeric:numpy.median",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:weights"
+        ]
+      },
+      {
+        "case": "numeric-numpy-summary-out-weights",
+        "side": "added",
+        "document": "numeric:numpy.average",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:out"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-construction:shape+dtype+density",
+        "side": "removed",
+        "document": "learning-api:scipy.sparse::diags_array",
+        "lexical_rank": 2,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:density"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-construction:shape+dtype+density",
+        "side": "added",
+        "document": "learning-api:scipy.sparse::random",
+        "lexical_rank": 3,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "learning-api:shape"
+        ]
+      },
+      {
+        "case": "numeric-scipy.interpolate-axis-check_finite",
+        "side": "removed",
+        "document": "numeric:scipy.interpolate.PchipInterpolator",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:check_finite"
+        ]
+      },
+      {
+        "case": "numeric-scipy.interpolate-axis-check_finite",
+        "side": "added",
+        "document": "numeric:scipy.interpolate.UnivariateSpline",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "numeric:axis"
+        ]
+      },
+      {
+        "case": "learning-api:json-serialization:cls+object_hook",
+        "side": "removed",
+        "document": "learning-api:json::dumps",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:object_hook"
+        ]
+      },
+      {
+        "case": "learning-api:json-serialization:cls+object_hook",
+        "side": "added",
+        "document": "learning-api:json::JSONDecoder",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:cls"
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:labels+pos_label",
+        "side": "removed",
+        "document": "learning-api:sklearn.metrics::classification_report",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:pos_label"
+        ]
+      },
+      {
+        "case": "learning-api:classification-metrics:labels+pos_label",
+        "side": "added",
+        "document": "learning-api:sklearn.metrics::average_precision_score",
+        "lexical_rank": 9,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:labels"
+        ]
+      },
+      {
+        "case": "api19-cluster-jobs-weights",
+        "side": "removed",
+        "document": "api19:MeanShift",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:weights"
+        ]
+      },
+      {
+        "case": "api19-cluster-jobs-weights",
+        "side": "added",
+        "document": "api19:KMeans",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:jobs"
+        ]
+      },
+      {
+        "case": "learning-api:ensemble-meta-estimation:estimator+verbose",
+        "side": "removed",
+        "document": "learning-api:sklearn.ensemble::StackingRegressor",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:estimator"
+        ]
+      },
+      {
+        "case": "learning-api:ensemble-meta-estimation:estimator+verbose",
+        "side": "added",
+        "document": "learning-api:sklearn.ensemble::AdaBoostClassifier",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:verbose"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "side": "removed",
+        "document": "learning-api:scipy.stats::boschloo_exact",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:method"
+        ]
+      },
+      {
+        "case": "learning-api:stats-count-tests:alternative+method",
+        "side": "added",
+        "document": "learning-api:scipy.stats::anderson",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:alternative"
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "side": "removed",
+        "document": "redis-xpending",
+        "lexical_rank": 4,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "redis_block"
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "side": "added",
+        "document": "redis-xack",
+        "lexical_rank": 6,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "redis_block",
+          "redis_count"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+type",
+        "side": "removed",
+        "document": "learning-api:scipy.fft::ifft",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:type"
+        ]
+      },
+      {
+        "case": "learning-api:fft-transform:n+type",
+        "side": "added",
+        "document": "learning-api:scipy.fft::dctn",
+        "lexical_rank": 11,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:n"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:rtol+show",
+        "side": "removed",
+        "document": "learning-api:scipy.sparse.linalg::lsmr",
+        "lexical_rank": 3,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:rtol"
+        ]
+      },
+      {
+        "case": "learning-api:sparse-linear-solve:rtol+show",
+        "side": "added",
+        "document": "learning-api:scipy.sparse.linalg::cg",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:show"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-clean:columns+inplace",
+        "side": "removed",
+        "document": "learning-api:pandas:DataFrame:clip",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:columns"
+        ]
+      },
+      {
+        "case": "learning-api:pandas-frame-clean:columns+inplace",
+        "side": "added",
+        "document": "learning-api:pandas:DataFrame:reindex",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:inplace"
+        ]
+      },
+      {
+        "case": "api19-neighbors-predict-jobs",
+        "side": "removed",
+        "document": "api19:NearestNeighbors",
+        "lexical_rank": 5,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:predict"
+        ]
+      },
+      {
+        "case": "api19-neighbors-predict-jobs",
+        "side": "added",
+        "document": "api19:NearestCentroid",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:jobs"
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:nperseg+return_onesided",
+        "side": "removed",
+        "document": "learning-api:scipy.signal::coherence",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:return_onesided"
+        ]
+      },
+      {
+        "case": "learning-api:signal-spectrum:nperseg+return_onesided",
+        "side": "added",
+        "document": "learning-api:scipy.signal::periodogram",
+        "lexical_rank": 7,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:nperseg"
+        ]
+      },
+      {
+        "case": "api19-linear_model-incremental-weights",
+        "side": "removed",
+        "document": "api19:Ridge",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:incremental"
+        ]
+      },
+      {
+        "case": "api19-linear_model-incremental-weights",
+        "side": "added",
+        "document": "api19:PassiveAggressiveRegressor",
+        "lexical_rank": 4,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "api19:weights"
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axis+order",
+        "side": "removed",
+        "document": "learning-api:scipy.ndimage::gaussian_filter",
+        "lexical_rank": 2,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:axis"
+        ]
+      },
+      {
+        "case": "learning-api:image-smoothing:axis+order",
+        "side": "added",
+        "document": "learning-api:scipy.ndimage::prewitt",
+        "lexical_rank": 8,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "learning-api:order"
+        ]
+      }
+    ],
+    "difficulty": {
+      "added": {
+        "mean_lexical_rank": 6.157894736842105,
+        "mean_supported_fraction": 0.5175438596491228
+      },
+      "removed": {
+        "mean_lexical_rank": 3.4473684210526314,
+        "mean_supported_fraction": 0.5263157894736842
+      }
+    }
+  },
+  "hard-vs-mined": {
+    "cases": 100,
+    "changed_groups": 4,
+    "changed_negative_slots": 4,
+    "changes": [
+      {
+        "case": "redis-acce6a41f1",
+        "side": "removed",
+        "document": "redis-xrange",
+        "lexical_rank": 3,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "redis_ack",
+          "redis_block"
+        ]
+      },
+      {
+        "case": "redis-acce6a41f1",
+        "side": "added",
+        "document": "redis-xack",
+        "lexical_rank": 6,
+        "supported_fraction": 0.5,
+        "contradicted_requirements": [
+          "redis_block"
+        ]
+      },
+      {
+        "case": "redis-11fa02bdcd",
+        "side": "removed",
+        "document": "redis-xread",
+        "lexical_rank": 3,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "redis_pending"
+        ]
+      },
+      {
+        "case": "redis-11fa02bdcd",
+        "side": "added",
+        "document": "redis-xack",
+        "lexical_rank": 6,
+        "supported_fraction": 0.0,
+        "contradicted_requirements": [
+          "redis_block",
+          "redis_count",
+          "redis_pending"
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "side": "removed",
+        "document": "numpy-array-ordering:partition",
+        "lexical_rank": 2,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "numpy_indices"
+        ]
+      },
+      {
+        "case": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "side": "added",
+        "document": "numpy-array-ordering:ndarray.partition",
+        "lexical_rank": 7,
+        "supported_fraction": 0.6666666666666666,
+        "contradicted_requirements": [
+          "numpy_indices"
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "side": "removed",
+        "document": "redis-xrange",
+        "lexical_rank": 3,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "redis_ack",
+          "redis_block"
+        ]
+      },
+      {
+        "case": "redis-838ad2bf8a",
+        "side": "added",
+        "document": "redis-xack",
+        "lexical_rank": 6,
+        "supported_fraction": 0.3333333333333333,
+        "contradicted_requirements": [
+          "redis_block",
+          "redis_count"
+        ]
+      }
+    ],
+    "difficulty": {
+      "added": {
+        "mean_lexical_rank": 6.25,
+        "mean_supported_fraction": 0.375
+      },
+      "removed": {
+        "mean_lexical_rank": 2.75,
+        "mean_supported_fraction": 0.41666666666666663
+      }
+    }
+  }
+}

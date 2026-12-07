@@ -1,0 +1,3411 @@
+{
+  "revision": [
+    "Qwen/Qwen3-Reranker-4B",
+    "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+  ],
+  "config": {
+    "action": "train",
+    "model": "qwen-reranker-4b",
+    "source": "followir",
+    "policy": "verified",
+    "groups": 0,
+    "epochs": 1,
+    "seed": 42,
+    "tag": "followir-4b"
+  },
+  "steps": [
+    {
+      "step": 1,
+      "loss": 0.0007258121622726321,
+      "gradient_norm": 0.02356516383588314
+    },
+    {
+      "step": 2,
+      "loss": 0.0008656962027089321,
+      "gradient_norm": 0.029615743085741997
+    },
+    {
+      "step": 3,
+      "loss": 0.00021411775833257707,
+      "gradient_norm": 0.005264212843030691
+    },
+    {
+      "step": 4,
+      "loss": 0.005688324100482589,
+      "gradient_norm": 0.23014655709266663
+    },
+    {
+      "step": 5,
+      "loss": 0.002279656185692147,
+      "gradient_norm": 0.08121765404939651
+    },
+    {
+      "step": 6,
+      "loss": 0.0006646864901540539,
+      "gradient_norm": 0.023877471685409546
+    },
+    {
+      "step": 7,
+      "loss": 0.003987467811384704,
+      "gradient_norm": 0.1436661332845688
+    },
+    {
+      "step": 8,
+      "loss": 0.0011633582956278588,
+      "gradient_norm": 0.04644019529223442
+    },
+    {
+      "step": 9,
+      "loss": 1.7086647829955837e-06,
+      "gradient_norm": 5.89829396631103e-05
+    },
+    {
+      "step": 10,
+      "loss": 0.0010528667621656496,
+      "gradient_norm": 0.03074198216199875
+    },
+    {
+      "step": 11,
+      "loss": 0.04838216275470586,
+      "gradient_norm": 1.2053766250610352
+    },
+    {
+      "step": 12,
+      "loss": 4.243580769980326e-05,
+      "gradient_norm": 0.001413444522768259
+    },
+    {
+      "step": 13,
+      "loss": 1.3986938284915595e-05,
+      "gradient_norm": 0.000660217076074332
+    },
+    {
+      "step": 14,
+      "loss": 0.000546167429696709,
+      "gradient_norm": 0.01663750782608986
+    },
+    {
+      "step": 15,
+      "loss": 0.003205211195258073,
+      "gradient_norm": 0.13643041253089905
+    },
+    {
+      "step": 16,
+      "loss": 0.001161800193358431,
+      "gradient_norm": 0.05335266888141632
+    },
+    {
+      "step": 17,
+      "loss": 0.0033872470755795803,
+      "gradient_norm": 0.09452848881483078
+    },
+    {
+      "step": 18,
+      "loss": 6.984957974509598e-05,
+      "gradient_norm": 0.002942662453278899
+    },
+    {
+      "step": 19,
+      "loss": 1.1602835002122447e-05,
+      "gradient_norm": 0.00045770101132802665
+    },
+    {
+      "step": 20,
+      "loss": 0.0005785933483366534,
+      "gradient_norm": 0.015343802981078625
+    },
+    {
+      "step": 21,
+      "loss": 5.165732090972597e-07,
+      "gradient_norm": 2.2493533833767287e-05
+    },
+    {
+      "step": 22,
+      "loss": 0.00022943869892344537,
+      "gradient_norm": 0.010867910459637642
+    },
+    {
+      "step": 23,
+      "loss": 2.3721968148038286e-05,
+      "gradient_norm": 0.000979887554422021
+    },
+    {
+      "step": 24,
+      "loss": 7.947281233100512e-07,
+      "gradient_norm": 2.649102680152282e-05
+    },
+    {
+      "step": 25,
+      "loss": 0.00033125403797384934,
+      "gradient_norm": 0.010366344824433327
+    },
+    {
+      "step": 26,
+      "loss": 1.1443902906194126e-05,
+      "gradient_norm": 0.00046211094013415277
+    },
+    {
+      "step": 27,
+      "loss": 4.1325635393718585e-06,
+      "gradient_norm": 0.0001761730236466974
+    },
+    {
+      "step": 28,
+      "loss": 4.371005886127932e-07,
+      "gradient_norm": 1.2818980394513346e-05
+    },
+    {
+      "step": 29,
+      "loss": 1.9868210898721372e-07,
+      "gradient_norm": 7.5676466622098815e-06
+    },
+    {
+      "step": 30,
+      "loss": 5.960461280096752e-07,
+      "gradient_norm": 2.9432017981889658e-05
+    },
+    {
+      "step": 31,
+      "loss": 0.00010004317921641359,
+      "gradient_norm": 0.004190992098301649
+    },
+    {
+      "step": 32,
+      "loss": 1.3510369285540946e-06,
+      "gradient_norm": 6.0961836425121874e-05
+    },
+    {
+      "step": 33,
+      "loss": 0.00047507445378869306,
+      "gradient_norm": 0.01782585307955742
+    },
+    {
+      "step": 34,
+      "loss": 0.0007910156661310452,
+      "gradient_norm": 0.024871941655874252
+    },
+    {
+      "step": 35,
+      "loss": 0.0003683405666379258,
+      "gradient_norm": 0.011926982551813126
+    },
+    {
+      "step": 36,
+      "loss": 9.735284642431452e-06,
+      "gradient_norm": 0.0005591217195615172
+    },
+    {
+      "step": 37,
+      "loss": 7.947285496356926e-08,
+      "gradient_norm": 3.009296506206738e-06
+    },
+    {
+      "step": 38,
+      "loss": 0.0001802760390674507,
+      "gradient_norm": 0.009657299146056175
+    },
+    {
+      "step": 39,
+      "loss": 0.00013591125616585487,
+      "gradient_norm": 0.006437762640416622
+    },
+    {
+      "step": 40,
+      "loss": 8.742004311557139e-07,
+      "gradient_norm": 3.2585259759798646e-05
+    },
+    {
+      "step": 41,
+      "loss": 1.3907733205087425e-06,
+      "gradient_norm": 4.483994052861817e-05
+    },
+    {
+      "step": 42,
+      "loss": 2.7735442003518074e-05,
+      "gradient_norm": 0.0009341794648207724
+    },
+    {
+      "step": 43,
+      "loss": 3.5762776917636074e-07,
+      "gradient_norm": 1.8388645912637003e-05
+    },
+    {
+      "step": 44,
+      "loss": 4.371006099290753e-07,
+      "gradient_norm": 1.735898149490822e-05
+    },
+    {
+      "step": 45,
+      "loss": 7.942585892806164e-05,
+      "gradient_norm": 0.004166785161942244
+    },
+    {
+      "step": 46,
+      "loss": 1.1404240183310321e-05,
+      "gradient_norm": 0.0005777528858743608
+    },
+    {
+      "step": 47,
+      "loss": 8.742004311557139e-07,
+      "gradient_norm": 4.079027712577954e-05
+    },
+    {
+      "step": 48,
+      "loss": 2.0066313688005266e-05,
+      "gradient_norm": 0.0012099876767024398
+    },
+    {
+      "step": 49,
+      "loss": 0.0006636136093334244,
+      "gradient_norm": 0.0277697816491127
+    },
+    {
+      "step": 50,
+      "loss": 4.1720715159954125e-05,
+      "gradient_norm": 0.0021354847121983767
+    }
+  ],
+  "checkpoints": [
+    {
+      "step": 25,
+      "adapter": "data/raw/completion_adapters/followir-4b/25",
+      "sha256": "f21d9cb511b886c5c8777bae37c42885ab4e7c6e5791e5844ee2de756eb0980b",
+      "counts": {
+        "update_count": 25,
+        "groups": 75,
+        "distinct_scenarios": 75,
+        "documents": 150,
+        "exposures": 150,
+        "positives": 75,
+        "verified_negatives": 75,
+        "families": {
+          "FollowIR": 75
+        }
+      }
+    },
+    {
+      "step": 50,
+      "adapter": "data/raw/completion_adapters/followir-4b/50",
+      "sha256": "e5df2c5cace457b549429d08ea05c3bcc9408c43631d50fd154834cf5fcbc05c",
+      "counts": {
+        "update_count": 50,
+        "groups": 150,
+        "distinct_scenarios": 150,
+        "documents": 300,
+        "exposures": 300,
+        "positives": 150,
+        "verified_negatives": 150,
+        "families": {
+          "FollowIR": 150
+        }
+      }
+    }
+  ],
+  "completed": true,
+  "planned_steps": 50,
+  "seconds": 93.75832378910854,
+  "peak_mib": 8165.388671875,
+  "token_truncations": 0,
+  "schedule": [
+    [
+      {
+        "case": "06-08.all-blog-topics---917",
+        "ids": [
+          "followir:c66e2e12d8a389137c69",
+          "followir:ce24529b6e890a27801f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---868",
+        "ids": [
+          "followir:3dfdee61f2bf1c4de47c",
+          "followir:25594e1f3cb3a43a2a53"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R108",
+        "ids": [
+          "followir:76fc4ecacee968ae257e",
+          "followir:febaddd26c9c486edff4"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---875",
+        "ids": [
+          "followir:6b542d7f1b22480a61c9",
+          "followir:9043235c2fce4a00b080"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R143",
+        "ids": [
+          "followir:63ad598f7ffa9b97e092",
+          "followir:aafa0cd7f5847f0c9f3e"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1011",
+        "ids": [
+          "followir:b0c7f90f42d5b3362c77",
+          "followir:80e8aafaded424a1a5d9"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty_topics.txt---368",
+        "ids": [
+          "followir:9cddb41ebd871530b506",
+          "followir:5461f81e8bb23fdce27f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1007",
+        "ids": [
+          "followir:e598994fd0a412f99535",
+          "followir:a718c5bcc85a2cf43a32"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N74",
+        "ids": [
+          "followir:2867d3f103eda201ad13",
+          "followir:aff234dccdae2ded4551"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---871",
+        "ids": [
+          "followir:fecc1260fb15090afe24",
+          "followir:5d2a18d299ad57c84eb0"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---897",
+        "ids": [
+          "followir:8c586904eedb8b3041ae",
+          "followir:ea5a22f5ad21fe60c0bb"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R194",
+        "ids": [
+          "followir:0f4f2edcfdbd66bdece4",
+          "followir:021f22509f5c25e15328"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.discussion-search.topics---DS103",
+        "ids": [
+          "followir:af9d154d698f5c3f7552",
+          "followir:b894a0fceba8f0c6fe27"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---419",
+        "ids": [
+          "followir:43ae6810a4681ebde9e1",
+          "followir:1bdc6e56acf946e5e382"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---583",
+        "ids": [
+          "followir:d8c5b7c770051b322e1c",
+          "followir:1fbd659185d12452e861"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "webtopics_551-600.txt---568",
+        "ids": [
+          "followir:aabd076b897d02878bc2",
+          "followir:6689c3033df432be4777"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---878",
+        "ids": [
+          "followir:a770979f82316fd4eaea",
+          "followir:ddb503d77ce6fd7034ff"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R109",
+        "ids": [
+          "followir:4ce5b8f7727007653bcf",
+          "followir:e701b56f76391dd9fbd1"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "09.distillation-topics.1101-1150---1116",
+        "ids": [
+          "followir:4255994768dd92001b93",
+          "followir:725c182de6b62f15774a"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R182",
+        "ids": [
+          "followir:423068269014f85c8a99",
+          "followir:3cb7cf2afe0f44e0e744"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---908",
+        "ids": [
+          "followir:42f231fe911469d219a6",
+          "followir:e2d9aeb83847afeadc6d"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R114",
+        "ids": [
+          "followir:08ba980099d43474fe4b",
+          "followir:adc617a61224975fa5b1"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---884",
+        "ids": [
+          "followir:0dacf88f0d17eaaa0916",
+          "followir:2cdfd0bb913de3442244"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1106",
+        "ids": [
+          "followir:18e50e7d64382e9a6cbc",
+          "followir:d094e15d05f2de9fcf54"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "09.distillation-topics.1101-1150---1135",
+        "ids": [
+          "followir:99afb9cd43f2186854b2",
+          "followir:f61a910c51a45352eede"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R167",
+        "ids": [
+          "followir:b21719c9fe09fa718b5f",
+          "followir:331098b7d647d82ba3fe"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.discussion-search.topics---DS107",
+        "ids": [
+          "followir:3642e8de7bb93c9fc26f",
+          "followir:9a82e3cf883e9400a457"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "webtopics_551-600.txt---578",
+        "ids": [
+          "followir:dc5dc39b0b4b5fbb5456",
+          "followir:c7571ec60958a8ed2f4e"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1114",
+        "ids": [
+          "followir:6f4cdd8ef0127d803ff0",
+          "followir:941da1949c15b502e493"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.discussion-search.topics---DS69",
+        "ids": [
+          "followir:0563aebc59ef7b925cef",
+          "followir:c4c585cb0762dc023b0f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty04.topics.txt---N68",
+        "ids": [
+          "followir:a014e32cb2ff85959b68",
+          "followir:b2acea1c5c1f06136c6d"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R146",
+        "ids": [
+          "followir:12a829a345405e2009fb",
+          "followir:ce1978810288d4c809e5"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1105",
+        "ids": [
+          "followir:a56c8d919ee473f7a054",
+          "followir:c56a7bdd36111ae33b86"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R159",
+        "ids": [
+          "followir:552d4f367837e19ad3bc",
+          "followir:e321144d12c28336871c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1001",
+        "ids": [
+          "followir:09c9a8c32ce5d6a35718",
+          "followir:89597c42cca0d57f9075"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1124",
+        "ids": [
+          "followir:9ba5e19e06a8a71b377e",
+          "followir:6d88193a91e1f3307e29"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.expert.topics---EX66",
+        "ids": [
+          "followir:05f6651f2def838ca62f",
+          "followir:ca8917306189efc6fe20"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.expert.topics---EX79",
+        "ids": [
+          "followir:3ea5af34b64da04e10b3",
+          "followir:f13ca26292f063e14f7e"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R145",
+        "ids": [
+          "followir:b618b3c8ed962298e99a",
+          "followir:3edc23fa6bbdcdb06dce"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R195",
+        "ids": [
+          "followir:120fedce1b24a2d86a61",
+          "followir:101ed725ccecade73965"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---588",
+        "ids": [
+          "followir:ce4693cfcf7e72b22975",
+          "followir:f9e2ddcad68896a4dcee"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R179",
+        "ids": [
+          "followir:24eebfd78ebef58221d6",
+          "followir:faf18c690af24ea45786"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.expert.topics---EX76",
+        "ids": [
+          "followir:353a3489bab02adac679",
+          "followir:a745bae9c68f44623e6c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R104",
+        "ids": [
+          "followir:5a6bd332ca8514cc2cc3",
+          "followir:ef7cbfa3f77f2804eacf"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R177",
+        "ids": [
+          "followir:2fbc81e81fb11207fbcd",
+          "followir:e8e183591108cefa4c40"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.discussion-search.topics---DS106",
+        "ids": [
+          "followir:014ce173c4efcf3096fc",
+          "followir:957c73d8a0a3f237df7d"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1023",
+        "ids": [
+          "followir:c7c775109db53d858706",
+          "followir:e2e2d3eb825315f96987"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---892",
+        "ids": [
+          "followir:aeb7f9a5f52ef3c36b6c",
+          "followir:0e100c85b15612355783"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.discussion-search.topics---DS76",
+        "ids": [
+          "followir:5217de0df9fd533cbb11",
+          "followir:37d17c66b952ac31e3f0"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R147",
+        "ids": [
+          "followir:05a1673b4dd6827f22ef",
+          "followir:55dd0549ff8e2392725a"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1008",
+        "ids": [
+          "followir:88e0b0513aa9aaaf741d",
+          "followir:23d4abe3002d6730ca2c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "09.distillation-topics.1101-1150---1126",
+        "ids": [
+          "followir:9f30290c2fabba2e6051",
+          "followir:b7720769c9d917e5e454"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---377",
+        "ids": [
+          "followir:74ba213960e194119aa3",
+          "followir:6a13f95be52df99d5bd3"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N58",
+        "ids": [
+          "followir:6b4541e3c69f9b71dbc4",
+          "followir:65332edd4c91a4d2312b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1033",
+        "ids": [
+          "followir:10790bd405bb1c486b64",
+          "followir:8a8b550fbb25e6f0a4b8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---587",
+        "ids": [
+          "followir:75ae1daf51ab5e7872eb",
+          "followir:4bb096961700b381e0d8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---906",
+        "ids": [
+          "followir:dba27718d20f39ceb056",
+          "followir:99ee6a9cf4dcc2cecadc"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1047",
+        "ids": [
+          "followir:e4ea6f66418c5e93f579",
+          "followir:dd98e04e44e3840aba51"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---863",
+        "ids": [
+          "followir:41f7da6f8fd7952b425c",
+          "followir:49f15bd46ff8d399c453"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1050",
+        "ids": [
+          "followir:c709525945acbf48260f",
+          "followir:107cc9e66311ed9075f2"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "09.distillation-topics.1101-1150---1128",
+        "ids": [
+          "followir:4de6b6e66a71dc11ccf4",
+          "followir:28a31ea446e5d5496f4b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.discussion-search.topics---DS86",
+        "ids": [
+          "followir:316c3c1f587c964fdc09",
+          "followir:a288febe0c8c2741f68f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---449",
+        "ids": [
+          "followir:c04dd34853f17d714b0e",
+          "followir:ef602f5e47d93ee64012"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---857",
+        "ids": [
+          "followir:565d4c801439483e373c",
+          "followir:0723c9f2ae8f6a8d77f0"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---919",
+        "ids": [
+          "followir:afa3036a1c136ac59547",
+          "followir:825bc0a5c01114a894c5"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---589",
+        "ids": [
+          "followir:6dc315ba899cd507ef5f",
+          "followir:c70c43e11200781af1a8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R141",
+        "ids": [
+          "followir:62621c70f0ebd700c900",
+          "followir:7334ae528a7e46ad32c8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R128",
+        "ids": [
+          "followir:017599b34fb030db3eb0",
+          "followir:dbc5fa555d11f38ad509"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.expert.topics---EX90",
+        "ids": [
+          "followir:2d1e86a1464aba547972",
+          "followir:53305dd6da3f3f41fe18"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty_topics.txt---322",
+        "ids": [
+          "followir:50ab5ccbe51e0103953d",
+          "followir:48bcced1354fe407d27b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1145",
+        "ids": [
+          "followir:1307b31de1e5ef50afe0",
+          "followir:e0b466df4f3b2b53ec29"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R102",
+        "ids": [
+          "followir:a99ca00cd8d37b66110c",
+          "followir:d5ed72f7b0e275f39567"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty04.topics.txt---N97",
+        "ids": [
+          "followir:739de9cf418cfce06c69",
+          "followir:781fd2ca4f76f0b9ed57"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---867",
+        "ids": [
+          "followir:4e8a27658e97b67e03f8",
+          "followir:ce57aa8d23207dbdb7a5"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1148",
+        "ids": [
+          "followir:a171909ab332fabbe1e4",
+          "followir:9196231d553da3eac75c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---866",
+        "ids": [
+          "followir:9fadd1c0bc905592ee14",
+          "followir:eb57b18bc65fa452e5ea"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1132",
+        "ids": [
+          "followir:d66862c355081ce49fcf",
+          "followir:3b8749dac003f2c49153"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R119",
+        "ids": [
+          "followir:e491b3a4e50e1477cff8",
+          "followir:3bf6034df4648ab89696"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1012",
+        "ids": [
+          "followir:3f42ee95c127f71c00bc",
+          "followir:da00635e946103ce5696"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1028",
+        "ids": [
+          "followir:47bc6f86bf0b678c25c1",
+          "followir:2b6e0923edba4a53f02d"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N60",
+        "ids": [
+          "followir:09da9ce8257f9e79886c",
+          "followir:ee0a930bf668e572d7ce"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---879",
+        "ids": [
+          "followir:3cca9450541a68de349d",
+          "followir:be157fe35898991655b7"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1019",
+        "ids": [
+          "followir:d973e85b4b04173379f1",
+          "followir:fec846ec249e41c506e4"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---363",
+        "ids": [
+          "followir:6384b697bcfc47940b07",
+          "followir:e3af4fe82cdf8f5c395d"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "webtopics_551-600.txt---598",
+        "ids": [
+          "followir:7d41907d07864140c24e",
+          "followir:411dc3fc28fcb42618fc"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---420",
+        "ids": [
+          "followir:fa617774998330cd3f12",
+          "followir:ea1d9e97fa706b429bc1"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---579",
+        "ids": [
+          "followir:47ef70d1c1912bfb1ba7",
+          "followir:0cc6c1813861ae49ea91"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1046",
+        "ids": [
+          "followir:bddf3a3827ded0da36bf",
+          "followir:8680fc07033ef31f2cfc"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R162",
+        "ids": [
+          "followir:5656eb6f032f7ad5cb2a",
+          "followir:7e28cf2e94ea9ad74910"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---342",
+        "ids": [
+          "followir:8e51692d1af7bd57c200",
+          "followir:db1bb14057dbf930162f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---891",
+        "ids": [
+          "followir:f9e7b8cc5abaf21ac538",
+          "followir:bfebf0efe4141868c55c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R164",
+        "ids": [
+          "followir:f2b437a24a3992eef33f",
+          "followir:10663299018a16d7c41b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R150",
+        "ids": [
+          "followir:b093687756f0345bf37f",
+          "followir:e87bbddb13cf92566e44"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1013",
+        "ids": [
+          "followir:cba7e5ce81fb62bfb6fd",
+          "followir:dd105ecfd8423cb04409"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1111",
+        "ids": [
+          "followir:7cecf1c1ac7b1ebbd231",
+          "followir:2c3ce31e1921276bd978"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1044",
+        "ids": [
+          "followir:d7b44ffb68cdbb14b291",
+          "followir:43e3fcb40ed4ad189b00"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---888",
+        "ids": [
+          "followir:c9edaae8962ee51803ae",
+          "followir:f8b087499574220a2d5e"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---925",
+        "ids": [
+          "followir:0aaf138e841213cbabc3",
+          "followir:05a03daa4153f80aefe5"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---916",
+        "ids": [
+          "followir:a577fec13d84ff8294f9",
+          "followir:f93189117c48dbab7355"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---926",
+        "ids": [
+          "followir:c01b3def01ede5fd2678",
+          "followir:66db3137dfd8010c84fd"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N72",
+        "ids": [
+          "followir:257c78cdffdc5a10fc3f",
+          "followir:5ae4ec919e7014b34e7f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1122",
+        "ids": [
+          "followir:9388926393586dcc1ef1",
+          "followir:a3e18d0e7dcf27d4937c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "webtopics_551-600.txt---590",
+        "ids": [
+          "followir:02fddf591da7cbf06a0b",
+          "followir:b7860cd7d359e99cd990"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.expert.topics---EX99",
+        "ids": [
+          "followir:f6d6a00969a675043358",
+          "followir:dbd4a204ba48f2691ae7"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R200",
+        "ids": [
+          "followir:afd681c62361a5e099d0",
+          "followir:378d647deab7005dbf58"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.discussion-search.topics---DS82",
+        "ids": [
+          "followir:717348ef2f9c5c78d9ad",
+          "followir:0d3d39afdeccb79a5bef"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R183",
+        "ids": [
+          "followir:52b5119ab7e92c991ac1",
+          "followir:23fa9488441028be024d"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R171",
+        "ids": [
+          "followir:625129c28341f6f55dc4",
+          "followir:4c6b1750e8806744502b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R155",
+        "ids": [
+          "followir:cf6bbc30d7034fb570f2",
+          "followir:2c17bda71d1d1444cbe3"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R117",
+        "ids": [
+          "followir:9769e127644463d5e902",
+          "followir:3d0f3c90f39008458598"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---596",
+        "ids": [
+          "followir:810ec2048a71f0f6cda5",
+          "followir:87451c38cc3a3883c06c"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---883",
+        "ids": [
+          "followir:c4620eddadd76469fd8f",
+          "followir:be6bb07e6d2970e31e27"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R127",
+        "ids": [
+          "followir:255c0de939278b153f3f",
+          "followir:bbf38e4fd465cc155fd0"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R170",
+        "ids": [
+          "followir:b3b3a23023b98a06a424",
+          "followir:b733ca928aeec379272b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1003",
+        "ids": [
+          "followir:5d15bfc7b878c8b50619",
+          "followir:e3128b17746018111868"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "09.distillation-topics.1101-1150---1119",
+        "ids": [
+          "followir:2302606b0287f26abfbf",
+          "followir:f61cf3bf5cb360cbf36b"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---433",
+        "ids": [
+          "followir:15daade1be0e91d2da36",
+          "followir:fa902788b2e4e4a707cb"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1029",
+        "ids": [
+          "followir:d5bdff25465612c8dbfa",
+          "followir:44c6babe2e2aa36d2e84"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---563",
+        "ids": [
+          "followir:06804e5b4e06df139bc9",
+          "followir:feef5fa7f4ae7981db35"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.expert.topics---EX65",
+        "ids": [
+          "followir:4b0eef419eb73ca38e15",
+          "followir:a980849434e61a1abf61"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---949",
+        "ids": [
+          "followir:b8c69905043460c4e3f5",
+          "followir:a2e9bad378cd5e4850d1"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N52",
+        "ids": [
+          "followir:ac932c39bf1f4bfbda97",
+          "followir:4e7d57c83b0801ab549e"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---851",
+        "ids": [
+          "followir:57e0fddf44ff0fcc1d56",
+          "followir:02e731f577467f0e0faf"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty04.topics.txt---N63",
+        "ids": [
+          "followir:4b4ec5bd01d898524ea7",
+          "followir:1461d12c0af8a4e629d2"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.expert.topics---EX103",
+        "ids": [
+          "followir:47c89dcbc8f655142055",
+          "followir:174dde1f8f26509bfead"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R166",
+        "ids": [
+          "followir:64c8c88bc360f9f53b54",
+          "followir:203d55792de8c528cb4f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "09.distillation-topics.1101-1150---1130",
+        "ids": [
+          "followir:0477f1591d24e1f86c18",
+          "followir:20c2fad4799bb7591507"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---560",
+        "ids": [
+          "followir:ecc2c6d2f565e21ec970",
+          "followir:45e511613a486efde85a"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R131",
+        "ids": [
+          "followir:a6b8d5b58cbfba7e0548",
+          "followir:69a67f921405605d6408"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty_topics.txt---358",
+        "ids": [
+          "followir:b2385c86976860c08f36",
+          "followir:b8dcde7764d9dbb365fb"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N100",
+        "ids": [
+          "followir:360c33769be5de4514e4",
+          "followir:7a7f950c2e9f6bfa2481"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---593",
+        "ids": [
+          "followir:e387b0e59139e8f2b598",
+          "followir:a7a9cb4b78fac39022e3"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.expert.topics---EX64",
+        "ids": [
+          "followir:53084f265b5c7425a24c",
+          "followir:3f0a1289ec5ce9e65ab8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty04.topics.txt---N56",
+        "ids": [
+          "followir:52605bfa27c60aa7f26e",
+          "followir:8c8cf8542e51c8c8d596"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.discussion-search.topics---DS96",
+        "ids": [
+          "followir:80a00cd461b6dbe7fc87",
+          "followir:1e74e153260cb5507d63"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty_topics.txt---409",
+        "ids": [
+          "followir:9284794764dedfaa2767",
+          "followir:b080eb04f68045be94a8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "webtopics_551-600.txt---595",
+        "ids": [
+          "followir:e87e51fbe1a0f43a17e1",
+          "followir:9b3f141d3f549e322005"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R158",
+        "ids": [
+          "followir:85d02c2b30916a927944",
+          "followir:ddfe39ade4ef77d154ff"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "novelty_topics.txt---416",
+        "ids": [
+          "followir:ee4180645a6e3119bf89",
+          "followir:9e446b607eb4e2acb4f3"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.discussion-search.topics---DS87",
+        "ids": [
+          "followir:52c41bdc3d49fac6c261",
+          "followir:0339d6db8a8be0035f97"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1043",
+        "ids": [
+          "followir:1e7688cc29a3f680cfc5",
+          "followir:f3c2da85793df4117091"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "06-08.all-blog-topics---1031",
+        "ids": [
+          "followir:ecbbb6240e9712fc5cce",
+          "followir:f6e0bb52e88f762ed676"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---432",
+        "ids": [
+          "followir:2cd0cfe58a1011a0615e",
+          "followir:a574d34690000f395780"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "novelty_topics.txt---317",
+        "ids": [
+          "followir:8c5d966993053cfa5495",
+          "followir:d27b87ad40cc221bd9bd"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "webtopics_551-600.txt---554",
+        "ids": [
+          "followir:1688058974c5a201e22b",
+          "followir:020fb325ae026d21afd8"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "T11filter_T2002-filt-topics.txt---R169",
+        "ids": [
+          "followir:b674ad1ebe76b266c936",
+          "followir:c9fbd02afd32cc3089e5"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---1024",
+        "ids": [
+          "followir:c61831717f1056312a9d",
+          "followir:a27844c7edf3e9b4bc9f"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ent06.discussion-search.topics---DS97",
+        "ids": [
+          "followir:05944d9ef3c05ec44cfe",
+          "followir:b5fed281ed210e2957a2"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "06-08.all-blog-topics---876",
+        "ids": [
+          "followir:915fac172ecdb6f1d700",
+          "followir:d6f6297886ca491d5054"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "case": "ent06.discussion-search.topics---DS99",
+        "ids": [
+          "followir:b5e307d7244e78ea5ef4",
+          "followir:7f8f8e8b3ecf49f36655"
+        ],
+        "family": "FollowIR",
+        "positives": [
+          true,
+          false
+        ],
+        "grades": [
+          1.0,
+          0.0
+        ],
+        "weights": [
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  ]
+}

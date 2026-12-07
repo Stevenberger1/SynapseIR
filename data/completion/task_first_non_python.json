@@ -1,0 +1,79 @@
+{
+  "status": "Source and execution checks. Outside every measured training and evaluation split pending review.",
+  "cases": [
+    {
+      "id": "git-mirror-push-urls",
+      "family": "git-remotes",
+      "runtime": "git version 2.45.0.windows.1",
+      "inspiration": "https://stackoverflow.com/questions/849308/how-can-i-pull-push-from-multiple-remote-locations",
+      "turns": [
+        "Maya: Keep the integration repository as the sole default fetch source for our release remote.",
+        "Dev: Push one branch to both release replicas with the same command.",
+        "Jo: The integration repository must receive no push."
+      ],
+      "candidates": [
+        {
+          "url": "https://git-scm.com/docs/git-fetch/2.45.0#_named_remote_in_configuration_file",
+          "section": "Named remote in configuration file",
+          "observation": "Push URLs override the ordinary URL for pushing and can include both replicas. All three behaviors passed on local repositories."
+        },
+        {
+          "url": "https://git-scm.com/docs/git-config/2.45.0",
+          "section": "remote.<name>.url and remote.<name>.pushurl",
+          "observation": "Defines the settings without the explicit destination rules present in the fetch reference."
+        },
+        {
+          "url": "https://git-scm.com/docs/git-remote/2.45.0",
+          "section": "set-url",
+          "observation": "Explains the options and advises separate remote names when fetch and push repositories diverge. Separate names would change the requested workflow."
+        }
+      ]
+    },
+    {
+      "id": "sqlite-load-before-parent",
+      "family": "sqlite-foreign-keys",
+      "runtime": "3.45.1",
+      "inspiration": "https://stackoverflow.com/questions/67912070/modify-a-row-that-is-under-a-foreign-key-constraint",
+      "turns": [
+        "Dev: Our import may see a child record before its parent in the same explicit transaction.",
+        "Maya: When the transaction reaches commit, the database has to reject any remaining orphan.",
+        "Jo: Keep the normal immediate checks on other foreign keys."
+      ],
+      "candidates": [
+        {
+          "url": "https://www.sqlite.org/foreignkeys.html#fk_deferred",
+          "section": "4.2 Deferred Foreign Key Constraints",
+          "observation": "Deferral can be declared per foreign key. Executed insert, rejected commit, and fixed commit."
+        },
+        {
+          "url": "https://www.sqlite.org/pragma.html#pragma_defer_foreign_keys",
+          "section": "defer_foreign_keys",
+          "observation": "Enabling this transaction pragma defers all foreign keys, conflicting with the last requirement."
+        }
+      ]
+    },
+    {
+      "id": "postgres-transaction-lock-budget",
+      "family": "postgres-session-settings",
+      "runtime": "PostgreSQL 16 documentation",
+      "inspiration": "https://stackoverflow.com/questions/75016015/set-local-can-only-be-used-in-transaction-blocks-warning-in-postgresql",
+      "turns": [
+        "Jo: Abort our migration if it waits more than two seconds trying to acquire any lock.",
+        "Dev: Let work proceed longer once it has a lock.",
+        "Maya: Restore the ordinary setting before the pooled connection is reused."
+      ],
+      "candidates": [
+        {
+          "url": "https://www.postgresql.org/docs/16/sql-set.html",
+          "section": "Description",
+          "observation": "Defines transaction-local scope and restoration, leaving the lock-only semantics to the setting reference."
+        },
+        {
+          "url": "https://www.postgresql.org/docs/16/runtime-config-client.html#GUC-LOCK-TIMEOUT",
+          "section": "lock_timeout",
+          "observation": "Defines time per lock acquisition. The header and scope evidence lives in SQL SET, so the two distinct pages should be reviewed jointly before assigning a single-document positive."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "quest": {
+    "train": 1307,
+    "source": "https://huggingface.co/datasets/cmalaviya/quest/resolve/fc7ca40ba290bf9a9bd346d95f988795054acdfe/train.jsonl",
+    "sha256": "45143cc66b378426eef60f7f22765f4d21c10cd9ccd13f6adac6447f06fdbdca",
+    "release_license_metadata": "Apache-2.0",
+    "domains": {
+      "films": 332,
+      "plants": 312,
+      "animals": 311,
+      "books": 352
+    },
+    "condition_templates": {
+      "_ or _": 200,
+      "_ or _ or _": 189,
+      "_ that are also both _ and _": 200,
+      "_": 162,
+      "_ that are also _": 200,
+      "_ that are also _ but not _": 192,
+      "_ that are not _": 164
+    },
+    "local_document_overlap": 1,
+    "overlap_with_partial_evidence_annotation": 1,
+    "decision": "Retain the official train query and judgment split locally. No full Wikipedia dump or training reuse this run."
+  },
+  "multiconir": {
+    "revision": "8091a3be52f21b61ea61b0185875baffa0da7246",
+    "source": "https://huggingface.co/datasets/Lux1997/MultiConIR_v2",
+    "release_license_metadata": null,
+    "repository_license": "Apache-2.0",
+    "decision": "Published package has query, corpus and qrel files per domain but no separate training partition. Reserve it as a benchmark. Respect source terms by domain."
+  },
+  "freshstack": {
+    "source": "https://huggingface.co/datasets/freshstack/queries-oct-2024",
+    "license": "CC BY-SA 4.0",
+    "decision": "The five subject areas in this release are test splits."
+  },
+  "contextual_ai": {
+    "source": "https://huggingface.co/datasets/ContextualAI/source-based-instructions",
+    "license": "CC BY-NC-SA 4.0",
+    "decision": "Source-level compliance is relevant but this release is designed for evaluation and does not supply technical conjunctive ground truth."
+  },
+  "comparison_scope": "Lexical overlap and length are descriptive; sources differ in topical domain, documents per group, and label design.",
+  "technical_profile": {
+    "groups": 100,
+    "distinct_passages": 180,
+    "median_query_tokens": 31.5,
+    "median_positive_minus_hard_negative_lexical_overlap": -0.003879360936777203,
+    "groups_where_negative_has_equal_or_higher_overlap": 63
+  },
+  "followir_profile": {
+    "groups": 150,
+    "distinct_passages": 300,
+    "median_query_tokens": 49.5,
+    "median_positive_minus_hard_negative_lexical_overlap": 0.02807955030288737,
+    "groups_where_negative_has_equal_or_higher_overlap": 43
+  }
+}

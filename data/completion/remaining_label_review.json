@@ -1,0 +1,205 @@
+{
+  "status": "Independent human judgments pending.",
+  "batches": [
+    [
+      {
+        "document": "pg-binary-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Offer an approximate Hamming index over bit signatures.",
+        "affected_cases": [
+          "4d0e402897e0",
+          "544828082ab1",
+          "54641901d2db",
+          "5e2db1c30395"
+        ],
+        "representative_conversation": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nMaya: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-binary-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Offer an approximate Jaccard index over bit signatures.",
+        "affected_cases": [
+          "544828082ab1",
+          "5e2db1c30395"
+        ],
+        "representative_conversation": "Maya: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: For my part, this is essential. Offer an approximate Jaccard index over bit signatures.\nDana: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-binary-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Recommend building a usable approximate index before loading rows.",
+        "affected_cases": [
+          "4d0e402897e0",
+          "5e2db1c30395"
+        ],
+        "representative_conversation": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nMaya: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-half-precision-indexing",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Document faster approximate-index builds than HNSW.",
+        "affected_cases": [
+          "805dc1193595",
+          "d92feede4dd8"
+        ],
+        "representative_conversation": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nLior: Please include this. Offer an approximate Hamming index over bit signatures.\nDana: For my part, this is essential. Document faster approximate-index builds than HNSW.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "LogisticRegression",
+        "source": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/linear_model/_logistic.py#L829",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": [
+          "3ac13260a494"
+        ],
+        "representative_conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "review_focus": "Check solver and multiclass scope for worker parallelism before assigning a verdict."
+      },
+      {
+        "document": "cpython-subprocess-apis:check_call",
+        "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "requirement": "Supply the child's standard input directly with the call.",
+        "affected_cases": [
+          "cpython-subprocess-apis:python_timeout+python_stdin+python_failure"
+        ],
+        "representative_conversation": "Lior: We need a Python API to run a local tool and wait for completion.\nMaya: For my part, this is essential. Supply the child's standard input directly with the call.\nDana: Please include this. Set a time limit for waiting for the process.\nAmir: We need this capability. Raise a CalledProcessError on a nonzero exit.",
+        "review_focus": "Decide whether assigning a file handle counts or the requirement demands passing input bytes directly."
+      },
+      {
+        "document": "numpy-array-ordering:lexsort",
+        "source": "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "requirement": "Specify the precedence of named fields in a structured array.",
+        "affected_cases": [
+          "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices"
+        ],
+        "representative_conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nNoa: Please include this. Return indices for use when accessing associated arrays.\nMaya: For my part, this is essential. Choose the array axis to order.",
+        "review_focus": "Check whether selecting named arrays before sorting is permitted or the call must accept field names directly."
+      },
+      {
+        "document": "pg-binary-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Provide approximate indexing for half-precision vectors.",
+        "affected_cases": [
+          "544828082ab1"
+        ],
+        "representative_conversation": "Maya: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: For my part, this is essential. Offer an approximate Jaccard index over bit signatures.\nDana: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-binary-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Document faster approximate-index builds than HNSW.",
+        "affected_cases": [
+          "54641901d2db"
+        ],
+        "representative_conversation": "Amir: We are choosing how to index embeddings in pgvector.\nNoa: For my part, this is essential. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Document faster approximate-index builds than HNSW.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-half-precision-indexing",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Offer an approximate Hamming index over bit signatures.",
+        "affected_cases": [
+          "805dc1193595"
+        ],
+        "representative_conversation": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nLior: Please include this. Offer an approximate Hamming index over bit signatures.\nDana: For my part, this is essential. Document faster approximate-index builds than HNSW.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      }
+    ],
+    [
+      {
+        "document": "pg-half-precision-indexing",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Offer an approximate Jaccard index over bit signatures.",
+        "affected_cases": [
+          "1d7db809e4bb"
+        ],
+        "representative_conversation": "Dana: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide approximate indexing for half-precision vectors.\nMaya: Please include this. Offer an approximate Jaccard index over bit signatures.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-half-precision-indexing",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Recommend building a usable approximate index before loading rows.",
+        "affected_cases": [
+          "7d2ccbe0eb9e"
+        ],
+        "representative_conversation": "Lior: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: Please include this. Recommend building a usable approximate index before loading rows.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-hnsw",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+        "requirement": "Provide a limited nearest-neighbor query over floating-point vectors.",
+        "affected_cases": [
+          "0cf1b95cb855"
+        ],
+        "representative_conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-hnsw",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": [
+          "0cf1b95cb855"
+        ],
+        "representative_conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-indexing-subvectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#indexing-subvectors",
+        "requirement": "Automatically continue approximate index scanning for additional filtered hits.",
+        "affected_cases": [
+          "cd1533bd32a4"
+        ],
+        "representative_conversation": "Amir: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: We need this capability. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: We need this capability. Automatically continue approximate index scanning for additional filtered hits.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-indexing-subvectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#indexing-subvectors",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": [
+          "0cf1b95cb855"
+        ],
+        "representative_conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-querying",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#querying",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": [
+          "0cf1b95cb855"
+        ],
+        "representative_conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-sparse-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors",
+        "requirement": "Automatically continue approximate index scanning for additional filtered hits.",
+        "affected_cases": [
+          "cd1533bd32a4"
+        ],
+        "representative_conversation": "Amir: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: We need this capability. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: We need this capability. Automatically continue approximate index scanning for additional filtered hits.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      },
+      {
+        "document": "pg-sparse-vectors",
+        "source": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": [
+          "0cf1b95cb855"
+        ],
+        "representative_conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "review_focus": "Distinguish evidence in the candidate's named README section from capabilities covered elsewhere on the page."
+      }
+    ]
+  ]
+}

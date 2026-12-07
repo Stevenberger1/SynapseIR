@@ -1,0 +1,482 @@
+{
+  "status": "Independent human review pending.",
+  "batches": [
+    [
+      {
+        "case": "02ddfcfaf92e",
+        "conversation": "Noa: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nDana: Please include this. Automatically start a pod when an eligible node joins.\nMaya: We need this capability. Run one pod on each eligible node.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/architecture/nodes",
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet"
+        ]
+      },
+      {
+        "case": "3b099f1558b9",
+        "conversation": "Maya: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Roll out workload updates gradually.\nNoa: Please include this. Run one pod on each eligible node.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+          "https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro"
+        ]
+      },
+      {
+        "case": "volatile-host-file",
+        "conversation": "Lee: Use one Docker mount type for this directory. It has to be memory-backed and disappear on container stop.\nDana: It must also persist writes into this existing host directory across stops. We cannot add a second mount.",
+        "source_urls": [
+          "https://docs.docker.com/storage",
+          "https://docs.docker.com/storage/volumes",
+          "https://kubernetes.io/docs/concepts/storage/volumes"
+        ]
+      },
+      {
+        "case": "1fc67b6609c0",
+        "conversation": "Dana: We need to host database replicas as a Kubernetes workload.\nNoa: We need this capability. Deploy and scale replicas in a defined order.\nMaya: Please include this. Keep persistent storage attached to each replica across replacement.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers"
+        ]
+      },
+      {
+        "case": "2ee01b37e287",
+        "conversation": "Dana: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Run one pod on each eligible node.\nAmir: For my part, this is essential. Clean up the pod when its node leaves the cluster.\nLior: We need this capability. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet"
+        ]
+      },
+      {
+        "case": "876082430e81",
+        "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nNoa: We need this capability. Roll out workload updates gradually.\nAmir: For my part, this is essential. Return the workload to a specified earlier revision.\nDana: We need this capability. Configure the maximum number of extra pods allowed during updates.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      },
+      {
+        "case": "e3254ef43c87",
+        "conversation": "Noa: We need to host database replicas as a Kubernetes workload.\nAmir: Please include this. Keep persistent storage attached to each replica across replacement.\nLior: Please include this. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers"
+        ]
+      },
+      {
+        "case": "e57463bf206b",
+        "conversation": "Dana: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nMaya: Please include this. Configure the maximum number of extra pods allowed during updates.\nNoa: Please include this. Return the workload to a specified earlier revision.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.",
+        "source_urls": [
+          "https://kubernetes.io/docs/reference/labels-annotations-taints",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "e986c498d587",
+        "conversation": "Noa: We need to host database replicas as a Kubernetes workload.\nDana: We need this capability. Roll out workload updates gradually.\nAmir: Please include this. Deploy and scale replicas in a defined order.",
+        "source_urls": [
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+        ]
+      },
+      {
+        "case": "f589eae8a7ff",
+        "conversation": "Lior: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nMaya: We need this capability. Configure the maximum number of extra pods allowed during updates.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.",
+        "source_urls": [
+          "https://kubernetes.io/docs/reference/labels-annotations-taints",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      },
+      {
+        "case": "host-files",
+        "conversation": "Maya: I already have the fixture files in a specific host directory. The container reads them for a test.\nJo: Mount that exact directory inside the container.\nDana: Prevent writes back to my host checkout.",
+        "source_urls": [
+          "https://docs.docker.com/storage/volumes",
+          "https://kubernetes.io/docs/concepts/storage/volumes"
+        ]
+      },
+      {
+        "case": "python-cache",
+        "conversation": "Maya: The helper is called repeatedly with the same hashable inputs. We cannot keep every old result forever.\nJo: Cache recent results with a configurable capacity.\nDana: Provide a way to clear the cached entries after a refresh.",
+        "source_urls": [
+          "https://docs.python.org/3/library/collections.html",
+          "https://docs.python.org/3/whatsnew/3.2.html"
+        ]
+      },
+      {
+        "case": "python-dataclass",
+        "conversation": "Maya: Each data record should start with a new empty collection. We also want to restrict assignment to its fields.\nJo: Use a separate factory per instance for the collection.\nDana: Ask the data class decorator to reject field reassignment.",
+        "source_urls": [
+          "https://docs.python.org/3/tutorial/classes.html",
+          "https://docs.python.org/3/whatsnew/3.7.html"
+        ]
+      },
+      {
+        "case": "redis-opposed-expiry",
+        "conversation": "Dana: Update the Redis key only if the new TTL is strictly longer than its current TTL.\nJo: The very same successful update must only set a strictly shorter TTL. No intermediate change.",
+        "source_urls": [
+          "https://redis.io/docs/latest/commands/expire",
+          "https://redis.io/docs/latest/commands/pexpire"
+        ]
+      },
+      {
+        "case": "reusable-workflow",
+        "conversation": "Maya: We have the same multi-job build in different repositories. A shared step is too small.\nJo: Move the jobs into a workflow another workflow can call.\nDana: Make the release target a declared input that the caller supplies.",
+        "source_urls": [
+          "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions",
+          "https://docs.github.com/en/actions/using-workflows/reusing-workflows"
+        ]
+      },
+      {
+        "case": "within-ml-08",
+        "conversation": "Maya: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: We need this capability. Predict discrete labels with a classifier.\nLior: Please include this. Specify the widths of the hidden layers.",
+        "source_urls": [
+          "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+          "https://scikit-learn.org/stable/_sources/related_projects.rst.txt"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "workflow-runner",
+        "conversation": "Maya: The render job needs our own build machine and must select the one with appropriate hardware.\nJo: Use a workflow job to select a self-hosted runner.\nDana: Filter that runner by its assigned labels.",
+        "source_urls": [
+          "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/using-self-hosted-runners-in-a-workflow",
+          "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions"
+        ]
+      },
+      {
+        "case": "10c21c4b1277",
+        "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      },
+      {
+        "case": "13ce6b6f61e7",
+        "conversation": "Noa: We need to host database replicas as a Kubernetes workload.\nLior: For my part, this is essential. Keep persistent storage attached to each replica across replacement.\nDana: We need this capability. Deploy and scale replicas in a defined order.\nAmir: We need this capability. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers"
+        ]
+      },
+      {
+        "case": "14aff233cfdc",
+        "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: For my part, this is essential. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.\nNoa: Please include this. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+        ]
+      },
+      {
+        "case": "189ceed87dc8",
+        "conversation": "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Automatically start a pod when an eligible node joins.\nDana: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: We need this capability. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset"
+        ]
+      },
+      {
+        "case": "3727e82ee113",
+        "conversation": "Lior: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nNoa: For my part, this is essential. Keep a specified number of interchangeable service pods running.\nAmir: Please include this. Return the workload to a specified earlier revision.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads"
+        ]
+      },
+      {
+        "case": "3dc99afdd2ed",
+        "conversation": "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      },
+      {
+        "case": "416d8df08aa6",
+        "conversation": "Dana: We need Kubernetes to run a bounded data export workload.\nAmir: We need this capability. Stop when the requested number of pods succeed.\nNoa: We need this capability. Run multiple batch pods concurrently.\nLior: Please include this. Retry pod execution after a failure until the target is met.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/job"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "43f0b210b689",
+        "conversation": "Noa: We need Kubernetes to run a daily billing report.\nLior: For my part, this is essential. Start the task on a recurring schedule.\nDana: For my part, this is essential. Skip a scheduled invocation while the last run is active.",
+        "source_urls": [
+          "https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs"
+        ]
+      },
+      {
+        "case": "50c15f7ef7b4",
+        "conversation": "Dana: We need Kubernetes to run a daily billing report.\nNoa: For my part, this is essential. Start the task on a recurring schedule.\nAmir: We need this capability. Configure the time zone used to interpret the schedule.\nMaya: For my part, this is essential. Skip a scheduled invocation while the last run is active.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs"
+        ]
+      },
+      {
+        "case": "58e3dd338c3e",
+        "conversation": "Noa: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: We need this capability. Automatically start a pod when an eligible node joins.\nMaya: We need this capability. Clean up the pod when its node leaves the cluster.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset"
+        ]
+      },
+      {
+        "case": "6c2f94ef318c",
+        "conversation": "Noa: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nLior: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: Please include this. Automatically start a pod when an eligible node joins.\nAmir: We need this capability. Run one pod on each eligible node.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset"
+        ]
+      },
+      {
+        "case": "735aa30b1ad5",
+        "conversation": "Lior: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nMaya: We need this capability. Clean up the pod when its node leaves the cluster.\nAmir: We need this capability. Run one pod on each eligible node.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset"
+        ]
+      },
+      {
+        "case": "90c9e47d54ee",
+        "conversation": "Noa: We need Kubernetes to run a daily billing report.\nMaya: For my part, this is essential. Configure the time zone used to interpret the schedule.\nLior: For my part, this is essential. Skip a scheduled invocation while the last run is active.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs"
+        ]
+      },
+      {
+        "case": "9373db3c3ccb",
+        "conversation": "Maya: We need Kubernetes to run a bounded data export workload.\nAmir: Please include this. Retry pod execution after a failure until the target is met.\nLior: Please include this. Stop when the requested number of pods succeed.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/job"
+        ]
+      },
+      {
+        "case": "9e1352403a24",
+        "conversation": "Amir: We need Kubernetes to run a bounded data export workload.\nLior: For my part, this is essential. Run multiple batch pods concurrently.\nNoa: We need this capability. Stop when the requested number of pods succeed.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/job"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "a1e47d2d63d0",
+        "conversation": "Amir: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: Please include this. Roll out workload updates gradually.\nLior: We need this capability. Return the workload to a specified earlier revision.\nNoa: Please include this. Keep a specified number of interchangeable service pods running.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/deployment"
+        ]
+      },
+      {
+        "case": "a334aa0770fd",
+        "conversation": "Amir: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nNoa: We need this capability. Clean up the pod when its node leaves the cluster.\nMaya: For my part, this is essential. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset"
+        ]
+      },
+      {
+        "case": "b3eb1e6b80b9",
+        "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+        ]
+      },
+      {
+        "case": "bf7f8b900181",
+        "conversation": "Noa: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nMaya: For my part, this is essential. Automatically start a pod when an eligible node joins.\nLior: We need this capability. Run one pod on each eligible node.\nDana: Please include this. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet"
+        ]
+      },
+      {
+        "case": "bit-read",
+        "conversation": "Maya: We packed small numeric counters into a Redis string, so reading the whole object is wasteful.\nJo: Extract a fixed-width integer from a bit offset.\nDana: Use the read-only form because the read runs against a replica.",
+        "source_urls": [
+          "https://redis.io/docs/latest/commands/redis-8-2-commands"
+        ]
+      },
+      {
+        "case": "debug-target",
+        "conversation": "Maya: The release image is fine. I only need to reproduce a failure during the intermediate build.\nJo: Let me build up to a named intermediate stage.\nDana: Leave the later production stage out of this local build.",
+        "source_urls": [
+          "https://docs.docker.com/reference/cli/docker/buildx/build"
+        ]
+      },
+      {
+        "case": "dispatch-parameters",
+        "conversation": "Maya: We previously wanted a scheduled validation. Now operations need to start it explicitly from GitHub.\nJo: Enable the manual workflow event.\nDana: Let the operator provide a parameter when launching the run.",
+        "source_urls": [
+          "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows"
+        ]
+      },
+      {
+        "case": "e5c76e70f1b7",
+        "conversation": "Dana: We need to deliver a node-local monitoring agent across our Kubernetes cluster.\nAmir: For my part, this is essential. Automatically start a pod when an eligible node joins.\nMaya: We need this capability. Roll out workload updates gradually.",
+        "source_urls": [
+          "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "ea3102ad1add",
+        "conversation": "Lior: We need Kubernetes to run a daily billing report.\nDana: We need this capability. Configure the time zone used to interpret the schedule.\nAmir: Please include this. Start the task on a recurring schedule.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs"
+        ]
+      },
+      {
+        "case": "filtered-context",
+        "conversation": "Maya: I said we could move generated fixtures out of the repository. Keep them where they are.\nJo: Exclude the fixture directory when transmitting the build context.\nDana: Keep that exclusion under version control next to the build definition.",
+        "source_urls": [
+          "https://docs.docker.com/reference/cli/docker/image/build"
+        ]
+      },
+      {
+        "case": "go-tx-atomic-partial",
+        "conversation": "Dana: Both writes must belong to one database transaction and roll back together on any error.\nLee: On an error in the second write the first must still be committed in that very same transaction. No second transaction or savepoint.",
+        "source_urls": [
+          "https://go.dev/doc/database/execute-transactions"
+        ]
+      },
+      {
+        "case": "pop-count",
+        "conversation": "Maya: The last script copied elements but left them in the work queue. Now the consumer must remove them.\nJo: Remove entries starting from the head of a Redis list.\nDana: Allow a count so a single invocation can return several removed entries.",
+        "source_urls": [
+          "https://redis.io/docs/latest/commands/rpop"
+        ]
+      },
+      {
+        "case": "python-argparse",
+        "conversation": "Maya: The command line tool now has an import mode and a report mode, each with its own flags.\nJo: Give each mode a separate argument parser.\nDana: Make the user select a mode explicitly.",
+        "source_urls": [
+          "https://docs.python.org/3/library/optparse.html"
+        ]
+      },
+      {
+        "case": "read-slice",
+        "conversation": "Maya: The Redis list stores events in order and I need the tail for a report.\nJo: Allow negative indexes relative to the end of the list.\nDana: Use an inclusive end index while reading without removing items.",
+        "source_urls": [
+          "https://redis.io/docs/latest/develop/data-types/lists"
+        ]
+      },
+      {
+        "case": "remote-context",
+        "conversation": "Maya: Our Dockerfile depends on files in a repo that the builder has not cloned.\nJo: Use a remote Git source as the build context.\nDana: Make the repository files available to COPY during the build.",
+        "source_urls": [
+          "https://docs.docker.com/reference/dockerfile"
+        ]
+      },
+      {
+        "case": "repeat-parameterized",
+        "conversation": "Maya: The same statement gets used with many account IDs in a loop.\nJo: Prepare it once and reuse it with bound parameters.\nDana: Give us the cleanup call for the prepared statement.",
+        "source_urls": [
+          "https://www.sqlite.org/cintro.html"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "rows-errors",
+        "conversation": "Maya: The query returns many records and we stream them into a small buffer.\nJo: Close the rows resource when the function finishes.\nDana: Check for an error from iteration even after the loop ends.",
+        "source_urls": [
+          "https://go.dev/doc/tutorial/database-access"
+        ]
+      },
+      {
+        "case": "sqlite-fk",
+        "conversation": "Maya: The imported schema has references but our test inserts unexpected orphan rows.\nJo: Enable foreign key enforcement for each fresh connection.\nDana: Check it using SQLite's own pragma.",
+        "source_urls": [
+          "https://www.sqlite.org/pragma.html"
+        ]
+      },
+      {
+        "case": "sqlite-partial",
+        "conversation": "Maya: Old records should have no effect on uniqueness for names in current records.\nJo: Build the index over only rows that meet a predicate.\nDana: Enforce uniqueness among the indexed rows.",
+        "source_urls": [
+          "https://www.sqlite.org/lang_createindex.html"
+        ]
+      },
+      {
+        "case": "sqlite-upsert",
+        "conversation": "Maya: A record may already exist when we import its latest score.\nJo: Update the existing row in the same insert statement on a uniqueness conflict.\nDana: Use the rejected candidate row's score as the replacement value.",
+        "source_urls": [
+          "https://www.sqlite.org/session/sqlite3changeset_apply.html"
+        ]
+      },
+      {
+        "case": "sqlite-windows",
+        "conversation": "Maya: The export lists all observations and we need a sequence number per sensor.\nJo: Avoid collapsing the lines into grouped results.\nDana: Restart the row numbering within each sensor partition.",
+        "source_urls": [
+          "https://redis.io/docs/latest/develop/data-types/timeseries"
+        ]
+      },
+      {
+        "case": "traffic-backends",
+        "conversation": "Maya: The controller watches service backend addresses, and a service can have more than one address family.\nJo: Watch the Kubernetes object that groups backend endpoints.\nDana: Use its address type to distinguish IP address families.",
+        "source_urls": [
+          "https://kubernetes.io/docs/reference/kubernetes-api/service-resources/endpoint-slice-v1"
+        ]
+      },
+      {
+        "case": "ttl-write",
+        "conversation": "Maya: The initial TTL was too short. We need to change the server-side expiry.\nJo: Set a relative expiration in milliseconds.\nDana: Only extend the existing expiry when the new time is greater.",
+        "source_urls": [
+          "https://redis.io/docs/latest/commands/expire"
+        ]
+      },
+      {
+        "case": "tx-rollback",
+        "conversation": "Maya: We debit an inventory count and insert an order. I don't want either half committed alone.\nJo: Run both statements using the same transaction handle.\nDana: Roll it back on errors and commit only after both statements succeed.",
+        "source_urls": [
+          "https://www.sqlite.org/lang_transaction.html"
+        ]
+      }
+    ],
+    [
+      {
+        "case": "unready-eviction",
+        "conversation": "Maya: The drain waits on pods that are already unhealthy. We still have an availability policy for healthy pods.\nJo: Configure the budget to evict unhealthy pods during maintenance.\nDana: Keep the availability budget for ordinary voluntary disruptions.",
+        "source_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/pods/disruptions"
+        ]
+      },
+      {
+        "case": "volatile-scratch",
+        "conversation": "Maya: An intermediate file holds a derived report. The report can be regenerated.\nJo: Mount the writable working directory in host memory.\nDana: Drop the files when the container stops.",
+        "source_urls": [
+          "https://docs.docker.com/storage"
+        ]
+      },
+      {
+        "case": "wal-readers",
+        "conversation": "Maya: Our desktop tool performs updates while another window reads the same database.\nJo: Use a mode that lets readers and a writer proceed concurrently.\nDana: Explain when the accumulated log gets checkpointed.",
+        "source_urls": [
+          "https://www.sqlite.org/pragma.html"
+        ]
+      },
+      {
+        "case": "within-ml-05",
+        "conversation": "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nDana: For my part, this is essential. Support missing feature values natively.\nMaya: We need this capability. Permit user-specified weights for classes.",
+        "source_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+        ]
+      },
+      {
+        "case": "within-ml-10",
+        "conversation": "Amir: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nMaya: We need this capability. Predict discrete labels with a classifier.\nNoa: Please include this. Specify the widths of the hidden layers.\nLior: Please include this. Reuse the previous fitted solution in a subsequent fit.",
+        "source_urls": [
+          "https://scikit-learn.org/stable/_sources/getting_started.rst.txt"
+        ]
+      },
+      {
+        "case": "within-ml-11",
+        "conversation": "Maya: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: Please include this. Stop training early based on held-out validation performance.\nDana: For my part, this is essential. Predict discrete labels with a classifier.\nLior: We need this capability. Reuse the previous fitted solution in a subsequent fit.",
+        "source_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+        ]
+      },
+      {
+        "case": "within-ml-12",
+        "conversation": "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: Please include this. Stop training early based on held-out validation performance.\nAmir: We need this capability. Predict discrete labels with a classifier.\nMaya: Please include this. Allow setting a random seed for repeatable training.",
+        "source_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "technical_open": {
+    "unit": "Conversation and one candidate source URL",
+    "labels": ["fully_satisfies", "verified_partial", "incompatible", "insufficient_evidence", "ambiguous_scope"],
+    "instructions": [
+      "Record the technology, version and configuration needed by the conversation.",
+      "Assess each requirement against the pinned source before assigning joint satisfaction.",
+      "Record evidence spans or sections, including for a valid alternative source.",
+      "Use insufficient evidence if the source leaves a capability unspecified.",
+      "Use ambiguous scope when multiple technologies or interpretations remain compatible with the dialogue.",
+      "Use incompatibility only when a stated or executed restriction conflicts with the target requirement."
+    ]
+  },
+  "pro_cis": {
+    "unit": "Conversation and Wikipedia article title",
+    "instructions": [
+      "Record ordinary topic relevance separately from satisfaction of every participating speaker's requirement.",
+      "Check whether any single article satisfies all requirements jointly.",
+      "Where speakers disagree, state whether the request changed or remains jointly impossible."
+    ]
+  },
+  "protocol": "Use two independent reviewers and adjudicate disagreements before treating these judgments as final. Model positions and original expected URLs are withheld in the blind packets.",
+  "open_return_format": "Save a judgments array in data/completion/open_human_adjudications.json. Each object has case, source_url, label, reviewers (two distinct names or review IDs), adjudicator, and evidence. Run scripts.summarize_completion to report those judgments separately from source-only spot checks.",
+  "pro_cis_return_format": "For each case and article URL, return both ordinary relevance and joint satisfaction with evidence. Record a version identifier for the reviewed article, both reviewer IDs, the adjudicator and any remaining ambiguity."
+}

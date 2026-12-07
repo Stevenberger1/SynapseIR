@@ -1,0 +1,261 @@
+{
+  "variant": "artificial",
+  "planned_slots": [
+    {
+      "case": "learning-api:graph-serialization:encoding+nodetype+data",
+      "source_document": "learning-api:networkx.readwrite::read_edgelist",
+      "substituted_negative": "learning-api:networkx.readwrite::write_edgelist",
+      "changed_option": "encoding",
+      "original_signature": "read_edgelist(path, comments='#', delimiter=None, create_using=None, nodetype=None, data=True, edgetype=None, encoding='utf-8', *, backend=None, **backend_kwargs)",
+      "modified_signature": "read_edgelist(path, comments='#', delimiter=None, create_using=None, nodetype=None, data=True, edgetype=None, internal_encoding='utf-8', *, backend=None, **backend_kwargs)"
+    },
+    {
+      "case": "learning-api:hierarchical-clustering:method+depth",
+      "source_document": "learning-api:scipy.cluster.hierarchy::fclusterdata",
+      "substituted_negative": "learning-api:scipy.cluster.hierarchy::fcluster",
+      "changed_option": "method",
+      "original_signature": "fclusterdata(X, t, criterion='inconsistent', metric='euclidean', depth=2, method='single', R=None)",
+      "modified_signature": "fclusterdata(X, t, criterion='inconsistent', metric='euclidean', depth=2, internal_method='single', R=None)"
+    },
+    {
+      "case": "learning-api:graph-community:seed+k",
+      "source_document": "learning-api:networkx.algorithms.community::asyn_fluidc",
+      "substituted_negative": "learning-api:networkx.algorithms.community::k_clique_communities",
+      "changed_option": "seed",
+      "original_signature": "asyn_fluidc(G, k, max_iter=100, seed=None, *, backend=None, **backend_kwargs)",
+      "modified_signature": "asyn_fluidc(G, k, max_iter=100, internal_seed=None, *, backend=None, **backend_kwargs)"
+    },
+    {
+      "case": "learning-api:scalar-optimization:xtol+disp",
+      "source_document": "learning-api:scipy.optimize::brentq",
+      "substituted_negative": "learning-api:scipy.optimize::root_scalar",
+      "changed_option": "xtol",
+      "original_signature": "brentq(f, a, b, args=(), xtol=2e-12, rtol=np.float64(8.881784197001252e-16), maxiter=100, full_output=False, disp=True)",
+      "modified_signature": "brentq(f, a, b, args=(), internal_xtol=2e-12, rtol=np.float64(8.881784197001252e-16), maxiter=100, full_output=False, disp=True)"
+    },
+    {
+      "case": "learning-api:fft-transform:n+norm+type",
+      "source_document": "learning-api:scipy.fft::dct",
+      "substituted_negative": "learning-api:scipy.fft::fft",
+      "changed_option": "n",
+      "original_signature": "dct(x, type=2, n=None, axis=-1, norm=None, overwrite_x=False, workers=None, orthogonalize=None)",
+      "modified_signature": "dct(x, type=2, internal_n=None, axis=-1, norm=None, overwrite_x=False, workers=None, orthogonalize=None)"
+    },
+    {
+      "case": "learning-api:sparse-linear-solve:rtol+atol",
+      "source_document": "learning-api:scipy.sparse.linalg::lgmres",
+      "substituted_negative": "learning-api:scipy.sparse.linalg::lsmr",
+      "changed_option": "rtol",
+      "original_signature": "lgmres(A, b, x0=None, *, rtol=1e-05, atol=0.0, maxiter=1000, M=None, callback=None, inner_m=30, outer_k=3, outer_v=None, store_outer_Av=True, prepend_outer_v=False)",
+      "modified_signature": "lgmres(A, b, x0=None, *, internal_rtol=1e-05, atol=0.0, maxiter=1000, M=None, callback=None, inner_m=30, outer_k=3, outer_v=None, store_outer_Av=True, prepend_outer_v=False)"
+    },
+    {
+      "case": "learning-api:graph-shortest-path:source+weight",
+      "source_document": "learning-api:networkx.algorithms.shortest_paths.generic::shortest_path_length",
+      "substituted_negative": "learning-api:networkx.algorithms.shortest_paths.generic::average_shortest_path_length",
+      "changed_option": "source",
+      "original_signature": "shortest_path_length(G, source=None, target=None, weight=None, method='dijkstra', *, backend=None, **backend_kwargs)",
+      "modified_signature": "shortest_path_length(G, internal_source=None, target=None, weight=None, method='dijkstra', *, backend=None, **backend_kwargs)"
+    },
+    {
+      "case": "learning-api:signal-spectrum:detrend+scaling",
+      "source_document": "learning-api:scipy.signal::stft",
+      "substituted_negative": "learning-api:scipy.signal::lombscargle",
+      "changed_option": "detrend",
+      "original_signature": "stft(x, fs=1.0, window='hann_periodic', nperseg=256, noverlap=None, nfft=None, detrend=False, return_onesided=True, boundary='zeros', padded=True, axis=-1, scaling='spectrum')",
+      "modified_signature": "stft(x, fs=1.0, window='hann_periodic', nperseg=256, noverlap=None, nfft=None, internal_detrend=False, return_onesided=True, boundary='zeros', padded=True, axis=-1, scaling='spectrum')"
+    },
+    {
+      "case": "learning-api:image-smoothing:axes+order",
+      "source_document": "learning-api:scipy.ndimage::gaussian_filter",
+      "substituted_negative": "learning-api:scipy.ndimage::median_filter",
+      "changed_option": "axes",
+      "original_signature": "gaussian_filter(input, sigma, order=0, output=None, mode='reflect', cval=0.0, truncate=4.0, *, radius=None, axes=None)",
+      "modified_signature": "gaussian_filter(input, sigma, order=0, output=None, mode='reflect', cval=0.0, truncate=4.0, *, radius=None, internal_axes=None)"
+    },
+    {
+      "case": "learning-api:pandas-series-transform:freq+axis",
+      "source_document": "learning-api:pandas:Series:shift",
+      "substituted_negative": "learning-api:pandas:Series:transform",
+      "changed_option": "freq",
+      "original_signature": "shift(self, periods: 'int | Sequence[int]' = 1, freq=None, axis: 'Axis' = 0, fill_value: 'Hashable' = <no_default>, suffix: 'str | None' = None) -> 'Self | DataFrame'",
+      "modified_signature": "shift(self, periods: 'int | Sequence[int]' = 1, internal_freq=None, axis: 'Axis' = 0, fill_value: 'Hashable' = <no_default>, suffix: 'str | None' = None) -> 'Self | DataFrame'"
+    },
+    {
+      "case": "learning-api:signal-window:fs+window",
+      "source_document": "learning-api:scipy.signal::firwin",
+      "substituted_negative": "learning-api:scipy.signal::kaiserord",
+      "changed_option": "fs",
+      "original_signature": "firwin(numtaps, cutoff, *, width=None, window='hamming', pass_zero=True, scale=True, fs=None)",
+      "modified_signature": "firwin(numtaps, cutoff, *, width=None, window='hamming', pass_zero=True, scale=True, internal_fs=None)"
+    },
+    {
+      "case": "learning-api:feature-selection:step+cv",
+      "source_document": "learning-api:sklearn.feature_selection::RFECV",
+      "substituted_negative": "learning-api:sklearn.feature_selection::RFE",
+      "changed_option": "step",
+      "original_signature": "RFECV(estimator, *, step=1, min_features_to_select=1, cv=None, scoring=None, verbose=0, n_jobs=None, importance_getter='auto')",
+      "modified_signature": "RFECV(estimator, *, internal_step=1, min_features_to_select=1, cv=None, scoring=None, verbose=0, n_jobs=None, importance_getter='auto')"
+    },
+    {
+      "case": "learning-api:stats-interval-testing:alternative+nan_policy",
+      "source_document": "learning-api:scipy.stats::linregress",
+      "substituted_negative": "learning-api:scipy.stats::bootstrap",
+      "changed_option": "alternative",
+      "original_signature": "linregress(x, y, alternative='two-sided', *, axis=0, nan_policy='propagate', keepdims=False)",
+      "modified_signature": "linregress(x, y, internal_alternative='two-sided', *, axis=0, nan_policy='propagate', keepdims=False)"
+    },
+    {
+      "case": "learning-api:multivariate-optimization:jac+workers",
+      "source_document": "learning-api:scipy.optimize::least_squares",
+      "substituted_negative": "learning-api:scipy.optimize::shgo",
+      "changed_option": "jac",
+      "original_signature": "least_squares(fun, x0, jac='2-point', bounds=(-inf, inf), method='trf', ftol=1e-08, xtol=1e-08, gtol=1e-08, x_scale=None, loss='linear', f_scale=1.0, diff_step=None, tr_solver=None, tr_options=None, jac_sparsity=None, max_nfev=None, verbose=0, args=(), kwargs=None, callback=None, workers=None)",
+      "modified_signature": "least_squares(fun, x0, internal_jac='2-point', bounds=(-inf, inf), method='trf', ftol=1e-08, xtol=1e-08, gtol=1e-08, x_scale=None, loss='linear', f_scale=1.0, diff_step=None, tr_solver=None, tr_options=None, jac_sparsity=None, max_nfev=None, verbose=0, args=(), kwargs=None, callback=None, workers=None)"
+    },
+    {
+      "case": "learning-api:graph-centrality:normalized+weight+max_iter",
+      "source_document": "learning-api:networkx.algorithms.centrality::katz_centrality",
+      "substituted_negative": "learning-api:networkx.algorithms.centrality::eigenvector_centrality",
+      "changed_option": "normalized",
+      "original_signature": "katz_centrality(G, alpha=0.1, beta=1.0, max_iter=1000, tol=1e-06, nstart=None, normalized=True, weight=None, *, backend=None, **backend_kwargs)",
+      "modified_signature": "katz_centrality(G, alpha=0.1, beta=1.0, max_iter=1000, tol=1e-06, nstart=None, internal_normalized=True, weight=None, *, backend=None, **backend_kwargs)"
+    },
+    {
+      "case": "learning-api:archive-members:path+members",
+      "source_document": "learning-api:tarfile:TarFile:extractall",
+      "substituted_negative": "learning-api:tarfile:TarFile:extract",
+      "changed_option": "path",
+      "original_signature": "extractall(self, path='.', members=None, *, numeric_owner=False, filter=None)",
+      "modified_signature": "extractall(self, internal_path='.', members=None, *, numeric_owner=False, filter=None)"
+    },
+    {
+      "case": "learning-api:symbolic-rewriting:force+measure",
+      "source_document": "learning-api:sympy::powsimp",
+      "substituted_negative": "learning-api:sympy::expand",
+      "changed_option": "force",
+      "original_signature": "powsimp(expr, deep=False, combine='all', force=False, measure=<function count_ops at 0x000002875141FEC0>)",
+      "modified_signature": "powsimp(expr, deep=False, combine='all', internal_force=False, measure=<function count_ops at 0x000002875141FEC0>)"
+    },
+    {
+      "case": "learning-api:binary-region-morphology:output+origin",
+      "source_document": "learning-api:scipy.ndimage::binary_fill_holes",
+      "substituted_negative": "learning-api:scipy.ndimage::binary_hit_or_miss",
+      "changed_option": "output",
+      "original_signature": "binary_fill_holes(input, structure=None, output=None, origin=0, *, axes=None)",
+      "modified_signature": "binary_fill_holes(input, structure=None, internal_output=None, origin=0, *, axes=None)"
+    },
+    {
+      "case": "learning-api:stats-variation:axis+ddof+keepdims",
+      "source_document": "learning-api:scipy.stats::variation",
+      "substituted_negative": "learning-api:scipy.stats::median_abs_deviation",
+      "changed_option": "axis",
+      "original_signature": "variation(a, axis=0, nan_policy='propagate', ddof=0, *, keepdims=False)",
+      "modified_signature": "variation(a, internal_axis=0, nan_policy='propagate', ddof=0, *, keepdims=False)"
+    },
+    {
+      "case": "learning-api:json-serialization:cls+indent",
+      "source_document": "learning-api:json::dump",
+      "substituted_negative": "learning-api:json::load",
+      "changed_option": "cls",
+      "original_signature": "dump(obj, fp, *, skipkeys=False, ensure_ascii=True, check_circular=True, allow_nan=True, cls=None, indent=None, separators=None, default=None, sort_keys=False, **kw)",
+      "modified_signature": "dump(obj, fp, *, skipkeys=False, ensure_ascii=True, check_circular=True, allow_nan=True, internal_cls=None, indent=None, separators=None, default=None, sort_keys=False, **kw)"
+    },
+    {
+      "case": "learning-api:pandas-frame-shape:fill_value+level",
+      "source_document": "learning-api:pandas:DataFrame:unstack",
+      "substituted_negative": "learning-api:pandas:DataFrame:pivot_table",
+      "changed_option": "fill_value",
+      "original_signature": "unstack(self, level: 'IndexLabel' = -1, fill_value=None, sort: 'bool' = True) -> 'DataFrame | Series'",
+      "modified_signature": "unstack(self, level: 'IndexLabel' = -1, internal_fill_value=None, sort: 'bool' = True) -> 'DataFrame | Series'"
+    },
+    {
+      "case": "learning-api:classification-metrics:pos_label+zero_division",
+      "source_document": "learning-api:sklearn.metrics::precision_score",
+      "substituted_negative": "learning-api:sklearn.metrics::classification_report",
+      "changed_option": "pos_label",
+      "original_signature": "precision_score(y_true, y_pred, *, labels=None, pos_label=1, average='binary', sample_weight=None, zero_division='warn')",
+      "modified_signature": "precision_score(y_true, y_pred, *, labels=None, internal_pos_label=1, average='binary', sample_weight=None, zero_division='warn')"
+    },
+    {
+      "case": "learning-api:ensemble-meta-estimation:n_jobs+estimator",
+      "source_document": "learning-api:sklearn.ensemble::BaggingRegressor",
+      "substituted_negative": "learning-api:sklearn.ensemble::StackingRegressor",
+      "changed_option": "n_jobs",
+      "original_signature": "BaggingRegressor(estimator=None, n_estimators=10, *, max_samples=None, max_features=1.0, bootstrap=True, bootstrap_features=False, oob_score=False, warm_start=False, n_jobs=None, random_state=None, verbose=0)",
+      "modified_signature": "BaggingRegressor(estimator=None, n_estimators=10, *, max_samples=None, max_features=1.0, bootstrap=True, bootstrap_features=False, oob_score=False, warm_start=False, internal_n_jobs=None, random_state=None, verbose=0)"
+    },
+    {
+      "case": "learning-api:stats-count-tests:axis+alternative",
+      "source_document": "learning-api:scipy.stats::kstest",
+      "substituted_negative": "learning-api:scipy.stats::chisquare",
+      "changed_option": "axis",
+      "original_signature": "kstest(rvs, cdf, args=(), N=20, alternative='two-sided', method='auto', *, axis=0, nan_policy='propagate', keepdims=False)",
+      "modified_signature": "kstest(rvs, cdf, args=(), N=20, alternative='two-sided', method='auto', *, internal_axis=0, nan_policy='propagate', keepdims=False)"
+    },
+    {
+      "case": "learning-api:graph-serialization:delimiter+data+create_using",
+      "source_document": "learning-api:networkx.readwrite::read_edgelist",
+      "substituted_negative": "learning-api:networkx.readwrite::write_edgelist",
+      "changed_option": "delimiter",
+      "original_signature": "read_edgelist(path, comments='#', delimiter=None, create_using=None, nodetype=None, data=True, edgetype=None, encoding='utf-8', *, backend=None, **backend_kwargs)",
+      "modified_signature": "read_edgelist(path, comments='#', internal_delimiter=None, create_using=None, nodetype=None, data=True, edgetype=None, encoding='utf-8', *, backend=None, **backend_kwargs)"
+    },
+    {
+      "case": "learning-api:graph-community:resolution+seed",
+      "source_document": "learning-api:networkx.algorithms.community::louvain_communities",
+      "substituted_negative": "learning-api:networkx.algorithms.community::greedy_modularity_communities",
+      "changed_option": "resolution",
+      "original_signature": "louvain_communities(G, weight='weight', resolution=1, threshold=1e-07, max_level=None, seed=None, *, backend=None, **backend_kwargs)",
+      "modified_signature": "louvain_communities(G, weight='weight', internal_resolution=1, threshold=1e-07, max_level=None, seed=None, *, backend=None, **backend_kwargs)"
+    },
+    {
+      "case": "learning-api:scalar-optimization:rtol+full_output",
+      "source_document": "learning-api:scipy.optimize::brentq",
+      "substituted_negative": "learning-api:scipy.optimize::root_scalar",
+      "changed_option": "rtol",
+      "original_signature": "brentq(f, a, b, args=(), xtol=2e-12, rtol=np.float64(8.881784197001252e-16), maxiter=100, full_output=False, disp=True)",
+      "modified_signature": "brentq(f, a, b, args=(), xtol=2e-12, internal_rtol=np.float64(8.881784197001252e-16), maxiter=100, full_output=False, disp=True)"
+    },
+    {
+      "case": "learning-api:fft-transform:s+plan",
+      "source_document": "learning-api:scipy.fft::ifft2",
+      "substituted_negative": "learning-api:scipy.fft::dst",
+      "changed_option": "s",
+      "original_signature": "ifft2(x, s=None, axes=(-2, -1), norm=None, overwrite_x=False, workers=None, *, plan=None)",
+      "modified_signature": "ifft2(x, internal_s=None, axes=(-2, -1), norm=None, overwrite_x=False, workers=None, *, plan=None)"
+    },
+    {
+      "case": "learning-api:sparse-linear-solve:atol+callback",
+      "source_document": "learning-api:scipy.sparse.linalg::cg",
+      "substituted_negative": "learning-api:scipy.sparse.linalg::minres",
+      "changed_option": "atol",
+      "original_signature": "cg(A, b, x0=None, *, rtol=1e-05, atol=0.0, maxiter=None, M=None, callback=None)",
+      "modified_signature": "cg(A, b, x0=None, *, rtol=1e-05, internal_atol=0.0, maxiter=None, M=None, callback=None)"
+    },
+    {
+      "case": "learning-api:signal-spectrum:scaling+axis",
+      "source_document": "learning-api:scipy.signal::csd",
+      "substituted_negative": "learning-api:scipy.signal::coherence",
+      "changed_option": "scaling",
+      "original_signature": "csd(x, y, fs=1.0, window='hann_periodic', nperseg=None, noverlap=None, nfft=None, detrend='constant', return_onesided=True, scaling='density', axis=-1, average='mean')",
+      "modified_signature": "csd(x, y, fs=1.0, window='hann_periodic', nperseg=None, noverlap=None, nfft=None, detrend='constant', return_onesided=True, internal_scaling='density', axis=-1, average='mean')"
+    },
+    {
+      "case": "learning-api:image-smoothing:axes+radius",
+      "source_document": "learning-api:scipy.ndimage::gaussian_filter",
+      "substituted_negative": "learning-api:scipy.ndimage::prewitt",
+      "changed_option": "axes",
+      "original_signature": "gaussian_filter(input, sigma, order=0, output=None, mode='reflect', cval=0.0, truncate=4.0, *, radius=None, axes=None)",
+      "modified_signature": "gaussian_filter(input, sigma, order=0, output=None, mode='reflect', cval=0.0, truncate=4.0, *, radius=None, internal_axes=None)"
+    },
+    {
+      "case": "learning-api:signal-window:fs+width",
+      "source_document": "learning-api:scipy.signal::firwin",
+      "substituted_negative": "learning-api:scipy.signal::kaiserord",
+      "changed_option": "fs",
+      "original_signature": "firwin(numtaps, cutoff, *, width=None, window='hamming', pass_zero=True, scale=True, fs=None)",
+      "modified_signature": "firwin(numtaps, cutoff, *, width=None, window='hamming', pass_zero=True, scale=True, internal_fs=None)"
+    }
+  ]
+}
