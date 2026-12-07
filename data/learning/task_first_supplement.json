@@ -1,0 +1,93 @@
+{
+  "scope": "Executable training supplement reserved for a later matched run.",
+  "candidate_schema": [
+    "source_url",
+    "requirement_1",
+    "requirement_2"
+  ],
+  "cases": [
+    {
+      "id": "synchronized-unpacking",
+      "source": "https://stackoverflow.com/questions/71635952/pandas-explode-multi-column",
+      "conversation": "Mar: Two fields in our table contain aligned lists of the same length.\nJo: Put each pair on its own row in one operation. Keep the original row label so I can trace where it came from.",
+      "requirements": [
+        "Unpack aligned list elements together.",
+        "Keep original row labels."
+      ],
+      "candidates": [
+        [
+          "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+          "supported",
+          "supported"
+        ],
+        [
+          "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+          "contradicted",
+          "supported"
+        ],
+        [
+          "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+          "contradicted",
+          "supported"
+        ]
+      ]
+    },
+    {
+      "id": "bounds-and-covariance",
+      "source": "https://stackoverflow.com/questions/43945051/equivalent-of-cov-x-from-legacy-scipy-optimize-leastsq-in-scipy-optimize-least",
+      "conversation": "Mar: The coefficient needs to stay inside the physical range during a curve fit.\nJo: Return the fitted coefficients and their covariance as direct outputs. I cannot add a matrix calculation.",
+      "requirements": [
+        "Optimize inside parameter bounds.",
+        "Return a covariance estimate directly."
+      ],
+      "candidates": [
+        [
+          "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+          "supported",
+          "supported"
+        ],
+        [
+          "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+          "supported",
+          "contradicted"
+        ],
+        [
+          "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+          "contradicted",
+          "supported"
+        ]
+      ]
+    },
+    {
+      "id": "sparse-cost-sensitive",
+      "source": "scikit_learn-proposal-001",
+      "conversation": "Jo: This whole table is in a sparse format so converting it to a dense matrix would exhaust the process.\nMar: There are two classes and false negatives are expensive. Use an estimator that accepts a separate weight for each class directly.",
+      "requirements": [
+        "Handle sparse input.",
+        "Accept per-class weights."
+      ],
+      "candidates": [
+        [
+          "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LogisticRegression.html",
+          "supported",
+          "supported"
+        ],
+        [
+          "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.LinearSVC.html",
+          "supported",
+          "supported"
+        ],
+        [
+          "https://scikit-learn.org/1.9/modules/generated/sklearn.naive_bayes.MultinomialNB.html",
+          "supported",
+          "contradicted"
+        ],
+        [
+          "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.HistGradientBoostingClassifier.html",
+          "contradicted",
+          "supported"
+        ]
+      ]
+    }
+  ]
+}

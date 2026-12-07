@@ -1,0 +1,171 @@
+{
+  "status": "Independent human relevance judgments pending.",
+  "batches": [
+    [
+      {
+        "id": "3727e82ee113",
+        "conversation": "Lior: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nNoa: For my part, this is essential. Keep a specified number of interchangeable service pods running.\nAmir: Please include this. Return the workload to a specified earlier revision.",
+        "requirements": [
+          "Keep a specified number of interchangeable service pods running.",
+          "Return the workload to a specified earlier revision."
+        ],
+        "candidate_urls": [
+          "https://kubernetes.io/docs/concepts/workloads",
+          "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      },
+      {
+        "id": "3dc99afdd2ed",
+        "conversation": "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+        "requirements": [
+          "Return the workload to a specified earlier revision.",
+          "Roll out workload updates gradually."
+        ],
+        "candidate_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+        ]
+      },
+      {
+        "id": "47f028997e6a",
+        "conversation": "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nMaya: Please include this. Keep a specified number of interchangeable service pods running.\nLior: We need this capability. Configure the maximum number of extra pods allowed during updates.",
+        "requirements": [
+          "Keep a specified number of interchangeable service pods running.",
+          "Configure the maximum number of extra pods allowed during updates."
+        ],
+        "candidate_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+        ]
+      },
+      {
+        "id": "b3eb1e6b80b9",
+        "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+        "requirements": [
+          "Keep a specified number of interchangeable service pods running.",
+          "Roll out workload updates gradually."
+        ],
+        "candidate_urls": [
+          "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+        ]
+      },
+      {
+        "id": "matrix-limit",
+        "conversation": "Maya: Our CI must test a combination of three operating systems and two language versions.\nJo: Use the workflow configuration to expand the combinations.\nDana: Cap how many variants can run at once because they share a test service.",
+        "requirements": [
+          "Use the workflow configuration to expand the combinations.",
+          "Cap how many variants can run at once because they share a test service."
+        ],
+        "candidate_urls": [
+          "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs"
+        ]
+      },
+      {
+        "id": "per-iteration-var",
+        "conversation": "Maya: Our closures keep the loop variable, and older builds reused one variable across iterations.\nJo: Identify the Go release that gave each loop iteration its own variable.\nDana: We need the version-specific semantics for our language upgrade.",
+        "requirements": [
+          "Identify the Go release that gave each loop iteration its own variable.",
+          "We need the version-specific semantics for our language upgrade."
+        ],
+        "candidate_urls": [
+          "https://go.dev/doc/go1.24"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "python-argparse",
+        "conversation": "Maya: The command line tool now has an import mode and a report mode, each with its own flags.\nJo: Give each mode a separate argument parser.\nDana: Make the user select a mode explicitly.",
+        "requirements": [
+          "Give each mode a separate argument parser.",
+          "Make the user select a mode explicitly."
+        ],
+        "candidate_urls": [
+          "https://docs.python.org/3/library/cmdlinelibs.html",
+          "https://docs.python.org/3/library/optparse.html"
+        ]
+      },
+      {
+        "id": "release-image",
+        "conversation": "Maya: The Go build needs a compiler and its whole toolchain, but release images keep growing.\nJo: Keep compilation in a separate build stage.\nDana: Ship only the compiled binary in a different final stage.",
+        "requirements": [
+          "Keep compilation in a separate build stage.",
+          "Ship only the compiled binary in a different final stage."
+        ],
+        "candidate_urls": [
+          "https://docs.docker.com/dhi/how-to/use"
+        ]
+      },
+      {
+        "id": "ttl-read",
+        "conversation": "Maya: The dashboard needs to show how long a Redis key has before expiring.\nJo: Read the remaining time in milliseconds without changing it.\nDana: Distinguish a missing key from a key without an expiry.",
+        "requirements": [
+          "Read the remaining time in milliseconds without changing it.",
+          "Distinguish a missing key from a key without an expiry."
+        ],
+        "candidate_urls": [
+          "https://redis.io/docs/latest/commands/pexpiretime"
+        ]
+      },
+      {
+        "id": "wal-readers",
+        "conversation": "Maya: Our desktop tool performs updates while another window reads the same database.\nJo: Use a mode that lets readers and a writer proceed concurrently.\nDana: Explain when the accumulated log gets checkpointed.",
+        "requirements": [
+          "Use a mode that lets readers and a writer proceed concurrently.",
+          "Explain when the accumulated log gets checkpointed."
+        ],
+        "candidate_urls": [
+          "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+          "https://www.sqlite.org/pragma.html"
+        ]
+      },
+      {
+        "id": "within-ml-01",
+        "conversation": "Amir: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: For my part, this is essential. Predict discrete labels with a classifier.\nDana: We need this capability. Expose impurity-based feature importance on the fitted estimator.",
+        "requirements": [
+          "Predict discrete class labels with a classifier.",
+          "Expose impurity-based feature importances on the fitted classifier."
+        ],
+        "candidate_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+        ]
+      },
+      {
+        "id": "within-ml-02",
+        "conversation": "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: For my part, this is essential. Expose impurity-based feature importance on the fitted estimator.\nMaya: For my part, this is essential. Predict discrete labels with a classifier.\nLior: We need this capability. Allow setting a random seed for repeatable training.",
+        "requirements": [
+          "Predict discrete class labels with a classifier.",
+          "Expose impurity-based feature importances on the fitted classifier.",
+          "Allow setting a random seed for repeatable training."
+        ],
+        "candidate_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+        ]
+      }
+    ],
+    [
+      {
+        "id": "within-ml-03",
+        "conversation": "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nMaya: Please include this. Support missing feature values natively.",
+        "requirements": [
+          "Predict discrete class labels with a classifier.",
+          "Support missing feature values natively."
+        ],
+        "candidate_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+        ]
+      },
+      {
+        "id": "within-ml-04",
+        "conversation": "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: We need this capability. Predict discrete labels with a classifier.\nMaya: Please include this. Specify categorical input features.\nLior: We need this capability. Support missing feature values natively.",
+        "requirements": [
+          "Predict discrete class labels with a classifier.",
+          "Support missing feature values natively.",
+          "Specify categorical input features."
+        ],
+        "candidate_urls": [
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+          "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942"
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "status": "Independent review pending.",
+  "batches": [
+    [
+      {
+        "id": "ExtraTreeClassifier:fit_parallel",
+        "conversation": "Lior: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: For my part, this is essential. Predict discrete class labels with a classifier.\nAmir: Please include this. Accept user-specified weights per class.\nMaya: Please include this. Allow fitting across multiple workers.\nNoa: For my part, this is essential. Expose impurity-based feature importances on the fitted classifier.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L1453",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 6
+      },
+      {
+        "id": "DecisionTreeClassifier:fit_parallel",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/tree/_classes.py#L704",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 5
+      },
+      {
+        "id": "cpython-subprocess-apis:check_call:python_stdin",
+        "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nLior: For my part, this is essential. Supply the child's standard input directly with the call.\nMaya: We need this capability. Return a process result object with the exit status and original arguments.\nNoa: We need this capability. Raise a CalledProcessError on a nonzero exit.",
+        "source_url": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "requirement": "Supply the child's standard input directly with the call.",
+        "affected_cases": 5
+      },
+      {
+        "id": "cpython-subprocess-apis:check_call:python_separate_errors",
+        "conversation": "Amir: We need a Python API to run a local tool and wait for completion.\nNoa: Please include this. Set a time limit for waiting for the process.\nLior: For my part, this is essential. Return standard error separately from standard output.\nMaya: Please include this. Raise a CalledProcessError on a nonzero exit.",
+        "source_url": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call",
+        "requirement": "Return standard error separately from standard output.",
+        "affected_cases": 4
+      },
+      {
+        "id": "pg-binary-vectors:ann_hamming",
+        "conversation": "Amir: We are choosing how to index embeddings in pgvector.\nNoa: For my part, this is essential. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Document faster approximate-index builds than HNSW.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Offer an approximate Hamming index over bit signatures.",
+        "affected_cases": 4
+      },
+      {
+        "id": "pg-hnsw:faster_build",
+        "conversation": "Amir: We are choosing how to index embeddings in pgvector.\nNoa: For my part, this is essential. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Document faster approximate-index builds than HNSW.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+        "requirement": "Document faster approximate-index builds than HNSW.",
+        "affected_cases": 3
+      },
+      {
+        "id": "GradientBoostingClassifier:fit_parallel",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: We need this capability. Predict discrete class labels with a classifier.\nLior: Please include this. Allow fitting across multiple workers.\nDana: Please include this. Expose minimal cost-complexity pruning.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 3
+      },
+      {
+        "id": "GradientBoostingClassifier:monotone",
+        "conversation": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: Please include this. Constrain the binary positive-class probability monotonically for a feature.\nDana: Please include this. Allow fitting across multiple workers.\nLior: Please include this. Predict discrete class labels with a classifier.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "requirement": "Constrain the binary positive-class probability monotonically for a feature.",
+        "affected_cases": 3
+      },
+      {
+        "id": "LogisticRegression:fit_parallel",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/linear_model/_logistic.py#L829",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 2
+      },
+      {
+        "id": "cpython-subprocess-apis:call:python_stdin",
+        "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nLior: Please include this. Supply the child's standard input directly with the call.\nAmir: Please include this. Return standard error separately from standard output.\nNoa: For my part, this is essential. Set a time limit for waiting for the process.",
+        "source_url": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "requirement": "Supply the child's standard input directly with the call.",
+        "affected_cases": 2
+      },
+      {
+        "id": "pg-sparse-vectors:neighbor_query",
+        "conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors",
+        "requirement": "Provide a limited nearest-neighbor query over floating-point vectors.",
+        "affected_cases": 2
+      },
+      {
+        "id": "pg-half-precision-indexing:faster_build",
+        "conversation": "Dana: We are choosing how to index embeddings in pgvector.\nMaya: For my part, this is essential. Document faster approximate-index builds than HNSW.\nAmir: For my part, this is essential. Provide approximate indexing for half-precision vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Document faster approximate-index builds than HNSW.",
+        "affected_cases": 2
+      }
+    ],
+    [
+      {
+        "id": "pg-binary-vectors:empty_index",
+        "conversation": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: For my part, this is essential. Recommend building a usable approximate index before loading rows.\nMaya: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Recommend building a usable approximate index before loading rows.",
+        "affected_cases": 2
+      },
+      {
+        "id": "pg-binary-vectors:ann_jaccard",
+        "conversation": "Maya: We are choosing how to index embeddings in pgvector.\nDana: Please include this. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Offer an approximate Jaccard index over bit signatures.\nAmir: Please include this. Recommend building a usable approximate index before loading rows.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Offer an approximate Jaccard index over bit signatures.",
+        "affected_cases": 2
+      },
+      {
+        "id": "SVC:fit_parallel",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L614",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-querying:strict_hnsw",
+        "conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#querying",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-hnsw:neighbor_query",
+        "conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+        "requirement": "Provide a limited nearest-neighbor query over floating-point vectors.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-hnsw:strict_hnsw",
+        "conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#hnsw",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-indexing-subvectors:strict_hnsw",
+        "conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#indexing-subvectors",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": 1
+      },
+      {
+        "id": "numpy-array-ordering:sort:numpy_indices",
+        "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nNoa: Please include this. Return indices for use when accessing associated arrays.\nMaya: For my part, this is essential. Choose the array axis to order.",
+        "source_url": "https://numpy.org/doc/2.4/reference/generated/numpy.sort.html",
+        "requirement": "Return indices for use when accessing associated arrays.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-binary-vectors:faster_build",
+        "conversation": "Amir: We are choosing how to index embeddings in pgvector.\nNoa: For my part, this is essential. Offer an approximate Hamming index over bit signatures.\nLior: Please include this. Document faster approximate-index builds than HNSW.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Document faster approximate-index builds than HNSW.",
+        "affected_cases": 1
+      },
+      {
+        "id": "LinearSVC:fit_parallel",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/svm/_classes.py#L35",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 1
+      },
+      {
+        "id": "MultinomialNB:class_weight",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/naive_bayes.py#L779",
+        "requirement": "Accept user-specified weights per class.",
+        "affected_cases": 1
+      },
+      {
+        "id": "MultinomialNB:fit_parallel",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nAmir: For my part, this is essential. Accept user-specified weights per class.\nDana: We need this capability. Predict discrete class labels with a classifier.\nLior: For my part, this is essential. Allow fitting across multiple workers.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/naive_bayes.py#L779",
+        "requirement": "Allow fitting across multiple workers.",
+        "affected_cases": 1
+      }
+    ],
+    [
+      {
+        "id": "cpython-subprocess-apis:call:python_separate_errors",
+        "conversation": "Dana: We need a Python API to run a local tool and wait for completion.\nLior: Please include this. Supply the child's standard input directly with the call.\nAmir: Please include this. Return standard error separately from standard output.\nNoa: For my part, this is essential. Set a time limit for waiting for the process.",
+        "source_url": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call",
+        "requirement": "Return standard error separately from standard output.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-sparse-vectors:strict_hnsw",
+        "conversation": "Maya: We need reliable SQL for a pgvector nearest-neighbor service.\nNoa: For my part, this is essential. Allow strict distance ordering in iterative HNSW scans.\nDana: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors",
+        "requirement": "Allow strict distance ordering in iterative HNSW scans.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-indexing-subvectors:auto_scan",
+        "conversation": "Amir: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: We need this capability. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: We need this capability. Automatically continue approximate index scanning for additional filtered hits.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#indexing-subvectors",
+        "requirement": "Automatically continue approximate index scanning for additional filtered hits.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-half-precision-indexing:empty_index",
+        "conversation": "Lior: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: Please include this. Recommend building a usable approximate index before loading rows.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Recommend building a usable approximate index before loading rows.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-iterative-index-scans:neighbor_query",
+        "conversation": "Noa: We need reliable SQL for a pgvector nearest-neighbor service.\nAmir: For my part, this is essential. Provide a limited nearest-neighbor query over floating-point vectors.\nMaya: For my part, this is essential. Automatically continue approximate index scanning for additional filtered hits.\nLior: Please include this. Allow strict distance ordering in iterative HNSW scans.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#iterative-index-scans",
+        "requirement": "Provide a limited nearest-neighbor query over floating-point vectors.",
+        "affected_cases": 1
+      },
+      {
+        "id": "GradientBoostingClassifier:class_weight",
+        "conversation": "Noa: Our team is choosing a scikit-learn model for a tabular prediction service.\nDana: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: For my part, this is essential. Expose minimal cost-complexity pruning.\nLior: We need this capability. Predict discrete class labels with a classifier.\nMaya: We need this capability. Accept user-specified weights per class.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "requirement": "Accept user-specified weights per class.",
+        "affected_cases": 1
+      },
+      {
+        "id": "LogisticRegression:monotone",
+        "conversation": "Maya: Our team is choosing a scikit-learn model for a tabular prediction service.\nLior: Please include this. Allow fitting across multiple workers.\nNoa: We need this capability. Predict discrete class labels with a classifier.\nDana: For my part, this is essential. Constrain the binary positive-class probability monotonically for a feature.\nAmir: For my part, this is essential. Accept user-specified weights per class.",
+        "source_url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/linear_model/_logistic.py#L829",
+        "requirement": "Constrain the binary positive-class probability monotonically for a feature.",
+        "affected_cases": 1
+      },
+      {
+        "id": "numpy-array-ordering:partition:numpy_indices",
+        "conversation": "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order.",
+        "source_url": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html",
+        "requirement": "Return indices for use when accessing associated arrays.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-sparse-vectors:auto_scan",
+        "conversation": "Amir: We need reliable SQL for a pgvector nearest-neighbor service.\nMaya: We need this capability. Provide a limited nearest-neighbor query over floating-point vectors.\nDana: We need this capability. Automatically continue approximate index scanning for additional filtered hits.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#sparse-vectors",
+        "requirement": "Automatically continue approximate index scanning for additional filtered hits.",
+        "affected_cases": 1
+      },
+      {
+        "id": "numpy-array-ordering:lexsort:numpy_fields",
+        "conversation": "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: We need this capability. Specify the precedence of named fields in a structured array.\nNoa: Please include this. Return indices for use when accessing associated arrays.\nMaya: For my part, this is essential. Choose the array axis to order.",
+        "source_url": "https://numpy.org/doc/2.4/reference/generated/numpy.lexsort.html",
+        "requirement": "Specify the precedence of named fields in a structured array.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-binary-vectors:ann_half",
+        "conversation": "Maya: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nNoa: For my part, this is essential. Offer an approximate Jaccard index over bit signatures.\nDana: We need this capability. Offer an approximate Hamming index over bit signatures.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#binary-vectors",
+        "requirement": "Provide approximate indexing for half-precision vectors.",
+        "affected_cases": 1
+      },
+      {
+        "id": "pg-half-precision-indexing:ann_hamming",
+        "conversation": "Noa: We are choosing how to index embeddings in pgvector.\nAmir: We need this capability. Provide approximate indexing for half-precision vectors.\nLior: Please include this. Offer an approximate Hamming index over bit signatures.\nDana: For my part, this is essential. Document faster approximate-index builds than HNSW.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Offer an approximate Hamming index over bit signatures.",
+        "affected_cases": 1
+      }
+    ],
+    [
+      {
+        "id": "pg-half-precision-indexing:ann_jaccard",
+        "conversation": "Dana: We are choosing how to index embeddings in pgvector.\nNoa: We need this capability. Provide approximate indexing for half-precision vectors.\nMaya: Please include this. Offer an approximate Jaccard index over bit signatures.",
+        "source_url": "https://github.com/pgvector/pgvector/blob/cab9da72c04353f143bb06b42ab70a403daac64a/README.md#half-precision-indexing",
+        "requirement": "Offer an approximate Jaccard index over bit signatures.",
+        "affected_cases": 1
+      }
+    ]
+  ]
+}

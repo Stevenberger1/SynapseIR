@@ -1,0 +1,2586 @@
+{
+  "version": "corrected-v1",
+  "transitions": [
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-3822c1bb42",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-15196f471b",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-15196f471b",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-15196f471b",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-15196f471b",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-15196f471b",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "postgresql-2fff5aa8bf",
+      "document": "pg17-brin",
+      "requirement": "pg_sorted",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://www.postgresql.org/docs/17/indexes-ordering.html"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-acce6a41f1",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-f49fc9eb1d",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-f69cc6a2f8",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-f69cc6a2f8",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-f69cc6a2f8",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-f69cc6a2f8",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-f69cc6a2f8",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-69a0227fbc",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-c9234ee899",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xread",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xpending",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-5555c1abd2",
+      "document": "redis-xrevrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-838ad2bf8a",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-3e61ba02e2",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-9eb20910c5",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-bf86542489",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xread",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xpending",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-3d1c3181f6",
+      "document": "redis-xrevrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xread",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xpending",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xrevrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-25643cc037",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xread",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xrevrange",
+      "requirement": "redis_ack",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-c015a44085",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xread",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xpending",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-68c40cf495",
+      "document": "redis-xrevrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xread",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xpending",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xrevrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-f4a5387d5e",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_multiple_streams",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xpending",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xack",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xrevrange",
+      "requirement": "redis_block",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-11fa02bdcd",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-ba7c03b27a",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xread",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xread",
+      "requirement": "redis_reverse",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_reverse",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xrange",
+      "requirement": "redis_reverse",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xpending",
+      "requirement": "redis_reverse",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_reverse",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xack",
+      "requirement": "redis_bounded_id",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-6d5fbe5df1",
+      "document": "redis-xack",
+      "requirement": "redis_reverse",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xread",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xread",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xread.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrange.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xpending",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xpending.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xautoclaim",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xautoclaim.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xack",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xack",
+      "requirement": "redis_count",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xack",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xack.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xrevrange",
+      "requirement": "redis_consumer_group",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "redis-b215cd2992",
+      "document": "redis-xrevrange",
+      "requirement": "redis_pending",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xrevrange.json"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_stable+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_indices",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_stable+numpy_fields+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_indices",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:argpartition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argpartition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "document": "numpy-array-ordering:partition",
+      "requirement": "numpy_in_place",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.partition",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.partition.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_kth",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+      "document": "numpy-array-ordering:ndarray.sort",
+      "requirement": "numpy_copy",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.sort.html"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_failure",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_separate_errors",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdin+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_stdout",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_separate_errors",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_timeout",
+      "from": "unknown",
+      "to": "supported",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_timeout+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_stdin+python_failure+python_separate_errors",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_stdin+python_failure+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_separate_errors",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_failure",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_stdout",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    },
+    {
+      "case": "cpython-subprocess-apis:python_failure+python_stdout+python_completed",
+      "document": "cpython-subprocess-apis:check_call",
+      "requirement": "python_completed",
+      "from": "unknown",
+      "to": "contradicted",
+      "source": "https://docs.python.org/3.11/library/subprocess.html#subprocess.check_call"
+    }
+  ],
+  "outcomes": {
+    "unresolved": 46,
+    "verified_incompatibility": 58
+  },
+  "unresolved_unique_document_requirements": 37
+}

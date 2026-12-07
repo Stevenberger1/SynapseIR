@@ -1,10 +1,30 @@
 # SynapseIR
 
-SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest experiments expand technical supervision, fine-tune both Qwen rerankers, and index all 52,245 corpus sections. [Accuracy results](reports/accuracy_milestone.md) · [Optimization results](reports/optimization_milestone.md) · [Scaling results](reports/scaling_milestone.md)
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest experiments compare complete, matched learning schedules for both Qwen rerankers and use the full-section index on an expanded development benchmark. [Learning results](reports/learning_milestone.md) · [Accuracy results](reports/accuracy_milestone.md) · [Optimization results](reports/optimization_milestone.md)
 
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.
+
+## Reproduce the substantial learning experiments
+
+Start from the accuracy milestone's local source data and verified Qwen section index. Use CPython 3.11.9 for the label checks. The versioned API profiles record the versions used for each admitted family in the [expansion manifest](experiments/learning/expansion.json). The model commands use one visible GPU and fresh output tags. Checkpoints live under `data/raw/learning_adapters/`.
+
+```text
+python -m scripts.audit_learning_labels
+python -m scripts.build_learning_data
+python -m scripts.build_learning_development
+python -m scripts.build_learning_no_answer
+python -m scripts.build_learning_task_first
+python -m scripts.build_learning_procis
+python -m src.learning_evaluation retrieve
+python -m scripts.audit_learning_open
+python -m src.learning --model qwen-reranker-4b --method graded --groups 100 --tag reproduced-4b
+python -m src.learning_evaluation score --model qwen-reranker-4b --adapter data/raw/learning_adapters/reproduced-4b/50 --tag reproduced-4b
+python -m scripts.summarize_learning
+```
+
+Each primary source arm scores 300 passages and performs 50 optimizer updates. The schedule uses 100 technical groups, 150 FollowIR groups, or 50 technical and 75 FollowIR groups. Use `--correction-study` in both correction arms and add `--corrected` to apply the versioned labels. The no-answer arm uses `--with-no-answer`. The [blind review packets](data/learning/) remain provisional.
 
 ## Reproduce the accuracy experiments
 

@@ -1,0 +1,1178 @@
+{
+  "config": {
+    "action": "score",
+    "model": "qwen-reranker-4b",
+    "tag": "graded-mid-4b",
+    "adapter": "data/raw/learning_adapters/graded-4b/25",
+    "batch_size": 8,
+    "intermediate": true,
+    "fixed_only": false,
+    "open_only": false
+  },
+  "checkpoint": [
+    "Qwen/Qwen3-Reranker-4B",
+    "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+  ],
+  "corpus_sha256": {
+    "broad_devbase_sections.jsonl": "6a8cb8d361f794d8f8b81e393c1d420297b7cc6c94fad07ca3f69201ef3bbce1",
+    "official_supplement_sections.jsonl": "78a794f5f549a73fa4303fa89da98ead133d1b89b93e09b4046eb188bc8df348"
+  },
+  "development_sha256": "4f57fcf223daca5680a67bfd908456411e9fca33defbed3b42618971238a290e",
+  "fixed": {
+    "api": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 3,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 3
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "docker": {
+      "cases": 3,
+      "answerable": 3,
+      "candidate_has_positive": 3,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 3,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 1,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 2,
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 0.7539531690476383
+    },
+    "expanded": {
+      "cases": 24,
+      "answerable": 24,
+      "candidate_has_positive": 24,
+      "known_full_at_1": 16,
+      "known_hit_at_5": 24,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 16,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 16,
+        "unjudged": 8
+      },
+      "ndcg_at_10_retrievable": 0.8569416660432039
+    },
+    "github-actions": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 2
+      },
+      "ndcg_at_10_retrievable": 0.6309297535714575
+    },
+    "go-database": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 2
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "go-versions": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 2
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "kubernetes-specialized": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 2
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "legacy": {
+      "cases": 4,
+      "answerable": 4,
+      "candidate_has_positive": 4,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 4,
+      "coverage_at_1_judged_mean": 0.875,
+      "coverage_at_1_judged_count": 4,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 1,
+      "top_states": {
+        "incompatible": 1,
+        "positive": 3
+      },
+      "ndcg_at_10_retrievable": 0.9077324383928644
+    },
+    "pandas": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 2
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "python-runtime": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 1,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1,
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 0.7153382790366966
+    },
+    "redis-stream-free": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 2
+      },
+      "ndcg_at_10_retrievable": 0.5654648767857288
+    },
+    "sqlite": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 2
+      },
+      "ndcg_at_10_retrievable": 0.9251724527673773
+    },
+    "sqlite-transactions": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 1,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1,
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 0.8154648767857288
+    },
+    "unseen_kubernetes": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 0.75,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 1,
+      "top_states": {
+        "incompatible": 1,
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 0.8154648767857288
+    },
+    "within_scikit_learn": {
+      "cases": 2,
+      "answerable": 2,
+      "candidate_has_positive": 2,
+      "known_full_at_1": 2,
+      "known_hit_at_5": 2,
+      "coverage_at_1_judged_mean": 1.0,
+      "coverage_at_1_judged_count": 2,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 2
+      },
+      "ndcg_at_10_retrievable": 1.0
+    }
+  },
+  "fixed_predictions": [
+    {
+      "id": "api19-model_selection-seed-test_size",
+      "split": "expanded",
+      "family": "api",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "api19:ShuffleSplit",
+        "api19:StratifiedShuffleSplit",
+        "api19:GroupShuffleSplit",
+        "api19:KFold",
+        "api19:StratifiedKFold",
+        "api19:TimeSeriesSplit",
+        "api19:LeaveOneOut",
+        "api19:GroupKFold",
+        "api19:LeaveOneGroupOut"
+      ],
+      "scores": {
+        "api19:KFold": 1.875,
+        "api19:StratifiedKFold": -0.125,
+        "api19:GroupKFold": -3.5625,
+        "api19:TimeSeriesSplit": -0.25,
+        "api19:ShuffleSplit": 4.0625,
+        "api19:GroupShuffleSplit": 2.4375,
+        "api19:StratifiedShuffleSplit": 3.3125,
+        "api19:LeaveOneOut": -3.25,
+        "api19:LeaveOneGroupOut": -3.8125
+      }
+    },
+    {
+      "id": "release-image",
+      "split": "expanded",
+      "family": "docker",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://docs.docker.com/dhi/how-to/use",
+        "https://docs.docker.com/build/building/multi-stage",
+        "https://docs.docker.com/guides/compose-bake",
+        "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "https://docs.docker.com/build/building/multi-platform",
+        "https://go.dev/doc/go1.13",
+        "https://go.dev/doc/go1.7",
+        "https://go.dev/doc/go1.24"
+      ],
+      "scores": {
+        "https://docs.docker.com/build/building/multi-stage": 3.3125,
+        "https://docs.docker.com/dhi/how-to/use": 4.5625,
+        "https://docs.docker.com/build/building/multi-platform": 0.625,
+        "https://go.dev/doc/go1.7": -4.25,
+        "https://go.dev/doc/go1.24": -5.0625,
+        "https://docs.docker.com/reference/cli/docker/buildx/build": 0.9375,
+        "https://docs.docker.com/guides/compose-bake": 1.0,
+        "https://go.dev/doc/go1.13": -4.0625
+      }
+    },
+    {
+      "id": "matrix-limit",
+      "split": "expanded",
+      "family": "github-actions",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+        "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "https://docs.github.com/en/actions/tutorials/build-and-test-code/ruby",
+        "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions",
+        "https://docs.github.com/en/actions/reference/reusable-workflows-reference",
+        "https://docs.github.com/en/actions/learn-github-actions/contexts"
+      ],
+      "scores": {
+        "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations": 5.4375,
+        "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs": 5.5,
+        "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions": 0.125,
+        "https://docs.github.com/en/actions/learn-github-actions/contexts": -5.75,
+        "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions": -1.25,
+        "https://docs.github.com/en/actions/tutorials/build-and-test-code/ruby": -0.5,
+        "https://docs.github.com/en/actions/tutorials/build-and-test-code/python": -0.25,
+        "https://docs.github.com/en/actions/reference/reusable-workflows-reference": -3.4375
+      }
+    },
+    {
+      "id": "cancel-query",
+      "split": "expanded",
+      "family": "go-database",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/database/cancel-operations",
+        "https://go.dev/doc/database",
+        "https://go.dev/doc/database/index",
+        "https://go.dev/doc/go1.8",
+        "https://docs.python.org/3/library/asyncio-task.html",
+        "https://go.dev/doc/go1.7",
+        "https://www.sqlite.org/c_interface.html",
+        "https://docs.python.org/3/whatsnew/changelog.html"
+      ],
+      "scores": {
+        "https://go.dev/doc/database/cancel-operations": 5.1875,
+        "https://go.dev/doc/database": 5.0,
+        "https://go.dev/doc/database/index": 3.0,
+        "https://go.dev/doc/go1.8": 1.125,
+        "https://go.dev/doc/go1.7": -1.75,
+        "https://www.sqlite.org/c_interface.html": -3.625,
+        "https://docs.python.org/3/library/asyncio-task.html": -1.625,
+        "https://docs.python.org/3/whatsnew/changelog.html": -4.9375
+      }
+    },
+    {
+      "id": "per-iteration-var",
+      "split": "expanded",
+      "family": "go-versions",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/go1.22",
+        "https://go.dev/doc/go_spec.html",
+        "https://go.dev/doc/go1.24",
+        "https://go.dev/doc/faq",
+        "https://go.dev/doc/go1.11",
+        "https://go.dev/doc/go1.21",
+        "https://go.dev/doc/go1.3",
+        "https://go.dev/doc/go1.4"
+      ],
+      "scores": {
+        "https://go.dev/doc/go1.22": 6.25,
+        "https://go.dev/doc/go1.21": -0.125,
+        "https://go.dev/doc/faq": 2.9375,
+        "https://go.dev/doc/go1.4": -1.625,
+        "https://go.dev/doc/go_spec.html": 4.9375,
+        "https://go.dev/doc/go1.3": -0.5,
+        "https://go.dev/doc/go1.11": -0.125,
+        "https://go.dev/doc/go1.24": 3.3125
+      }
+    },
+    {
+      "id": "job-deadline",
+      "split": "expanded",
+      "family": "kubernetes-specialized",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+        "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1",
+        "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet"
+      ],
+      "scores": {
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job": 4.9375,
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs": -2.3125,
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35": -0.75,
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs": -1.5,
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job": 0.875,
+        "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1": -3.4375,
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle": -3.25,
+        "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet": -9.5
+      }
+    },
+    {
+      "id": "asof-earlier",
+      "split": "expanded",
+      "family": "pandas",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "merge_asof",
+        "merge_ordered",
+        "DataFrame.join",
+        "merge",
+        "DataFrame.combine_first",
+        "DataFrame.update",
+        "concat"
+      ],
+      "scores": {
+        "merge": -5.8125,
+        "merge_asof": 5.3125,
+        "merge_ordered": -1.375,
+        "concat": -11.25,
+        "DataFrame.join": -4.375,
+        "DataFrame.update": -8.34375,
+        "DataFrame.combine_first": -6.625
+      }
+    },
+    {
+      "id": "python-argparse",
+      "split": "expanded",
+      "family": "python-runtime",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.43067655807339306,
+      "ranking": [
+        "https://docs.python.org/3/library/optparse.html",
+        "https://docs.python.org/3/whatsnew/3.2.html",
+        "https://docs.python.org/3/howto/argparse.html",
+        "https://docs.python.org/3/library/argparse.html",
+        "https://docs.python.org/3/library/getopt.html",
+        "https://docs.python.org/3/whatsnew/changelog.html",
+        "https://www.sqlite.org/cli.html",
+        "https://docs.python.org/3/library/devmode.html"
+      ],
+      "scores": {
+        "https://docs.python.org/3/library/argparse.html": -2.5,
+        "https://docs.python.org/3/library/optparse.html": -0.875,
+        "https://www.sqlite.org/cli.html": -6.1875,
+        "https://docs.python.org/3/howto/argparse.html": -2.375,
+        "https://docs.python.org/3/library/getopt.html": -4.6875,
+        "https://docs.python.org/3/whatsnew/3.2.html": -2.0625,
+        "https://docs.python.org/3/whatsnew/changelog.html": -4.8125,
+        "https://docs.python.org/3/library/devmode.html": -11.140625
+      }
+    },
+    {
+      "id": "ttl-read",
+      "split": "expanded",
+      "family": "redis-stream-free",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://redis.io/docs/latest/commands/pexpiretime",
+        "https://redis.io/docs/latest/commands/pttl",
+        "https://redis.io/docs/latest/commands/ttl",
+        "https://redis.io/docs/latest/commands/expire",
+        "https://redis.io/docs/latest/commands/pexpire",
+        "https://redis.io/docs/latest/commands/pexpireat",
+        "https://redis.io/docs/latest/commands/hpexpire",
+        "https://redis.io/docs/latest/commands/redis-8-2-commands"
+      ],
+      "scores": {
+        "https://redis.io/docs/latest/commands/expire": 2.6875,
+        "https://redis.io/docs/latest/commands/ttl": 4.0625,
+        "https://redis.io/docs/latest/commands/pexpire": 0.125,
+        "https://redis.io/docs/latest/commands/pttl": 5.3125,
+        "https://redis.io/docs/latest/commands/hpexpire": -0.8125,
+        "https://redis.io/docs/latest/commands/redis-8-2-commands": -2.25,
+        "https://redis.io/docs/latest/commands/pexpiretime": 5.5625,
+        "https://redis.io/docs/latest/commands/pexpireat": -0.625
+      }
+    },
+    {
+      "id": "read-scalar",
+      "split": "expanded",
+      "family": "sqlite",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 0.8503449055347546,
+      "ranking": [
+        "json_extract",
+        "json_type",
+        "json_quote",
+        "json_remove",
+        "jsonb_extract",
+        "json_array_length",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": 4.5625,
+        "jsonb_extract": -3.3125,
+        "json_array_length": -3.875,
+        "json_type": 0.5,
+        "json_valid": -7.3125,
+        "json_remove": -1.875,
+        "json_quote": -1.3125
+      }
+    },
+    {
+      "id": "wal-readers",
+      "split": "expanded",
+      "family": "sqlite-transactions",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://www.sqlite.org/pragma.html",
+        "https://www.sqlite.org/wal.html",
+        "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+        "https://www.sqlite.org/capi3ref.html",
+        "https://www.sqlite.org/lockingv3.html",
+        "https://www.sqlite.org/atomiccommit.html",
+        "https://www.sqlite.org/rescode.html",
+        "https://www.sqlite.org/isolation.html"
+      ],
+      "scores": {
+        "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html": 5.0,
+        "https://www.sqlite.org/capi3ref.html": 3.8125,
+        "https://www.sqlite.org/pragma.html": 5.9375,
+        "https://www.sqlite.org/wal.html": 5.0625,
+        "https://www.sqlite.org/isolation.html": -2.4375,
+        "https://www.sqlite.org/lockingv3.html": 0.75,
+        "https://www.sqlite.org/rescode.html": -2.3125,
+        "https://www.sqlite.org/atomiccommit.html": -2.125
+      }
+    },
+    {
+      "id": "b3eb1e6b80b9",
+      "split": "legacy",
+      "family": "unseen_kubernetes",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "incompatible",
+      "coverage_at_1": 0.5,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.125,
+        "kube-replicaset": 4.1875,
+        "kube-statefulset": 3.0,
+        "kube-daemonset": -4.375,
+        "kube-job": -5.625,
+        "kube-cron-jobs": -7.40625
+      }
+    },
+    {
+      "id": "within-ml-01",
+      "split": "legacy",
+      "family": "within_scikit_learn",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "AdaBoostClassifier",
+        "HistGradientBoostingClassifier",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 1.8125,
+        "AdaBoostRegressor": -1.5625,
+        "HistGradientBoostingClassifier": -1.3125,
+        "HistGradientBoostingRegressor": -5.75,
+        "MLPClassifier": -2.375,
+        "MLPRegressor": -5.3125
+      }
+    },
+    {
+      "id": "authored-split-gap",
+      "split": "expanded",
+      "family": "api",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "api19:TimeSeriesSplit",
+        "api19:KFold",
+        "api19:LeaveOneGroupOut",
+        "api19:GroupKFold",
+        "api19:GroupShuffleSplit",
+        "api19:StratifiedKFold",
+        "api19:ShuffleSplit",
+        "api19:LeaveOneOut",
+        "api19:StratifiedShuffleSplit"
+      ],
+      "scores": {
+        "api19:KFold": -2.875,
+        "api19:StratifiedKFold": -3.9375,
+        "api19:GroupKFold": -3.875,
+        "api19:TimeSeriesSplit": 2.8125,
+        "api19:ShuffleSplit": -4.4375,
+        "api19:GroupShuffleSplit": -3.9375,
+        "api19:StratifiedShuffleSplit": -4.8125,
+        "api19:LeaveOneOut": -4.5,
+        "api19:LeaveOneGroupOut": -3.3125
+      }
+    },
+    {
+      "id": "debug-target",
+      "split": "expanded",
+      "family": "docker",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "https://docs.docker.com/build/building/multi-stage",
+        "https://docs.docker.com/guides/compose-bake",
+        "https://docs.docker.com/reference/dockerfile",
+        "https://docs.docker.com/build/building/best-practices",
+        "https://docs.docker.com/guides/bake",
+        "https://docs.docker.com/build/concepts/context",
+        "https://docs.docker.com/dhi/how-to/customize"
+      ],
+      "scores": {
+        "https://docs.docker.com/build/building/multi-stage": 3.125,
+        "https://docs.docker.com/reference/cli/docker/buildx/build": 4.3125,
+        "https://docs.docker.com/guides/compose-bake": 1.0625,
+        "https://docs.docker.com/reference/dockerfile": 0.75,
+        "https://docs.docker.com/build/concepts/context": -3.0625,
+        "https://docs.docker.com/guides/bake": -0.75,
+        "https://docs.docker.com/build/building/best-practices": -0.5625,
+        "https://docs.docker.com/dhi/how-to/customize": -4.3125
+      }
+    },
+    {
+      "id": "matrix-experiment",
+      "split": "expanded",
+      "family": "github-actions",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+        "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "https://docs.python.org/3/whatsnew/changelog.html",
+        "https://kubernetes.io/docs/reference/using-api/deprecation-policy",
+        "https://kubernetes.io/docs/reference/using-api",
+        "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates",
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35"
+      ],
+      "scores": {
+        "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs": 2.0625,
+        "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations": 1.4375,
+        "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions": 4.4375,
+        "https://kubernetes.io/docs/reference/using-api": -7.625,
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35": -8.15625,
+        "https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates": -7.96875,
+        "https://docs.python.org/3/whatsnew/changelog.html": -6.71875,
+        "https://kubernetes.io/docs/reference/using-api/deprecation-policy": -7.40625
+      }
+    },
+    {
+      "id": "tx-rollback",
+      "split": "expanded",
+      "family": "go-database",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/database/execute-transactions",
+        "https://www.sqlite.org/lang_transaction.html",
+        "https://docs.python.org/3/library/sqlite3.html",
+        "https://www.sqlite.org/lang_savepoint.html",
+        "https://www.sqlite.org/capi3ref.html",
+        "https://www.sqlite.org/tempfiles.html",
+        "https://www.sqlite.org/opcode.html",
+        "https://docs.python.org/3/whatsnew/2.6.html"
+      ],
+      "scores": {
+        "https://go.dev/doc/database/execute-transactions": 2.5,
+        "https://www.sqlite.org/lang_transaction.html": 0.25,
+        "https://www.sqlite.org/capi3ref.html": -2.5,
+        "https://docs.python.org/3/library/sqlite3.html": -0.75,
+        "https://www.sqlite.org/lang_savepoint.html": -1.125,
+        "https://www.sqlite.org/opcode.html": -2.5625,
+        "https://www.sqlite.org/tempfiles.html": -2.5,
+        "https://docs.python.org/3/whatsnew/2.6.html": -5.25
+      }
+    },
+    {
+      "id": "range-integer",
+      "split": "expanded",
+      "family": "go-versions",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://go.dev/doc/go1.22",
+        "https://go.dev/doc/go_spec.html",
+        "https://go.dev/ref/spec",
+        "https://go.dev/doc/go1.23",
+        "https://go.dev/doc/go1.4",
+        "https://go.dev/doc/go1.html",
+        "https://go.dev/doc/go1.18",
+        "https://go.dev/doc/go1.13"
+      ],
+      "scores": {
+        "https://go.dev/doc/go1.22": 6.3125,
+        "https://go.dev/doc/go1.4": 0.375,
+        "https://go.dev/doc/go_spec.html": 4.5,
+        "https://go.dev/ref/spec": 3.5625,
+        "https://go.dev/doc/go1.23": 0.5,
+        "https://go.dev/doc/go1.13": -3.875,
+        "https://go.dev/doc/go1.html": -0.375,
+        "https://go.dev/doc/go1.18": -3.375
+      }
+    },
+    {
+      "id": "cron-overlap",
+      "split": "expanded",
+      "family": "kubernetes-specialized",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1",
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs",
+        "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows"
+      ],
+      "scores": {
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs": 7.125,
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs": 4.75,
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35": 0.75,
+        "https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs": 0.5,
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job": -0.625,
+        "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1": 4.3125,
+        "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows": -8.25,
+        "https://kubernetes.io/docs/reference/labels-annotations-taints": -0.5625
+      }
+    },
+    {
+      "id": "asof-revision",
+      "split": "expanded",
+      "family": "pandas",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "merge_asof",
+        "DataFrame.combine_first",
+        "merge_ordered",
+        "merge",
+        "DataFrame.update",
+        "DataFrame.join",
+        "concat"
+      ],
+      "scores": {
+        "merge": -8.6875,
+        "merge_asof": 2.4375,
+        "merge_ordered": -8.53125,
+        "concat": -10.84375,
+        "DataFrame.join": -9.84375,
+        "DataFrame.update": -9.0625,
+        "DataFrame.combine_first": -8.09375
+      }
+    },
+    {
+      "id": "python-dataclass",
+      "split": "expanded",
+      "family": "python-runtime",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": false,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.python.org/3/library/dataclasses.html",
+        "https://docs.python.org/3/library/collections.html",
+        "https://docs.python.org/3/reference/datamodel.html",
+        "https://docs.python.org/3/library/functools.html",
+        "https://redis.io/docs/latest/integrate/redisom-for-python",
+        "https://numpy.org/doc/stable/user/basics.rec.html",
+        "https://qdrant.tech/documentation/faq/qdrant-fundamentals",
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35"
+      ],
+      "scores": {
+        "https://docs.python.org/3/library/dataclasses.html": -0.125,
+        "https://docs.python.org/3/library/collections.html": -2.125,
+        "https://docs.python.org/3/reference/datamodel.html": -3.75,
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35": -10.796875,
+        "https://redis.io/docs/latest/integrate/redisom-for-python": -6.96875,
+        "https://docs.python.org/3/library/functools.html": -6.53125,
+        "https://numpy.org/doc/stable/user/basics.rec.html": -8.59375,
+        "https://qdrant.tech/documentation/faq/qdrant-fundamentals": -9.9375
+      }
+    },
+    {
+      "id": "ttl-write",
+      "split": "expanded",
+      "family": "redis-stream-free",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.5,
+      "ranking": [
+        "https://redis.io/docs/latest/commands/pexpireat",
+        "https://redis.io/docs/latest/commands/expire",
+        "https://redis.io/docs/latest/commands/pexpire",
+        "https://redis.io/docs/latest/commands/redis-8-2-commands",
+        "https://redis.io/docs/latest/commands/ttl",
+        "https://redis.io/docs/latest/commands/redis-8-6-commands",
+        "https://redis.io/docs/latest/commands/hpexpire",
+        "https://redis.io/docs/latest/develop/data-types/hashes"
+      ],
+      "scores": {
+        "https://redis.io/docs/latest/commands/hpexpire": 0.6875,
+        "https://redis.io/docs/latest/commands/pexpire": 3.375,
+        "https://redis.io/docs/latest/commands/pexpireat": 4.0625,
+        "https://redis.io/docs/latest/commands/expire": 3.4375,
+        "https://redis.io/docs/latest/commands/ttl": 2.6875,
+        "https://redis.io/docs/latest/commands/redis-8-2-commands": 3.1875,
+        "https://redis.io/docs/latest/develop/data-types/hashes": -1.875,
+        "https://redis.io/docs/latest/commands/redis-8-6-commands": 2.5
+      }
+    },
+    {
+      "id": "old-scalar",
+      "split": "expanded",
+      "family": "sqlite",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "json_extract",
+        "jsonb_extract",
+        "json_type",
+        "json_array_length",
+        "json_quote",
+        "json_valid",
+        "json_remove"
+      ],
+      "scores": {
+        "json_extract": 5.1875,
+        "jsonb_extract": 1.875,
+        "json_array_length": -2.4375,
+        "json_type": 0.5,
+        "json_valid": -4.0625,
+        "json_remove": -5.9375,
+        "json_quote": -3.1875
+      }
+    },
+    {
+      "id": "sqlite-timeout",
+      "split": "expanded",
+      "family": "sqlite-transactions",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://www.sqlite.org/c3ref/busy_timeout.html",
+        "https://www.sqlite.org/pragma.html",
+        "https://www.sqlite.org/c3ref/setlk_timeout.html",
+        "https://www.sqlite.org/capi3ref.html",
+        "https://www.sqlite.org/tclsqlite.html",
+        "https://www.sqlite.org/c_interface.html",
+        "https://www.sqlite.org/backup.html",
+        "https://www.sqlite.org/c3ref/busy_handler.html"
+      ],
+      "scores": {
+        "https://www.sqlite.org/tclsqlite.html": 3.4375,
+        "https://www.sqlite.org/c3ref/busy_timeout.html": 5.75,
+        "https://www.sqlite.org/c_interface.html": 1.3125,
+        "https://www.sqlite.org/c3ref/busy_handler.html": -1.25,
+        "https://www.sqlite.org/capi3ref.html": 3.8125,
+        "https://www.sqlite.org/backup.html": 1.0625,
+        "https://www.sqlite.org/c3ref/setlk_timeout.html": 4.0625,
+        "https://www.sqlite.org/pragma.html": 4.75
+      }
+    },
+    {
+      "id": "3727e82ee113",
+      "split": "legacy",
+      "family": "unseen_kubernetes",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 4.375,
+        "kube-replicaset": 1.125,
+        "kube-statefulset": 4.0625,
+        "kube-daemonset": -5.75,
+        "kube-job": -3.75,
+        "kube-cron-jobs": -5.375
+      }
+    },
+    {
+      "id": "within-ml-02",
+      "split": "legacy",
+      "family": "within_scikit_learn",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "AdaBoostClassifier",
+        "HistGradientBoostingClassifier",
+        "AdaBoostRegressor",
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 2.5,
+        "AdaBoostRegressor": -2.1875,
+        "HistGradientBoostingClassifier": -1.3125,
+        "HistGradientBoostingRegressor": -5.25,
+        "MLPClassifier": -3.25,
+        "MLPRegressor": -4.9375
+      }
+    },
+    {
+      "id": "authored-split-revised",
+      "split": "expanded",
+      "family": "api",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "api19:TimeSeriesSplit",
+        "api19:KFold",
+        "api19:LeaveOneGroupOut",
+        "api19:GroupShuffleSplit",
+        "api19:GroupKFold",
+        "api19:ShuffleSplit",
+        "api19:StratifiedKFold",
+        "api19:StratifiedShuffleSplit",
+        "api19:LeaveOneOut"
+      ],
+      "scores": {
+        "api19:KFold": 2.6875,
+        "api19:StratifiedKFold": 0.375,
+        "api19:GroupKFold": 1.0,
+        "api19:TimeSeriesSplit": 4.875,
+        "api19:ShuffleSplit": 0.625,
+        "api19:GroupShuffleSplit": 1.375,
+        "api19:StratifiedShuffleSplit": -1.125,
+        "api19:LeaveOneOut": -1.4375,
+        "api19:LeaveOneGroupOut": 1.625
+      }
+    },
+    {
+      "id": "remote-context",
+      "split": "expanded",
+      "family": "docker",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "https://docs.docker.com/build/concepts/context",
+        "https://docs.docker.com/reference/dockerfile",
+        "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices",
+        "https://docs.docker.com/build/building/best-practices",
+        "https://docs.docker.com/build/building/secrets",
+        "https://docs.docker.com/reference/cli/docker/image/build",
+        "https://docs.docker.com/build/building/multi-stage"
+      ],
+      "scores": {
+        "https://docs.docker.com/build/concepts/context": 5.75,
+        "https://docs.docker.com/reference/dockerfile": 5.1875,
+        "https://docs.docker.com/build/building/secrets": 1.0,
+        "https://docs.docker.com/build/building/multi-stage": -1.4375,
+        "https://docs.docker.com/reference/cli/docker/buildx/build": 3.625,
+        "https://docs.docker.com/reference/cli/docker/image/build": -0.625,
+        "https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices": 2.8125,
+        "https://docs.docker.com/build/building/best-practices": 1.875
+      }
+    }
+  ],
+  "seconds": 37.592669839039445
+}

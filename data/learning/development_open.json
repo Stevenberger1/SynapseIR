@@ -1,0 +1,1298 @@
+{
+  "status": "Predeclared development references. Unjudged documents have no relevance label.",
+  "corpus_sha256": {
+    "broad_devbase_sections.jsonl": "6a8cb8d361f794d8f8b81e393c1d420297b7cc6c94fad07ca3f69201ef3bbce1",
+    "official_supplement_sections.jsonl": "78a794f5f549a73fa4303fa89da98ead133d1b89b93e09b4046eb188bc8df348"
+  },
+  "counts": {
+    "docker": 9,
+    "github-actions": 7,
+    "go-versions": 4,
+    "go-database": 7,
+    "redis-stream-free": 7,
+    "sqlite-transactions": 7,
+    "kubernetes-specialized": 7,
+    "python-runtime": 6
+  },
+  "source_disjoint_from_technical_training": true,
+  "rejected": [],
+  "cases": [
+    {
+      "id": "release-image",
+      "family": "docker",
+      "queries": [
+        "Maya: The Go build needs a compiler and its whole toolchain, but release images keep growing.\nJo: Keep compilation in a separate build stage.\nDana: Ship only the compiled binary in a different final stage."
+      ],
+      "requirements": [
+        "Keep compilation in a separate build stage.",
+        "Ship only the compiled binary in a different final stage."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/build/building/multi-stage"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/build/building/multi-stage",
+          "sections": [
+            "341ad40b8cb54ae9:0",
+            "341ad40b8cb54ae9:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "debug-target",
+      "family": "docker",
+      "queries": [
+        "Maya: The release image is fine. I only need to reproduce a failure during the intermediate build.\nJo: Let me build up to a named intermediate stage.\nDana: Leave the later production stage out of this local build."
+      ],
+      "requirements": [
+        "Let me build up to a named intermediate stage.",
+        "Leave the later production stage out of this local build."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/build/building/multi-stage"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/build/building/multi-stage",
+          "sections": [
+            "341ad40b8cb54ae9:2",
+            "341ad40b8cb54ae9:2"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "remote-context",
+      "family": "docker",
+      "queries": [
+        "Maya: Our Dockerfile depends on files in a repo that the builder has not cloned.\nJo: Use a remote Git source as the build context.\nDana: Make the repository files available to COPY during the build."
+      ],
+      "requirements": [
+        "Use a remote Git source as the build context.",
+        "Make the repository files available to COPY during the build."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/build/concepts/context"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/build/concepts/context",
+          "sections": [
+            "d087eef4ae8a3b87:0",
+            "d087eef4ae8a3b87:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "filtered-context",
+      "family": "docker",
+      "queries": [
+        "Maya: I said we could move generated fixtures out of the repository. Keep them where they are.\nJo: Exclude the fixture directory when transmitting the build context.\nDana: Keep that exclusion under version control next to the build definition."
+      ],
+      "requirements": [
+        "Exclude the fixture directory when transmitting the build context.",
+        "Keep that exclusion under version control next to the build definition."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/build/concepts/context"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/build/concepts/context",
+          "sections": [
+            "d087eef4ae8a3b87:11",
+            "d087eef4ae8a3b87:11"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "volatile-scratch",
+      "family": "docker",
+      "queries": [
+        "Maya: An intermediate file holds a derived report. The report can be regenerated.\nJo: Mount the writable working directory in host memory.\nDana: Drop the files when the container stops."
+      ],
+      "requirements": [
+        "Mount the writable working directory in host memory.",
+        "Drop the files when the container stops."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/engine/storage/tmpfs"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/engine/storage/tmpfs",
+          "sections": [
+            "1e363cba113ace16:0",
+            "1e363cba113ace16:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "host-files",
+      "family": "docker",
+      "queries": [
+        "Maya: I already have the fixture files in a specific host directory. The container reads them for a test.\nJo: Mount that exact directory inside the container.\nDana: Prevent writes back to my host checkout."
+      ],
+      "requirements": [
+        "Mount that exact directory inside the container.",
+        "Prevent writes back to my host checkout."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/engine/storage/bind-mounts"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/engine/storage/bind-mounts",
+          "sections": [
+            "3db617b7717cd5ef:0",
+            "3db617b7717cd5ef:4"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "image-preseed",
+      "family": "docker",
+      "queries": [
+        "Maya: The image already ships starter files at a data path and I want them on a persistent disk.\nJo: Connect an initially empty managed volume there.\nDana: Keep the starter contents present on the first run of the service."
+      ],
+      "requirements": [
+        "Connect an initially empty managed volume there.",
+        "Keep the starter contents present on the first run of the service."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/storage/volumes"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/storage/volumes",
+          "sections": [
+            "d1637e3b90f0389d:0",
+            "d1637e3b90f0389d:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "mount-ownership",
+      "family": "docker",
+      "queries": [
+        "Maya: The platform team created a shared volume before this Compose project existed.\nJo: Reference that pre-existing volume without asking Compose to create it.\nDana: Set the actual lookup name independently of our local service name."
+      ],
+      "requirements": [
+        "Reference that pre-existing volume without asking Compose to create it.",
+        "Set the actual lookup name independently of our local service name."
+      ],
+      "positive_ids": [
+        "https://docs.docker.com/reference/compose-file/volumes"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.docker.com/reference/compose-file/volumes",
+          "sections": [
+            "bcf787314f92e73c:2",
+            "bcf787314f92e73c:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "matrix-limit",
+      "family": "github-actions",
+      "queries": [
+        "Maya: Our CI must test a combination of three operating systems and two language versions.\nJo: Use the workflow configuration to expand the combinations.\nDana: Cap how many variants can run at once because they share a test service."
+      ],
+      "requirements": [
+        "Use the workflow configuration to expand the combinations.",
+        "Cap how many variants can run at once because they share a test service."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+          "sections": [
+            "809c4c50a8c1a765:0",
+            "809c4c50a8c1a765:6"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "matrix-experiment",
+      "family": "github-actions",
+      "queries": [
+        "Maya: The beta runtime is allowed to fail. The stable versions still have to pass.\nJo: Mark only experimental matrix entries as allowed to fail.\nDana: Retain early cancellation when a required matrix entry fails."
+      ],
+      "requirements": [
+        "Mark only experimental matrix entries as allowed to fail.",
+        "Retain early cancellation when a required matrix entry fails."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+          "sections": [
+            "8a7d574647ef72eb:5",
+            "8a7d574647ef72eb:5"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "job-output",
+      "family": "github-actions",
+      "queries": [
+        "Maya: The compile job computes a release name, then publishes it for a second GitHub Actions job.\nJo: Pass the value through job-level outputs.\nDana: Make the consuming job wait for the producer and read its output."
+      ],
+      "requirements": [
+        "Pass the value through job-level outputs.",
+        "Make the consuming job wait for the producer and read its output."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+          "sections": [
+            "ba45bd579f02d6d5:0",
+            "ba45bd579f02d6d5:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "reusable-workflow",
+      "family": "github-actions",
+      "queries": [
+        "Maya: We have the same multi-job build in different repositories. A shared step is too small.\nJo: Move the jobs into a workflow another workflow can call.\nDana: Make the release target a declared input that the caller supplies."
+      ],
+      "requirements": [
+        "Move the jobs into a workflow another workflow can call.",
+        "Make the release target a declared input that the caller supplies."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows",
+          "sections": [
+            "1b44cf462238d1ce:0",
+            "1b44cf462238d1ce:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "upload-build",
+      "family": "github-actions",
+      "queries": [
+        "Maya: Please keep each integration log available to the QA team after CI finishes.\nJo: Upload the log as an artifact from the workflow run.\nDana: Specify how long the artifact is retained for inspection."
+      ],
+      "requirements": [
+        "Upload the log as an artifact from the workflow run.",
+        "Specify how long the artifact is retained for inspection."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts",
+          "sections": [
+            "8b8092ddd8fbb86e:0",
+            "8b8092ddd8fbb86e:2"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "dispatch-parameters",
+      "family": "github-actions",
+      "queries": [
+        "Maya: We previously wanted a scheduled validation. Now operations need to start it explicitly from GitHub.\nJo: Enable the manual workflow event.\nDana: Let the operator provide a parameter when launching the run."
+      ],
+      "requirements": [
+        "Enable the manual workflow event.",
+        "Let the operator provide a parameter when launching the run."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow",
+          "sections": [
+            "2822f7dae321bf35:0",
+            "2822f7dae321bf35:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "workflow-runner",
+      "family": "github-actions",
+      "queries": [
+        "Maya: The render job needs our own build machine and must select the one with appropriate hardware.\nJo: Use a workflow job to select a self-hosted runner.\nDana: Filter that runner by its assigned labels."
+      ],
+      "requirements": [
+        "Use a workflow job to select a self-hosted runner.",
+        "Filter that runner by its assigned labels."
+      ],
+      "positive_ids": [
+        "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow",
+          "sections": [
+            "000b20416d134ba4:1",
+            "000b20416d134ba4:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "per-iteration-var",
+      "family": "go-versions",
+      "queries": [
+        "Maya: Our closures keep the loop variable, and older builds reused one variable across iterations.\nJo: Identify the Go release that gave each loop iteration its own variable.\nDana: We need the version-specific semantics for our language upgrade."
+      ],
+      "requirements": [
+        "Identify the Go release that gave each loop iteration its own variable.",
+        "We need the version-specific semantics for our language upgrade."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/go1.22"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/go1.22",
+          "sections": [
+            "886db7e9791e0b68:0",
+            "886db7e9791e0b68:3"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "range-integer",
+      "family": "go-versions",
+      "queries": [
+        "Maya: We are allowed to depend on Go 1.22 for this service, and I need five numbered repetitions.\nJo: Use the new range form over an integer.\nDana: Find the versioned language notes for that iteration feature."
+      ],
+      "requirements": [
+        "Use the new range form over an integer.",
+        "Find the versioned language notes for that iteration feature."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/go1.22"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/go1.22",
+          "sections": [
+            "886db7e9791e0b68:0",
+            "886db7e9791e0b68:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "range-iterator",
+      "family": "go-versions",
+      "queries": [
+        "Maya: The helper yields values on demand and there is no slice to range over.\nJo: Explain the Go 1.23 syntax for a range loop over an iterator function.\nDana: Use the release-specific reference because the older worker image cannot compile it."
+      ],
+      "requirements": [
+        "Explain the Go 1.23 syntax for a range loop over an iterator function.",
+        "Use the release-specific reference because the older worker image cannot compile it."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/go1.23"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/go1.23",
+          "sections": [
+            "d1636851cf594da7:0",
+            "d1636851cf594da7:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "builtin-minmax",
+      "family": "go-versions",
+      "queries": [
+        "Maya: This is a Go 1.21 binary and we keep importing packages merely to get the smaller of two numbers.\nJo: Find the release that added the built-in minimum and maximum.\nDana: Use the language built-ins on ordered inputs."
+      ],
+      "requirements": [
+        "Find the release that added the built-in minimum and maximum.",
+        "Use the language built-ins on ordered inputs."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/go1.21"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/go1.21",
+          "sections": [
+            "be4a479bdf090082:0",
+            "be4a479bdf090082:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "cancel-query",
+      "family": "go-database",
+      "queries": [
+        "Maya: The report handler returns after its HTTP request is canceled, but the query keeps going.\nJo: Give the database operation a deadline derived from its context.\nDana: Use a database query method that accepts that context."
+      ],
+      "requirements": [
+        "Give the database operation a deadline derived from its context.",
+        "Use a database query method that accepts that context."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/database/cancel-operations"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/database/cancel-operations",
+          "sections": [
+            "4c4d1d90f67cea3f:1",
+            "4c4d1d90f67cea3f:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "tx-rollback",
+      "family": "go-database",
+      "queries": [
+        "Maya: We debit an inventory count and insert an order. I don't want either half committed alone.\nJo: Run both statements using the same transaction handle.\nDana: Roll it back on errors and commit only after both statements succeed."
+      ],
+      "requirements": [
+        "Run both statements using the same transaction handle.",
+        "Roll it back on errors and commit only after both statements succeed."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/database/execute-transactions"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/database/execute-transactions",
+          "sections": [
+            "434f464279905eb8:0",
+            "434f464279905eb8:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "idle-connections",
+      "family": "go-database",
+      "queries": [
+        "Maya: The pool is creating too many database connections under load, then leaves plenty lingering.\nJo: Put a hard cap on open database connections.\nDana: Set a separate limit on how many idle connections are retained."
+      ],
+      "requirements": [
+        "Put a hard cap on open database connections.",
+        "Set a separate limit on how many idle connections are retained."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/database/manage-connections"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/database/manage-connections",
+          "sections": [
+            "a72d8169520c946f:1",
+            "a72d8169520c946f:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "repeat-parameterized",
+      "family": "go-database",
+      "queries": [
+        "Maya: The same statement gets used with many account IDs in a loop.\nJo: Prepare it once and reuse it with bound parameters.\nDana: Give us the cleanup call for the prepared statement."
+      ],
+      "requirements": [
+        "Prepare it once and reuse it with bound parameters.",
+        "Give us the cleanup call for the prepared statement."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/database/prepared-statements"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/database/prepared-statements",
+          "sections": [
+            "68e28be44b6b76ee:0",
+            "68e28be44b6b76ee:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "rows-errors",
+      "family": "go-database",
+      "queries": [
+        "Maya: The query returns many records and we stream them into a small buffer.\nJo: Close the rows resource when the function finishes.\nDana: Check for an error from iteration even after the loop ends."
+      ],
+      "requirements": [
+        "Close the rows resource when the function finishes.",
+        "Check for an error from iteration even after the loop ends."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/database/querying"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/database/querying",
+          "sections": [
+            "f6f79ec7403b928c:3",
+            "f6f79ec7403b928c:3"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "zero-or-one",
+      "family": "go-database",
+      "queries": [
+        "Maya: Our lookup is by a unique key. The record may not exist.\nJo: Use a single-row query API.\nDana: Ensure a missing row is distinguished from a successful scan."
+      ],
+      "requirements": [
+        "Use a single-row query API.",
+        "Ensure a missing row is distinguished from a successful scan."
+      ],
+      "positive_ids": [
+        "https://go.dev/doc/database/querying"
+      ],
+      "evidence": [
+        {
+          "url": "https://go.dev/doc/database/querying",
+          "sections": [
+            "f6f79ec7403b928c:0",
+            "f6f79ec7403b928c:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "ttl-read",
+      "family": "redis-stream-free",
+      "queries": [
+        "Maya: The dashboard needs to show how long a Redis key has before expiring.\nJo: Read the remaining time in milliseconds without changing it.\nDana: Distinguish a missing key from a key without an expiry."
+      ],
+      "requirements": [
+        "Read the remaining time in milliseconds without changing it.",
+        "Distinguish a missing key from a key without an expiry."
+      ],
+      "positive_ids": [
+        "https://redis.io/docs/latest/commands/pttl"
+      ],
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/commands/pttl",
+          "sections": [
+            "bf3b52c39f6338d8:1",
+            "bf3b52c39f6338d8:2"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "ttl-write",
+      "family": "redis-stream-free",
+      "queries": [
+        "Maya: The initial TTL was too short. We need to change the server-side expiry.\nJo: Set a relative expiration in milliseconds.\nDana: Only extend the existing expiry when the new time is greater."
+      ],
+      "requirements": [
+        "Set a relative expiration in milliseconds.",
+        "Only extend the existing expiry when the new time is greater."
+      ],
+      "positive_ids": [
+        "https://redis.io/docs/latest/commands/pexpire"
+      ],
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/commands/pexpire",
+          "sections": [
+            "eab34d0b14ff5e18:1",
+            "eab34d0b14ff5e18:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "read-slice",
+      "family": "redis-stream-free",
+      "queries": [
+        "Maya: The Redis list stores events in order and I need the tail for a report.\nJo: Allow negative indexes relative to the end of the list.\nDana: Use an inclusive end index while reading without removing items."
+      ],
+      "requirements": [
+        "Allow negative indexes relative to the end of the list.",
+        "Use an inclusive end index while reading without removing items."
+      ],
+      "positive_ids": [
+        "https://redis.io/docs/latest/commands/lrange"
+      ],
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/commands/lrange",
+          "sections": [
+            "549cbabe8c95db4b:6",
+            "549cbabe8c95db4b:7"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "pop-count",
+      "family": "redis-stream-free",
+      "queries": [
+        "Maya: The last script copied elements but left them in the work queue. Now the consumer must remove them.\nJo: Remove entries starting from the head of a Redis list.\nDana: Allow a count so a single invocation can return several removed entries."
+      ],
+      "requirements": [
+        "Remove entries starting from the head of a Redis list.",
+        "Allow a count so a single invocation can return several removed entries."
+      ],
+      "positive_ids": [
+        "https://redis.io/docs/latest/commands/lpop"
+      ],
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/commands/lpop",
+          "sections": [
+            "dfc8e4771796102c:2",
+            "dfc8e4771796102c:3"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "keys-at-once",
+      "family": "redis-stream-free",
+      "queries": [
+        "Maya: We already know the Redis keys for the selected rows and just need their string values.\nJo: Read multiple keys in the same command.\nDana: Preserve a missing-value slot in the reply for a nonexistent key."
+      ],
+      "requirements": [
+        "Read multiple keys in the same command.",
+        "Preserve a missing-value slot in the reply for a nonexistent key."
+      ],
+      "positive_ids": [
+        "https://redis.io/docs/latest/commands/mget"
+      ],
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/commands/mget",
+          "sections": [
+            "1d78db12de5562a0:3",
+            "1d78db12de5562a0:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "bit-read",
+      "family": "redis-stream-free",
+      "queries": [
+        "Maya: We packed small numeric counters into a Redis string, so reading the whole object is wasteful.\nJo: Extract a fixed-width integer from a bit offset.\nDana: Use the read-only form because the read runs against a replica."
+      ],
+      "requirements": [
+        "Extract a fixed-width integer from a bit offset.",
+        "Use the read-only form because the read runs against a replica."
+      ],
+      "positive_ids": [
+        "https://redis.io/docs/latest/commands/bitfield_ro"
+      ],
+      "evidence": [
+        {
+          "url": "https://redis.io/docs/latest/commands/bitfield_ro",
+          "sections": [
+            "6dc7e6a9b4c4d7aa:1",
+            "6dc7e6a9b4c4d7aa:2"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "wal-readers",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: Our desktop tool performs updates while another window reads the same database.\nJo: Use a mode that lets readers and a writer proceed concurrently.\nDana: Explain when the accumulated log gets checkpointed."
+      ],
+      "requirements": [
+        "Use a mode that lets readers and a writer proceed concurrently.",
+        "Explain when the accumulated log gets checkpointed."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/wal.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/wal.html",
+          "sections": [
+            "d6f43ae05df1743e:1",
+            "d6f43ae05df1743e:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "sqlite-timeout",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: When a second connection has the database locked, we currently fail immediately.\nJo: Install SQLite's built-in busy timeout in milliseconds.\nDana: Show what result occurs when the wait expires."
+      ],
+      "requirements": [
+        "Install SQLite's built-in busy timeout in milliseconds.",
+        "Show what result occurs when the wait expires."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/c3ref/busy_timeout.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/c3ref/busy_timeout.html",
+          "sections": [
+            "ed42eff738449349:0",
+            "ed42eff738449349:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "sqlite-fk",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: The imported schema has references but our test inserts unexpected orphan rows.\nJo: Enable foreign key enforcement for each fresh connection.\nDana: Check it using SQLite's own pragma."
+      ],
+      "requirements": [
+        "Enable foreign key enforcement for each fresh connection.",
+        "Check it using SQLite's own pragma."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/foreignkeys.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/foreignkeys.html",
+          "sections": [
+            "321f3b718e6b2df0:8",
+            "321f3b718e6b2df0:8"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "sqlite-upsert",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: A record may already exist when we import its latest score.\nJo: Update the existing row in the same insert statement on a uniqueness conflict.\nDana: Use the rejected candidate row's score as the replacement value."
+      ],
+      "requirements": [
+        "Update the existing row in the same insert statement on a uniqueness conflict.",
+        "Use the rejected candidate row's score as the replacement value."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/lang_upsert.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/lang_upsert.html",
+          "sections": [
+            "dfce29f34a4ef2ae:0",
+            "dfce29f34a4ef2ae:4"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "sqlite-partial",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: Old records should have no effect on uniqueness for names in current records.\nJo: Build the index over only rows that meet a predicate.\nDana: Enforce uniqueness among the indexed rows."
+      ],
+      "requirements": [
+        "Build the index over only rows that meet a predicate.",
+        "Enforce uniqueness among the indexed rows."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/partialindex.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/partialindex.html",
+          "sections": [
+            "6b2631611e722b0e:0",
+            "6b2631611e722b0e:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "sqlite-windows",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: The export lists all observations and we need a sequence number per sensor.\nJo: Avoid collapsing the lines into grouped results.\nDana: Restart the row numbering within each sensor partition."
+      ],
+      "requirements": [
+        "Avoid collapsing the lines into grouped results.",
+        "Restart the row numbering within each sensor partition."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/windowfunctions.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/windowfunctions.html",
+          "sections": [
+            "466569f669560254:0",
+            "466569f669560254:4"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "foreign-key-deferred",
+      "family": "sqlite-transactions",
+      "queries": [
+        "Maya: The import loads the child before the corresponding parent within one transaction.\nJo: Declare the foreign key as deferred.\nDana: Check its validity when the transaction commits."
+      ],
+      "requirements": [
+        "Declare the foreign key as deferred.",
+        "Check its validity when the transaction commits."
+      ],
+      "positive_ids": [
+        "https://www.sqlite.org/foreignkeys.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.sqlite.org/foreignkeys.html",
+          "sections": [
+            "321f3b718e6b2df0:17",
+            "321f3b718e6b2df0:9"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "job-deadline",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: A Kubernetes batch attempt should have a fixed total runtime even when it retries.\nJo: Set a deadline on the whole Job.\nDana: Document its relationship to the retry limit."
+      ],
+      "requirements": [
+        "Set a deadline on the whole Job.",
+        "Document its relationship to the retry limit."
+      ],
+      "positive_ids": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job"
+      ],
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+          "sections": [
+            "bc994bade3e5e8be:26",
+            "bc994bade3e5e8be:1"
+          ]
+        },
+        {
+          "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+          "sections": [
+            "official-b178dfb2a79b0a1a:106",
+            "official-b178dfb2a79b0a1a:12"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "cron-overlap",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: The scheduled maintenance must not start a second run while a first run is active.\nJo: Configure overlap handling for one CronJob.\nDana: Also set how late a scheduled execution may start."
+      ],
+      "requirements": [
+        "Configure overlap handling for one CronJob.",
+        "Also set how late a scheduled execution may start."
+      ],
+      "positive_ids": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs"
+      ],
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+          "sections": [
+            "790a0b0111db088f:4",
+            "790a0b0111db088f:3"
+          ]
+        },
+        {
+          "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+          "sections": [
+            "official-11745eb5e06006ea:22",
+            "official-11745eb5e06006ea:17"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "config-file-updates",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: Our team wanted the settings in environment variables. The app can read a mounted file instead.\nJo: Expose the configuration values through a Kubernetes-mounted file.\nDana: Use the mechanism that can refresh the file after the configuration object changes."
+      ],
+      "requirements": [
+        "Expose the configuration values through a Kubernetes-mounted file.",
+        "Use the mechanism that can refresh the file after the configuration object changes."
+      ],
+      "positive_ids": [
+        "https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap"
+      ],
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap",
+          "sections": [
+            "50888623df6e5d34:0",
+            "50888623df6e5d34:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "traffic-backends",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: The controller watches service backend addresses, and a service can have more than one address family.\nJo: Watch the Kubernetes object that groups backend endpoints.\nDana: Use its address type to distinguish IP address families."
+      ],
+      "requirements": [
+        "Watch the Kubernetes object that groups backend endpoints.",
+        "Use its address type to distinguish IP address families."
+      ],
+      "positive_ids": [
+        "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices"
+      ],
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices",
+          "sections": [
+            "778be919fd5c684c:0",
+            "778be919fd5c684c:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "unready-eviction",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: The drain waits on pods that are already unhealthy. We still have an availability policy for healthy pods.\nJo: Configure the budget to evict unhealthy pods during maintenance.\nDana: Keep the availability budget for ordinary voluntary disruptions."
+      ],
+      "requirements": [
+        "Configure the budget to evict unhealthy pods during maintenance.",
+        "Keep the availability budget for ordinary voluntary disruptions."
+      ],
+      "positive_ids": [
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions"
+      ],
+      "evidence": [
+        {
+          "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions",
+          "sections": [
+            "official-7d9ad950beeb8b78:24",
+            "official-7d9ad950beeb8b78:3"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "volume-reclaim",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: The report database is backed by a volume and the claim may be deleted in testing.\nJo: Preserve the stored data after the claim is removed.\nDana: Specify that decision on the persistent volume reclamation policy."
+      ],
+      "requirements": [
+        "Preserve the stored data after the claim is removed.",
+        "Specify that decision on the persistent volume reclamation policy."
+      ],
+      "positive_ids": [
+        "https://kubernetes.io/docs/concepts/storage/persistent-volumes"
+      ],
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+          "sections": [
+            "9fac40336c92827b:5",
+            "9fac40336c92827b:6"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "separate-egress",
+      "family": "kubernetes-specialized",
+      "queries": [
+        "Maya: The analytics pods need a narrower network policy after deployment.\nJo: Select only those pods with a label-based selector.\nDana: Limit outbound connections without relying on an incoming rule."
+      ],
+      "requirements": [
+        "Select only those pods with a label-based selector.",
+        "Limit outbound connections without relying on an incoming rule."
+      ],
+      "positive_ids": [
+        "https://kubernetes.io/docs/concepts/services-networking/network-policies"
+      ],
+      "evidence": [
+        {
+          "url": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+          "sections": [
+            "953450b4076f7de4:1",
+            "953450b4076f7de4:4"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "python-argparse",
+      "family": "python-runtime",
+      "queries": [
+        "Maya: The command line tool now has an import mode and a report mode, each with its own flags.\nJo: Give each mode a separate argument parser.\nDana: Make the user select a mode explicitly."
+      ],
+      "requirements": [
+        "Give each mode a separate argument parser.",
+        "Make the user select a mode explicitly."
+      ],
+      "positive_ids": [
+        "https://docs.python.org/3/library/argparse.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.python.org/3/library/argparse.html",
+          "sections": [
+            "49b35a1823d1a50c:6",
+            "49b35a1823d1a50c:20"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "python-dataclass",
+      "family": "python-runtime",
+      "queries": [
+        "Maya: Each data record should start with a new empty collection. We also want to restrict assignment to its fields.\nJo: Use a separate factory per instance for the collection.\nDana: Ask the data class decorator to reject field reassignment."
+      ],
+      "requirements": [
+        "Use a separate factory per instance for the collection.",
+        "Ask the data class decorator to reject field reassignment."
+      ],
+      "positive_ids": [
+        "https://docs.python.org/3/library/dataclasses.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.python.org/3/library/dataclasses.html",
+          "sections": [
+            "2836dae1aec892b1:7",
+            "2836dae1aec892b1:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "python-cache",
+      "family": "python-runtime",
+      "queries": [
+        "Maya: The helper is called repeatedly with the same hashable inputs. We cannot keep every old result forever.\nJo: Cache recent results with a configurable capacity.\nDana: Provide a way to clear the cached entries after a refresh."
+      ],
+      "requirements": [
+        "Cache recent results with a configurable capacity.",
+        "Provide a way to clear the cached entries after a refresh."
+      ],
+      "positive_ids": [
+        "https://docs.python.org/3/library/functools.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.python.org/3/library/functools.html",
+          "sections": [
+            "1cd9df78eedaf8db:0",
+            "1cd9df78eedaf8db:7"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "python-path",
+      "family": "python-runtime",
+      "queries": [
+        "Maya: We use filesystem objects rather than slicing strings. Paths may contain symbolic links.\nJo: Resolve the path to a canonical absolute location.\nDana: Walk the ancestors of that resolved path."
+      ],
+      "requirements": [
+        "Resolve the path to a canonical absolute location.",
+        "Walk the ancestors of that resolved path."
+      ],
+      "positive_ids": [
+        "https://docs.python.org/3/library/pathlib.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.python.org/3/library/pathlib.html",
+          "sections": [
+            "e66b1645818199a8:8",
+            "e66b1645818199a8:1"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "python-logging",
+      "family": "python-runtime",
+      "queries": [
+        "Maya: The process can write a lot of logs overnight. I only want a few backups on disk.\nJo: Rotate the log when it reaches a configured size.\nDana: Limit the number of retained backup files."
+      ],
+      "requirements": [
+        "Rotate the log when it reaches a configured size.",
+        "Limit the number of retained backup files."
+      ],
+      "positive_ids": [
+        "https://docs.python.org/3/library/logging.handlers.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.python.org/3/library/logging.handlers.html",
+          "sections": [
+            "41e6f1c21a75f15e:5",
+            "41e6f1c21a75f15e:6"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "python-itertools",
+      "family": "python-runtime",
+      "queries": [
+        "Maya: The records are generated lazily and there are too many to convert to a list.\nJo: Take a slice-like subsequence from the iterator.\nDana: Let us specify start, stop and optionally a step without collecting all inputs."
+      ],
+      "requirements": [
+        "Take a slice-like subsequence from the iterator.",
+        "Let us specify start, stop and optionally a step without collecting all inputs."
+      ],
+      "positive_ids": [
+        "https://docs.python.org/3/library/itertools.html"
+      ],
+      "evidence": [
+        {
+          "url": "https://docs.python.org/3/library/itertools.html",
+          "sections": [
+            "4a9248d3444ebce9:1",
+            "4a9248d3444ebce9:0"
+          ]
+        }
+      ],
+      "scope": "source_checked_open_reference"
+    },
+    {
+      "id": "volatile-host-file",
+      "family": "docker",
+      "queries": [
+        "Lee: Use one Docker mount type for this directory. It has to be memory-backed and disappear on container stop.\nDana: It must also persist writes into this existing host directory across stops. We cannot add a second mount."
+      ],
+      "requirements": [],
+      "positive_ids": [],
+      "incompatibility": "A Linux tmpfs mount stores data in memory and is removed when the container stops. A bind mount instead uses a host path.",
+      "reference": "https://docs.docker.com/engine/storage/tmpfs",
+      "scope": "logical_no_answer"
+    },
+    {
+      "id": "redis-opposed-expiry",
+      "family": "redis-stream-free",
+      "queries": [
+        "Dana: Update the Redis key only if the new TTL is strictly longer than its current TTL.\nJo: The very same successful update must only set a strictly shorter TTL. No intermediate change."
+      ],
+      "requirements": [],
+      "positive_ids": [],
+      "incompatibility": "The same proposed TTL cannot be strictly greater and strictly less than the same existing TTL at the moment of update.",
+      "reference": "https://redis.io/docs/latest/commands/pexpire",
+      "scope": "logical_no_answer"
+    },
+    {
+      "id": "go-tx-atomic-partial",
+      "family": "go-database",
+      "queries": [
+        "Dana: Both writes must belong to one database transaction and roll back together on any error.\nLee: On an error in the second write the first must still be committed in that very same transaction. No second transaction or savepoint."
+      ],
+      "requirements": [],
+      "positive_ids": [],
+      "incompatibility": "A single committed transaction applies its statements as a unit. Rolling it back cannot also commit one of the included statements.",
+      "reference": "https://go.dev/doc/database/execute-transactions",
+      "scope": "logical_no_answer"
+    }
+  ],
+  "cases_sha256": "4f57fcf223daca5680a67bfd908456411e9fca33defbed3b42618971238a290e"
+}

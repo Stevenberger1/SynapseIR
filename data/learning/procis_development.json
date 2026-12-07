@@ -1,0 +1,194 @@
+{
+  "status": "Source-checked reference positives; retrieved alternatives await independent adjudication.",
+  "cases": [
+    {
+      "id": "orbit-length",
+      "family": "measurement",
+      "conversation": "Lee: We need an encyclopedia reference for the constants in our orbital simulator.\nNoa: Explain the length unit historically based on the Earth–Sun distance and give its current exact definition in metres.",
+      "candidate_titles": [
+        "agricultural science",
+        "albert sidney johnston",
+        "ampere",
+        "applied ethics",
+        "argument (disambiguation)",
+        "astronomical unit",
+        "bohr model",
+        "coriolis force"
+      ],
+      "positive_titles": [
+        "astronomical unit"
+      ],
+      "evidence": [
+        "earth to the sun",
+        "149597870700 metres"
+      ]
+    },
+    {
+      "id": "atomic-timescale",
+      "family": "measurement",
+      "conversation": "Lee: We need an encyclopedia reference for the constants in our orbital simulator. The distances are already sourced.\nNoa: Find the international atomic timescale that underlies civil Coordinated Universal Time.",
+      "candidate_titles": [
+        "albert sidney johnston",
+        "argon",
+        "coriolis force",
+        "déjà vu",
+        "international atomic energy agency",
+        "international atomic time",
+        "nbc",
+        "wormhole"
+      ],
+      "positive_titles": [
+        "international atomic time"
+      ],
+      "evidence": [
+        "atomic coordinate time",
+        "coordinated universal time"
+      ]
+    },
+    {
+      "id": "appeal-function",
+      "family": "courts",
+      "conversation": "Lee: One group member is describing how courts fit into a legal system.\nNoa: Explain the general court type that reviews decisions from lower courts without limiting us to one country.",
+      "candidate_titles": [
+        "american civil war",
+        "appellate court",
+        "drum",
+        "déjà vu",
+        "nihilism",
+        "politics of antigua and barbuda",
+        "supreme court of the united states",
+        "thirteen colonies"
+      ],
+      "positive_titles": [
+        "appellate court"
+      ],
+      "evidence": [
+        "appeal of a trial court",
+        "jurisdictions"
+      ]
+    },
+    {
+      "id": "final-federal",
+      "family": "courts",
+      "conversation": "Lee: One group member is describing how courts fit into a legal system.\nNoa: Use a reference on the particular US court with final federal authority and explain its appellate jurisdiction.",
+      "candidate_titles": [
+        "abatement",
+        "appellate court",
+        "coriolis force",
+        "inquisition",
+        "politics of antigua and barbuda",
+        "president of the united states",
+        "scottish rite",
+        "supreme court of the united states"
+      ],
+      "positive_titles": [
+        "supreme court of the united states"
+      ],
+      "evidence": [
+        "highest federal court",
+        "appellate jurisdiction"
+      ]
+    },
+    {
+      "id": "energy-laws",
+      "family": "energy",
+      "conversation": "Lee: Our glossary needs an article explaining how energy is transferred in physical systems.\nNoa: Explain the field relating heat, temperature and work, and identify the laws governing them.",
+      "candidate_titles": [
+        "bohr model",
+        "casimir effect",
+        "chemical reaction",
+        "cold fusion",
+        "combustion",
+        "nervous system",
+        "space shuttle enterprise",
+        "thermodynamics"
+      ],
+      "positive_titles": [
+        "thermodynamics"
+      ],
+      "evidence": [
+        "heat and temperature",
+        "four laws"
+      ]
+    },
+    {
+      "id": "energy-cell",
+      "family": "energy",
+      "conversation": "Lee: Our glossary needs an article explaining how energy is transferred in physical systems.\nNoa: Describe the device that converts between chemical reactions and electrical energy, including the reverse direction.",
+      "candidate_titles": [
+        "bohr model",
+        "casimir effect",
+        "chemical reaction",
+        "combustion",
+        "electrochemical cell",
+        "panspermia",
+        "thermodynamics",
+        "vacuum tube"
+      ],
+      "positive_titles": [
+        "electrochemical cell"
+      ],
+      "evidence": [
+        "chemical reactions",
+        "electrical energy"
+      ]
+    },
+    {
+      "id": "resource-economy",
+      "family": "angola",
+      "conversation": "Lee: For a class we need a source about one aspect of Angola. The infrastructure and economy teams have different requests.\nNoa: Explain economic growth and the country's reliance on oil. Leave the transport inventory to the other team.",
+      "candidate_titles": [
+        "aberdeenshire",
+        "albania",
+        "american civil war",
+        "angola",
+        "economy of angola",
+        "foreign relations of angola",
+        "immigration to the united states",
+        "transport in antarctica"
+      ],
+      "positive_titles": [
+        "economy of angola"
+      ],
+      "evidence": [
+        "gdp",
+        "oil"
+      ]
+    },
+    {
+      "id": "opposed-measurement",
+      "family": "measurement",
+      "conversation": "Dana: We need one article for both conditions.\nJo: We need one and the same unit. It must measure orbital distance in metres and be a time interval defined in seconds, with both definitions applying without conversion.",
+      "candidate_titles": [
+        "absolute value",
+        "american national standards institute",
+        "ampere",
+        "angle",
+        "astronomical unit",
+        "beer",
+        "international atomic time",
+        "phase velocity"
+      ],
+      "positive_titles": [],
+      "incompatibility": "The same quantity cannot have length and time dimensions under both fixed definitions."
+    },
+    {
+      "id": "court-opposed",
+      "family": "courts",
+      "conversation": "Dana: We need one article for both conditions.\nJo: Find one court that has final federal appellate jurisdiction in the United States, but is barred from exercising any US federal appellate jurisdiction.",
+      "candidate_titles": [
+        "abner doubleday",
+        "adobe",
+        "appellate court",
+        "extreme poverty",
+        "immigration to the united states",
+        "president of the united states",
+        "spanish–american war",
+        "supreme court of the united states"
+      ],
+      "positive_titles": [],
+      "incompatibility": "The jurisdiction requirement and its exclusion are incompatible for the same article."
+    }
+  ],
+  "excluded_training_and_previous_evaluation_titles": 525
+}

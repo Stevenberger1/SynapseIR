@@ -1,0 +1,2121 @@
+{
+  "status": "Executable public signatures; independent review pending.",
+  "cases": [
+    {
+      "id": "learning-api:pandas-frame-shape:index+fill_value",
+      "conversation": "Nadia: I need to reshape a data frame in our pipeline.\nJules: Please expose a direct `index` option.\nEli: The same API must expose a direct `fill_value` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:index+dropna",
+      "conversation": "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `index` option.\nJules: Please check one other constraint. It must expose a direct `dropna` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:index+sort",
+      "conversation": "Nadia: I need to reshape a data frame in our pipeline.\nJules: Please expose a direct `index` option.\nEli: The same API must expose a direct `sort` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:fill_value+dropna",
+      "conversation": "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `fill_value` option.\nJules: Please check one other constraint. It must expose a direct `dropna` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:fill_value+level",
+      "conversation": "Nadia: I need to reshape a data frame in our pipeline.\nJules: Please expose a direct `fill_value` option.\nEli: The same API must expose a direct `level` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:dropna+level",
+      "conversation": "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `dropna` option.\nJules: Please check one other constraint. It must expose a direct `level` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:axis+inplace",
+      "conversation": "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must offer an option to modify the existing object in place.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:axis+subset",
+      "conversation": "Eli: We have to clean and align columns before importing before handing it over.\nNadia: The call has to let me choose the dimension to operate along.\nJules: Please check one other constraint. It must expose a direct `subset` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+inplace",
+      "conversation": "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must offer an option to modify the existing object in place.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+limit",
+      "conversation": "Eli: We have to clean and align columns before importing before handing it over.\nNadia: The call has to expose a direct `columns` option.\nJules: Please check one other constraint. It must expose a direct `limit` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+method",
+      "conversation": "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must expose a direct `method` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:inplace+limit",
+      "conversation": "Eli: We have to clean and align columns before importing before handing it over.\nNadia: The call has to offer an option to modify the existing object in place.\nJules: Please check one other constraint. It must expose a direct `limit` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-series-transform:periods+axis",
+      "conversation": "Nadia: I need to transform a single measured variable in our pipeline.\nJules: Please expose a direct `periods` option.\nEli: The same API must let me choose the dimension to operate along.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.diff.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.pct_change.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.shift.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.astype.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.map.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.apply.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.aggregate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.transform.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.where.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.mask.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.round.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-series-transform:freq+axis",
+      "conversation": "Eli: We have to transform a single measured variable before handing it over.\nNadia: The call has to expose a direct `freq` option.\nJules: Please check one other constraint. It must let me choose the dimension to operate along.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.diff.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.pct_change.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.shift.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.astype.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.map.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.apply.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.aggregate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.transform.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.where.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.mask.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.round.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-series-transform:axis+inplace",
+      "conversation": "Nadia: I need to transform a single measured variable in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must offer an option to modify the existing object in place.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.diff.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.pct_change.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.shift.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.astype.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.map.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.apply.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.aggregate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.transform.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.where.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.mask.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.round.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-reader:usecols+chunksize",
+      "conversation": "Nadia: I need to load an external table in our pipeline.\nJules: Please expose a direct `usecols` option.\nEli: The same API must expose a direct `chunksize` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_fwf.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_xml.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_pickle.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_stata.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-reader:usecols+compression",
+      "conversation": "Eli: We have to load an external table before handing it over.\nNadia: The call has to expose a direct `usecols` option.\nJules: Please check one other constraint. It must expose a direct `compression` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_fwf.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_xml.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_pickle.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_stata.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-reader:usecols+encoding",
+      "conversation": "Nadia: I need to load an external table in our pipeline.\nJules: Please expose a direct `usecols` option.\nEli: The same API must let me select the character encoding.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_fwf.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_xml.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_pickle.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_stata.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-reader:dtype+chunksize",
+      "conversation": "Eli: We have to load an external table before handing it over.\nNadia: The call has to let me set the result data type.\nJules: Please check one other constraint. It must expose a direct `chunksize` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_fwf.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_xml.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_pickle.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_stata.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-reader:dtype+parse_dates",
+      "conversation": "Nadia: I need to load an external table in our pipeline.\nJules: Please let me set the result data type.\nEli: The same API must expose a direct `parse_dates` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_fwf.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_xml.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_pickle.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_stata.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-reader:dtype+compression",
+      "conversation": "Eli: We have to load an external table before handing it over.\nNadia: The call has to let me set the result data type.\nJules: Please check one other constraint. It must expose a direct `compression` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_fwf.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_xml.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_pickle.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.read_stata.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-writer:index+compression",
+      "conversation": "Nadia: I need to export a tabular result in our pipeline.\nJules: Please expose a direct `index` option.\nEli: The same API must expose a direct `compression` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-writer:index+storage_options",
+      "conversation": "Eli: We have to export a tabular result before handing it over.\nNadia: The call has to expose a direct `index` option.\nJules: Please check one other constraint. It must let me pass storage connection options in the same call.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-writer:columns+compression",
+      "conversation": "Nadia: I need to export a tabular result in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must expose a direct `compression` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-writer:columns+encoding",
+      "conversation": "Eli: We have to export a tabular result before handing it over.\nNadia: The call has to expose a direct `columns` option.\nJules: Please check one other constraint. It must let me select the character encoding.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-writer:columns+storage_options",
+      "conversation": "Nadia: I need to export a tabular result in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must let me pass storage connection options in the same call.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "learning-api:pandas-writer:columns+engine",
+      "conversation": "Eli: We have to export a tabular result before handing it over.\nNadia: The call has to expose a direct `columns` option.\nJules: Please check one other constraint. It must expose a direct `engine` option.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-spectrum:nperseg+detrend",
+      "conversation": "Nadia: I need to estimate signal frequency content in our pipeline.\nJules: Please expose a direct `nperseg` option.\nEli: The same API must expose a direct `detrend` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.welch.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.periodogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.csd.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.coherence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.spectrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.stft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.istft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.lombscargle.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-spectrum:nperseg+scaling",
+      "conversation": "Eli: We have to estimate signal frequency content before handing it over.\nNadia: The call has to expose a direct `nperseg` option.\nJules: Please check one other constraint. It must expose a direct `scaling` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.welch.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.periodogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.csd.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.coherence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.spectrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.stft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.istft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.lombscargle.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-spectrum:nperseg+return_onesided",
+      "conversation": "Nadia: I need to estimate signal frequency content in our pipeline.\nJules: Please expose a direct `nperseg` option.\nEli: The same API must expose a direct `return_onesided` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.welch.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.periodogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.csd.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.coherence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.spectrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.stft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.istft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.lombscargle.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-spectrum:detrend+scaling",
+      "conversation": "Eli: We have to estimate signal frequency content before handing it over.\nNadia: The call has to expose a direct `detrend` option.\nJules: Please check one other constraint. It must expose a direct `scaling` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.welch.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.periodogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.csd.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.coherence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.spectrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.stft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.istft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.lombscargle.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-spectrum:scaling+axis",
+      "conversation": "Nadia: I need to estimate signal frequency content in our pipeline.\nJules: Please expose a direct `scaling` option.\nEli: The same API must let me choose the dimension to operate along.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.welch.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.periodogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.csd.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.coherence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.spectrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.stft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.istft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.lombscargle.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-spectrum:fs+nperseg+detrend",
+      "conversation": "Eli: We have to estimate signal frequency content before handing it over.\nNadia: The call has to expose a direct `fs` option.\nJules: Please check one other constraint. It must expose a direct `nperseg` option.\nEli: And expose a direct `detrend` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.welch.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.periodogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.csd.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.coherence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.spectrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.stft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.istft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.lombscargle.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-window:fs+width",
+      "conversation": "Nadia: I need to design a window for a sampled signal in our pipeline.\nJules: Please expose a direct `fs` option.\nEli: The same API must expose a direct `width` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.get_window.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.kaiserord.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firwin.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firwin2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firls.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.remez.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.savgol_coeffs.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-window:fs+window",
+      "conversation": "Eli: We have to design a window for a sampled signal before handing it over.\nNadia: The call has to expose a direct `fs` option.\nJules: Please check one other constraint. It must expose a direct `window` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.get_window.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.kaiserord.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firwin.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firwin2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firls.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.remez.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.savgol_coeffs.html"
+      ]
+    },
+    {
+      "id": "learning-api:signal-window:width+window",
+      "conversation": "Nadia: I need to design a window for a sampled signal in our pipeline.\nJules: Please expose a direct `width` option.\nEli: The same API must expose a direct `window` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.get_window.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.kaiserord.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firwin.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firwin2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.firls.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.remez.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.signal.savgol_coeffs.html"
+      ]
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+rtol",
+      "conversation": "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `rtol` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+maxiter",
+      "conversation": "Eli: We have to solve a scalar numerical problem before handing it over.\nNadia: The call has to expose a direct `xtol` option.\nJules: Please check one other constraint. It must expose a direct `maxiter` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+full_output",
+      "conversation": "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `full_output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+disp",
+      "conversation": "Eli: We have to solve a scalar numerical problem before handing it over.\nNadia: The call has to expose a direct `xtol` option.\nJules: Please check one other constraint. It must expose a direct `disp` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+bracket",
+      "conversation": "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `bracket` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    },
+    {
+      "id": "learning-api:scalar-optimization:rtol+full_output",
+      "conversation": "Eli: We have to solve a scalar numerical problem before handing it over.\nNadia: The call has to expose a direct `rtol` option.\nJules: Please check one other constraint. It must expose a direct `full_output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    },
+    {
+      "id": "learning-api:image-smoothing:axis+radius",
+      "conversation": "Nadia: I need to filter a numerical image in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must expose a direct `radius` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html"
+      ]
+    },
+    {
+      "id": "learning-api:image-smoothing:axis+order",
+      "conversation": "Eli: We have to filter a numerical image before handing it over.\nNadia: The call has to let me choose the dimension to operate along.\nJules: Please check one other constraint. It must expose a direct `order` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html"
+      ]
+    },
+    {
+      "id": "learning-api:image-smoothing:axes+radius",
+      "conversation": "Nadia: I need to filter a numerical image in our pipeline.\nJules: Please expose a direct `axes` option.\nEli: The same API must expose a direct `radius` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html"
+      ]
+    },
+    {
+      "id": "learning-api:image-smoothing:axes+order",
+      "conversation": "Eli: We have to filter a numerical image before handing it over.\nNadia: The call has to expose a direct `axes` option.\nJules: Please check one other constraint. It must expose a direct `order` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html"
+      ]
+    },
+    {
+      "id": "learning-api:image-smoothing:order+cval",
+      "conversation": "Nadia: I need to filter a numerical image in our pipeline.\nJules: Please expose a direct `order` option.\nEli: The same API must expose a direct `cval` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html"
+      ]
+    },
+    {
+      "id": "learning-api:image-smoothing:axis+radius+output",
+      "conversation": "Eli: We have to filter a numerical image before handing it over.\nNadia: The call has to let me choose the dimension to operate along.\nJules: Please check one other constraint. It must expose a direct `radius` option.\nEli: And expose a direct `output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-construction:shape+density",
+      "conversation": "Nadia: I need to construct sparse matrices or arrays in our pipeline.\nJules: Please expose a direct `shape` option.\nEli: The same API must expose a direct `density` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.identity.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.kron.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.block_diag.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.bmat.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.hstack.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.vstack.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-construction:m+density",
+      "conversation": "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `m` option.\nJules: Please check one other constraint. It must expose a direct `density` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.identity.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.kron.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.block_diag.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.bmat.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.hstack.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.vstack.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-construction:n+density",
+      "conversation": "Nadia: I need to construct sparse matrices or arrays in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `density` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.identity.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.kron.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.block_diag.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.bmat.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.hstack.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.vstack.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-construction:shape+format+density",
+      "conversation": "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `shape` option.\nJules: Please check one other constraint. It must expose a direct `format` option.\nEli: And expose a direct `density` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.identity.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.kron.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.block_diag.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.bmat.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.hstack.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.vstack.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-construction:shape+dtype+density",
+      "conversation": "Nadia: I need to construct sparse matrices or arrays in our pipeline.\nJules: Please expose a direct `shape` option.\nEli: The same API must let me set the result data type.\nNadia: Also expose a direct `density` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.identity.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.kron.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.block_diag.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.bmat.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.hstack.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.vstack.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-construction:format+m+density",
+      "conversation": "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `format` option.\nJules: Please check one other constraint. It must expose a direct `m` option.\nEli: And expose a direct `density` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.diags_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.eye_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.identity.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.random_array.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.kron.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.block_diag.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.bmat.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.hstack.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.vstack.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-linear-solve:rtol+atol",
+      "conversation": "Nadia: I need to solve a sparse system in our pipeline.\nJules: Please expose a direct `rtol` option.\nEli: The same API must expose a direct `atol` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicgstab.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cgs.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.gmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lgmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.minres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.qmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.tfqmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsmr.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-linear-solve:rtol+show",
+      "conversation": "Eli: We have to solve a sparse system before handing it over.\nNadia: The call has to expose a direct `rtol` option.\nJules: Please check one other constraint. It must expose a direct `show` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicgstab.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cgs.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.gmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lgmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.minres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.qmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.tfqmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsmr.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-linear-solve:atol+maxiter",
+      "conversation": "Nadia: I need to solve a sparse system in our pipeline.\nJules: Please expose a direct `atol` option.\nEli: The same API must expose a direct `maxiter` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicgstab.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cgs.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.gmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lgmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.minres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.qmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.tfqmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsmr.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-linear-solve:atol+callback",
+      "conversation": "Eli: We have to solve a sparse system before handing it over.\nNadia: The call has to expose a direct `atol` option.\nJules: Please check one other constraint. It must expose a direct `callback` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicgstab.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cgs.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.gmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lgmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.minres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.qmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.tfqmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsmr.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-linear-solve:atol+M",
+      "conversation": "Nadia: I need to solve a sparse system in our pipeline.\nJules: Please expose a direct `atol` option.\nEli: The same API must expose a direct `M` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicgstab.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cgs.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.gmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lgmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.minres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.qmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.tfqmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsmr.html"
+      ]
+    },
+    {
+      "id": "learning-api:sparse-linear-solve:atol+show",
+      "conversation": "Eli: We have to solve a sparse system before handing it over.\nNadia: The call has to expose a direct `atol` option.\nJules: Please check one other constraint. It must expose a direct `show` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicg.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.bicgstab.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.cgs.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.gmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lgmres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.minres.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.qmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.tfqmr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.sparse.linalg.lsmr.html"
+      ]
+    },
+    {
+      "id": "learning-api:hierarchical-clustering:method+depth",
+      "conversation": "Nadia: I need to organize observations into a hierarchy in our pipeline.\nJules: Please expose a direct `method` option.\nEli: The same API must expose a direct `depth` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.linkage.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.fcluster.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.fclusterdata.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.dendrogram.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.cut_tree.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.inconsistent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.leaders.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.cluster.hierarchy.cophenet.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-interval-testing:axis+n_resamples",
+      "conversation": "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must expose a direct `n_resamples` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.bootstrap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.permutation_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.monte_carlo_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.pearsonr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.spearmanr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kendalltau.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.linregress.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.theilslopes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.siegelslopes.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-interval-testing:alternative+method",
+      "conversation": "Eli: We have to infer uncertainty from sampled observations before handing it over.\nNadia: The call has to expose a direct `alternative` option.\nJules: Please check one other constraint. It must expose a direct `method` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.bootstrap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.permutation_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.monte_carlo_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.pearsonr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.spearmanr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kendalltau.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.linregress.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.theilslopes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.siegelslopes.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-interval-testing:alternative+n_resamples",
+      "conversation": "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `n_resamples` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.bootstrap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.permutation_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.monte_carlo_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.pearsonr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.spearmanr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kendalltau.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.linregress.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.theilslopes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.siegelslopes.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-interval-testing:alternative+nan_policy",
+      "conversation": "Eli: We have to infer uncertainty from sampled observations before handing it over.\nNadia: The call has to expose a direct `alternative` option.\nJules: Please check one other constraint. It must expose a direct `nan_policy` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.bootstrap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.permutation_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.monte_carlo_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.pearsonr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.spearmanr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kendalltau.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.linregress.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.theilslopes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.siegelslopes.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-interval-testing:alternative+keepdims",
+      "conversation": "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `keepdims` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.bootstrap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.permutation_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.monte_carlo_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.pearsonr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.spearmanr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kendalltau.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.linregress.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.theilslopes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.siegelslopes.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-interval-testing:method+n_resamples",
+      "conversation": "Eli: We have to infer uncertainty from sampled observations before handing it over.\nNadia: The call has to expose a direct `method` option.\nJules: Please check one other constraint. It must expose a direct `n_resamples` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.bootstrap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.permutation_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.monte_carlo_test.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.pearsonr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.spearmanr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kendalltau.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.linregress.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.theilslopes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.siegelslopes.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-variation:ddof+keepdims",
+      "conversation": "Nadia: I need to summarize the scale or moments of a sample in our pipeline.\nJules: Please let me set the degrees of freedom adjustment.\nEli: The same API must expose a direct `keepdims` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.moment.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.skew.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kurtosis.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.variation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.sem.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.iqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.median_abs_deviation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zscore.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zmap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gmean.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.hmean.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-variation:center+scale",
+      "conversation": "Eli: We have to summarize the scale or moments of a sample before handing it over.\nNadia: The call has to expose a direct `center` option.\nJules: Please check one other constraint. It must expose a direct `scale` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.moment.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.skew.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kurtosis.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.variation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.sem.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.iqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.median_abs_deviation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zscore.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zmap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gmean.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.hmean.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-variation:axis+ddof+keepdims",
+      "conversation": "Nadia: I need to summarize the scale or moments of a sample in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must let me set the degrees of freedom adjustment.\nNadia: Also expose a direct `keepdims` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.moment.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.skew.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kurtosis.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.variation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.sem.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.iqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.median_abs_deviation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zscore.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zmap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gmean.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.hmean.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-variation:axis+center+scale",
+      "conversation": "Eli: We have to summarize the scale or moments of a sample before handing it over.\nNadia: The call has to let me choose the dimension to operate along.\nJules: Please check one other constraint. It must expose a direct `center` option.\nEli: And expose a direct `scale` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.moment.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.skew.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kurtosis.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.variation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.sem.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.iqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.median_abs_deviation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zscore.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zmap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gmean.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.hmean.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-variation:ddof+nan_policy+keepdims",
+      "conversation": "Nadia: I need to summarize the scale or moments of a sample in our pipeline.\nJules: Please let me set the degrees of freedom adjustment.\nEli: The same API must expose a direct `nan_policy` option.\nNadia: Also expose a direct `keepdims` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.moment.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.skew.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kurtosis.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.variation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.sem.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.iqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.median_abs_deviation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zscore.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zmap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gmean.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.hmean.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-variation:keepdims+center+scale",
+      "conversation": "Eli: We have to summarize the scale or moments of a sample before handing it over.\nNadia: The call has to expose a direct `keepdims` option.\nJules: Please check one other constraint. It must expose a direct `center` option.\nEli: And expose a direct `scale` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.moment.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.skew.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kurtosis.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.variation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.sem.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.iqr.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.median_abs_deviation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zscore.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.zmap.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.gmean.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.hmean.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-count-tests:axis+alternative",
+      "conversation": "Nadia: I need to compare observed counts with a reference distribution in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must expose a direct `alternative` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.chisquare.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power_divergence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.fisher_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.barnard_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.boschloo_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.binomtest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.goodness_of_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.anderson.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kstest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.cramervonmises.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-count-tests:axis+method",
+      "conversation": "Eli: We have to compare observed counts with a reference distribution before handing it over.\nNadia: The call has to let me choose the dimension to operate along.\nJules: Please check one other constraint. It must expose a direct `method` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.chisquare.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power_divergence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.fisher_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.barnard_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.boschloo_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.binomtest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.goodness_of_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.anderson.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kstest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.cramervonmises.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-count-tests:alternative+method",
+      "conversation": "Nadia: I need to compare observed counts with a reference distribution in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `method` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.chisquare.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power_divergence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.fisher_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.barnard_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.boschloo_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.binomtest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.goodness_of_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.anderson.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kstest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.cramervonmises.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-count-tests:alternative+nan_policy",
+      "conversation": "Eli: We have to compare observed counts with a reference distribution before handing it over.\nNadia: The call has to expose a direct `alternative` option.\nJules: Please check one other constraint. It must expose a direct `nan_policy` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.chisquare.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power_divergence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.fisher_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.barnard_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.boschloo_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.binomtest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.goodness_of_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.anderson.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kstest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.cramervonmises.html"
+      ]
+    },
+    {
+      "id": "learning-api:stats-count-tests:method+nan_policy",
+      "conversation": "Nadia: I need to compare observed counts with a reference distribution in our pipeline.\nJules: Please expose a direct `method` option.\nEli: The same API must expose a direct `nan_policy` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.chisquare.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.power_divergence.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.fisher_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.barnard_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.boschloo_exact.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.binomtest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.goodness_of_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.anderson.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kstest.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.cramervonmises.html"
+      ]
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+args",
+      "conversation": "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `args` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html"
+      ]
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+callback",
+      "conversation": "Eli: We have to fit parameters to an objective function before handing it over.\nNadia: The call has to expose a direct `jac` option.\nJules: Please check one other constraint. It must expose a direct `callback` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html"
+      ]
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+constraints",
+      "conversation": "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `constraints` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html"
+      ]
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+workers",
+      "conversation": "Eli: We have to fit parameters to an objective function before handing it over.\nNadia: The call has to expose a direct `jac` option.\nJules: Please check one other constraint. It must expose a direct `workers` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html"
+      ]
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+full_output",
+      "conversation": "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `full_output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html"
+      ]
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+x0",
+      "conversation": "Eli: We have to fit parameters to an objective function before handing it over.\nNadia: The call has to expose a direct `jac` option.\nJules: Please check one other constraint. It must expose a direct `x0` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html"
+      ]
+    },
+    {
+      "id": "learning-api:binary-region-morphology:structure+output",
+      "conversation": "Nadia: I need to change regions in a binary image in our pipeline.\nJules: Please expose a direct `structure` option.\nEli: The same API must expose a direct `output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_erosion.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_dilation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_opening.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_closing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_fill_holes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_propagation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.generate_binary_structure.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.iterate_structure.html"
+      ]
+    },
+    {
+      "id": "learning-api:binary-region-morphology:iterations+mask",
+      "conversation": "Eli: We have to change regions in a binary image before handing it over.\nNadia: The call has to expose a direct `iterations` option.\nJules: Please check one other constraint. It must expose a direct `mask` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_erosion.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_dilation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_opening.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_closing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_fill_holes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_propagation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.generate_binary_structure.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.iterate_structure.html"
+      ]
+    },
+    {
+      "id": "learning-api:binary-region-morphology:iterations+output",
+      "conversation": "Nadia: I need to change regions in a binary image in our pipeline.\nJules: Please expose a direct `iterations` option.\nEli: The same API must expose a direct `output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_erosion.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_dilation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_opening.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_closing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_fill_holes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_propagation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.generate_binary_structure.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.iterate_structure.html"
+      ]
+    },
+    {
+      "id": "learning-api:binary-region-morphology:output+origin",
+      "conversation": "Eli: We have to change regions in a binary image before handing it over.\nNadia: The call has to expose a direct `output` option.\nJules: Please check one other constraint. It must expose a direct `origin` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_erosion.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_dilation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_opening.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_closing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_fill_holes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_propagation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.generate_binary_structure.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.iterate_structure.html"
+      ]
+    },
+    {
+      "id": "learning-api:binary-region-morphology:structure+iterations+mask",
+      "conversation": "Nadia: I need to change regions in a binary image in our pipeline.\nJules: Please expose a direct `structure` option.\nEli: The same API must expose a direct `iterations` option.\nNadia: Also expose a direct `mask` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_erosion.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_dilation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_opening.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_closing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_fill_holes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_propagation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.generate_binary_structure.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.iterate_structure.html"
+      ]
+    },
+    {
+      "id": "learning-api:binary-region-morphology:structure+iterations+output",
+      "conversation": "Eli: We have to change regions in a binary image before handing it over.\nNadia: The call has to expose a direct `structure` option.\nJules: Please check one other constraint. It must expose a direct `iterations` option.\nEli: And expose a direct `output` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_erosion.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_dilation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_opening.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_closing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_fill_holes.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.binary_propagation.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.generate_binary_structure.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.iterate_structure.html"
+      ]
+    },
+    {
+      "id": "learning-api:symbolic-rewriting:deep+force",
+      "conversation": "Nadia: I need to rewrite a symbolic expression in our pipeline.\nJules: Please expose a direct `deep` option.\nEli: The same API must expose a direct `force` option.",
+      "candidate_urls": [
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.simplify",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.expand",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.factor",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.cancel",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.together",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.apart",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.collect",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.radsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.trigsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powdenest",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.ratsimp"
+      ]
+    },
+    {
+      "id": "learning-api:symbolic-rewriting:deep+measure",
+      "conversation": "Eli: We have to rewrite a symbolic expression before handing it over.\nNadia: The call has to expose a direct `deep` option.\nJules: Please check one other constraint. It must expose a direct `measure` option.",
+      "candidate_urls": [
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.simplify",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.expand",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.factor",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.cancel",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.together",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.apart",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.collect",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.radsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.trigsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powdenest",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.ratsimp"
+      ]
+    },
+    {
+      "id": "learning-api:symbolic-rewriting:deep+gens",
+      "conversation": "Nadia: I need to rewrite a symbolic expression in our pipeline.\nJules: Please expose a direct `deep` option.\nEli: The same API must expose a direct `gens` option.",
+      "candidate_urls": [
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.simplify",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.expand",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.factor",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.cancel",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.together",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.apart",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.collect",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.radsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.trigsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powdenest",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.ratsimp"
+      ]
+    },
+    {
+      "id": "learning-api:symbolic-rewriting:force+measure",
+      "conversation": "Eli: We have to rewrite a symbolic expression before handing it over.\nNadia: The call has to expose a direct `force` option.\nJules: Please check one other constraint. It must expose a direct `measure` option.",
+      "candidate_urls": [
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.simplify",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.expand",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.factor",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.cancel",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.together",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.apart",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.collect",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.radsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.trigsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powsimp",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.powdenest",
+        "https://docs.sympy.org/1.14.0/modules/sympy/sympy.html#sympy.ratsimp"
+      ]
+    },
+    {
+      "id": "learning-api:fft-transform:n+plan",
+      "conversation": "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `plan` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html"
+      ]
+    },
+    {
+      "id": "learning-api:fft-transform:n+type",
+      "conversation": "Eli: We have to compute a frequency transform before handing it over.\nNadia: The call has to expose a direct `n` option.\nJules: Please check one other constraint. It must expose a direct `type` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html"
+      ]
+    },
+    {
+      "id": "learning-api:fft-transform:s+plan",
+      "conversation": "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `s` option.\nEli: The same API must expose a direct `plan` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html"
+      ]
+    },
+    {
+      "id": "learning-api:fft-transform:s+type",
+      "conversation": "Eli: We have to compute a frequency transform before handing it over.\nNadia: The call has to expose a direct `s` option.\nJules: Please check one other constraint. It must expose a direct `type` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html"
+      ]
+    },
+    {
+      "id": "learning-api:fft-transform:n+norm+plan",
+      "conversation": "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `norm` option.\nNadia: Also expose a direct `plan` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html"
+      ]
+    },
+    {
+      "id": "learning-api:fft-transform:n+norm+type",
+      "conversation": "Eli: We have to compute a frequency transform before handing it over.\nNadia: The call has to expose a direct `n` option.\nJules: Please check one other constraint. It must expose a direct `norm` option.\nEli: And expose a direct `type` option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html"
+      ]
+    },
+    {
+      "id": "learning-api:classification-metrics:labels+average",
+      "conversation": "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `labels` option.\nEli: The same API must expose a direct `average` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html"
+      ]
+    },
+    {
+      "id": "learning-api:classification-metrics:labels+pos_label",
+      "conversation": "Eli: We have to measure a classifier on held-out observations before handing it over.\nNadia: The call has to expose a direct `labels` option.\nJules: Please check one other constraint. It must expose a direct `pos_label` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html"
+      ]
+    },
+    {
+      "id": "learning-api:classification-metrics:labels+normalize",
+      "conversation": "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `labels` option.\nEli: The same API must expose a direct `normalize` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html"
+      ]
+    },
+    {
+      "id": "learning-api:classification-metrics:average+pos_label",
+      "conversation": "Eli: We have to measure a classifier on held-out observations before handing it over.\nNadia: The call has to expose a direct `average` option.\nJules: Please check one other constraint. It must expose a direct `pos_label` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html"
+      ]
+    },
+    {
+      "id": "learning-api:classification-metrics:average+zero_division",
+      "conversation": "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `average` option.\nEli: The same API must expose a direct `zero_division` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html"
+      ]
+    },
+    {
+      "id": "learning-api:classification-metrics:pos_label+zero_division",
+      "conversation": "Eli: We have to measure a classifier on held-out observations before handing it over.\nNadia: The call has to expose a direct `pos_label` option.\nJules: Please check one other constraint. It must expose a direct `zero_division` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html"
+      ]
+    },
+    {
+      "id": "learning-api:ensemble-meta-estimation:n_jobs+estimator",
+      "conversation": "Nadia: I need to combine fitted estimators in our pipeline.\nJules: Please expose a worker-count control.\nEli: The same API must expose a direct `estimator` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.VotingClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.VotingRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.StackingClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.StackingRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.BaggingClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.BaggingRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.AdaBoostClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.AdaBoostRegressor.html"
+      ]
+    },
+    {
+      "id": "learning-api:ensemble-meta-estimation:estimator+verbose",
+      "conversation": "Eli: We have to combine fitted estimators before handing it over.\nNadia: The call has to expose a direct `estimator` option.\nJules: Please check one other constraint. It must expose a direct `verbose` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.VotingClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.VotingRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.StackingClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.StackingRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.BaggingClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.BaggingRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.AdaBoostClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.ensemble.AdaBoostRegressor.html"
+      ]
+    },
+    {
+      "id": "learning-api:feature-selection:step+cv",
+      "conversation": "Nadia: I need to select input features before training in our pipeline.\nJules: Please expose a direct `step` option.\nEli: The same API must expose a direct `cv` option.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectKBest.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectPercentile.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectFpr.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectFdr.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectFwe.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SelectFromModel.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.VarianceThreshold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.RFE.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.RFECV.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.feature_selection.SequentialFeatureSelector.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-shortest-path:source+weight",
+      "conversation": "Nadia: I need to find or summarize paths in a graph in our pipeline.\nJules: Please expose a direct `source` option.\nEli: The same API must expose a direct `weight` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.shortest_paths.generic.shortest_path.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.shortest_paths.generic.shortest_path_length.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.shortest_paths.generic.all_shortest_paths.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.shortest_paths.generic.all_pairs_all_shortest_paths.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.shortest_paths.generic.has_path.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.shortest_paths.generic.average_shortest_path_length.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-centrality:normalized+max_iter",
+      "conversation": "Nadia: I need to measure node importance in a graph in our pipeline.\nJules: Please expose a direct `normalized` option.\nEli: The same API must expose a direct `max_iter` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.betweenness_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.closeness_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.load_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.harmonic_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.eigenvector_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.katz_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.degree_centrality.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-centrality:normalized+weight+max_iter",
+      "conversation": "Eli: We have to measure node importance in a graph before handing it over.\nNadia: The call has to expose a direct `normalized` option.\nJules: Please check one other constraint. It must expose a direct `weight` option.\nEli: And expose a direct `max_iter` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.betweenness_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.closeness_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.load_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.harmonic_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.eigenvector_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.katz_centrality.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.centrality.degree_centrality.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-community:weight+seed",
+      "conversation": "Nadia: I need to find communities in a network in our pipeline.\nJules: Please expose a direct `weight` option.\nEli: The same API must expose a direct `seed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.greedy_modularity_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_partitions.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.label_propagation_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_lpa_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_fluidc.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.k_clique_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.girvan_newman.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-community:resolution+seed",
+      "conversation": "Eli: We have to find communities in a network before handing it over.\nNadia: The call has to expose a direct `resolution` option.\nJules: Please check one other constraint. It must expose a direct `seed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.greedy_modularity_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_partitions.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.label_propagation_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_lpa_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_fluidc.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.k_clique_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.girvan_newman.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-community:seed+k",
+      "conversation": "Nadia: I need to find communities in a network in our pipeline.\nJules: Please expose a direct `seed` option.\nEli: The same API must expose a direct `k` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.greedy_modularity_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_partitions.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.label_propagation_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_lpa_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_fluidc.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.k_clique_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.girvan_newman.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-community:weight+resolution+seed",
+      "conversation": "Eli: We have to find communities in a network before handing it over.\nNadia: The call has to expose a direct `weight` option.\nJules: Please check one other constraint. It must expose a direct `resolution` option.\nEli: And expose a direct `seed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.greedy_modularity_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_partitions.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.label_propagation_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_lpa_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_fluidc.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.k_clique_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.girvan_newman.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-random:p+directed",
+      "conversation": "Nadia: I need to generate a random graph for a simulation in our pipeline.\nJules: Please expose a direct `p` option.\nEli: The same API must expose a direct `directed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-random:m+directed",
+      "conversation": "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `m` option.\nJules: Please check one other constraint. It must expose a direct `directed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-random:n+p+directed",
+      "conversation": "Nadia: I need to generate a random graph for a simulation in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `p` option.\nNadia: Also expose a direct `directed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-random:n+m+directed",
+      "conversation": "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `n` option.\nJules: Please check one other constraint. It must expose a direct `m` option.\nEli: And expose a direct `directed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-random:p+seed+directed",
+      "conversation": "Nadia: I need to generate a random graph for a simulation in our pipeline.\nJules: Please expose a direct `p` option.\nEli: The same API must expose a direct `seed` option.\nNadia: Also expose a direct `directed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-random:m+seed+directed",
+      "conversation": "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `m` option.\nJules: Please check one other constraint. It must expose a direct `seed` option.\nEli: And expose a direct `directed` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-serialization:nodetype+data",
+      "conversation": "Nadia: I need to save or load a graph representation in our pipeline.\nJules: Please expose a direct `nodetype` option.\nEli: The same API must expose a direct `data` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gexf.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gexf.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-serialization:data+create_using",
+      "conversation": "Eli: We have to save or load a graph representation before handing it over.\nNadia: The call has to expose a direct `data` option.\nJules: Please check one other constraint. It must expose a direct `create_using` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gexf.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gexf.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-serialization:encoding+nodetype+data",
+      "conversation": "Nadia: I need to save or load a graph representation in our pipeline.\nJules: Please let me select the character encoding.\nEli: The same API must expose a direct `nodetype` option.\nNadia: Also expose a direct `data` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gexf.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gexf.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-serialization:encoding+data+create_using",
+      "conversation": "Eli: We have to save or load a graph representation before handing it over.\nNadia: The call has to let me select the character encoding.\nJules: Please check one other constraint. It must expose a direct `data` option.\nEli: And expose a direct `create_using` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gexf.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gexf.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-serialization:delimiter+nodetype+data",
+      "conversation": "Nadia: I need to save or load a graph representation in our pipeline.\nJules: Please expose a direct `delimiter` option.\nEli: The same API must expose a direct `nodetype` option.\nNadia: Also expose a direct `data` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gexf.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gexf.html"
+      ]
+    },
+    {
+      "id": "learning-api:graph-serialization:delimiter+data+create_using",
+      "conversation": "Eli: We have to save or load a graph representation before handing it over.\nNadia: The call has to expose a direct `delimiter` option.\nJules: Please check one other constraint. It must expose a direct `data` option.\nEli: And expose a direct `create_using` option.",
+      "candidate_urls": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.read_gexf.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_weighted_edgelist.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_graphml.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.readwrite.write_gexf.html"
+      ]
+    },
+    {
+      "id": "learning-api:json-serialization:cls+object_hook",
+      "conversation": "Nadia: I need to read or write a JSON boundary in Python in our pipeline.\nJules: Please expose a direct `cls` option.\nEli: The same API must expose a direct `object_hook` option.",
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/json.html#json.load",
+        "https://docs.python.org/3.11/library/json.html#json.loads",
+        "https://docs.python.org/3.11/library/json.html#json.dump",
+        "https://docs.python.org/3.11/library/json.html#json.dumps",
+        "https://docs.python.org/3.11/library/json.html#json.JSONDecoder",
+        "https://docs.python.org/3.11/library/json.html#json.JSONEncoder"
+      ]
+    },
+    {
+      "id": "learning-api:json-serialization:cls+indent",
+      "conversation": "Eli: We have to read or write a JSON boundary in Python before handing it over.\nNadia: The call has to expose a direct `cls` option.\nJules: Please check one other constraint. It must expose a direct `indent` option.",
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/json.html#json.load",
+        "https://docs.python.org/3.11/library/json.html#json.loads",
+        "https://docs.python.org/3.11/library/json.html#json.dump",
+        "https://docs.python.org/3.11/library/json.html#json.dumps",
+        "https://docs.python.org/3.11/library/json.html#json.JSONDecoder",
+        "https://docs.python.org/3.11/library/json.html#json.JSONEncoder"
+      ]
+    },
+    {
+      "id": "learning-api:archive-members:filter+members",
+      "conversation": "Nadia: I need to read or add local archive members in our pipeline.\nJules: Please expose a direct `filter` option.\nEli: The same API must expose a direct `members` option.",
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.add",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.addfile",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.list",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extract",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extractall",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extractfile",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getmember",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getmembers",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getnames"
+      ]
+    },
+    {
+      "id": "learning-api:archive-members:path+members",
+      "conversation": "Eli: We have to read or add local archive members before handing it over.\nNadia: The call has to expose a direct `path` option.\nJules: Please check one other constraint. It must expose a direct `members` option.",
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.add",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.addfile",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.list",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extract",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extractall",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extractfile",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getmember",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getmembers",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getnames"
+      ]
+    },
+    {
+      "id": "learning-api:archive-members:members+numeric_owner",
+      "conversation": "Nadia: I need to read or add local archive members in our pipeline.\nJules: Please expose a direct `members` option.\nEli: The same API must expose a direct `numeric_owner` option.",
+      "candidate_urls": [
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.add",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.addfile",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.list",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extract",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extractall",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.extractfile",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getmember",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getmembers",
+        "https://docs.python.org/3.11/library/tarfile.html#tarfile.TarFile.getnames"
+      ]
+    }
+  ]
+}

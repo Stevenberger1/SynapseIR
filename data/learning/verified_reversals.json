@@ -1,0 +1,3196 @@
+{
+  "policy": "One edited requirement and a shared candidate pool. Each reversing alternative has a recorded incompatible requirement in the opposite case.",
+  "pairs": [
+    {
+      "id": "redis-11fa02bdcd--redis-ba7c03b27a",
+      "domain": "redis",
+      "source_cases": [
+        "redis-11fa02bdcd",
+        "redis-ba7c03b27a"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Wait for work when no new stream items are available.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nDana: Please include this. Bound the number of returned or claimed entries for an operation.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Inspect or track entries pending acknowledgment in a consumer group."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-15196f471b--redis-3822c1bb42",
+      "domain": "redis",
+      "source_cases": [
+        "redis-15196f471b",
+        "redis-3822c1bb42"
+      ],
+      "changed_requirement": [
+        "redis_bounded_id",
+        "redis_block"
+      ],
+      "queries": [
+        "Dana: The troubleshooting UI needs to bound an inspection to an interval and limit its size.\nNoa: Please include this. Query stream entries or pending records within an ID range.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.",
+        "Dana: The troubleshooting UI needs to bound an inspection to an interval and limit its size.\nNoa: Please include this. Wait for work when no new stream items are available.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xrange",
+          "redis-xpending",
+          "redis-xrevrange"
+        ],
+        [
+          "redis-xread",
+          "redis-xreadgroup"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xpending",
+        "redis-xread"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-25643cc037--redis-bf86542489",
+      "domain": "redis",
+      "source_cases": [
+        "redis-25643cc037",
+        "redis-bf86542489"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nNoa: We need this capability. Read stream events in the context of a named consumer group.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nNoa: We need this capability. Query stream entries or pending records within an ID range.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-3d1c3181f6--redis-9eb20910c5",
+      "domain": "redis",
+      "source_cases": [
+        "redis-3d1c3181f6",
+        "redis-9eb20910c5"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Bound the number of returned or claimed entries for an operation.\nAmir: We need this capability. Read stream events in the context of a named consumer group.\nNoa: For my part, this is essential. Document explicit acknowledgment that removes a pending entry.",
+        "Maya: We are building a Redis stream consumer for an event pipeline.\nDana: We need this capability. Bound the number of returned or claimed entries for an operation.\nAmir: We need this capability. Query stream entries or pending records within an ID range.\nNoa: For my part, this is essential. Document explicit acknowledgment that removes a pending entry."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-3e61ba02e2--redis-bf86542489",
+      "domain": "redis",
+      "source_cases": [
+        "redis-3e61ba02e2",
+        "redis-bf86542489"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nLior: Please include this. Wait for work when no new stream items are available.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nAmir: We need this capability. Document explicit acknowledgment that removes a pending entry.",
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nLior: Please include this. Query stream entries or pending records within an ID range.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.\nAmir: We need this capability. Document explicit acknowledgment that removes a pending entry."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-69a0227fbc--redis-c9234ee899",
+      "domain": "redis",
+      "source_cases": [
+        "redis-69a0227fbc",
+        "redis-c9234ee899"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nAmir: We need this capability. Wait for work when no new stream items are available.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group.",
+        "Noa: We are building a Redis stream consumer for an event pipeline.\nAmir: We need this capability. Query stream entries or pending records within an ID range.\nMaya: Please include this. Inspect or track entries pending acknowledgment in a consumer group."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-6d5fbe5df1--redis-9eb20910c5",
+      "domain": "redis",
+      "source_cases": [
+        "redis-6d5fbe5df1",
+        "redis-9eb20910c5"
+      ],
+      "changed_requirement": [
+        "redis_reverse",
+        "redis_ack"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Read the ID range starting at the highest ID.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xrevrange"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xrevrange",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-6d5fbe5df1--redis-ba7c03b27a",
+      "domain": "redis",
+      "source_cases": [
+        "redis-6d5fbe5df1",
+        "redis-ba7c03b27a"
+      ],
+      "changed_requirement": [
+        "redis_reverse",
+        "redis_pending"
+      ],
+      "queries": [
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Read the ID range starting at the highest ID.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.",
+        "Amir: We are building a Redis stream consumer for an event pipeline.\nLior: We need this capability. Inspect or track entries pending acknowledgment in a consumer group.\nMaya: We need this capability. Query stream entries or pending records within an ID range.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xrevrange"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xrevrange",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-838ad2bf8a--redis-9eb20910c5",
+      "domain": "redis",
+      "source_cases": [
+        "redis-838ad2bf8a",
+        "redis-9eb20910c5"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nNoa: Please include this. Wait for work when no new stream items are available.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Document explicit acknowledgment that removes a pending entry.\nNoa: Please include this. Query stream entries or pending records within an ID range."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-acce6a41f1--redis-f49fc9eb1d",
+      "domain": "redis",
+      "source_cases": [
+        "redis-acce6a41f1",
+        "redis-f49fc9eb1d"
+      ],
+      "changed_requirement": [
+        "redis_block",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nNoa: For my part, this is essential. Wait for work when no new stream items are available.\nLior: Please include this. Document explicit acknowledgment that removes a pending entry.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nNoa: For my part, this is essential. Query stream entries or pending records within an ID range.\nLior: Please include this. Document explicit acknowledgment that removes a pending entry."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "redis-b215cd2992--redis-ba7c03b27a",
+      "domain": "redis",
+      "source_cases": [
+        "redis-b215cd2992",
+        "redis-ba7c03b27a"
+      ],
+      "changed_requirement": [
+        "redis_consumer_group",
+        "redis_bounded_id"
+      ],
+      "queries": [
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Read stream events in the context of a named consumer group.",
+        "Dana: We are building a Redis stream consumer for an event pipeline.\nMaya: For my part, this is essential. Inspect or track entries pending acknowledgment in a consumer group.\nNoa: We need this capability. Bound the number of returned or claimed entries for an operation.\nLior: We need this capability. Query stream entries or pending records within an ID range."
+      ],
+      "candidate_ids": [
+        "redis-xack",
+        "redis-xadd",
+        "redis-xautoclaim",
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xrevrange"
+      ],
+      "positive_ids": [
+        [
+          "redis-xreadgroup"
+        ],
+        [
+          "redis-xpending"
+        ]
+      ],
+      "reversing_docs": [
+        "redis-xreadgroup",
+        "redis-xpending"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy--numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Return a rearranged copy of the array values.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.\nAmir: We need this capability. Choose the array axis to order.\nLior: We need this capability. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition",
+          "numpy-array-ordering:sort"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place--numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_in_place",
+        "numpy-array-ordering:numpy_axis+numpy_fields+numpy_indices"
+      ],
+      "changed_requirement": [
+        "numpy_in_place",
+        "numpy_indices"
+      ],
+      "queries": [
+        "Amir: We need to arrange NumPy array data for downstream processing.\nDana: Please include this. Rearrange the existing array in place.\nLior: Please include this. Choose the array axis to order.\nMaya: We need this capability. Specify the precedence of named fields in a structured array.",
+        "Amir: We need to arrange NumPy array data for downstream processing.\nDana: Please include this. Return indices for use when accessing associated arrays.\nLior: Please include this. Choose the array axis to order.\nMaya: We need this capability. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:ndarray.partition",
+          "numpy-array-ordering:ndarray.sort"
+        ],
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:argsort"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:argpartition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth--numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Return indices for use when accessing associated arrays.\nAmir: For my part, this is essential. Choose the array axis to order.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nDana: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: For my part, this is essential. Rearrange the existing array in place.\nAmir: For my part, this is essential. Choose the array axis to order."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy--numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_axis+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Maya: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Rearrange the existing array in place.\nDana: Please include this. Choose the array axis to order.\nNoa: For my part, this is essential. Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth--numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: For my part, this is essential. Specify the precedence of named fields in a structured array.\nLior: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nMaya: For my part, this is essential. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy--numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_fields+numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: Please include this. Specify the precedence of named fields in a structured array.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nNoa: We need this capability. Rearrange the existing array in place.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.\nLior: Please include this. Specify the precedence of named fields in a structured array."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_indices+numpy_kth--numpy-array-ordering:numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_indices+numpy_kth",
+        "numpy-array-ordering:numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_indices",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Return indices for use when accessing associated arrays.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nLior: Please include this. Put designated order statistics in their final positions without fully sorting every partition.\nAmir: Please include this. Rearrange the existing array in place."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:argpartition",
+          "numpy-array-ordering:ndarray.argpartition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numpy-array-ordering:numpy_kth+numpy_copy--numpy-array-ordering:numpy_kth+numpy_in_place",
+      "domain": "numpy",
+      "source_cases": [
+        "numpy-array-ordering:numpy_kth+numpy_copy",
+        "numpy-array-ordering:numpy_kth+numpy_in_place"
+      ],
+      "changed_requirement": [
+        "numpy_copy",
+        "numpy_in_place"
+      ],
+      "queries": [
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Return a rearranged copy of the array values.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition.",
+        "Dana: We need to arrange NumPy array data for downstream processing.\nAmir: Please include this. Rearrange the existing array in place.\nMaya: We need this capability. Put designated order statistics in their final positions without fully sorting every partition."
+      ],
+      "candidate_ids": [
+        "numpy-array-ordering:argpartition",
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:ndarray.argpartition",
+        "numpy-array-ordering:ndarray.argsort",
+        "numpy-array-ordering:ndarray.partition",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:sort_complex"
+      ],
+      "positive_ids": [
+        [
+          "numpy-array-ordering:partition"
+        ],
+        [
+          "numpy-array-ordering:ndarray.partition"
+        ]
+      ],
+      "reversing_docs": [
+        "numpy-array-ordering:partition",
+        "numpy-array-ordering:ndarray.partition"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-incremental-seed--api19-cluster-seed-jobs",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-incremental-seed",
+        "api19-cluster-seed-jobs"
+      ],
+      "changed_requirement": [
+        "api19:incremental",
+        "api19:jobs"
+      ],
+      "queries": [
+        "Dana: We need an unsupervised clustering estimator.\nAmir: Please include this. Expose a random_state constructor argument.\nLior: We need this capability. Support updating a fitted model one batch at a time.",
+        "Dana: We need an unsupervised clustering estimator.\nAmir: Please include this. Expose a random_state constructor argument.\nLior: We need this capability. Expose a constructor option controlling parallel workers."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:MiniBatchKMeans"
+        ],
+        [
+          "api19:SpectralClustering"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:MiniBatchKMeans",
+        "api19:SpectralClustering"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-incremental-weights--api19-cluster-jobs-weights",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-incremental-weights",
+        "api19-cluster-jobs-weights"
+      ],
+      "changed_requirement": [
+        "api19:incremental",
+        "api19:jobs"
+      ],
+      "queries": [
+        "Maya: We need an unsupervised clustering estimator.\nAmir: For my part, this is essential. Accept an explicit sample-weight argument at fit time.\nLior: For my part, this is essential. Support updating a fitted model one batch at a time.",
+        "Maya: We need an unsupervised clustering estimator.\nAmir: For my part, this is essential. Accept an explicit sample-weight argument at fit time.\nLior: For my part, this is essential. Expose a constructor option controlling parallel workers."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:MiniBatchKMeans"
+        ],
+        [
+          "api19:DBSCAN"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:MiniBatchKMeans",
+        "api19:DBSCAN"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-jobs-weights--api19-cluster-names-weights",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-jobs-weights",
+        "api19-cluster-names-weights"
+      ],
+      "changed_requirement": [
+        "api19:jobs",
+        "api19:names"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Accept an explicit sample-weight argument at fit time.",
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose the names of the output features.\nLior: Please include this. Accept an explicit sample-weight argument at fit time."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:DBSCAN"
+        ],
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:DBSCAN",
+        "api19:KMeans"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-jobs-weights--api19-cluster-predict-jobs",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-jobs-weights",
+        "api19-cluster-predict-jobs"
+      ],
+      "changed_requirement": [
+        "api19:weights",
+        "api19:predict"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Accept an explicit sample-weight argument at fit time.",
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Expose predictions for new observations."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:DBSCAN"
+        ],
+        [
+          "api19:MeanShift"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:DBSCAN",
+        "api19:MeanShift"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-jobs-weights--api19-cluster-predict-weights",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-jobs-weights",
+        "api19-cluster-predict-weights"
+      ],
+      "changed_requirement": [
+        "api19:jobs",
+        "api19:predict"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Accept an explicit sample-weight argument at fit time.",
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose predictions for new observations.\nLior: Please include this. Accept an explicit sample-weight argument at fit time."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:DBSCAN"
+        ],
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:DBSCAN",
+        "api19:KMeans"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-jobs-weights--api19-cluster-seed-jobs",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-jobs-weights",
+        "api19-cluster-seed-jobs"
+      ],
+      "changed_requirement": [
+        "api19:weights",
+        "api19:seed"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Accept an explicit sample-weight argument at fit time.",
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Expose a random_state constructor argument."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:DBSCAN"
+        ],
+        [
+          "api19:SpectralClustering"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:DBSCAN",
+        "api19:SpectralClustering"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-jobs-weights--api19-cluster-seed-weights",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-jobs-weights",
+        "api19-cluster-seed-weights"
+      ],
+      "changed_requirement": [
+        "api19:jobs",
+        "api19:seed"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Accept an explicit sample-weight argument at fit time.",
+        "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a random_state constructor argument.\nLior: Please include this. Accept an explicit sample-weight argument at fit time."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:DBSCAN"
+        ],
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:DBSCAN",
+        "api19:KMeans"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-names-seed--api19-cluster-seed-jobs",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-names-seed",
+        "api19-cluster-seed-jobs"
+      ],
+      "changed_requirement": [
+        "api19:names",
+        "api19:jobs"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nDana: For my part, this is essential. Expose a random_state constructor argument.\nNoa: We need this capability. Expose the names of the output features.",
+        "Amir: We need an unsupervised clustering estimator.\nDana: For my part, this is essential. Expose a random_state constructor argument.\nNoa: We need this capability. Expose a constructor option controlling parallel workers."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ],
+        [
+          "api19:SpectralClustering"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:KMeans",
+        "api19:SpectralClustering"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-predict-jobs--api19-cluster-predict-seed",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-predict-jobs",
+        "api19-cluster-predict-seed"
+      ],
+      "changed_requirement": [
+        "api19:jobs",
+        "api19:seed"
+      ],
+      "queries": [
+        "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a constructor option controlling parallel workers.\nAmir: For my part, this is essential. Expose predictions for new observations.",
+        "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nAmir: For my part, this is essential. Expose predictions for new observations."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:MeanShift"
+        ],
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:MeanShift",
+        "api19:KMeans"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-predict-jobs--api19-cluster-predict-weights",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-predict-jobs",
+        "api19-cluster-predict-weights"
+      ],
+      "changed_requirement": [
+        "api19:jobs",
+        "api19:weights"
+      ],
+      "queries": [
+        "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a constructor option controlling parallel workers.\nAmir: For my part, this is essential. Expose predictions for new observations.",
+        "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Accept an explicit sample-weight argument at fit time.\nAmir: For my part, this is essential. Expose predictions for new observations."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:MeanShift"
+        ],
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:MeanShift",
+        "api19:KMeans"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-predict-jobs--api19-cluster-seed-jobs",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-predict-jobs",
+        "api19-cluster-seed-jobs"
+      ],
+      "changed_requirement": [
+        "api19:predict",
+        "api19:seed"
+      ],
+      "queries": [
+        "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a constructor option controlling parallel workers.\nAmir: For my part, this is essential. Expose predictions for new observations.",
+        "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a constructor option controlling parallel workers.\nAmir: For my part, this is essential. Expose a random_state constructor argument."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:MeanShift"
+        ],
+        [
+          "api19:SpectralClustering"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:MeanShift",
+        "api19:SpectralClustering"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-predict-seed--api19-cluster-seed-jobs",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-predict-seed",
+        "api19-cluster-seed-jobs"
+      ],
+      "changed_requirement": [
+        "api19:predict",
+        "api19:jobs"
+      ],
+      "queries": [
+        "Amir: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nMaya: We need this capability. Expose predictions for new observations.",
+        "Amir: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nMaya: We need this capability. Expose a constructor option controlling parallel workers."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ],
+        [
+          "api19:SpectralClustering"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:KMeans",
+        "api19:SpectralClustering"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-cluster-seed-jobs--api19-cluster-seed-weights",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-cluster-seed-jobs",
+        "api19-cluster-seed-weights"
+      ],
+      "changed_requirement": [
+        "api19:jobs",
+        "api19:weights"
+      ],
+      "queries": [
+        "Dana: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nNoa: Please include this. Expose a constructor option controlling parallel workers.",
+        "Dana: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nNoa: Please include this. Accept an explicit sample-weight argument at fit time."
+      ],
+      "candidate_ids": [
+        "api19:AgglomerativeClustering",
+        "api19:Birch",
+        "api19:DBSCAN",
+        "api19:KMeans",
+        "api19:MeanShift",
+        "api19:MiniBatchKMeans",
+        "api19:OPTICS",
+        "api19:SpectralClustering"
+      ],
+      "positive_ids": [
+        [
+          "api19:SpectralClustering"
+        ],
+        [
+          "api19:KMeans",
+          "api19:MiniBatchKMeans"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:SpectralClustering",
+        "api19:KMeans"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "api19-svm-decision-seed--api19-svm-seed-regressor",
+      "domain": "sklearn-api",
+      "source_cases": [
+        "api19-svm-decision-seed",
+        "api19-svm-seed-regressor"
+      ],
+      "changed_requirement": [
+        "api19:decision",
+        "api19:regressor"
+      ],
+      "queries": [
+        "Maya: We need a support-vector method.\nDana: For my part, this is essential. Expose a random_state constructor argument.\nLior: We need this capability. Expose unthresholded decision scores.",
+        "Maya: We need a support-vector method.\nDana: For my part, this is essential. Expose a random_state constructor argument.\nLior: We need this capability. Predict continuous numeric outcomes."
+      ],
+      "candidate_ids": [
+        "api19:LinearSVR",
+        "api19:NuSVC",
+        "api19:NuSVR",
+        "api19:OneClassSVM",
+        "api19:SVR"
+      ],
+      "positive_ids": [
+        [
+          "api19:NuSVC"
+        ],
+        [
+          "api19:LinearSVR"
+        ]
+      ],
+      "reversing_docs": [
+        "api19:NuSVC",
+        "api19:LinearSVR"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "numeric-scipy.interpolate-bc_type-check_finite--numeric-scipy.interpolate-extrapolate-bc_type",
+      "domain": "scipy",
+      "source_cases": [
+        "numeric-scipy.interpolate-bc_type-check_finite",
+        "numeric-scipy.interpolate-extrapolate-bc_type"
+      ],
+      "changed_requirement": [
+        "numeric:check_finite",
+        "numeric:extrapolate"
+      ],
+      "queries": [
+        "Maya: We need a callable interpolator for sampled numeric data.\nDana: We need this capability. Allow choosing a boundary condition type.\nAmir: We need this capability. Expose a switch for checking that array values are finite.",
+        "Maya: We need a callable interpolator for sampled numeric data.\nDana: We need this capability. Allow choosing a boundary condition type.\nAmir: We need this capability. Expose an explicit extrapolation option."
+      ],
+      "candidate_ids": [
+        "numeric:scipy.interpolate.Akima1DInterpolator",
+        "numeric:scipy.interpolate.BSpline",
+        "numeric:scipy.interpolate.BarycentricInterpolator",
+        "numeric:scipy.interpolate.CubicSpline",
+        "numeric:scipy.interpolate.KroghInterpolator",
+        "numeric:scipy.interpolate.PchipInterpolator",
+        "numeric:scipy.interpolate.UnivariateSpline",
+        "numeric:scipy.interpolate.interp1d",
+        "numeric:scipy.interpolate.make_interp_spline"
+      ],
+      "positive_ids": [
+        [
+          "numeric:scipy.interpolate.make_interp_spline"
+        ],
+        [
+          "numeric:scipy.interpolate.CubicSpline"
+        ]
+      ],
+      "reversing_docs": [
+        "numeric:scipy.interpolate.make_interp_spline",
+        "numeric:scipy.interpolate.CubicSpline"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:dropna+level--learning-api:pandas-frame-shape:fill_value+dropna",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-shape:dropna+level",
+        "learning-api:pandas-frame-shape:fill_value+dropna"
+      ],
+      "changed_requirement": [
+        "learning-api:level",
+        "learning-api:fill_value"
+      ],
+      "queries": [
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `dropna` option.\nJules: Please check one other constraint. It must expose a direct `level` option.",
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `dropna` option.\nJules: Please check one other constraint. It must expose a direct `fill_value` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:droplevel",
+        "learning-api:pandas:DataFrame:explode",
+        "learning-api:pandas:DataFrame:melt",
+        "learning-api:pandas:DataFrame:pivot",
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:reorder_levels",
+        "learning-api:pandas:DataFrame:set_axis",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:swaplevel",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:stack"
+        ],
+        [
+          "learning-api:pandas:DataFrame:pivot_table"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:pivot_table"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:dropna+level--learning-api:pandas-frame-shape:fill_value+level",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-shape:dropna+level",
+        "learning-api:pandas-frame-shape:fill_value+level"
+      ],
+      "changed_requirement": [
+        "learning-api:dropna",
+        "learning-api:fill_value"
+      ],
+      "queries": [
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `dropna` option.\nJules: Please check one other constraint. It must expose a direct `level` option.",
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `fill_value` option.\nJules: Please check one other constraint. It must expose a direct `level` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:droplevel",
+        "learning-api:pandas:DataFrame:explode",
+        "learning-api:pandas:DataFrame:melt",
+        "learning-api:pandas:DataFrame:pivot",
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:reorder_levels",
+        "learning-api:pandas:DataFrame:set_axis",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:swaplevel",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:stack"
+        ],
+        [
+          "learning-api:pandas:DataFrame:unstack"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:dropna+level--learning-api:pandas-frame-shape:index+dropna",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-shape:dropna+level",
+        "learning-api:pandas-frame-shape:index+dropna"
+      ],
+      "changed_requirement": [
+        "learning-api:level",
+        "learning-api:index"
+      ],
+      "queries": [
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `dropna` option.\nJules: Please check one other constraint. It must expose a direct `level` option.",
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `dropna` option.\nJules: Please check one other constraint. It must expose a direct `index` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:droplevel",
+        "learning-api:pandas:DataFrame:explode",
+        "learning-api:pandas:DataFrame:melt",
+        "learning-api:pandas:DataFrame:pivot",
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:reorder_levels",
+        "learning-api:pandas:DataFrame:set_axis",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:swaplevel",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:stack"
+        ],
+        [
+          "learning-api:pandas:DataFrame:pivot_table"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:pivot_table"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:fill_value+dropna--learning-api:pandas-frame-shape:fill_value+level",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-shape:fill_value+dropna",
+        "learning-api:pandas-frame-shape:fill_value+level"
+      ],
+      "changed_requirement": [
+        "learning-api:dropna",
+        "learning-api:level"
+      ],
+      "queries": [
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `fill_value` option.\nJules: Please check one other constraint. It must expose a direct `dropna` option.",
+        "Eli: We have to reshape a data frame before handing it over.\nNadia: The call has to expose a direct `fill_value` option.\nJules: Please check one other constraint. It must expose a direct `level` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:droplevel",
+        "learning-api:pandas:DataFrame:explode",
+        "learning-api:pandas:DataFrame:melt",
+        "learning-api:pandas:DataFrame:pivot",
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:reorder_levels",
+        "learning-api:pandas:DataFrame:set_axis",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:swaplevel",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:pivot_table"
+        ],
+        [
+          "learning-api:pandas:DataFrame:unstack"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-shape:fill_value+level--learning-api:pandas-frame-shape:index+fill_value",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-shape:fill_value+level",
+        "learning-api:pandas-frame-shape:index+fill_value"
+      ],
+      "changed_requirement": [
+        "learning-api:level",
+        "learning-api:index"
+      ],
+      "queries": [
+        "Nadia: I need to reshape a data frame in our pipeline.\nJules: Please expose a direct `fill_value` option.\nEli: The same API must expose a direct `level` option.",
+        "Nadia: I need to reshape a data frame in our pipeline.\nJules: Please expose a direct `fill_value` option.\nEli: The same API must expose a direct `index` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:droplevel",
+        "learning-api:pandas:DataFrame:explode",
+        "learning-api:pandas:DataFrame:melt",
+        "learning-api:pandas:DataFrame:pivot",
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:reorder_levels",
+        "learning-api:pandas:DataFrame:set_axis",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:swaplevel",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:unstack"
+        ],
+        [
+          "learning-api:pandas:DataFrame:pivot_table"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:unstack",
+        "learning-api:pandas:DataFrame:pivot_table"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+inplace--learning-api:pandas-frame-clean:columns+limit",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-clean:columns+inplace",
+        "learning-api:pandas-frame-clean:columns+limit"
+      ],
+      "changed_requirement": [
+        "learning-api:inplace",
+        "learning-api:limit"
+      ],
+      "queries": [
+        "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must offer an option to modify the existing object in place.",
+        "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must expose a direct `limit` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:clip",
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:drop_duplicates",
+        "learning-api:pandas:DataFrame:dropna",
+        "learning-api:pandas:DataFrame:fillna",
+        "learning-api:pandas:DataFrame:interpolate",
+        "learning-api:pandas:DataFrame:reindex",
+        "learning-api:pandas:DataFrame:rename",
+        "learning-api:pandas:DataFrame:replace"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:drop",
+          "learning-api:pandas:DataFrame:rename"
+        ],
+        [
+          "learning-api:pandas:DataFrame:reindex"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:reindex"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+inplace--learning-api:pandas-frame-clean:columns+method",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-clean:columns+inplace",
+        "learning-api:pandas-frame-clean:columns+method"
+      ],
+      "changed_requirement": [
+        "learning-api:inplace",
+        "learning-api:method"
+      ],
+      "queries": [
+        "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must offer an option to modify the existing object in place.",
+        "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must expose a direct `method` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:clip",
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:drop_duplicates",
+        "learning-api:pandas:DataFrame:dropna",
+        "learning-api:pandas:DataFrame:fillna",
+        "learning-api:pandas:DataFrame:interpolate",
+        "learning-api:pandas:DataFrame:reindex",
+        "learning-api:pandas:DataFrame:rename",
+        "learning-api:pandas:DataFrame:replace"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:drop",
+          "learning-api:pandas:DataFrame:rename"
+        ],
+        [
+          "learning-api:pandas:DataFrame:reindex"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:reindex"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+inplace--learning-api:pandas-frame-clean:inplace+limit",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-clean:columns+inplace",
+        "learning-api:pandas-frame-clean:inplace+limit"
+      ],
+      "changed_requirement": [
+        "learning-api:columns",
+        "learning-api:limit"
+      ],
+      "queries": [
+        "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must offer an option to modify the existing object in place.",
+        "Nadia: I need to clean and align columns before importing in our pipeline.\nJules: Please expose a direct `limit` option.\nEli: The same API must offer an option to modify the existing object in place."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:clip",
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:drop_duplicates",
+        "learning-api:pandas:DataFrame:dropna",
+        "learning-api:pandas:DataFrame:fillna",
+        "learning-api:pandas:DataFrame:interpolate",
+        "learning-api:pandas:DataFrame:reindex",
+        "learning-api:pandas:DataFrame:rename",
+        "learning-api:pandas:DataFrame:replace"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:drop",
+          "learning-api:pandas:DataFrame:rename"
+        ],
+        [
+          "learning-api:pandas:DataFrame:fillna",
+          "learning-api:pandas:DataFrame:interpolate"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:fillna"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-frame-clean:columns+limit--learning-api:pandas-frame-clean:inplace+limit",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-frame-clean:columns+limit",
+        "learning-api:pandas-frame-clean:inplace+limit"
+      ],
+      "changed_requirement": [
+        "learning-api:columns",
+        "learning-api:inplace"
+      ],
+      "queries": [
+        "Eli: We have to clean and align columns before importing before handing it over.\nNadia: The call has to expose a direct `columns` option.\nJules: Please check one other constraint. It must expose a direct `limit` option.",
+        "Eli: We have to clean and align columns before importing before handing it over.\nNadia: The call has to offer an option to modify the existing object in place.\nJules: Please check one other constraint. It must expose a direct `limit` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:clip",
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:drop_duplicates",
+        "learning-api:pandas:DataFrame:dropna",
+        "learning-api:pandas:DataFrame:fillna",
+        "learning-api:pandas:DataFrame:interpolate",
+        "learning-api:pandas:DataFrame:reindex",
+        "learning-api:pandas:DataFrame:rename",
+        "learning-api:pandas:DataFrame:replace"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:reindex"
+        ],
+        [
+          "learning-api:pandas:DataFrame:fillna",
+          "learning-api:pandas:DataFrame:interpolate"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:reindex",
+        "learning-api:pandas:DataFrame:fillna"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-series-transform:axis+inplace--learning-api:pandas-series-transform:freq+axis",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-series-transform:axis+inplace",
+        "learning-api:pandas-series-transform:freq+axis"
+      ],
+      "changed_requirement": [
+        "learning-api:inplace",
+        "learning-api:freq"
+      ],
+      "queries": [
+        "Nadia: I need to transform a single measured variable in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must offer an option to modify the existing object in place.",
+        "Nadia: I need to transform a single measured variable in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must expose a direct `freq` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:Series:aggregate",
+        "learning-api:pandas:Series:apply",
+        "learning-api:pandas:Series:astype",
+        "learning-api:pandas:Series:diff",
+        "learning-api:pandas:Series:map",
+        "learning-api:pandas:Series:mask",
+        "learning-api:pandas:Series:pct_change",
+        "learning-api:pandas:Series:replace",
+        "learning-api:pandas:Series:round",
+        "learning-api:pandas:Series:shift",
+        "learning-api:pandas:Series:transform",
+        "learning-api:pandas:Series:where"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:Series:where",
+          "learning-api:pandas:Series:mask"
+        ],
+        [
+          "learning-api:pandas:Series:shift"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:Series:mask",
+        "learning-api:pandas:Series:shift"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-series-transform:axis+inplace--learning-api:pandas-series-transform:periods+axis",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-series-transform:axis+inplace",
+        "learning-api:pandas-series-transform:periods+axis"
+      ],
+      "changed_requirement": [
+        "learning-api:inplace",
+        "learning-api:periods"
+      ],
+      "queries": [
+        "Nadia: I need to transform a single measured variable in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must offer an option to modify the existing object in place.",
+        "Nadia: I need to transform a single measured variable in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must expose a direct `periods` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:Series:aggregate",
+        "learning-api:pandas:Series:apply",
+        "learning-api:pandas:Series:astype",
+        "learning-api:pandas:Series:diff",
+        "learning-api:pandas:Series:map",
+        "learning-api:pandas:Series:mask",
+        "learning-api:pandas:Series:pct_change",
+        "learning-api:pandas:Series:replace",
+        "learning-api:pandas:Series:round",
+        "learning-api:pandas:Series:shift",
+        "learning-api:pandas:Series:transform",
+        "learning-api:pandas:Series:where"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:Series:where",
+          "learning-api:pandas:Series:mask"
+        ],
+        [
+          "learning-api:pandas:Series:shift"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:Series:mask",
+        "learning-api:pandas:Series:shift"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-writer:columns+compression--learning-api:pandas-writer:columns+engine",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-writer:columns+compression",
+        "learning-api:pandas-writer:columns+engine"
+      ],
+      "changed_requirement": [
+        "learning-api:compression",
+        "learning-api:engine"
+      ],
+      "queries": [
+        "Nadia: I need to export a tabular result in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must expose a direct `compression` option.",
+        "Nadia: I need to export a tabular result in our pipeline.\nJules: Please expose a direct `columns` option.\nEli: The same API must expose a direct `engine` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:to_csv",
+        "learning-api:pandas:DataFrame:to_excel",
+        "learning-api:pandas:DataFrame:to_feather",
+        "learning-api:pandas:DataFrame:to_html",
+        "learning-api:pandas:DataFrame:to_json",
+        "learning-api:pandas:DataFrame:to_markdown",
+        "learning-api:pandas:DataFrame:to_orc",
+        "learning-api:pandas:DataFrame:to_parquet",
+        "learning-api:pandas:DataFrame:to_stata",
+        "learning-api:pandas:DataFrame:to_xml"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:to_csv"
+        ],
+        [
+          "learning-api:pandas:DataFrame:to_excel"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:to_csv",
+        "learning-api:pandas:DataFrame:to_excel"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:pandas-writer:columns+encoding--learning-api:pandas-writer:columns+engine",
+      "domain": "pandas",
+      "source_cases": [
+        "learning-api:pandas-writer:columns+encoding",
+        "learning-api:pandas-writer:columns+engine"
+      ],
+      "changed_requirement": [
+        "learning-api:encoding",
+        "learning-api:engine"
+      ],
+      "queries": [
+        "Eli: We have to export a tabular result before handing it over.\nNadia: The call has to expose a direct `columns` option.\nJules: Please check one other constraint. It must let me select the character encoding.",
+        "Eli: We have to export a tabular result before handing it over.\nNadia: The call has to expose a direct `columns` option.\nJules: Please check one other constraint. It must expose a direct `engine` option."
+      ],
+      "candidate_ids": [
+        "learning-api:pandas:DataFrame:to_csv",
+        "learning-api:pandas:DataFrame:to_excel",
+        "learning-api:pandas:DataFrame:to_feather",
+        "learning-api:pandas:DataFrame:to_html",
+        "learning-api:pandas:DataFrame:to_json",
+        "learning-api:pandas:DataFrame:to_markdown",
+        "learning-api:pandas:DataFrame:to_orc",
+        "learning-api:pandas:DataFrame:to_parquet",
+        "learning-api:pandas:DataFrame:to_stata",
+        "learning-api:pandas:DataFrame:to_xml"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:pandas:DataFrame:to_csv",
+          "learning-api:pandas:DataFrame:to_html"
+        ],
+        [
+          "learning-api:pandas:DataFrame:to_excel"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:pandas:DataFrame:to_csv",
+        "learning-api:pandas:DataFrame:to_excel"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+bracket--learning-api:scalar-optimization:xtol+disp",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:scalar-optimization:xtol+bracket",
+        "learning-api:scalar-optimization:xtol+disp"
+      ],
+      "changed_requirement": [
+        "learning-api:bracket",
+        "learning-api:disp"
+      ],
+      "queries": [
+        "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `bracket` option.",
+        "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `disp` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::bisect",
+        "learning-api:scipy.optimize::brent",
+        "learning-api:scipy.optimize::brenth",
+        "learning-api:scipy.optimize::brentq",
+        "learning-api:scipy.optimize::fminbound",
+        "learning-api:scipy.optimize::golden",
+        "learning-api:scipy.optimize::minimize_scalar",
+        "learning-api:scipy.optimize::newton",
+        "learning-api:scipy.optimize::ridder",
+        "learning-api:scipy.optimize::root_scalar",
+        "learning-api:scipy.optimize::toms748"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::root_scalar"
+        ],
+        [
+          "learning-api:scipy.optimize::fminbound",
+          "learning-api:scipy.optimize::bisect",
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::brenth",
+          "learning-api:scipy.optimize::ridder",
+          "learning-api:scipy.optimize::toms748"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::root_scalar",
+        "learning-api:scipy.optimize::bisect"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:scalar-optimization:xtol+bracket--learning-api:scalar-optimization:xtol+full_output",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:scalar-optimization:xtol+bracket",
+        "learning-api:scalar-optimization:xtol+full_output"
+      ],
+      "changed_requirement": [
+        "learning-api:bracket",
+        "learning-api:full_output"
+      ],
+      "queries": [
+        "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `bracket` option.",
+        "Nadia: I need to solve a scalar numerical problem in our pipeline.\nJules: Please expose a direct `xtol` option.\nEli: The same API must expose a direct `full_output` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::bisect",
+        "learning-api:scipy.optimize::brent",
+        "learning-api:scipy.optimize::brenth",
+        "learning-api:scipy.optimize::brentq",
+        "learning-api:scipy.optimize::fminbound",
+        "learning-api:scipy.optimize::golden",
+        "learning-api:scipy.optimize::minimize_scalar",
+        "learning-api:scipy.optimize::newton",
+        "learning-api:scipy.optimize::ridder",
+        "learning-api:scipy.optimize::root_scalar",
+        "learning-api:scipy.optimize::toms748"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::root_scalar"
+        ],
+        [
+          "learning-api:scipy.optimize::fminbound",
+          "learning-api:scipy.optimize::bisect",
+          "learning-api:scipy.optimize::brentq",
+          "learning-api:scipy.optimize::brenth",
+          "learning-api:scipy.optimize::ridder",
+          "learning-api:scipy.optimize::toms748"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::root_scalar",
+        "learning-api:scipy.optimize::bisect"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:image-smoothing:axes+order--learning-api:image-smoothing:axis+order",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:image-smoothing:axes+order",
+        "learning-api:image-smoothing:axis+order"
+      ],
+      "changed_requirement": [
+        "learning-api:axes",
+        "learning-api:axis"
+      ],
+      "queries": [
+        "Eli: We have to filter a numerical image before handing it over.\nNadia: The call has to expose a direct `axes` option.\nJules: Please check one other constraint. It must expose a direct `order` option.",
+        "Eli: We have to filter a numerical image before handing it over.\nNadia: The call has to let me choose the dimension to operate along.\nJules: Please check one other constraint. It must expose a direct `order` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.ndimage::gaussian_filter",
+        "learning-api:scipy.ndimage::gaussian_filter1d",
+        "learning-api:scipy.ndimage::laplace",
+        "learning-api:scipy.ndimage::maximum_filter",
+        "learning-api:scipy.ndimage::median_filter",
+        "learning-api:scipy.ndimage::minimum_filter",
+        "learning-api:scipy.ndimage::prewitt",
+        "learning-api:scipy.ndimage::sobel",
+        "learning-api:scipy.ndimage::spline_filter",
+        "learning-api:scipy.ndimage::uniform_filter"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.ndimage::gaussian_filter"
+        ],
+        [
+          "learning-api:scipy.ndimage::gaussian_filter1d"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.ndimage::gaussian_filter",
+        "learning-api:scipy.ndimage::gaussian_filter1d"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:image-smoothing:axes+radius--learning-api:image-smoothing:axis+radius",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:image-smoothing:axes+radius",
+        "learning-api:image-smoothing:axis+radius"
+      ],
+      "changed_requirement": [
+        "learning-api:axes",
+        "learning-api:axis"
+      ],
+      "queries": [
+        "Nadia: I need to filter a numerical image in our pipeline.\nJules: Please expose a direct `axes` option.\nEli: The same API must expose a direct `radius` option.",
+        "Nadia: I need to filter a numerical image in our pipeline.\nJules: Please let me choose the dimension to operate along.\nEli: The same API must expose a direct `radius` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.ndimage::gaussian_filter",
+        "learning-api:scipy.ndimage::gaussian_filter1d",
+        "learning-api:scipy.ndimage::laplace",
+        "learning-api:scipy.ndimage::maximum_filter",
+        "learning-api:scipy.ndimage::median_filter",
+        "learning-api:scipy.ndimage::minimum_filter",
+        "learning-api:scipy.ndimage::prewitt",
+        "learning-api:scipy.ndimage::sobel",
+        "learning-api:scipy.ndimage::spline_filter",
+        "learning-api:scipy.ndimage::uniform_filter"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.ndimage::gaussian_filter"
+        ],
+        [
+          "learning-api:scipy.ndimage::gaussian_filter1d"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.ndimage::gaussian_filter",
+        "learning-api:scipy.ndimage::gaussian_filter1d"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:sparse-construction:format+m+density--learning-api:sparse-construction:shape+format+density",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:sparse-construction:format+m+density",
+        "learning-api:sparse-construction:shape+format+density"
+      ],
+      "changed_requirement": [
+        "learning-api:m",
+        "learning-api:shape"
+      ],
+      "queries": [
+        "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `format` option.\nJules: Please check one other constraint. It must expose a direct `m` option.\nEli: And expose a direct `density` option.",
+        "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `format` option.\nJules: Please check one other constraint. It must expose a direct `shape` option.\nEli: And expose a direct `density` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.sparse::block_diag",
+        "learning-api:scipy.sparse::bmat",
+        "learning-api:scipy.sparse::diags",
+        "learning-api:scipy.sparse::diags_array",
+        "learning-api:scipy.sparse::eye",
+        "learning-api:scipy.sparse::eye_array",
+        "learning-api:scipy.sparse::hstack",
+        "learning-api:scipy.sparse::identity",
+        "learning-api:scipy.sparse::kron",
+        "learning-api:scipy.sparse::random",
+        "learning-api:scipy.sparse::random_array",
+        "learning-api:scipy.sparse::vstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.sparse::random"
+        ],
+        [
+          "learning-api:scipy.sparse::random_array"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.sparse::random",
+        "learning-api:scipy.sparse::random_array"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:sparse-construction:m+density--learning-api:sparse-construction:shape+density",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:sparse-construction:m+density",
+        "learning-api:sparse-construction:shape+density"
+      ],
+      "changed_requirement": [
+        "learning-api:m",
+        "learning-api:shape"
+      ],
+      "queries": [
+        "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `m` option.\nJules: Please check one other constraint. It must expose a direct `density` option.",
+        "Eli: We have to construct sparse matrices or arrays before handing it over.\nNadia: The call has to expose a direct `shape` option.\nJules: Please check one other constraint. It must expose a direct `density` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.sparse::block_diag",
+        "learning-api:scipy.sparse::bmat",
+        "learning-api:scipy.sparse::diags",
+        "learning-api:scipy.sparse::diags_array",
+        "learning-api:scipy.sparse::eye",
+        "learning-api:scipy.sparse::eye_array",
+        "learning-api:scipy.sparse::hstack",
+        "learning-api:scipy.sparse::identity",
+        "learning-api:scipy.sparse::kron",
+        "learning-api:scipy.sparse::random",
+        "learning-api:scipy.sparse::random_array",
+        "learning-api:scipy.sparse::vstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.sparse::random"
+        ],
+        [
+          "learning-api:scipy.sparse::random_array"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.sparse::random",
+        "learning-api:scipy.sparse::random_array"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:sparse-construction:n+density--learning-api:sparse-construction:shape+density",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:sparse-construction:n+density",
+        "learning-api:sparse-construction:shape+density"
+      ],
+      "changed_requirement": [
+        "learning-api:n",
+        "learning-api:shape"
+      ],
+      "queries": [
+        "Nadia: I need to construct sparse matrices or arrays in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `density` option.",
+        "Nadia: I need to construct sparse matrices or arrays in our pipeline.\nJules: Please expose a direct `shape` option.\nEli: The same API must expose a direct `density` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.sparse::block_diag",
+        "learning-api:scipy.sparse::bmat",
+        "learning-api:scipy.sparse::diags",
+        "learning-api:scipy.sparse::diags_array",
+        "learning-api:scipy.sparse::eye",
+        "learning-api:scipy.sparse::eye_array",
+        "learning-api:scipy.sparse::hstack",
+        "learning-api:scipy.sparse::identity",
+        "learning-api:scipy.sparse::kron",
+        "learning-api:scipy.sparse::random",
+        "learning-api:scipy.sparse::random_array",
+        "learning-api:scipy.sparse::vstack"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.sparse::random"
+        ],
+        [
+          "learning-api:scipy.sparse::random_array"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.sparse::random",
+        "learning-api:scipy.sparse::random_array"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:stats-interval-testing:alternative+keepdims--learning-api:stats-interval-testing:alternative+n_resamples",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:stats-interval-testing:alternative+keepdims",
+        "learning-api:stats-interval-testing:alternative+n_resamples"
+      ],
+      "changed_requirement": [
+        "learning-api:keepdims",
+        "learning-api:n_resamples"
+      ],
+      "queries": [
+        "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `keepdims` option.",
+        "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `n_resamples` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.stats::bootstrap",
+        "learning-api:scipy.stats::kendalltau",
+        "learning-api:scipy.stats::linregress",
+        "learning-api:scipy.stats::monte_carlo_test",
+        "learning-api:scipy.stats::pearsonr",
+        "learning-api:scipy.stats::permutation_test",
+        "learning-api:scipy.stats::power",
+        "learning-api:scipy.stats::siegelslopes",
+        "learning-api:scipy.stats::spearmanr",
+        "learning-api:scipy.stats::theilslopes"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.stats::kendalltau",
+          "learning-api:scipy.stats::linregress"
+        ],
+        [
+          "learning-api:scipy.stats::bootstrap",
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::monte_carlo_test"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.stats::kendalltau",
+        "learning-api:scipy.stats::bootstrap"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:stats-interval-testing:alternative+n_resamples--learning-api:stats-interval-testing:alternative+nan_policy",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:stats-interval-testing:alternative+n_resamples",
+        "learning-api:stats-interval-testing:alternative+nan_policy"
+      ],
+      "changed_requirement": [
+        "learning-api:n_resamples",
+        "learning-api:nan_policy"
+      ],
+      "queries": [
+        "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `n_resamples` option.",
+        "Nadia: I need to infer uncertainty from sampled observations in our pipeline.\nJules: Please expose a direct `alternative` option.\nEli: The same API must expose a direct `nan_policy` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.stats::bootstrap",
+        "learning-api:scipy.stats::kendalltau",
+        "learning-api:scipy.stats::linregress",
+        "learning-api:scipy.stats::monte_carlo_test",
+        "learning-api:scipy.stats::pearsonr",
+        "learning-api:scipy.stats::permutation_test",
+        "learning-api:scipy.stats::power",
+        "learning-api:scipy.stats::siegelslopes",
+        "learning-api:scipy.stats::spearmanr",
+        "learning-api:scipy.stats::theilslopes"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.stats::bootstrap",
+          "learning-api:scipy.stats::permutation_test",
+          "learning-api:scipy.stats::monte_carlo_test"
+        ],
+        [
+          "learning-api:scipy.stats::spearmanr",
+          "learning-api:scipy.stats::kendalltau",
+          "learning-api:scipy.stats::linregress"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.stats::bootstrap",
+        "learning-api:scipy.stats::kendalltau"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+args--learning-api:multivariate-optimization:jac+full_output",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:multivariate-optimization:jac+args",
+        "learning-api:multivariate-optimization:jac+full_output"
+      ],
+      "changed_requirement": [
+        "learning-api:args",
+        "learning-api:full_output"
+      ],
+      "queries": [
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `args` option.",
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `full_output` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::least_squares"
+        ],
+        [
+          "learning-api:scipy.optimize::curve_fit"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::curve_fit"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+callback--learning-api:multivariate-optimization:jac+full_output",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:multivariate-optimization:jac+callback",
+        "learning-api:multivariate-optimization:jac+full_output"
+      ],
+      "changed_requirement": [
+        "learning-api:callback",
+        "learning-api:full_output"
+      ],
+      "queries": [
+        "Eli: We have to fit parameters to an objective function before handing it over.\nNadia: The call has to expose a direct `jac` option.\nJules: Please check one other constraint. It must expose a direct `callback` option.",
+        "Eli: We have to fit parameters to an objective function before handing it over.\nNadia: The call has to expose a direct `jac` option.\nJules: Please check one other constraint. It must expose a direct `full_output` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::least_squares"
+        ],
+        [
+          "learning-api:scipy.optimize::curve_fit"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::curve_fit"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+constraints--learning-api:multivariate-optimization:jac+full_output",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:multivariate-optimization:jac+constraints",
+        "learning-api:multivariate-optimization:jac+full_output"
+      ],
+      "changed_requirement": [
+        "learning-api:constraints",
+        "learning-api:full_output"
+      ],
+      "queries": [
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `constraints` option.",
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `full_output` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::minimize"
+        ],
+        [
+          "learning-api:scipy.optimize::curve_fit"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::curve_fit"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+constraints--learning-api:multivariate-optimization:jac+workers",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:multivariate-optimization:jac+constraints",
+        "learning-api:multivariate-optimization:jac+workers"
+      ],
+      "changed_requirement": [
+        "learning-api:constraints",
+        "learning-api:workers"
+      ],
+      "queries": [
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `constraints` option.",
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `workers` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::minimize"
+        ],
+        [
+          "learning-api:scipy.optimize::least_squares"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::least_squares"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+full_output--learning-api:multivariate-optimization:jac+workers",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:multivariate-optimization:jac+full_output",
+        "learning-api:multivariate-optimization:jac+workers"
+      ],
+      "changed_requirement": [
+        "learning-api:full_output",
+        "learning-api:workers"
+      ],
+      "queries": [
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `full_output` option.",
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `workers` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::curve_fit"
+        ],
+        [
+          "learning-api:scipy.optimize::least_squares"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::least_squares"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:multivariate-optimization:jac+full_output--learning-api:multivariate-optimization:jac+x0",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:multivariate-optimization:jac+full_output",
+        "learning-api:multivariate-optimization:jac+x0"
+      ],
+      "changed_requirement": [
+        "learning-api:full_output",
+        "learning-api:x0"
+      ],
+      "queries": [
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `full_output` option.",
+        "Nadia: I need to fit parameters to an objective function in our pipeline.\nJules: Please expose a direct `jac` option.\nEli: The same API must expose a direct `x0` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.optimize::curve_fit"
+        ],
+        [
+          "learning-api:scipy.optimize::minimize",
+          "learning-api:scipy.optimize::least_squares"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::least_squares"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:symbolic-rewriting:deep+force--learning-api:symbolic-rewriting:deep+gens",
+      "domain": "sympy",
+      "source_cases": [
+        "learning-api:symbolic-rewriting:deep+force",
+        "learning-api:symbolic-rewriting:deep+gens"
+      ],
+      "changed_requirement": [
+        "learning-api:force",
+        "learning-api:gens"
+      ],
+      "queries": [
+        "Nadia: I need to rewrite a symbolic expression in our pipeline.\nJules: Please expose a direct `deep` option.\nEli: The same API must expose a direct `force` option.",
+        "Nadia: I need to rewrite a symbolic expression in our pipeline.\nJules: Please expose a direct `deep` option.\nEli: The same API must expose a direct `gens` option."
+      ],
+      "candidate_ids": [
+        "learning-api:sympy::apart",
+        "learning-api:sympy::cancel",
+        "learning-api:sympy::collect",
+        "learning-api:sympy::expand",
+        "learning-api:sympy::factor",
+        "learning-api:sympy::powdenest",
+        "learning-api:sympy::powsimp",
+        "learning-api:sympy::radsimp",
+        "learning-api:sympy::ratsimp",
+        "learning-api:sympy::simplify",
+        "learning-api:sympy::together",
+        "learning-api:sympy::trigsimp"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:sympy::powsimp"
+        ],
+        [
+          "learning-api:sympy::factor"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:sympy::powsimp",
+        "learning-api:sympy::factor"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:symbolic-rewriting:deep+gens--learning-api:symbolic-rewriting:deep+measure",
+      "domain": "sympy",
+      "source_cases": [
+        "learning-api:symbolic-rewriting:deep+gens",
+        "learning-api:symbolic-rewriting:deep+measure"
+      ],
+      "changed_requirement": [
+        "learning-api:gens",
+        "learning-api:measure"
+      ],
+      "queries": [
+        "Nadia: I need to rewrite a symbolic expression in our pipeline.\nJules: Please expose a direct `deep` option.\nEli: The same API must expose a direct `gens` option.",
+        "Nadia: I need to rewrite a symbolic expression in our pipeline.\nJules: Please expose a direct `deep` option.\nEli: The same API must expose a direct `measure` option."
+      ],
+      "candidate_ids": [
+        "learning-api:sympy::apart",
+        "learning-api:sympy::cancel",
+        "learning-api:sympy::collect",
+        "learning-api:sympy::expand",
+        "learning-api:sympy::factor",
+        "learning-api:sympy::powdenest",
+        "learning-api:sympy::powsimp",
+        "learning-api:sympy::radsimp",
+        "learning-api:sympy::ratsimp",
+        "learning-api:sympy::simplify",
+        "learning-api:sympy::together",
+        "learning-api:sympy::trigsimp"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:sympy::factor"
+        ],
+        [
+          "learning-api:sympy::powsimp"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:sympy::factor",
+        "learning-api:sympy::powsimp"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:fft-transform:n+norm+plan--learning-api:fft-transform:n+norm+type",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:fft-transform:n+norm+plan",
+        "learning-api:fft-transform:n+norm+type"
+      ],
+      "changed_requirement": [
+        "learning-api:plan",
+        "learning-api:type"
+      ],
+      "queries": [
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `norm` option.\nNadia: Also expose a direct `plan` option.",
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `norm` option.\nNadia: Also expose a direct `type` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn",
+        "learning-api:scipy.fft::dst",
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::fftn",
+        "learning-api:scipy.fft::ifft",
+        "learning-api:scipy.fft::ifft2",
+        "learning-api:scipy.fft::irfft",
+        "learning-api:scipy.fft::rfft",
+        "learning-api:scipy.fft::rfft2",
+        "learning-api:scipy.fft::rfftn"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.fft::fft",
+          "learning-api:scipy.fft::ifft",
+          "learning-api:scipy.fft::rfft",
+          "learning-api:scipy.fft::irfft"
+        ],
+        [
+          "learning-api:scipy.fft::dct",
+          "learning-api:scipy.fft::dst"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::dct"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:fft-transform:n+plan--learning-api:fft-transform:n+type",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:fft-transform:n+plan",
+        "learning-api:fft-transform:n+type"
+      ],
+      "changed_requirement": [
+        "learning-api:plan",
+        "learning-api:type"
+      ],
+      "queries": [
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `plan` option.",
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `type` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn",
+        "learning-api:scipy.fft::dst",
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::fftn",
+        "learning-api:scipy.fft::ifft",
+        "learning-api:scipy.fft::ifft2",
+        "learning-api:scipy.fft::irfft",
+        "learning-api:scipy.fft::rfft",
+        "learning-api:scipy.fft::rfft2",
+        "learning-api:scipy.fft::rfftn"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.fft::fft",
+          "learning-api:scipy.fft::ifft",
+          "learning-api:scipy.fft::rfft",
+          "learning-api:scipy.fft::irfft"
+        ],
+        [
+          "learning-api:scipy.fft::dct",
+          "learning-api:scipy.fft::dst"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::dct"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:fft-transform:n+plan--learning-api:fft-transform:s+plan",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:fft-transform:n+plan",
+        "learning-api:fft-transform:s+plan"
+      ],
+      "changed_requirement": [
+        "learning-api:n",
+        "learning-api:s"
+      ],
+      "queries": [
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `n` option.\nEli: The same API must expose a direct `plan` option.",
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `s` option.\nEli: The same API must expose a direct `plan` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn",
+        "learning-api:scipy.fft::dst",
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::fftn",
+        "learning-api:scipy.fft::ifft",
+        "learning-api:scipy.fft::ifft2",
+        "learning-api:scipy.fft::irfft",
+        "learning-api:scipy.fft::rfft",
+        "learning-api:scipy.fft::rfft2",
+        "learning-api:scipy.fft::rfftn"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.fft::fft",
+          "learning-api:scipy.fft::ifft",
+          "learning-api:scipy.fft::rfft",
+          "learning-api:scipy.fft::irfft"
+        ],
+        [
+          "learning-api:scipy.fft::fft2",
+          "learning-api:scipy.fft::ifft2",
+          "learning-api:scipy.fft::rfft2",
+          "learning-api:scipy.fft::fftn",
+          "learning-api:scipy.fft::rfftn"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:fft-transform:n+type--learning-api:fft-transform:s+type",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:fft-transform:n+type",
+        "learning-api:fft-transform:s+type"
+      ],
+      "changed_requirement": [
+        "learning-api:n",
+        "learning-api:s"
+      ],
+      "queries": [
+        "Eli: We have to compute a frequency transform before handing it over.\nNadia: The call has to expose a direct `n` option.\nJules: Please check one other constraint. It must expose a direct `type` option.",
+        "Eli: We have to compute a frequency transform before handing it over.\nNadia: The call has to expose a direct `s` option.\nJules: Please check one other constraint. It must expose a direct `type` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn",
+        "learning-api:scipy.fft::dst",
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::fftn",
+        "learning-api:scipy.fft::ifft",
+        "learning-api:scipy.fft::ifft2",
+        "learning-api:scipy.fft::irfft",
+        "learning-api:scipy.fft::rfft",
+        "learning-api:scipy.fft::rfft2",
+        "learning-api:scipy.fft::rfftn"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.fft::dct",
+          "learning-api:scipy.fft::dst"
+        ],
+        [
+          "learning-api:scipy.fft::dctn"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:fft-transform:s+plan--learning-api:fft-transform:s+type",
+      "domain": "scipy",
+      "source_cases": [
+        "learning-api:fft-transform:s+plan",
+        "learning-api:fft-transform:s+type"
+      ],
+      "changed_requirement": [
+        "learning-api:plan",
+        "learning-api:type"
+      ],
+      "queries": [
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `s` option.\nEli: The same API must expose a direct `plan` option.",
+        "Nadia: I need to compute a frequency transform in our pipeline.\nJules: Please expose a direct `s` option.\nEli: The same API must expose a direct `type` option."
+      ],
+      "candidate_ids": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn",
+        "learning-api:scipy.fft::dst",
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::fftn",
+        "learning-api:scipy.fft::ifft",
+        "learning-api:scipy.fft::ifft2",
+        "learning-api:scipy.fft::irfft",
+        "learning-api:scipy.fft::rfft",
+        "learning-api:scipy.fft::rfft2",
+        "learning-api:scipy.fft::rfftn"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:scipy.fft::fft2",
+          "learning-api:scipy.fft::ifft2",
+          "learning-api:scipy.fft::rfft2",
+          "learning-api:scipy.fft::fftn",
+          "learning-api:scipy.fft::rfftn"
+        ],
+        [
+          "learning-api:scipy.fft::dctn"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::dctn"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:classification-metrics:labels+average--learning-api:classification-metrics:labels+normalize",
+      "domain": "sklearn",
+      "source_cases": [
+        "learning-api:classification-metrics:labels+average",
+        "learning-api:classification-metrics:labels+normalize"
+      ],
+      "changed_requirement": [
+        "learning-api:average",
+        "learning-api:normalize"
+      ],
+      "queries": [
+        "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `labels` option.\nEli: The same API must expose a direct `average` option.",
+        "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `labels` option.\nEli: The same API must expose a direct `normalize` option."
+      ],
+      "candidate_ids": [
+        "learning-api:sklearn.metrics::accuracy_score",
+        "learning-api:sklearn.metrics::average_precision_score",
+        "learning-api:sklearn.metrics::balanced_accuracy_score",
+        "learning-api:sklearn.metrics::brier_score_loss",
+        "learning-api:sklearn.metrics::classification_report",
+        "learning-api:sklearn.metrics::f1_score",
+        "learning-api:sklearn.metrics::log_loss",
+        "learning-api:sklearn.metrics::matthews_corrcoef",
+        "learning-api:sklearn.metrics::precision_score",
+        "learning-api:sklearn.metrics::recall_score",
+        "learning-api:sklearn.metrics::roc_auc_score"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:sklearn.metrics::precision_score",
+          "learning-api:sklearn.metrics::recall_score",
+          "learning-api:sklearn.metrics::f1_score",
+          "learning-api:sklearn.metrics::roc_auc_score"
+        ],
+        [
+          "learning-api:sklearn.metrics::log_loss"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:sklearn.metrics::f1_score",
+        "learning-api:sklearn.metrics::log_loss"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:classification-metrics:labels+normalize--learning-api:classification-metrics:labels+pos_label",
+      "domain": "sklearn",
+      "source_cases": [
+        "learning-api:classification-metrics:labels+normalize",
+        "learning-api:classification-metrics:labels+pos_label"
+      ],
+      "changed_requirement": [
+        "learning-api:normalize",
+        "learning-api:pos_label"
+      ],
+      "queries": [
+        "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `labels` option.\nEli: The same API must expose a direct `normalize` option.",
+        "Nadia: I need to measure a classifier on held-out observations in our pipeline.\nJules: Please expose a direct `labels` option.\nEli: The same API must expose a direct `pos_label` option."
+      ],
+      "candidate_ids": [
+        "learning-api:sklearn.metrics::accuracy_score",
+        "learning-api:sklearn.metrics::average_precision_score",
+        "learning-api:sklearn.metrics::balanced_accuracy_score",
+        "learning-api:sklearn.metrics::brier_score_loss",
+        "learning-api:sklearn.metrics::classification_report",
+        "learning-api:sklearn.metrics::f1_score",
+        "learning-api:sklearn.metrics::log_loss",
+        "learning-api:sklearn.metrics::matthews_corrcoef",
+        "learning-api:sklearn.metrics::precision_score",
+        "learning-api:sklearn.metrics::recall_score",
+        "learning-api:sklearn.metrics::roc_auc_score"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:sklearn.metrics::log_loss"
+        ],
+        [
+          "learning-api:sklearn.metrics::precision_score",
+          "learning-api:sklearn.metrics::recall_score",
+          "learning-api:sklearn.metrics::f1_score",
+          "learning-api:sklearn.metrics::brier_score_loss"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:sklearn.metrics::log_loss",
+        "learning-api:sklearn.metrics::brier_score_loss"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:graph-community:resolution+seed--learning-api:graph-community:seed+k",
+      "domain": "networkx",
+      "source_cases": [
+        "learning-api:graph-community:resolution+seed",
+        "learning-api:graph-community:seed+k"
+      ],
+      "changed_requirement": [
+        "learning-api:resolution",
+        "learning-api:k"
+      ],
+      "queries": [
+        "Eli: We have to find communities in a network before handing it over.\nNadia: The call has to expose a direct `resolution` option.\nJules: Please check one other constraint. It must expose a direct `seed` option.",
+        "Eli: We have to find communities in a network before handing it over.\nNadia: The call has to expose a direct `k` option.\nJules: Please check one other constraint. It must expose a direct `seed` option."
+      ],
+      "candidate_ids": [
+        "learning-api:networkx.algorithms.community::asyn_fluidc",
+        "learning-api:networkx.algorithms.community::asyn_lpa_communities",
+        "learning-api:networkx.algorithms.community::girvan_newman",
+        "learning-api:networkx.algorithms.community::greedy_modularity_communities",
+        "learning-api:networkx.algorithms.community::k_clique_communities",
+        "learning-api:networkx.algorithms.community::label_propagation_communities",
+        "learning-api:networkx.algorithms.community::louvain_communities",
+        "learning-api:networkx.algorithms.community::louvain_partitions"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:networkx.algorithms.community::louvain_communities",
+          "learning-api:networkx.algorithms.community::louvain_partitions"
+        ],
+        [
+          "learning-api:networkx.algorithms.community::asyn_fluidc"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:networkx.algorithms.community::louvain_communities",
+        "learning-api:networkx.algorithms.community::asyn_fluidc"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:graph-community:seed+k--learning-api:graph-community:weight+seed",
+      "domain": "networkx",
+      "source_cases": [
+        "learning-api:graph-community:seed+k",
+        "learning-api:graph-community:weight+seed"
+      ],
+      "changed_requirement": [
+        "learning-api:k",
+        "learning-api:weight"
+      ],
+      "queries": [
+        "Nadia: I need to find communities in a network in our pipeline.\nJules: Please expose a direct `seed` option.\nEli: The same API must expose a direct `k` option.",
+        "Nadia: I need to find communities in a network in our pipeline.\nJules: Please expose a direct `seed` option.\nEli: The same API must expose a direct `weight` option."
+      ],
+      "candidate_ids": [
+        "learning-api:networkx.algorithms.community::asyn_fluidc",
+        "learning-api:networkx.algorithms.community::asyn_lpa_communities",
+        "learning-api:networkx.algorithms.community::girvan_newman",
+        "learning-api:networkx.algorithms.community::greedy_modularity_communities",
+        "learning-api:networkx.algorithms.community::k_clique_communities",
+        "learning-api:networkx.algorithms.community::label_propagation_communities",
+        "learning-api:networkx.algorithms.community::louvain_communities",
+        "learning-api:networkx.algorithms.community::louvain_partitions"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:networkx.algorithms.community::asyn_fluidc"
+        ],
+        [
+          "learning-api:networkx.algorithms.community::louvain_communities",
+          "learning-api:networkx.algorithms.community::louvain_partitions",
+          "learning-api:networkx.algorithms.community::asyn_lpa_communities"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:networkx.algorithms.community::asyn_fluidc",
+        "learning-api:networkx.algorithms.community::asyn_lpa_communities"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:graph-random:m+directed--learning-api:graph-random:p+directed",
+      "domain": "networkx",
+      "source_cases": [
+        "learning-api:graph-random:m+directed",
+        "learning-api:graph-random:p+directed"
+      ],
+      "changed_requirement": [
+        "learning-api:m",
+        "learning-api:p"
+      ],
+      "queries": [
+        "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `m` option.\nJules: Please check one other constraint. It must expose a direct `directed` option.",
+        "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `p` option.\nJules: Please check one other constraint. It must expose a direct `directed` option."
+      ],
+      "candidate_ids": [
+        "learning-api:networkx.generators.random_graphs::barabasi_albert_graph",
+        "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::random_regular_graph",
+        "learning-api:networkx.generators.random_graphs::watts_strogatz_graph"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:networkx.generators.random_graphs::gnm_random_graph"
+        ],
+        [
+          "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+          "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:graph-random:m+seed+directed--learning-api:graph-random:p+seed+directed",
+      "domain": "networkx",
+      "source_cases": [
+        "learning-api:graph-random:m+seed+directed",
+        "learning-api:graph-random:p+seed+directed"
+      ],
+      "changed_requirement": [
+        "learning-api:m",
+        "learning-api:p"
+      ],
+      "queries": [
+        "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `m` option.\nJules: Please check one other constraint. It must expose a direct `seed` option.\nEli: And expose a direct `directed` option.",
+        "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `p` option.\nJules: Please check one other constraint. It must expose a direct `seed` option.\nEli: And expose a direct `directed` option."
+      ],
+      "candidate_ids": [
+        "learning-api:networkx.generators.random_graphs::barabasi_albert_graph",
+        "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::random_regular_graph",
+        "learning-api:networkx.generators.random_graphs::watts_strogatz_graph"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:networkx.generators.random_graphs::gnm_random_graph"
+        ],
+        [
+          "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+          "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:graph-random:n+m+directed--learning-api:graph-random:n+p+directed",
+      "domain": "networkx",
+      "source_cases": [
+        "learning-api:graph-random:n+m+directed",
+        "learning-api:graph-random:n+p+directed"
+      ],
+      "changed_requirement": [
+        "learning-api:m",
+        "learning-api:p"
+      ],
+      "queries": [
+        "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `n` option.\nJules: Please check one other constraint. It must expose a direct `m` option.\nEli: And expose a direct `directed` option.",
+        "Eli: We have to generate a random graph for a simulation before handing it over.\nNadia: The call has to expose a direct `n` option.\nJules: Please check one other constraint. It must expose a direct `p` option.\nEli: And expose a direct `directed` option."
+      ],
+      "candidate_ids": [
+        "learning-api:networkx.generators.random_graphs::barabasi_albert_graph",
+        "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::random_regular_graph",
+        "learning-api:networkx.generators.random_graphs::watts_strogatz_graph"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:networkx.generators.random_graphs::gnm_random_graph"
+        ],
+        [
+          "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+          "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph"
+      ],
+      "contains_explicit_contradiction": true
+    },
+    {
+      "id": "learning-api:json-serialization:cls+indent--learning-api:json-serialization:cls+object_hook",
+      "domain": "json",
+      "source_cases": [
+        "learning-api:json-serialization:cls+indent",
+        "learning-api:json-serialization:cls+object_hook"
+      ],
+      "changed_requirement": [
+        "learning-api:indent",
+        "learning-api:object_hook"
+      ],
+      "queries": [
+        "Eli: We have to read or write a JSON boundary in Python before handing it over.\nNadia: The call has to expose a direct `cls` option.\nJules: Please check one other constraint. It must expose a direct `indent` option.",
+        "Eli: We have to read or write a JSON boundary in Python before handing it over.\nNadia: The call has to expose a direct `cls` option.\nJules: Please check one other constraint. It must expose a direct `object_hook` option."
+      ],
+      "candidate_ids": [
+        "learning-api:json::JSONDecoder",
+        "learning-api:json::JSONEncoder",
+        "learning-api:json::dump",
+        "learning-api:json::dumps",
+        "learning-api:json::load",
+        "learning-api:json::loads"
+      ],
+      "positive_ids": [
+        [
+          "learning-api:json::dump",
+          "learning-api:json::dumps"
+        ],
+        [
+          "learning-api:json::load",
+          "learning-api:json::loads"
+        ]
+      ],
+      "reversing_docs": [
+        "learning-api:json::dump",
+        "learning-api:json::load"
+      ],
+      "contains_explicit_contradiction": true
+    }
+  ],
+  "distinct_candidate_pools": 20,
+  "contains_explicit_contradiction_in_at_least_one_direction": 91
+}

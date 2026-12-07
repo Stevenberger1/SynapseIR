@@ -1,0 +1,1076 @@
+{
+  "scope": "No qualifying single call within the named API registry.",
+  "cases": [
+    {
+      "id": "no-answer:classification-metrics",
+      "family": "classification-metrics",
+      "query": "Lee: These classification metrics APIs are already in our wrapper: accuracy_score, average_precision_score, balanced_accuracy_score, brier_score_loss, classification_report, f1_score, log_loss, matthews_corrcoef, precision_score, recall_score, roc_auc_score. Use one existing call.\nNoa: It has to expose a direct `average` option, and also expose a direct `labels` option.\nMaya: That same call must expose a direct `normalize` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:sklearn.metrics::f1_score",
+        "learning-api:sklearn.metrics::log_loss",
+        "learning-api:sklearn.metrics::precision_score"
+      ],
+      "registered_candidates": [
+        "learning-api:sklearn.metrics::accuracy_score",
+        "learning-api:sklearn.metrics::average_precision_score",
+        "learning-api:sklearn.metrics::balanced_accuracy_score",
+        "learning-api:sklearn.metrics::brier_score_loss",
+        "learning-api:sklearn.metrics::classification_report",
+        "learning-api:sklearn.metrics::f1_score",
+        "learning-api:sklearn.metrics::log_loss",
+        "learning-api:sklearn.metrics::matthews_corrcoef",
+        "learning-api:sklearn.metrics::precision_score",
+        "learning-api:sklearn.metrics::recall_score",
+        "learning-api:sklearn.metrics::roc_auc_score"
+      ],
+      "requirements": [
+        "learning-api:average",
+        "learning-api:labels",
+        "learning-api:normalize"
+      ],
+      "coverage": {
+        "learning-api:sklearn.metrics::precision_score": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:sklearn.metrics::recall_score": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:sklearn.metrics::f1_score": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:sklearn.metrics::accuracy_score": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:sklearn.metrics::balanced_accuracy_score": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:sklearn.metrics::roc_auc_score": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:sklearn.metrics::average_precision_score": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:sklearn.metrics::log_loss": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:sklearn.metrics::brier_score_loss": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:sklearn.metrics::matthews_corrcoef": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:sklearn.metrics::classification_report": [
+          false,
+          true,
+          false
+        ]
+      },
+      "sources": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.average_precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.balanced_accuracy_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.brier_score_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.classification_report.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.f1_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.log_loss.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.matthews_corrcoef.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.precision_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.recall_score.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_auc_score.html"
+      ]
+    },
+    {
+      "id": "no-answer:fft-transform",
+      "family": "fft-transform",
+      "query": "Lee: These fft transform APIs are already in our wrapper: dct, dctn, dst, fft, fft2, fftn, ifft, ifft2, irfft, rfft, rfft2, rfftn. Use one existing call.\nNoa: It has to expose a direct `n` option, and also expose a direct `plan` option.\nMaya: That same call must expose a direct `s` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::dct"
+      ],
+      "registered_candidates": [
+        "learning-api:scipy.fft::dct",
+        "learning-api:scipy.fft::dctn",
+        "learning-api:scipy.fft::dst",
+        "learning-api:scipy.fft::fft",
+        "learning-api:scipy.fft::fft2",
+        "learning-api:scipy.fft::fftn",
+        "learning-api:scipy.fft::ifft",
+        "learning-api:scipy.fft::ifft2",
+        "learning-api:scipy.fft::irfft",
+        "learning-api:scipy.fft::rfft",
+        "learning-api:scipy.fft::rfft2",
+        "learning-api:scipy.fft::rfftn"
+      ],
+      "requirements": [
+        "learning-api:n",
+        "learning-api:plan",
+        "learning-api:s"
+      ],
+      "coverage": {
+        "learning-api:scipy.fft::fft": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.fft::ifft": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.fft::rfft": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.fft::irfft": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.fft::fft2": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.fft::ifft2": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.fft::rfft2": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.fft::fftn": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.fft::rfftn": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.fft::dct": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:scipy.fft::dst": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:scipy.fft::dctn": [
+          false,
+          false,
+          true
+        ]
+      },
+      "sources": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dctn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.dst.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.fftn.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.ifft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.irfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfft2.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.fft.rfftn.html"
+      ]
+    },
+    {
+      "id": "no-answer:graph-community",
+      "family": "graph-community",
+      "query": "Lee: These graph community APIs are already in our wrapper: asyn_fluidc, asyn_lpa_communities, girvan_newman, greedy_modularity_communities, k_clique_communities, label_propagation_communities, louvain_communities, louvain_partitions. Use one existing call.\nNoa: It has to expose a direct `k` option, and also expose a direct `resolution` option.\nMaya: That same call must expose a direct `seed` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:networkx.algorithms.community::asyn_fluidc",
+        "learning-api:networkx.algorithms.community::louvain_communities",
+        "learning-api:networkx.algorithms.community::asyn_lpa_communities"
+      ],
+      "registered_candidates": [
+        "learning-api:networkx.algorithms.community::asyn_fluidc",
+        "learning-api:networkx.algorithms.community::asyn_lpa_communities",
+        "learning-api:networkx.algorithms.community::girvan_newman",
+        "learning-api:networkx.algorithms.community::greedy_modularity_communities",
+        "learning-api:networkx.algorithms.community::k_clique_communities",
+        "learning-api:networkx.algorithms.community::label_propagation_communities",
+        "learning-api:networkx.algorithms.community::louvain_communities",
+        "learning-api:networkx.algorithms.community::louvain_partitions"
+      ],
+      "requirements": [
+        "learning-api:k",
+        "learning-api:resolution",
+        "learning-api:seed"
+      ],
+      "coverage": {
+        "learning-api:networkx.algorithms.community::greedy_modularity_communities": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:networkx.algorithms.community::louvain_communities": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:networkx.algorithms.community::louvain_partitions": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:networkx.algorithms.community::label_propagation_communities": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:networkx.algorithms.community::asyn_lpa_communities": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:networkx.algorithms.community::asyn_fluidc": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:networkx.algorithms.community::k_clique_communities": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:networkx.algorithms.community::girvan_newman": [
+          false,
+          false,
+          false
+        ]
+      },
+      "sources": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_fluidc.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.asyn_lpa_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.girvan_newman.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.greedy_modularity_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.k_clique_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.label_propagation_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_communities.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.algorithms.community.louvain_partitions.html"
+      ]
+    },
+    {
+      "id": "no-answer:graph-random",
+      "family": "graph-random",
+      "query": "Lee: These graph random APIs are already in our wrapper: barabasi_albert_graph, connected_watts_strogatz_graph, dense_gnm_random_graph, fast_gnp_random_graph, gnm_random_graph, gnp_random_graph, newman_watts_strogatz_graph, random_regular_graph, watts_strogatz_graph. Use one existing call.\nNoa: It has to expose a direct `directed` option, and also expose a direct `m` option.\nMaya: That same call must expose a direct `p` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnp_random_graph"
+      ],
+      "registered_candidates": [
+        "learning-api:networkx.generators.random_graphs::barabasi_albert_graph",
+        "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph",
+        "learning-api:networkx.generators.random_graphs::gnp_random_graph",
+        "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph",
+        "learning-api:networkx.generators.random_graphs::random_regular_graph",
+        "learning-api:networkx.generators.random_graphs::watts_strogatz_graph"
+      ],
+      "requirements": [
+        "learning-api:directed",
+        "learning-api:m",
+        "learning-api:p"
+      ],
+      "coverage": {
+        "learning-api:networkx.generators.random_graphs::gnp_random_graph": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:networkx.generators.random_graphs::fast_gnp_random_graph": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:networkx.generators.random_graphs::gnm_random_graph": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:networkx.generators.random_graphs::dense_gnm_random_graph": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:networkx.generators.random_graphs::random_regular_graph": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:networkx.generators.random_graphs::watts_strogatz_graph": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:networkx.generators.random_graphs::connected_watts_strogatz_graph": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:networkx.generators.random_graphs::newman_watts_strogatz_graph": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:networkx.generators.random_graphs::barabasi_albert_graph": [
+          false,
+          true,
+          false
+        ]
+      },
+      "sources": [
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.barabasi_albert_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.connected_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.dense_gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.fast_gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnm_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.gnp_random_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.newman_watts_strogatz_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.random_regular_graph.html",
+        "https://networkx.org/documentation/3.6.1/reference/generated/networkx.generators.random_graphs.watts_strogatz_graph.html"
+      ]
+    },
+    {
+      "id": "no-answer:image-smoothing",
+      "family": "image-smoothing",
+      "query": "Lee: These image smoothing APIs are already in our wrapper: gaussian_filter, gaussian_filter1d, laplace, maximum_filter, median_filter, minimum_filter, prewitt, sobel, spline_filter, uniform_filter. Use one existing call.\nNoa: It has to expose a direct `axes` option, and also let me choose the dimension to operate along.\nMaya: That same call must expose a direct `cval` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:scipy.ndimage::gaussian_filter",
+        "learning-api:scipy.ndimage::gaussian_filter1d",
+        "learning-api:scipy.ndimage::spline_filter"
+      ],
+      "registered_candidates": [
+        "learning-api:scipy.ndimage::gaussian_filter",
+        "learning-api:scipy.ndimage::gaussian_filter1d",
+        "learning-api:scipy.ndimage::laplace",
+        "learning-api:scipy.ndimage::maximum_filter",
+        "learning-api:scipy.ndimage::median_filter",
+        "learning-api:scipy.ndimage::minimum_filter",
+        "learning-api:scipy.ndimage::prewitt",
+        "learning-api:scipy.ndimage::sobel",
+        "learning-api:scipy.ndimage::spline_filter",
+        "learning-api:scipy.ndimage::uniform_filter"
+      ],
+      "requirements": [
+        "learning-api:axes",
+        "learning-api:axis",
+        "learning-api:cval"
+      ],
+      "coverage": {
+        "learning-api:scipy.ndimage::gaussian_filter": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.ndimage::gaussian_filter1d": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.ndimage::median_filter": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.ndimage::uniform_filter": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.ndimage::maximum_filter": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.ndimage::minimum_filter": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.ndimage::sobel": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.ndimage::prewitt": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.ndimage::laplace": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.ndimage::spline_filter": [
+          false,
+          false,
+          false
+        ]
+      },
+      "sources": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.laplace.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.maximum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.median_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.minimum_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.prewitt.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.sobel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.spline_filter.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.ndimage.uniform_filter.html"
+      ]
+    },
+    {
+      "id": "no-answer:json-serialization",
+      "family": "json-serialization",
+      "query": "Lee: These json serialization APIs are already in our wrapper: JSONDecoder, JSONEncoder, dump, dumps, load, loads. Use one existing call.\nNoa: It has to expose a direct `cls` option, and also expose a direct `indent` option.\nMaya: That same call must expose a direct `object_hook` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:json::dump",
+        "learning-api:json::load",
+        "learning-api:json::JSONDecoder"
+      ],
+      "registered_candidates": [
+        "learning-api:json::JSONDecoder",
+        "learning-api:json::JSONEncoder",
+        "learning-api:json::dump",
+        "learning-api:json::dumps",
+        "learning-api:json::load",
+        "learning-api:json::loads"
+      ],
+      "requirements": [
+        "learning-api:cls",
+        "learning-api:indent",
+        "learning-api:object_hook"
+      ],
+      "coverage": {
+        "learning-api:json::load": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:json::loads": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:json::dump": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:json::dumps": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:json::JSONDecoder": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:json::JSONEncoder": [
+          false,
+          true,
+          false
+        ]
+      },
+      "sources": [
+        "https://docs.python.org/3.11/library/json.html#json.JSONDecoder",
+        "https://docs.python.org/3.11/library/json.html#json.JSONEncoder",
+        "https://docs.python.org/3.11/library/json.html#json.dump",
+        "https://docs.python.org/3.11/library/json.html#json.dumps",
+        "https://docs.python.org/3.11/library/json.html#json.load",
+        "https://docs.python.org/3.11/library/json.html#json.loads"
+      ]
+    },
+    {
+      "id": "no-answer:multivariate-optimization",
+      "family": "multivariate-optimization",
+      "query": "Lee: These multivariate optimization APIs are already in our wrapper: basinhopping, curve_fit, differential_evolution, direct, dual_annealing, least_squares, leastsq, minimize, shgo. Use one existing call.\nNoa: It has to expose a direct `args` option, and also expose a direct `callback` option.\nMaya: That same call must expose a direct `full_output` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize"
+      ],
+      "registered_candidates": [
+        "learning-api:scipy.optimize::basinhopping",
+        "learning-api:scipy.optimize::curve_fit",
+        "learning-api:scipy.optimize::differential_evolution",
+        "learning-api:scipy.optimize::direct",
+        "learning-api:scipy.optimize::dual_annealing",
+        "learning-api:scipy.optimize::least_squares",
+        "learning-api:scipy.optimize::leastsq",
+        "learning-api:scipy.optimize::minimize",
+        "learning-api:scipy.optimize::shgo"
+      ],
+      "requirements": [
+        "learning-api:args",
+        "learning-api:callback",
+        "learning-api:full_output"
+      ],
+      "coverage": {
+        "learning-api:scipy.optimize::minimize": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.optimize::least_squares": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.optimize::leastsq": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:scipy.optimize::curve_fit": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:scipy.optimize::differential_evolution": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.optimize::dual_annealing": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.optimize::basinhopping": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:scipy.optimize::shgo": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:scipy.optimize::direct": [
+          true,
+          true,
+          false
+        ]
+      },
+      "sources": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.basinhopping.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.curve_fit.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.differential_evolution.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.direct.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.dual_annealing.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.least_squares.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.leastsq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.shgo.html"
+      ]
+    },
+    {
+      "id": "no-answer:pandas-frame-clean",
+      "family": "pandas-frame-clean",
+      "query": "Lee: These pandas frame clean APIs are already in our wrapper: DataFrame.clip, DataFrame.drop, DataFrame.drop_duplicates, DataFrame.dropna, DataFrame.fillna, DataFrame.interpolate, DataFrame.reindex, DataFrame.rename, DataFrame.replace. Use one existing call.\nNoa: It has to let me choose the dimension to operate along, and also expose a direct `columns` option.\nMaya: That same call must expose a direct `subset` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:dropna",
+        "learning-api:pandas:DataFrame:drop_duplicates"
+      ],
+      "registered_candidates": [
+        "learning-api:pandas:DataFrame:clip",
+        "learning-api:pandas:DataFrame:drop",
+        "learning-api:pandas:DataFrame:drop_duplicates",
+        "learning-api:pandas:DataFrame:dropna",
+        "learning-api:pandas:DataFrame:fillna",
+        "learning-api:pandas:DataFrame:interpolate",
+        "learning-api:pandas:DataFrame:reindex",
+        "learning-api:pandas:DataFrame:rename",
+        "learning-api:pandas:DataFrame:replace"
+      ],
+      "requirements": [
+        "learning-api:axis",
+        "learning-api:columns",
+        "learning-api:subset"
+      ],
+      "coverage": {
+        "learning-api:pandas:DataFrame:drop": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:dropna": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:pandas:DataFrame:drop_duplicates": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:pandas:DataFrame:rename": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:reindex": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:replace": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:fillna": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:interpolate": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:clip": [
+          true,
+          false,
+          false
+        ]
+      },
+      "sources": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.clip.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.drop_duplicates.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.dropna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.fillna.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.interpolate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reindex.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.rename.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.replace.html"
+      ]
+    },
+    {
+      "id": "no-answer:pandas-frame-shape",
+      "family": "pandas-frame-shape",
+      "query": "Lee: These pandas frame shape APIs are already in our wrapper: DataFrame.droplevel, DataFrame.explode, DataFrame.melt, DataFrame.pivot, DataFrame.pivot_table, DataFrame.reorder_levels, DataFrame.set_axis, DataFrame.stack, DataFrame.swaplevel, DataFrame.unstack. Use one existing call.\nNoa: It has to expose a direct `dropna` option, and also expose a direct `fill_value` option.\nMaya: That same call must expose a direct `level` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "registered_candidates": [
+        "learning-api:pandas:DataFrame:droplevel",
+        "learning-api:pandas:DataFrame:explode",
+        "learning-api:pandas:DataFrame:melt",
+        "learning-api:pandas:DataFrame:pivot",
+        "learning-api:pandas:DataFrame:pivot_table",
+        "learning-api:pandas:DataFrame:reorder_levels",
+        "learning-api:pandas:DataFrame:set_axis",
+        "learning-api:pandas:DataFrame:stack",
+        "learning-api:pandas:DataFrame:swaplevel",
+        "learning-api:pandas:DataFrame:unstack"
+      ],
+      "requirements": [
+        "learning-api:dropna",
+        "learning-api:fill_value",
+        "learning-api:level"
+      ],
+      "coverage": {
+        "learning-api:pandas:DataFrame:pivot": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:pivot_table": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:melt": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:stack": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:pandas:DataFrame:unstack": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:pandas:DataFrame:explode": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:droplevel": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:pandas:DataFrame:swaplevel": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:set_axis": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:reorder_levels": [
+          false,
+          false,
+          false
+        ]
+      },
+      "sources": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.droplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.explode.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.melt.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.pivot_table.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.reorder_levels.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.set_axis.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.stack.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.swaplevel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.unstack.html"
+      ]
+    },
+    {
+      "id": "no-answer:pandas-series-transform",
+      "family": "pandas-series-transform",
+      "query": "Lee: These pandas series transform APIs are already in our wrapper: Series.aggregate, Series.apply, Series.astype, Series.diff, Series.map, Series.mask, Series.pct_change, Series.replace, Series.round, Series.shift, Series.transform, Series.where. Use one existing call.\nNoa: It has to let me choose the dimension to operate along, and also expose a direct `freq` option.\nMaya: That same call must offer an option to modify the existing object in place. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:pandas:Series:mask",
+        "learning-api:pandas:Series:shift",
+        "learning-api:pandas:Series:where"
+      ],
+      "registered_candidates": [
+        "learning-api:pandas:Series:aggregate",
+        "learning-api:pandas:Series:apply",
+        "learning-api:pandas:Series:astype",
+        "learning-api:pandas:Series:diff",
+        "learning-api:pandas:Series:map",
+        "learning-api:pandas:Series:mask",
+        "learning-api:pandas:Series:pct_change",
+        "learning-api:pandas:Series:replace",
+        "learning-api:pandas:Series:round",
+        "learning-api:pandas:Series:shift",
+        "learning-api:pandas:Series:transform",
+        "learning-api:pandas:Series:where"
+      ],
+      "requirements": [
+        "learning-api:axis",
+        "learning-api:freq",
+        "learning-api:inplace"
+      ],
+      "coverage": {
+        "learning-api:pandas:Series:diff": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:Series:pct_change": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:pandas:Series:shift": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:pandas:Series:astype": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:Series:map": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:Series:apply": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:Series:aggregate": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:pandas:Series:transform": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:pandas:Series:where": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:pandas:Series:mask": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:pandas:Series:replace": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:pandas:Series:round": [
+          false,
+          false,
+          false
+        ]
+      },
+      "sources": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.aggregate.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.apply.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.astype.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.diff.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.map.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.mask.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.pct_change.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.replace.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.round.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.shift.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.transform.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.Series.where.html"
+      ]
+    },
+    {
+      "id": "no-answer:pandas-writer",
+      "family": "pandas-writer",
+      "query": "Lee: These pandas writer APIs are already in our wrapper: DataFrame.to_csv, DataFrame.to_excel, DataFrame.to_feather, DataFrame.to_html, DataFrame.to_json, DataFrame.to_markdown, DataFrame.to_orc, DataFrame.to_parquet, DataFrame.to_stata, DataFrame.to_xml. Use one existing call.\nNoa: It has to expose a direct `columns` option, and also expose a direct `compression` option.\nMaya: That same call must expose a direct `engine` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:pandas:DataFrame:to_csv",
+        "learning-api:pandas:DataFrame:to_excel",
+        "learning-api:pandas:DataFrame:to_parquet"
+      ],
+      "registered_candidates": [
+        "learning-api:pandas:DataFrame:to_csv",
+        "learning-api:pandas:DataFrame:to_excel",
+        "learning-api:pandas:DataFrame:to_feather",
+        "learning-api:pandas:DataFrame:to_html",
+        "learning-api:pandas:DataFrame:to_json",
+        "learning-api:pandas:DataFrame:to_markdown",
+        "learning-api:pandas:DataFrame:to_orc",
+        "learning-api:pandas:DataFrame:to_parquet",
+        "learning-api:pandas:DataFrame:to_stata",
+        "learning-api:pandas:DataFrame:to_xml"
+      ],
+      "requirements": [
+        "learning-api:columns",
+        "learning-api:compression",
+        "learning-api:engine"
+      ],
+      "coverage": {
+        "learning-api:pandas:DataFrame:to_csv": [
+          true,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:to_excel": [
+          true,
+          false,
+          true
+        ],
+        "learning-api:pandas:DataFrame:to_json": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:to_parquet": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:pandas:DataFrame:to_orc": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:pandas:DataFrame:to_feather": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:to_html": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:to_markdown": [
+          false,
+          false,
+          false
+        ],
+        "learning-api:pandas:DataFrame:to_stata": [
+          false,
+          true,
+          false
+        ],
+        "learning-api:pandas:DataFrame:to_xml": [
+          false,
+          true,
+          false
+        ]
+      },
+      "sources": [
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_csv.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_excel.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_feather.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_html.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_json.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_markdown.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_orc.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_parquet.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_stata.html",
+        "https://pandas.pydata.org/pandas-docs/version/3.0.3/reference/api/pandas.DataFrame.to_xml.html"
+      ]
+    },
+    {
+      "id": "no-answer:scalar-optimization",
+      "family": "scalar-optimization",
+      "query": "Lee: These scalar optimization APIs are already in our wrapper: bisect, brent, brenth, brentq, fminbound, golden, minimize_scalar, newton, ridder, root_scalar, toms748. Use one existing call.\nNoa: It has to expose a direct `bracket` option, and also expose a direct `disp` option.\nMaya: That same call must expose a direct `full_output` option. Our wrapper cannot compose calls.",
+      "selected": [
+        "learning-api:scipy.optimize::bisect",
+        "learning-api:scipy.optimize::fminbound",
+        "learning-api:scipy.optimize::brent"
+      ],
+      "registered_candidates": [
+        "learning-api:scipy.optimize::bisect",
+        "learning-api:scipy.optimize::brent",
+        "learning-api:scipy.optimize::brenth",
+        "learning-api:scipy.optimize::brentq",
+        "learning-api:scipy.optimize::fminbound",
+        "learning-api:scipy.optimize::golden",
+        "learning-api:scipy.optimize::minimize_scalar",
+        "learning-api:scipy.optimize::newton",
+        "learning-api:scipy.optimize::ridder",
+        "learning-api:scipy.optimize::root_scalar",
+        "learning-api:scipy.optimize::toms748"
+      ],
+      "requirements": [
+        "learning-api:bracket",
+        "learning-api:disp",
+        "learning-api:full_output"
+      ],
+      "coverage": {
+        "learning-api:scipy.optimize::brent": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:scipy.optimize::golden": [
+          false,
+          false,
+          true
+        ],
+        "learning-api:scipy.optimize::fminbound": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.optimize::minimize_scalar": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:scipy.optimize::root_scalar": [
+          true,
+          false,
+          false
+        ],
+        "learning-api:scipy.optimize::bisect": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.optimize::brentq": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.optimize::brenth": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.optimize::ridder": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.optimize::newton": [
+          false,
+          true,
+          true
+        ],
+        "learning-api:scipy.optimize::toms748": [
+          false,
+          true,
+          true
+        ]
+      },
+      "sources": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.bisect.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brent.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brenth.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.brentq.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.fminbound.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.golden.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.minimize_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.newton.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.ridder.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.root_scalar.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.optimize.toms748.html"
+      ]
+    }
+  ]
+}

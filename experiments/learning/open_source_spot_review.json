@@ -1,0 +1,287 @@
+{
+  "scope": "Targeted source review by the experiment author. Frozen benchmark labels were not changed.",
+  "corpus_sha256": {
+    "broad_devbase_sections.jsonl": "6a8cb8d361f794d8f8b81e393c1d420297b7cc6c94fad07ca3f69201ef3bbce1",
+    "official_supplement_sections.jsonl": "78a794f5f549a73fa4303fa89da98ead133d1b89b93e09b4046eb188bc8df348"
+  },
+  "cases": [
+    {
+      "id": "within-ml-01",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+      "retrieval_rank": 1,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "official-cdf0e69157c70335:0",
+        "official-cdf0e69157c70335:59"
+      ],
+      "explanation": "The pinned RandomForestClassifier meets both requirements. The original single positive was not exhaustive."
+    },
+    {
+      "id": "within-ml-02",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+      "retrieval_rank": 5,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "official-84f395c1792341d0:0",
+        "official-84f395c1792341d0:42",
+        "official-84f395c1792341d0:25"
+      ],
+      "explanation": "The pinned GradientBoostingClassifier has the required output type, impurity importance and seed control."
+    },
+    {
+      "id": "within-ml-03",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+      "retrieval_rank": 5,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "official-cdf0e69157c70335:0",
+        "official-cdf0e69157c70335:3"
+      ],
+      "explanation": "The pinned forest is a classifier with documented native missing-value support."
+    },
+    {
+      "id": "within-ml-04",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+      "retrieval_rank": 11,
+      "judgment": "verified_partial",
+      "evidence_sections": [
+        "official-cdf0e69157c70335:0",
+        "official-cdf0e69157c70335:3"
+      ],
+      "explanation": "The forest meets the classification and missing-value requirements. Its constructor does not expose a categorical-feature declaration."
+    },
+    {
+      "id": "b3eb1e6b80b9",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+      "retrieval_rank": 2,
+      "judgment": "ambiguous_scope",
+      "evidence_sections": [
+        "17bbdfc140bdf8dc:0",
+        "17bbdfc140bdf8dc:7"
+      ],
+      "explanation": "This controller maintains replicas. The source points toward a rolling update rather than documenting the same controller's native rollout strategy."
+    },
+    {
+      "id": "3727e82ee113",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "retrieval_rank": 1,
+      "judgment": "incompatible",
+      "evidence_sections": [
+        "official-008a83f64aac0919:3",
+        "official-008a83f64aac0919:3"
+      ],
+      "explanation": "The pinned source emphasizes stable pod identity, which conflicts with a requirement for interchangeable replicas."
+    },
+    {
+      "id": "47f028997e6a",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+      "retrieval_rank": 4,
+      "judgment": "verified_partial",
+      "evidence_sections": [
+        "17bbdfc140bdf8dc:0",
+        "17bbdfc140bdf8dc:7"
+      ],
+      "explanation": "The source covers replica count but does not document a maximum-extra-pods rollout setting on the legacy controller."
+    },
+    {
+      "id": "python-argparse",
+      "url": "https://docs.python.org/3/library/optparse.html",
+      "retrieval_rank": 2,
+      "judgment": "insufficient_indexed_evidence",
+      "evidence_sections": [
+        "f59a69961850f0a7:0",
+        "f59a69961850f0a7:2"
+      ],
+      "explanation": "This page documents a different parser API and points to argparse without showing the requested mandatory subparsers."
+    },
+    {
+      "id": "release-image",
+      "url": "https://docs.docker.com/dhi/how-to/use",
+      "retrieval_rank": 2,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "29edc47ab8f2fe04:1",
+        "29edc47ab8f2fe04:6",
+        "29edc47ab8f2fe04:6"
+      ],
+      "explanation": "The example uses separate build and runtime images and copies the compiled app into the latter."
+    },
+    {
+      "id": "matrix-limit",
+      "url": "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+      "retrieval_rank": 2,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "8a7d574647ef72eb:0",
+        "8a7d574647ef72eb:6"
+      ],
+      "explanation": "This alternate URL documents both matrix generation and the parallelism cap."
+    },
+    {
+      "id": "matrix-limit",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+      "retrieval_rank": 3,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "6c531b5a10e5e814:50",
+        "6c531b5a10e5e814:95"
+      ],
+      "explanation": "The workflow syntax reference has both controls in the same job strategy."
+    },
+    {
+      "id": "per-iteration-var",
+      "url": "https://go.dev/doc/faq",
+      "retrieval_rank": 3,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "a442fae7b095fc79:52",
+        "a442fae7b095fc79:51"
+      ],
+      "explanation": "The FAQ gives the version of the change and explains the prior shared loop variable."
+    },
+    {
+      "id": "per-iteration-var",
+      "url": "https://go.dev/doc/go1.21",
+      "retrieval_rank": 2,
+      "judgment": "verified_partial",
+      "evidence_sections": [
+        "be4a479bdf090082:4",
+        "be4a479bdf090082:4"
+      ],
+      "explanation": "The preceding release points to the opt-in experiment, which is distinct from the Go 1.22 language change."
+    },
+    {
+      "id": "ttl-read",
+      "url": "https://redis.io/docs/latest/commands/ttl",
+      "retrieval_rank": 2,
+      "judgment": "incompatible",
+      "evidence_sections": [
+        "39127e3ac97dab30:2",
+        "39127e3ac97dab30:4"
+      ],
+      "explanation": "It differentiates a missing key, but TTL itself reports seconds. A link to PTTL does not change its own return unit."
+    },
+    {
+      "id": "ttl-read",
+      "url": "https://redis.io/docs/latest/commands/pexpiretime",
+      "retrieval_rank": 7,
+      "judgment": "incompatible",
+      "evidence_sections": [
+        "1f9bc0b18161b8eb:2",
+        "1f9bc0b18161b8eb:2"
+      ],
+      "explanation": "The return value uses milliseconds and differentiates missing keys, but it is an absolute time, not the remaining TTL."
+    },
+    {
+      "id": "ttl-write",
+      "url": "https://redis.io/docs/latest/commands/pexpireat",
+      "retrieval_rank": 3,
+      "judgment": "incompatible",
+      "evidence_sections": [
+        "bffb198a2af945ff:5",
+        "bffb198a2af945ff:1"
+      ],
+      "explanation": "This command sets an actual wall-clock expiration time, rather than a duration relative to now."
+    },
+    {
+      "id": "wal-readers",
+      "url": "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+      "retrieval_rank": 1,
+      "judgment": "verified_partial",
+      "evidence_sections": [
+        "d2a57f9f11e49f9c:0",
+        "d2a57f9f11e49f9c:0"
+      ],
+      "explanation": "The interface documents concurrent checkpoint behavior, while the WAL guide explains enabling WAL for reader/writer concurrency."
+    },
+    {
+      "id": "cancel-query",
+      "url": "https://go.dev/doc/database",
+      "retrieval_rank": 2,
+      "judgment": "insufficient_indexed_evidence",
+      "evidence_sections": [
+        "0ab629b1217287db:2",
+        "0ab629b1217287db:2"
+      ],
+      "explanation": "The indexed overview describes deadline propagation and links to a subpage. No actual QueryContext call is shown in this parent."
+    },
+    {
+      "id": "matrix-experiment",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+      "retrieval_rank": 3,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "6c531b5a10e5e814:93",
+        "6c531b5a10e5e814:94"
+      ],
+      "explanation": "The job syntax describes conditional continuation and cancellation of other matrix jobs."
+    },
+    {
+      "id": "reusable-workflow",
+      "url": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+      "retrieval_rank": 3,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "6c531b5a10e5e814:17",
+        "6c531b5a10e5e814:18"
+      ],
+      "explanation": "This alternate source documents callable workflow jobs with declared inputs."
+    },
+    {
+      "id": "upload-build",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+      "retrieval_rank": 3,
+      "judgment": "verified_partial",
+      "evidence_sections": [
+        "3db2afd217005752:10",
+        "3db2afd217005752:10"
+      ],
+      "explanation": "The tutorial covers upload of test results. The indexed sections do not explain choosing a retention period."
+    },
+    {
+      "id": "config-file-updates",
+      "url": "https://kubernetes.io/docs/concepts/configuration/configmap",
+      "retrieval_rank": 8,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "02bcaed0f5e6e138:5",
+        "02bcaed0f5e6e138:6"
+      ],
+      "explanation": "The recommendation describes mounted ConfigMaps and explains updates, with a subPath exception."
+    },
+    {
+      "id": "unready-eviction",
+      "url": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node",
+      "retrieval_rank": 2,
+      "judgment": "verified_positive",
+      "evidence_sections": [
+        "a1dba3b7f0ae55b8:0",
+        "a1dba3b7f0ae55b8:0"
+      ],
+      "explanation": "The drain guide describes allowing unhealthy pod eviction while respecting an existing disruption budget."
+    },
+    {
+      "id": "host-files",
+      "url": "https://kubernetes.io/docs/concepts/storage/volumes",
+      "retrieval_rank": 2,
+      "judgment": "ambiguous_scope",
+      "evidence_sections": [
+        "4142258a45c0b14e:10",
+        "4142258a45c0b14e:13"
+      ],
+      "explanation": "The dialogue does not name Docker. A Kubernetes hostPath solution may be relevant under the stated constraints."
+    },
+    {
+      "id": "repeat-parameterized",
+      "url": "https://www.sqlite.org/cintro.html",
+      "retrieval_rank": 3,
+      "judgment": "ambiguous_scope",
+      "evidence_sections": [
+        "357860b979955190:4",
+        "357860b979955190:1",
+        "357860b979955190:0"
+      ],
+      "explanation": "The dialogue does not name Go. SQLite's C interface is a viable approach in a different language context."
+    }
+  ]
+}
