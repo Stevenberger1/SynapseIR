@@ -1,0 +1,433 @@
+{
+  "cases": [
+    {
+      "id": "api19-linear_model-incremental-weights",
+      "conversation": "Lior: We need a linear regressor for numeric outcomes.\nNoa: For my part, this is essential. Accept an explicit sample-weight argument at fit time.\nMaya: For my part, this is essential. Support updating a fitted model one batch at a time.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ARDRegression.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.BayesianRidge.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ElasticNet.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.HuberRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lasso.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lars.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.OrthogonalMatchingPursuit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.PassiveAggressiveRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.RANSACRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Ridge.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.SGDRegressor.html"
+      ]
+    },
+    {
+      "id": "api19-linear_model-seed-weights",
+      "conversation": "Noa: We need a linear regressor for numeric outcomes.\nLior: Please include this. Expose a random_state constructor argument.\nDana: We need this capability. Accept an explicit sample-weight argument at fit time.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ARDRegression.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.BayesianRidge.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ElasticNet.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.HuberRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lasso.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lars.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.OrthogonalMatchingPursuit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.PassiveAggressiveRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.RANSACRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Ridge.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.SGDRegressor.html"
+      ]
+    },
+    {
+      "id": "api19-linear_model-weights-shuffle",
+      "conversation": "Amir: We need a linear regressor for numeric outcomes.\nDana: For my part, this is essential. Accept an explicit sample-weight argument at fit time.\nMaya: For my part, this is essential. Expose an option for shuffling the inputs when splitting.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ARDRegression.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.BayesianRidge.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ElasticNet.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.HuberRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lasso.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lars.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.OrthogonalMatchingPursuit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.PassiveAggressiveRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.RANSACRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Ridge.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.SGDRegressor.html"
+      ]
+    },
+    {
+      "id": "api19-neighbors-probabilities-jobs",
+      "conversation": "Noa: We need a nearest-neighbor method.\nMaya: Please include this. Expose a method for class probabilities under default settings.\nAmir: For my part, this is essential. Expose a constructor option controlling parallel workers.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.KNeighborsRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestCentroid.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestNeighbors.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.LocalOutlierFactor.html"
+      ]
+    },
+    {
+      "id": "api19-neighbors-predict-jobs",
+      "conversation": "Lior: We need a nearest-neighbor method.\nDana: Please include this. Expose predictions for new observations.\nAmir: We need this capability. Expose a constructor option controlling parallel workers.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.KNeighborsRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestCentroid.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestNeighbors.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.LocalOutlierFactor.html"
+      ]
+    },
+    {
+      "id": "api19-neighbors-jobs-classifier",
+      "conversation": "Noa: We need a nearest-neighbor method.\nLior: We need this capability. Expose a constructor option controlling parallel workers.\nDana: We need this capability. Predict discrete class labels.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.KNeighborsRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsClassifier.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsRegressor.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestCentroid.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestNeighbors.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.LocalOutlierFactor.html"
+      ]
+    },
+    {
+      "id": "api19-decomposition-inverse-score_samples",
+      "conversation": "Amir: We need dimensionality reduction for an existing feature matrix.\nLior: Please include this. Provide individual scores for observations.\nMaya: For my part, this is essential. Expose an inverse transform back to the input representation.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.PCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.IncrementalPCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.KernelPCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.FastICA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.TruncatedSVD.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.NMF.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.SparsePCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.FactorAnalysis.html"
+      ]
+    },
+    {
+      "id": "api19-decomposition-inverse-seed",
+      "conversation": "Amir: We need dimensionality reduction for an existing feature matrix.\nMaya: Please include this. Expose a random_state constructor argument.\nLior: For my part, this is essential. Expose an inverse transform back to the input representation.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.PCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.IncrementalPCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.KernelPCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.FastICA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.TruncatedSVD.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.NMF.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.SparsePCA.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.FactorAnalysis.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-incremental-seed",
+      "conversation": "Dana: We need an unsupervised clustering estimator.\nAmir: Please include this. Expose a random_state constructor argument.\nLior: We need this capability. Support updating a fitted model one batch at a time.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-incremental-weights",
+      "conversation": "Maya: We need an unsupervised clustering estimator.\nAmir: For my part, this is essential. Accept an explicit sample-weight argument at fit time.\nLior: For my part, this is essential. Support updating a fitted model one batch at a time.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-names-seed",
+      "conversation": "Amir: We need an unsupervised clustering estimator.\nDana: For my part, this is essential. Expose a random_state constructor argument.\nNoa: We need this capability. Expose the names of the output features.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-names-weights",
+      "conversation": "Dana: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose the names of the output features.\nAmir: We need this capability. Accept an explicit sample-weight argument at fit time.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-predict-seed",
+      "conversation": "Amir: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nMaya: We need this capability. Expose predictions for new observations.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-predict-jobs",
+      "conversation": "Maya: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a constructor option controlling parallel workers.\nAmir: For my part, this is essential. Expose predictions for new observations.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-predict-weights",
+      "conversation": "Amir: We need an unsupervised clustering estimator.\nDana: We need this capability. Accept an explicit sample-weight argument at fit time.\nLior: For my part, this is essential. Expose predictions for new observations.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-seed-jobs",
+      "conversation": "Dana: We need an unsupervised clustering estimator.\nLior: For my part, this is essential. Expose a random_state constructor argument.\nNoa: Please include this. Expose a constructor option controlling parallel workers.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-seed-weights",
+      "conversation": "Noa: We need an unsupervised clustering estimator.\nMaya: We need this capability. Accept an explicit sample-weight argument at fit time.\nAmir: Please include this. Expose a random_state constructor argument.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-cluster-jobs-weights",
+      "conversation": "Amir: We need an unsupervised clustering estimator.\nMaya: We need this capability. Expose a constructor option controlling parallel workers.\nLior: Please include this. Accept an explicit sample-weight argument at fit time.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+      ]
+    },
+    {
+      "id": "api19-manifold-names-seed",
+      "conversation": "Dana: We need a manifold embedding.\nMaya: Please include this. Expose a random_state constructor argument.\nNoa: We need this capability. Expose the names of the output features.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.Isomap.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.LocallyLinearEmbedding.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.MDS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.SpectralEmbedding.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.TSNE.html"
+      ]
+    },
+    {
+      "id": "api19-manifold-transform-seed",
+      "conversation": "Noa: We need a manifold embedding.\nDana: We need this capability. Expose a random_state constructor argument.\nLior: For my part, this is essential. Expose a transform for a separate set of observations.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.Isomap.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.LocallyLinearEmbedding.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.MDS.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.SpectralEmbedding.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.TSNE.html"
+      ]
+    },
+    {
+      "id": "api19-svm-decision-seed",
+      "conversation": "Maya: We need a support-vector method.\nDana: For my part, this is essential. Expose a random_state constructor argument.\nLior: We need this capability. Expose unthresholded decision scores.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.NuSVC.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.SVR.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.NuSVR.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.LinearSVR.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.OneClassSVM.html"
+      ]
+    },
+    {
+      "id": "api19-svm-seed-regressor",
+      "conversation": "Dana: We need a support-vector method.\nAmir: Please include this. Predict continuous numeric outcomes.\nLior: For my part, this is essential. Expose a random_state constructor argument.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.NuSVC.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.SVR.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.NuSVR.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.LinearSVR.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.OneClassSVM.html"
+      ]
+    },
+    {
+      "id": "api19-preprocessing-encoding-inverse-names",
+      "conversation": "Noa: We need to encode categorical or label data.\nMaya: For my part, this is essential. Expose an inverse transform back to the input representation.\nLior: Please include this. Expose the names of the output features.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OrdinalEncoder.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelEncoder.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelBinarizer.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html"
+      ]
+    },
+    {
+      "id": "api19-preprocessing-encoding-names-sparse",
+      "conversation": "Maya: We need to encode categorical or label data.\nLior: Please include this. Expose an explicit sparse-output option.\nNoa: For my part, this is essential. Expose the names of the output features.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OrdinalEncoder.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelEncoder.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelBinarizer.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html"
+      ]
+    },
+    {
+      "id": "api19-model_selection-seed-test_size",
+      "conversation": "Maya: We need a cross-validation splitter.\nLior: Please include this. Allow choosing the test portion size explicitly.\nDana: We need this capability. Expose a random_state constructor argument.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    },
+    {
+      "id": "authored-split-gap",
+      "conversation": "Maya: Validation must follow training in time order.\nSam: Put an explicit gap between the two windows so adjacent records don't straddle the split.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    },
+    {
+      "id": "authored-split-revised",
+      "conversation": "Maya: I mentioned shuffling the rows yesterday.\nSam: Drop the shuffling idea. They are time-ordered, and the screening protocol needs an explicit gap between each training and test window.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    },
+    {
+      "id": "authored-split-fraction",
+      "conversation": "Dana: The project already specifies the test-set fraction.\nNoa: The splitter has to accept that fraction as an explicit argument. We'll choose the number of runs later.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    },
+    {
+      "id": "authored-split-reproducible",
+      "conversation": "Dana: Use a holdout-style split and let me choose the evaluation fraction.\nLee: Give me a seed argument so I can rerun the same random split.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    },
+    {
+      "id": "authored-split-split-options",
+      "conversation": "Lee: Our data is in classroom order.\nNoa: The splitting API should have both a shuffle switch and a random-state argument.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    },
+    {
+      "id": "authored-split-incompatible",
+      "conversation": "Maya: We require an explicit train-test gap in this splitter.\nSam: The same splitter must also give us a shuffle option. We can't use a wrapper or combine two APIs.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html",
+        "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+      ]
+    }
+  ],
+  "status": "Executable default-API judgments await independent realism and evidence review."
+}

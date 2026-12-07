@@ -81,14 +81,22 @@ def main():
         old.extend(load("experiments/scaling/official_source_manifest.json")["sources"])
     if (ROOT / "experiments/optimization/expansion.json").is_file():
         old.extend(load("experiments/optimization/expansion.json")["sources"])
+    for manifest, key in (("experiments/accuracy/technical_audit.json", "sources"),
+                          ("experiments/accuracy/numerical_expansion.json", "documents")):
+        if (ROOT / manifest).is_file():
+            old.extend(load(manifest)[key])
     if (ROOT / "data/optimization/sqlite_challenge.json").is_file():
         old.append({"url": "https://www.sqlite.org/json1.html"})
     docs = {source_key(row[k]) for row in old for k in ("url", "source_url") if k in row}
     cohorts = [*dataset["train"], *(row for rows in dataset["evaluation"].values() for row in rows)]
     queries = {normalized(q).casefold() for row in cohorts for q in row["queries"]}
-    for packet in ("data/scaling/blind_api_review.json", "data/scaling/blind_task_first_development.json"):
+    for packet in ("data/scaling/blind_api_review.json", "data/scaling/blind_task_first_development.json",
+                   "data/accuracy/blind_api_review.json", "data/accuracy/blind_numerical_review.json",
+                   "data/accuracy/blind_authored_review.json"):
         if (ROOT / packet).is_file():
-            queries.update(normalized(row["conversation"]).casefold() for row in load(packet)["cases"])
+            for row in load(packet)["cases"]:
+                queries.add(normalized(row["conversation"]).casefold())
+                docs.update(source_key(url) for url in row.get("candidate_urls", []))
     for packet in ("data/optimization/sqlite_challenge.json", "data/optimization/wikipedia_challenge.json",
                    "data/optimization/blind_expanded_review.json", "data/optimization/blind_counterfactual_review.json"):
         if (ROOT / packet).is_file():

@@ -1,0 +1,716 @@
+{
+  "config": {
+    "model": "qwen-reranker",
+    "method": "graded",
+    "source": "technical",
+    "precision": "bf16",
+    "groups": 16,
+    "epochs": 1,
+    "seed": 7,
+    "cohort": 159,
+    "legacy_slice": 0,
+    "open_pool": null,
+    "authored": false,
+    "extended": false,
+    "adapter": null,
+    "tag": "graded-compact-seed7"
+  },
+  "checkpoint": [
+    "Qwen/Qwen3-Reranker-0.6B",
+    "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "checkpoints": [
+    {
+      "summary": {
+        "cases": 15,
+        "answerable": 13,
+        "full_at_one": 13,
+        "hit_at_five": 13,
+        "coverage_at_one": 0.8571428571428571,
+        "contradictions_at_one": 1,
+        "no_answer_cases": 2,
+        "no_answer_false_accepts": 1,
+        "ndcg_at_10": 0.974736674884238,
+        "partial_ranking_accuracy": 0.8888888888888888
+      },
+      "groups": {
+        "api": {
+          "cases": 7,
+          "answerable": 6,
+          "full_at_one": 6,
+          "hit_at_five": 6,
+          "coverage_at_one": 0.8571428571428571,
+          "contradictions_at_one": 1,
+          "no_answer_cases": 1,
+          "no_answer_false_accepts": 1,
+          "ndcg_at_10": 0.9657269096928408,
+          "partial_ranking_accuracy": 0.8888888888888888
+        },
+        "sqlite": {
+          "cases": 8,
+          "answerable": 7,
+          "full_at_one": 7,
+          "hit_at_five": 7,
+          "coverage_at_one": null,
+          "contradictions_at_one": 0,
+          "no_answer_cases": 1,
+          "no_answer_false_accepts": 0,
+          "ndcg_at_10": 0.9824593307625785,
+          "partial_ranking_accuracy": null
+        }
+      },
+      "predictions": [
+        {
+          "scenario": "api19-model_selection-seed-test_size",
+          "family": "api",
+          "ranking": [
+            "api19:StratifiedShuffleSplit",
+            "api19:KFold",
+            "api19:ShuffleSplit",
+            "api19:StratifiedKFold",
+            "api19:GroupShuffleSplit",
+            "api19:GroupKFold",
+            "api19:TimeSeriesSplit",
+            "api19:LeaveOneOut",
+            "api19:LeaveOneGroupOut"
+          ],
+          "scores": {
+            "api19:KFold": 6.75,
+            "api19:StratifiedKFold": 6.375,
+            "api19:GroupKFold": 5.125,
+            "api19:TimeSeriesSplit": 2.0625,
+            "api19:ShuffleSplit": 6.75,
+            "api19:GroupShuffleSplit": 6.3125,
+            "api19:StratifiedShuffleSplit": 6.8125,
+            "api19:LeaveOneOut": 0.0,
+            "api19:LeaveOneGroupOut": -1.875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": 1.0,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 0.8854598815714874,
+          "partial_accuracy": 0.75,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "authored-split-gap",
+          "family": "api",
+          "ranking": [
+            "api19:TimeSeriesSplit",
+            "api19:LeaveOneGroupOut",
+            "api19:StratifiedKFold",
+            "api19:KFold",
+            "api19:LeaveOneOut",
+            "api19:GroupKFold",
+            "api19:GroupShuffleSplit",
+            "api19:ShuffleSplit",
+            "api19:StratifiedShuffleSplit"
+          ],
+          "scores": {
+            "api19:KFold": -3.8125,
+            "api19:StratifiedKFold": -3.5625,
+            "api19:GroupKFold": -4.6875,
+            "api19:TimeSeriesSplit": 2.3125,
+            "api19:ShuffleSplit": -4.75,
+            "api19:GroupShuffleSplit": -4.6875,
+            "api19:StratifiedShuffleSplit": -5.625,
+            "api19:LeaveOneOut": -4.125,
+            "api19:LeaveOneGroupOut": -3.1875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": 1.0,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "authored-split-revised",
+          "family": "api",
+          "ranking": [
+            "api19:TimeSeriesSplit",
+            "api19:KFold",
+            "api19:LeaveOneGroupOut",
+            "api19:ShuffleSplit",
+            "api19:GroupShuffleSplit",
+            "api19:StratifiedShuffleSplit",
+            "api19:LeaveOneOut",
+            "api19:StratifiedKFold",
+            "api19:GroupKFold"
+          ],
+          "scores": {
+            "api19:KFold": 1.5,
+            "api19:StratifiedKFold": -0.875,
+            "api19:GroupKFold": -1.25,
+            "api19:TimeSeriesSplit": 7.1875,
+            "api19:ShuffleSplit": 0.5,
+            "api19:GroupShuffleSplit": 0.375,
+            "api19:StratifiedShuffleSplit": -0.125,
+            "api19:LeaveOneOut": -0.625,
+            "api19:LeaveOneGroupOut": 0.75
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": 1.0,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "authored-split-fraction",
+          "family": "api",
+          "ranking": [
+            "api19:StratifiedShuffleSplit",
+            "api19:ShuffleSplit",
+            "api19:GroupShuffleSplit",
+            "api19:GroupKFold",
+            "api19:LeaveOneOut",
+            "api19:StratifiedKFold",
+            "api19:TimeSeriesSplit",
+            "api19:KFold",
+            "api19:LeaveOneGroupOut"
+          ],
+          "scores": {
+            "api19:KFold": -1.8125,
+            "api19:StratifiedKFold": -0.875,
+            "api19:GroupKFold": 0.125,
+            "api19:TimeSeriesSplit": -1.0,
+            "api19:ShuffleSplit": 1.4375,
+            "api19:GroupShuffleSplit": 0.5,
+            "api19:StratifiedShuffleSplit": 1.875,
+            "api19:LeaveOneOut": -0.25,
+            "api19:LeaveOneGroupOut": -3.0
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": 1.0,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 0.961999147059583,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "authored-split-reproducible",
+          "family": "api",
+          "ranking": [
+            "api19:GroupShuffleSplit",
+            "api19:ShuffleSplit",
+            "api19:LeaveOneGroupOut",
+            "api19:KFold",
+            "api19:StratifiedShuffleSplit",
+            "api19:LeaveOneOut",
+            "api19:TimeSeriesSplit",
+            "api19:StratifiedKFold",
+            "api19:GroupKFold"
+          ],
+          "scores": {
+            "api19:KFold": -0.125,
+            "api19:StratifiedKFold": -2.0625,
+            "api19:GroupKFold": -2.75,
+            "api19:TimeSeriesSplit": -1.625,
+            "api19:ShuffleSplit": 2.125,
+            "api19:GroupShuffleSplit": 2.5625,
+            "api19:StratifiedShuffleSplit": -0.5,
+            "api19:LeaveOneOut": -1.1875,
+            "api19:LeaveOneGroupOut": 0.75
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": 1.0,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 0.9469024295259745,
+          "partial_accuracy": 0.9166666666666666,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "authored-split-split-options",
+          "family": "api",
+          "ranking": [
+            "api19:GroupKFold",
+            "api19:KFold",
+            "api19:StratifiedKFold",
+            "api19:ShuffleSplit",
+            "api19:GroupShuffleSplit",
+            "api19:TimeSeriesSplit",
+            "api19:StratifiedShuffleSplit",
+            "api19:LeaveOneOut",
+            "api19:LeaveOneGroupOut"
+          ],
+          "scores": {
+            "api19:KFold": 6.0625,
+            "api19:StratifiedKFold": 1.375,
+            "api19:GroupKFold": 6.1875,
+            "api19:TimeSeriesSplit": -0.5,
+            "api19:ShuffleSplit": 0.9375,
+            "api19:GroupShuffleSplit": 0.125,
+            "api19:StratifiedShuffleSplit": -0.75,
+            "api19:LeaveOneOut": -2.8125,
+            "api19:LeaveOneGroupOut": -3.1875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": 1.0,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": 1,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "authored-split-incompatible",
+          "family": "api",
+          "ranking": [
+            "api19:GroupShuffleSplit",
+            "api19:TimeSeriesSplit",
+            "api19:ShuffleSplit",
+            "api19:KFold",
+            "api19:StratifiedShuffleSplit",
+            "api19:GroupKFold",
+            "api19:StratifiedKFold",
+            "api19:LeaveOneOut",
+            "api19:LeaveOneGroupOut"
+          ],
+          "scores": {
+            "api19:KFold": 2.75,
+            "api19:StratifiedKFold": 0.375,
+            "api19:GroupKFold": 0.75,
+            "api19:TimeSeriesSplit": 3.0625,
+            "api19:ShuffleSplit": 2.9375,
+            "api19:GroupShuffleSplit": 3.9375,
+            "api19:StratifiedShuffleSplit": 2.5,
+            "api19:LeaveOneOut": -0.8125,
+            "api19:LeaveOneGroupOut": -1.625
+          },
+          "answerable": false,
+          "full_at_one": false,
+          "hit_at_five": false,
+          "coverage_at_one": 0.0,
+          "contradiction_at_one": true,
+          "ndcg_at_10": null,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "read-scalar",
+          "family": "sqlite",
+          "ranking": [
+            "json_extract",
+            "json_type",
+            "json_quote",
+            "jsonb_extract",
+            "json_array_length",
+            "json_remove",
+            "json_valid"
+          ],
+          "scores": {
+            "json_extract": 2.625,
+            "jsonb_extract": -3.5625,
+            "json_array_length": -4.25,
+            "json_type": 2.0625,
+            "json_valid": -6.9375,
+            "json_remove": -6.25,
+            "json_quote": -1.875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 0.8772153153380493,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "old-scalar",
+          "family": "sqlite",
+          "ranking": [
+            "json_extract",
+            "json_type",
+            "jsonb_extract",
+            "json_quote",
+            "json_array_length",
+            "json_valid",
+            "json_remove"
+          ],
+          "scores": {
+            "json_extract": 3.375,
+            "jsonb_extract": 2.6875,
+            "json_array_length": -1.875,
+            "json_type": 2.875,
+            "json_valid": -2.4375,
+            "json_remove": -5.75,
+            "json_quote": -1.8125
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "count-array",
+          "family": "sqlite",
+          "ranking": [
+            "json_array_length",
+            "json_extract",
+            "jsonb_extract",
+            "json_type",
+            "json_remove",
+            "json_quote",
+            "json_valid"
+          ],
+          "scores": {
+            "json_extract": -1.4375,
+            "jsonb_extract": -2.5,
+            "json_array_length": 6.3125,
+            "json_type": -2.5625,
+            "json_valid": -8.75,
+            "json_remove": -3.5,
+            "json_quote": -5.125
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "check-type",
+          "family": "sqlite",
+          "ranking": [
+            "json_type",
+            "json_array_length",
+            "jsonb_extract",
+            "json_extract",
+            "json_quote",
+            "json_valid",
+            "json_remove"
+          ],
+          "scores": {
+            "json_extract": -2.875,
+            "jsonb_extract": -1.8125,
+            "json_array_length": -1.0625,
+            "json_type": 4.5625,
+            "json_valid": -3.375,
+            "json_remove": -6.125,
+            "json_quote": -2.875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "validate",
+          "family": "sqlite",
+          "ranking": [
+            "json_valid",
+            "json_type",
+            "json_extract",
+            "json_quote",
+            "jsonb_extract",
+            "json_remove",
+            "json_array_length"
+          ],
+          "scores": {
+            "json_extract": -3.25,
+            "jsonb_extract": -5.1875,
+            "json_array_length": -5.4375,
+            "json_type": 1.125,
+            "json_valid": 7.125,
+            "json_remove": -5.25,
+            "json_quote": -3.9375
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "remove",
+          "family": "sqlite",
+          "ranking": [
+            "json_remove",
+            "json_extract",
+            "jsonb_extract",
+            "json_type",
+            "json_array_length",
+            "json_quote",
+            "json_valid"
+          ],
+          "scores": {
+            "json_extract": -2.3125,
+            "jsonb_extract": -2.375,
+            "json_array_length": -6.0625,
+            "json_type": -3.125,
+            "json_valid": -9.25,
+            "json_remove": 2.875,
+            "json_quote": -6.5
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "quote",
+          "family": "sqlite",
+          "ranking": [
+            "json_quote",
+            "json_type",
+            "json_extract",
+            "json_valid",
+            "jsonb_extract",
+            "json_remove",
+            "json_array_length"
+          ],
+          "scores": {
+            "json_extract": -3.3125,
+            "jsonb_extract": -5.25,
+            "json_array_length": -8.875,
+            "json_type": -0.5,
+            "json_valid": -5.0625,
+            "json_remove": -6.3125,
+            "json_quote": 4.125
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "impossible",
+          "family": "sqlite",
+          "ranking": [
+            "json_extract",
+            "json_type",
+            "json_quote",
+            "jsonb_extract",
+            "json_remove",
+            "json_array_length",
+            "json_valid"
+          ],
+          "scores": {
+            "json_extract": -0.875,
+            "jsonb_extract": -5.0,
+            "json_array_length": -10.65625,
+            "json_type": -1.1875,
+            "json_valid": -10.71875,
+            "json_remove": -10.0,
+            "json_quote": -4.0
+          },
+          "answerable": false,
+          "full_at_one": false,
+          "hit_at_five": false,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": null,
+          "partial_accuracy": null,
+          "accept_at_zero": false
+        }
+      ],
+      "epoch": 1,
+      "loss": 1.3010056135244668,
+      "gradient_norm": 25.609365463256836,
+      "training_seconds": 10.546416554134339,
+      "monitor_before": [
+        7.125,
+        4.5625,
+        1.0625
+      ],
+      "monitor_after": [
+        7.1875,
+        3.875,
+        0.9375
+      ],
+      "weights": "data/raw/accuracy_adapters/graded-compact-seed7/1",
+      "sha256": "13783dd0b6ae6d8d200fc9b92f0f32724b18bd1de58cf5fb4f2973332aa2639d"
+    }
+  ],
+  "schedule": [
+    [
+      "api19-preprocessing-encoding-names-sparse",
+      [
+        "api19:OneHotEncoder",
+        "api19:OrdinalEncoder",
+        "api19:TargetEncoder"
+      ],
+      false
+    ],
+    [
+      "api19-manifold-names-seed",
+      [
+        "api19:LocallyLinearEmbedding",
+        "api19:TSNE",
+        "api19:MDS",
+        "api19:Isomap"
+      ],
+      false
+    ],
+    [
+      "redis-a5e1c344b0",
+      [
+        "redis-xread",
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      false
+    ],
+    [
+      "python-future-control:timeout+python-future-control:many+python-future-control:finished_order",
+      [
+        "python-future-control:as_completed",
+        "python-future-control:wait",
+        "python-future-control:Executor.map"
+      ],
+      false
+    ],
+    [
+      "api19-decomposition-inverse-score_samples",
+      [
+        "api19:PCA",
+        "api19:FactorAnalysis",
+        "api19:KernelPCA"
+      ],
+      false
+    ],
+    [
+      "api19-linear_model-weights-shuffle",
+      [
+        "api19:SGDRegressor",
+        "api19:HuberRegressor",
+        "api19:ElasticNet"
+      ],
+      false
+    ],
+    [
+      "91c8054f3414",
+      [
+        "pg-querying",
+        "pg-filtering",
+        "pg-ivfflat"
+      ],
+      false
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure+python_separate_errors",
+      [
+        "cpython-subprocess-apis:run",
+        "cpython-subprocess-apis:check_output",
+        "cpython-subprocess-apis:check_call"
+      ],
+      false
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_fields",
+      [
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:ndarray.sort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:partition"
+      ],
+      false
+    ],
+    [
+      "redis-3822c1bb42",
+      [
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      false
+    ],
+    [
+      "redis-15196f471b",
+      [
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      false
+    ],
+    [
+      "numpy-split:axis+numpy-split:split+numpy-split:views",
+      [
+        "numpy-split:split",
+        "numpy-split:compress",
+        "numpy-split:take"
+      ],
+      false
+    ],
+    [
+      "a53d6479a191",
+      [
+        "LinearSVC",
+        "LogisticRegression",
+        "MultinomialNB",
+        "KNeighborsClassifier"
+      ],
+      false
+    ],
+    [
+      "api19-neighbors-predict-jobs",
+      [
+        "api19:KNeighborsRegressor",
+        "api19:RadiusNeighborsClassifier",
+        "api19:LocalOutlierFactor",
+        "api19:NearestNeighbors"
+      ],
+      false
+    ],
+    [
+      "api19-svm-decision-seed",
+      [
+        "api19:NuSVC",
+        "api19:OneClassSVM",
+        "api19:LinearSVR"
+      ],
+      false
+    ],
+    [
+      "544828082ab1",
+      [
+        "pg-hnsw",
+        "pg-ivfflat",
+        "pg-filtering"
+      ],
+      false
+    ]
+  ],
+  "exposures": 54,
+  "seconds": 23.610315387137234,
+  "peak_mib": 1237.67822265625
+}

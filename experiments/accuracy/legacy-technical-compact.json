@@ -1,0 +1,1967 @@
+{
+  "config": {
+    "model": "qwen-reranker",
+    "method": "baseline",
+    "source": "technical",
+    "precision": "bf16",
+    "groups": 20,
+    "epochs": 1,
+    "seed": 42,
+    "cohort": 159,
+    "legacy_slice": 50,
+    "open_pool": null,
+    "authored": false,
+    "extended": false,
+    "adapter": "data/raw/accuracy_adapters/graded-compact/1",
+    "tag": "legacy-technical-compact"
+  },
+  "checkpoint": [
+    "Qwen/Qwen3-Reranker-0.6B",
+    "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "summary": {
+    "cases": 65,
+    "answerable": 63,
+    "full_at_one": 59,
+    "hit_at_five": 63,
+    "coverage_at_one": 0.9210526315789473,
+    "contradictions_at_one": 1,
+    "no_answer_cases": 2,
+    "no_answer_false_accepts": 1,
+    "ndcg_at_10": 0.9711966447787885,
+    "partial_ranking_accuracy": 0.9756944444444444
+  },
+  "groups": {
+    "api": {
+      "cases": 7,
+      "answerable": 6,
+      "full_at_one": 6,
+      "hit_at_five": 6,
+      "coverage_at_one": 0.8571428571428571,
+      "contradictions_at_one": 1,
+      "no_answer_cases": 1,
+      "no_answer_false_accepts": 1,
+      "ndcg_at_10": 0.9774555837152679,
+      "partial_ranking_accuracy": 0.9166666666666666
+    },
+    "sqlite": {
+      "cases": 8,
+      "answerable": 7,
+      "full_at_one": 7,
+      "hit_at_five": 7,
+      "coverage_at_one": null,
+      "contradictions_at_one": 0,
+      "no_answer_cases": 1,
+      "no_answer_false_accepts": 0,
+      "ndcg_at_10": 0.9824593307625785,
+      "partial_ranking_accuracy": null
+    },
+    "unseen_kubernetes": {
+      "cases": 38,
+      "answerable": 38,
+      "full_at_one": 34,
+      "hit_at_five": 38,
+      "coverage_at_one": 0.9078947368421053,
+      "contradictions_at_one": 0,
+      "no_answer_cases": 0,
+      "no_answer_false_accepts": 0,
+      "ndcg_at_10": 0.9611505003759429,
+      "partial_ranking_accuracy": 0.9761904761904762
+    },
+    "within_scikit_learn": {
+      "cases": 12,
+      "answerable": 12,
+      "full_at_one": 12,
+      "hit_at_five": 12,
+      "coverage_at_one": 1.0,
+      "contradictions_at_one": 0,
+      "no_answer_cases": 0,
+      "no_answer_false_accepts": 0,
+      "ndcg_at_10": 0.9933100657623489,
+      "partial_ranking_accuracy": 0.9895833333333334
+    }
+  },
+  "predictions": [
+    {
+      "scenario": "api19-model_selection-seed-test_size",
+      "family": "api",
+      "ranking": [
+        "api19:StratifiedShuffleSplit",
+        "api19:ShuffleSplit",
+        "api19:KFold",
+        "api19:StratifiedKFold",
+        "api19:GroupShuffleSplit",
+        "api19:GroupKFold",
+        "api19:TimeSeriesSplit",
+        "api19:LeaveOneOut",
+        "api19:LeaveOneGroupOut"
+      ],
+      "scores": {
+        "api19:KFold": 6.5625,
+        "api19:StratifiedKFold": 6.375,
+        "api19:GroupKFold": 5.3125,
+        "api19:TimeSeriesSplit": 2.125,
+        "api19:ShuffleSplit": 6.75,
+        "api19:GroupShuffleSplit": 6.3125,
+        "api19:StratifiedShuffleSplit": 6.875,
+        "api19:LeaveOneOut": 0.3125,
+        "api19:LeaveOneGroupOut": -1.625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.9469024295259745,
+      "partial_accuracy": 0.8333333333333334,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "authored-split-gap",
+      "family": "api",
+      "ranking": [
+        "api19:TimeSeriesSplit",
+        "api19:LeaveOneGroupOut",
+        "api19:StratifiedKFold",
+        "api19:KFold",
+        "api19:LeaveOneOut",
+        "api19:GroupShuffleSplit",
+        "api19:GroupKFold",
+        "api19:ShuffleSplit",
+        "api19:StratifiedShuffleSplit"
+      ],
+      "scores": {
+        "api19:KFold": -4.0,
+        "api19:StratifiedKFold": -3.5,
+        "api19:GroupKFold": -4.6875,
+        "api19:TimeSeriesSplit": 2.6875,
+        "api19:ShuffleSplit": -4.8125,
+        "api19:GroupShuffleSplit": -4.625,
+        "api19:StratifiedShuffleSplit": -5.8125,
+        "api19:LeaveOneOut": -4.0625,
+        "api19:LeaveOneGroupOut": -3.25
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "authored-split-revised",
+      "family": "api",
+      "ranking": [
+        "api19:TimeSeriesSplit",
+        "api19:KFold",
+        "api19:LeaveOneGroupOut",
+        "api19:GroupShuffleSplit",
+        "api19:ShuffleSplit",
+        "api19:StratifiedShuffleSplit",
+        "api19:LeaveOneOut",
+        "api19:StratifiedKFold",
+        "api19:GroupKFold"
+      ],
+      "scores": {
+        "api19:KFold": 1.625,
+        "api19:StratifiedKFold": -0.9375,
+        "api19:GroupKFold": -1.25,
+        "api19:TimeSeriesSplit": 6.875,
+        "api19:ShuffleSplit": 0.625,
+        "api19:GroupShuffleSplit": 0.625,
+        "api19:StratifiedShuffleSplit": 0.25,
+        "api19:LeaveOneOut": -0.375,
+        "api19:LeaveOneGroupOut": 1.125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "authored-split-fraction",
+      "family": "api",
+      "ranking": [
+        "api19:StratifiedShuffleSplit",
+        "api19:ShuffleSplit",
+        "api19:GroupShuffleSplit",
+        "api19:GroupKFold",
+        "api19:LeaveOneOut",
+        "api19:TimeSeriesSplit",
+        "api19:StratifiedKFold",
+        "api19:KFold",
+        "api19:LeaveOneGroupOut"
+      ],
+      "scores": {
+        "api19:KFold": -1.6875,
+        "api19:StratifiedKFold": -0.875,
+        "api19:GroupKFold": 0.5,
+        "api19:TimeSeriesSplit": -0.6875,
+        "api19:ShuffleSplit": 1.8125,
+        "api19:GroupShuffleSplit": 1.0,
+        "api19:StratifiedShuffleSplit": 2.125,
+        "api19:LeaveOneOut": -0.125,
+        "api19:LeaveOneGroupOut": -2.9375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.9709286432396581,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "authored-split-reproducible",
+      "family": "api",
+      "ranking": [
+        "api19:GroupShuffleSplit",
+        "api19:ShuffleSplit",
+        "api19:LeaveOneGroupOut",
+        "api19:KFold",
+        "api19:StratifiedShuffleSplit",
+        "api19:LeaveOneOut",
+        "api19:TimeSeriesSplit",
+        "api19:StratifiedKFold",
+        "api19:GroupKFold"
+      ],
+      "scores": {
+        "api19:KFold": 0.125,
+        "api19:StratifiedKFold": -1.9375,
+        "api19:GroupKFold": -2.6875,
+        "api19:TimeSeriesSplit": -1.625,
+        "api19:ShuffleSplit": 2.5,
+        "api19:GroupShuffleSplit": 2.5625,
+        "api19:StratifiedShuffleSplit": -0.375,
+        "api19:LeaveOneOut": -0.75,
+        "api19:LeaveOneGroupOut": 0.75
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.9469024295259745,
+      "partial_accuracy": 0.9166666666666666,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "authored-split-split-options",
+      "family": "api",
+      "ranking": [
+        "api19:GroupKFold",
+        "api19:KFold",
+        "api19:StratifiedKFold",
+        "api19:ShuffleSplit",
+        "api19:GroupShuffleSplit",
+        "api19:TimeSeriesSplit",
+        "api19:StratifiedShuffleSplit",
+        "api19:LeaveOneOut",
+        "api19:LeaveOneGroupOut"
+      ],
+      "scores": {
+        "api19:KFold": 5.9375,
+        "api19:StratifiedKFold": 1.625,
+        "api19:GroupKFold": 6.125,
+        "api19:TimeSeriesSplit": -0.3125,
+        "api19:ShuffleSplit": 1.0,
+        "api19:GroupShuffleSplit": 0.25,
+        "api19:StratifiedShuffleSplit": -0.5625,
+        "api19:LeaveOneOut": -2.875,
+        "api19:LeaveOneGroupOut": -3.0
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "authored-split-incompatible",
+      "family": "api",
+      "ranking": [
+        "api19:GroupShuffleSplit",
+        "api19:TimeSeriesSplit",
+        "api19:KFold",
+        "api19:ShuffleSplit",
+        "api19:StratifiedShuffleSplit",
+        "api19:GroupKFold",
+        "api19:StratifiedKFold",
+        "api19:LeaveOneOut",
+        "api19:LeaveOneGroupOut"
+      ],
+      "scores": {
+        "api19:KFold": 3.0625,
+        "api19:StratifiedKFold": 0.625,
+        "api19:GroupKFold": 1.0,
+        "api19:TimeSeriesSplit": 3.25,
+        "api19:ShuffleSplit": 2.875,
+        "api19:GroupShuffleSplit": 4.0625,
+        "api19:StratifiedShuffleSplit": 2.625,
+        "api19:LeaveOneOut": -0.625,
+        "api19:LeaveOneGroupOut": -1.6875
+      },
+      "answerable": false,
+      "full_at_one": false,
+      "hit_at_five": false,
+      "coverage_at_one": 0.0,
+      "contradiction_at_one": true,
+      "ndcg_at_10": null,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "read-scalar",
+      "family": "sqlite",
+      "ranking": [
+        "json_extract",
+        "json_type",
+        "json_quote",
+        "jsonb_extract",
+        "json_array_length",
+        "json_remove",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": 2.75,
+        "jsonb_extract": -3.625,
+        "json_array_length": -4.0625,
+        "json_type": 2.1875,
+        "json_valid": -6.875,
+        "json_remove": -6.25,
+        "json_quote": -1.75
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.8772153153380493,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "old-scalar",
+      "family": "sqlite",
+      "ranking": [
+        "json_extract",
+        "json_type",
+        "jsonb_extract",
+        "json_array_length",
+        "json_quote",
+        "json_valid",
+        "json_remove"
+      ],
+      "scores": {
+        "json_extract": 3.375,
+        "jsonb_extract": 2.875,
+        "json_array_length": -1.6875,
+        "json_type": 3.0625,
+        "json_valid": -2.25,
+        "json_remove": -5.6875,
+        "json_quote": -1.6875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "count-array",
+      "family": "sqlite",
+      "ranking": [
+        "json_array_length",
+        "json_extract",
+        "json_type",
+        "jsonb_extract",
+        "json_remove",
+        "json_quote",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": -1.3125,
+        "jsonb_extract": -2.4375,
+        "json_array_length": 6.25,
+        "json_type": -2.25,
+        "json_valid": -8.8125,
+        "json_remove": -3.375,
+        "json_quote": -5.1875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "check-type",
+      "family": "sqlite",
+      "ranking": [
+        "json_type",
+        "json_array_length",
+        "jsonb_extract",
+        "json_quote",
+        "json_extract",
+        "json_valid",
+        "json_remove"
+      ],
+      "scores": {
+        "json_extract": -2.8125,
+        "jsonb_extract": -1.8125,
+        "json_array_length": -0.8125,
+        "json_type": 4.6875,
+        "json_valid": -3.1875,
+        "json_remove": -6.1875,
+        "json_quote": -2.75
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "validate",
+      "family": "sqlite",
+      "ranking": [
+        "json_valid",
+        "json_type",
+        "json_extract",
+        "json_quote",
+        "json_remove",
+        "jsonb_extract",
+        "json_array_length"
+      ],
+      "scores": {
+        "json_extract": -3.4375,
+        "jsonb_extract": -5.1875,
+        "json_array_length": -5.4375,
+        "json_type": 1.375,
+        "json_valid": 7.0,
+        "json_remove": -5.0,
+        "json_quote": -3.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "remove",
+      "family": "sqlite",
+      "ranking": [
+        "json_remove",
+        "json_extract",
+        "jsonb_extract",
+        "json_type",
+        "json_array_length",
+        "json_quote",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": -2.1875,
+        "jsonb_extract": -2.375,
+        "json_array_length": -6.0,
+        "json_type": -3.125,
+        "json_valid": -9.25,
+        "json_remove": 2.875,
+        "json_quote": -6.5
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "quote",
+      "family": "sqlite",
+      "ranking": [
+        "json_quote",
+        "json_type",
+        "json_extract",
+        "json_valid",
+        "jsonb_extract",
+        "json_remove",
+        "json_array_length"
+      ],
+      "scores": {
+        "json_extract": -3.25,
+        "jsonb_extract": -5.25,
+        "json_array_length": -9.03125,
+        "json_type": -0.5,
+        "json_valid": -5.0625,
+        "json_remove": -6.3125,
+        "json_quote": 4.1875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "impossible",
+      "family": "sqlite",
+      "ranking": [
+        "json_extract",
+        "json_type",
+        "json_quote",
+        "jsonb_extract",
+        "json_remove",
+        "json_array_length",
+        "json_valid"
+      ],
+      "scores": {
+        "json_extract": -0.5,
+        "jsonb_extract": -4.9375,
+        "json_array_length": -10.78125,
+        "json_type": -0.5,
+        "json_valid": -10.84375,
+        "json_remove": -9.78125,
+        "json_quote": -3.6875
+      },
+      "answerable": false,
+      "full_at_one": false,
+      "hit_at_five": false,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": null,
+      "partial_accuracy": null,
+      "accept_at_zero": false
+    },
+    {
+      "scenario": "b3eb1e6b80b9",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 4.625,
+        "kube-replicaset": 4.0625,
+        "kube-statefulset": 3.3125,
+        "kube-daemonset": -4.0625,
+        "kube-job": -2.6875,
+        "kube-cron-jobs": -3.1875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "3727e82ee113",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 3.25,
+        "kube-replicaset": 0.875,
+        "kube-statefulset": 4.75,
+        "kube-daemonset": -4.75,
+        "kube-job": -3.125,
+        "kube-cron-jobs": -2.3125
+      },
+      "answerable": true,
+      "full_at_one": false,
+      "hit_at_five": true,
+      "coverage_at_one": 0.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.6309297535714575,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "47f028997e6a",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 4.0,
+        "kube-replicaset": 2.8125,
+        "kube-statefulset": 2.875,
+        "kube-daemonset": -3.3125,
+        "kube-job": -3.1875,
+        "kube-cron-jobs": -2.8125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "3dc99afdd2ed",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.375,
+        "kube-replicaset": 0.0625,
+        "kube-statefulset": 4.3125,
+        "kube-daemonset": 1.5625,
+        "kube-job": -3.3125,
+        "kube-cron-jobs": -4.375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "10c21c4b1277",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 5.625,
+        "kube-replicaset": 2.0625,
+        "kube-statefulset": 4.875,
+        "kube-daemonset": -0.125,
+        "kube-job": -1.5625,
+        "kube-cron-jobs": -4.0625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "f589eae8a7ff",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": 4.8125,
+        "kube-replicaset": -3.0,
+        "kube-statefulset": 6.1875,
+        "kube-daemonset": -3.625,
+        "kube-job": -3.0625,
+        "kube-cron-jobs": -3.5625
+      },
+      "answerable": true,
+      "full_at_one": false,
+      "hit_at_five": true,
+      "coverage_at_one": 0.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.6309297535714575,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "a1e47d2d63d0",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.25,
+        "kube-replicaset": 0.375,
+        "kube-statefulset": 3.5,
+        "kube-daemonset": 2.1875,
+        "kube-job": -3.3125,
+        "kube-cron-jobs": -4.0625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "14aff233cfdc",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-cron-jobs",
+        "kube-job"
+      ],
+      "scores": {
+        "kube-deployment": 4.5625,
+        "kube-replicaset": 3.875,
+        "kube-statefulset": 4.1875,
+        "kube-daemonset": -2.0625,
+        "kube-job": -3.8125,
+        "kube-cron-jobs": -3.375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "e57463bf206b",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-daemonset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.5625,
+        "kube-replicaset": -2.6875,
+        "kube-statefulset": 5.75,
+        "kube-daemonset": -2.8125,
+        "kube-job": -2.75,
+        "kube-cron-jobs": -3.3125
+      },
+      "answerable": true,
+      "full_at_one": false,
+      "hit_at_five": true,
+      "coverage_at_one": 0.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.6309297535714575,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "876082430e81",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 5.75,
+        "kube-replicaset": -3.0625,
+        "kube-statefulset": 5.1875,
+        "kube-daemonset": 1.3125,
+        "kube-job": -2.375,
+        "kube-cron-jobs": -3.6875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "856000aa22c1",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -5.25,
+        "kube-replicaset": -1.1875,
+        "kube-statefulset": 7.1875,
+        "kube-daemonset": -4.3125,
+        "kube-job": -4.125,
+        "kube-cron-jobs": -7.90625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "694434f21d19",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-deployment",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -3.6875,
+        "kube-replicaset": 0.75,
+        "kube-statefulset": 7.0625,
+        "kube-daemonset": -2.0,
+        "kube-job": -2.4375,
+        "kube-cron-jobs": -6.1875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "cb880982c2b1",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -0.1875,
+        "kube-replicaset": 0.5,
+        "kube-statefulset": 6.3125,
+        "kube-daemonset": 0.0,
+        "kube-job": -3.875,
+        "kube-cron-jobs": -4.9375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "1fc67b6609c0",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 1.75,
+        "kube-replicaset": 0.25,
+        "kube-statefulset": 5.5625,
+        "kube-daemonset": -1.4375,
+        "kube-job": -2.1875,
+        "kube-cron-jobs": -5.75
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "e3254ef43c87",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 2.25,
+        "kube-replicaset": 0.75,
+        "kube-statefulset": 4.5,
+        "kube-daemonset": 0.4375,
+        "kube-job": -3.25,
+        "kube-cron-jobs": -6.0
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "e986c498d587",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 5.875,
+        "kube-replicaset": 2.1875,
+        "kube-statefulset": 4.625,
+        "kube-daemonset": 3.375,
+        "kube-job": -3.0625,
+        "kube-cron-jobs": -4.9375
+      },
+      "answerable": true,
+      "full_at_one": false,
+      "hit_at_five": true,
+      "coverage_at_one": 0.5,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.6309297535714575,
+      "partial_accuracy": 0.5,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "8f6133f5cf74",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -2.3125,
+        "kube-replicaset": 0.875,
+        "kube-statefulset": 7.0,
+        "kube-daemonset": -1.875,
+        "kube-job": -2.5625,
+        "kube-cron-jobs": -6.4375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "02ac1df61709",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -0.625,
+        "kube-replicaset": 0.625,
+        "kube-statefulset": 6.75,
+        "kube-daemonset": -0.6875,
+        "kube-job": -2.4375,
+        "kube-cron-jobs": -5.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "c9ada4052baa",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.0,
+        "kube-replicaset": -0.25,
+        "kube-statefulset": 6.0,
+        "kube-daemonset": 3.125,
+        "kube-job": -3.3125,
+        "kube-cron-jobs": -4.25
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "13ce6b6f61e7",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 4.25,
+        "kube-replicaset": -0.25,
+        "kube-statefulset": 4.75,
+        "kube-daemonset": 1.5,
+        "kube-job": -3.1875,
+        "kube-cron-jobs": -5.6875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "02ddfcfaf92e",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -4.875,
+        "kube-replicaset": -1.6875,
+        "kube-statefulset": -4.25,
+        "kube-daemonset": 2.5,
+        "kube-job": -1.5,
+        "kube-cron-jobs": -4.3125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "735aa30b1ad5",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -3.4375,
+        "kube-replicaset": -3.125,
+        "kube-statefulset": -3.25,
+        "kube-daemonset": 5.625,
+        "kube-job": -0.0625,
+        "kube-cron-jobs": -2.8125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "3b099f1558b9",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-deployment",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 3.0625,
+        "kube-replicaset": -2.25,
+        "kube-statefulset": 2.9375,
+        "kube-daemonset": 3.75,
+        "kube-job": -3.375,
+        "kube-cron-jobs": -4.0
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "58e3dd338c3e",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -3.9375,
+        "kube-replicaset": -1.75,
+        "kube-statefulset": -2.125,
+        "kube-daemonset": 3.6875,
+        "kube-job": -0.4375,
+        "kube-cron-jobs": -3.1875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "e5c76e70f1b7",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset",
+        "kube-job",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -1.3125,
+        "kube-replicaset": -1.3125,
+        "kube-statefulset": 2.5625,
+        "kube-daemonset": 3.0625,
+        "kube-job": -2.0,
+        "kube-cron-jobs": -3.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "a334aa0770fd",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-job",
+        "kube-cron-jobs",
+        "kube-replicaset"
+      ],
+      "scores": {
+        "kube-deployment": 3.625,
+        "kube-replicaset": -3.6875,
+        "kube-statefulset": 3.6875,
+        "kube-daemonset": 5.125,
+        "kube-job": -1.25,
+        "kube-cron-jobs": -2.3125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "6c2f94ef318c",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -3.5625,
+        "kube-replicaset": 0.125,
+        "kube-statefulset": -1.5625,
+        "kube-daemonset": 5.1875,
+        "kube-job": -0.4375,
+        "kube-cron-jobs": -2.375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "bf7f8b900181",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-job",
+        "kube-deployment",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": -1.0625,
+        "kube-replicaset": -0.625,
+        "kube-statefulset": 1.6875,
+        "kube-daemonset": 3.4375,
+        "kube-job": -1.0,
+        "kube-cron-jobs": -4.125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "2ee01b37e287",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 1.8125,
+        "kube-replicaset": -2.4375,
+        "kube-statefulset": 2.8125,
+        "kube-daemonset": 3.75,
+        "kube-job": 0.4375,
+        "kube-cron-jobs": -3.6875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "189ceed87dc8",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs"
+      ],
+      "scores": {
+        "kube-deployment": 0.8125,
+        "kube-replicaset": -2.125,
+        "kube-statefulset": 2.6875,
+        "kube-daemonset": 4.8125,
+        "kube-job": 0.4375,
+        "kube-cron-jobs": -4.0625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "9373db3c3ccb",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-cron-jobs",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -4.25,
+        "kube-replicaset": -2.875,
+        "kube-statefulset": -3.5,
+        "kube-daemonset": -6.46875,
+        "kube-job": 5.1875,
+        "kube-cron-jobs": -3.4375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "9e1352403a24",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -1.5625,
+        "kube-replicaset": 1.9375,
+        "kube-statefulset": -0.6875,
+        "kube-daemonset": -3.8125,
+        "kube-job": 5.625,
+        "kube-cron-jobs": -3.0625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "010be13ef7f2",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-cron-jobs",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -3.25,
+        "kube-replicaset": -1.4375,
+        "kube-statefulset": -2.6875,
+        "kube-daemonset": -5.0625,
+        "kube-job": 4.8125,
+        "kube-cron-jobs": -3.625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "416d8df08aa6",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-job",
+        "kube-replicaset",
+        "kube-statefulset",
+        "kube-cron-jobs",
+        "kube-deployment",
+        "kube-daemonset"
+      ],
+      "scores": {
+        "kube-deployment": -3.8125,
+        "kube-replicaset": -0.875,
+        "kube-statefulset": -3.125,
+        "kube-daemonset": -5.1875,
+        "kube-job": 5.1875,
+        "kube-cron-jobs": -3.5625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "ea3102ad1add",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -8.53125,
+        "kube-replicaset": -7.5,
+        "kube-statefulset": -5.5625,
+        "kube-daemonset": -5.5,
+        "kube-job": 1.5,
+        "kube-cron-jobs": 6.5625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "43f0b210b689",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-replicaset",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -6.59375,
+        "kube-replicaset": -4.8125,
+        "kube-statefulset": -4.5625,
+        "kube-daemonset": -4.5,
+        "kube-job": 2.375,
+        "kube-cron-jobs": 5.125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "90c9e47d54ee",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-daemonset",
+        "kube-statefulset",
+        "kube-deployment",
+        "kube-replicaset"
+      ],
+      "scores": {
+        "kube-deployment": -7.6875,
+        "kube-replicaset": -7.75,
+        "kube-statefulset": -6.0,
+        "kube-daemonset": -4.9375,
+        "kube-job": 2.75,
+        "kube-cron-jobs": 6.0625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "50c15f7ef7b4",
+      "family": "unseen_kubernetes",
+      "ranking": [
+        "kube-cron-jobs",
+        "kube-job",
+        "kube-statefulset",
+        "kube-daemonset",
+        "kube-replicaset",
+        "kube-deployment"
+      ],
+      "scores": {
+        "kube-deployment": -8.40625,
+        "kube-replicaset": -6.4375,
+        "kube-statefulset": -5.625,
+        "kube-daemonset": -5.875,
+        "kube-job": 1.375,
+        "kube-cron-jobs": 5.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-01",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPClassifier",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 4.5625,
+        "AdaBoostRegressor": 2.875,
+        "HistGradientBoostingClassifier": 0.625,
+        "HistGradientBoostingRegressor": -4.3125,
+        "MLPClassifier": -5.0,
+        "MLPRegressor": -5.9375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-02",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "MLPRegressor",
+        "MLPClassifier"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 6.0,
+        "AdaBoostRegressor": 5.875,
+        "HistGradientBoostingClassifier": -1.625,
+        "HistGradientBoostingRegressor": -3.4375,
+        "MLPClassifier": -4.9375,
+        "MLPRegressor": -4.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-03",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.8125,
+        "AdaBoostRegressor": -2.9375,
+        "HistGradientBoostingClassifier": 5.375,
+        "HistGradientBoostingRegressor": 2.4375,
+        "MLPClassifier": -2.25,
+        "MLPRegressor": -3.6875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-04",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.4375,
+        "AdaBoostRegressor": -4.0,
+        "HistGradientBoostingClassifier": 2.9375,
+        "HistGradientBoostingRegressor": 2.875,
+        "MLPClassifier": -1.875,
+        "MLPRegressor": -4.4375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-05",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor",
+        "MLPRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 0.75,
+        "AdaBoostRegressor": -2.125,
+        "HistGradientBoostingClassifier": 7.1875,
+        "HistGradientBoostingRegressor": -1.5625,
+        "MLPClassifier": 0.25,
+        "MLPRegressor": -3.4375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-06",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "MLPClassifier",
+        "AdaBoostRegressor",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 1.875,
+        "AdaBoostRegressor": -2.25,
+        "HistGradientBoostingClassifier": 4.0,
+        "HistGradientBoostingRegressor": -4.75,
+        "MLPClassifier": 0.5,
+        "MLPRegressor": -3.5
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-07",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "MLPClassifier",
+        "MLPRegressor",
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": 0.875,
+        "AdaBoostRegressor": -2.125,
+        "HistGradientBoostingClassifier": 4.8125,
+        "HistGradientBoostingRegressor": -3.0,
+        "MLPClassifier": 3.5,
+        "MLPRegressor": 1.125
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-08",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "AdaBoostRegressor",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.25,
+        "AdaBoostRegressor": -2.5,
+        "HistGradientBoostingClassifier": -0.875,
+        "HistGradientBoostingRegressor": -3.9375,
+        "MLPClassifier": 4.8125,
+        "MLPRegressor": 3.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-09",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.5625,
+        "AdaBoostRegressor": -3.0625,
+        "HistGradientBoostingClassifier": 1.875,
+        "HistGradientBoostingRegressor": -2.8125,
+        "MLPClassifier": 5.875,
+        "MLPRegressor": 4.9375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-10",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "MLPClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingClassifier",
+        "AdaBoostRegressor",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -2.1875,
+        "AdaBoostRegressor": -2.125,
+        "HistGradientBoostingClassifier": 3.0,
+        "HistGradientBoostingRegressor": -2.1875,
+        "MLPClassifier": 6.0625,
+        "MLPRegressor": 5.1875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-11",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "MLPClassifier",
+        "HistGradientBoostingClassifier",
+        "MLPRegressor",
+        "HistGradientBoostingRegressor",
+        "AdaBoostClassifier",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.25,
+        "AdaBoostRegressor": -3.0625,
+        "HistGradientBoostingClassifier": 3.75,
+        "HistGradientBoostingRegressor": 0.25,
+        "MLPClassifier": 4.6875,
+        "MLPRegressor": 2.375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": 1,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "within-ml-12",
+      "family": "within_scikit_learn",
+      "ranking": [
+        "HistGradientBoostingClassifier",
+        "MLPRegressor",
+        "MLPClassifier",
+        "AdaBoostClassifier",
+        "HistGradientBoostingRegressor",
+        "AdaBoostRegressor"
+      ],
+      "scores": {
+        "AdaBoostClassifier": -1.375,
+        "AdaBoostRegressor": -3.3125,
+        "HistGradientBoostingClassifier": 2.5,
+        "HistGradientBoostingRegressor": -1.75,
+        "MLPClassifier": -0.125,
+        "MLPRegressor": 1.375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": 1.0,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 0.9197207891481876,
+      "partial_accuracy": 0.875,
+      "accept_at_zero": true
+    }
+  ],
+  "seconds": 19.43696200614795,
+  "peak_mib": 1179.6396484375
+}

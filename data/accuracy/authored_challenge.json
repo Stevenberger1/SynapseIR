@@ -1,0 +1,158 @@
+{
+  "cases": [
+    {
+      "id": "asof-earlier",
+      "queries": [
+        "Dana: We have a sorted log and a sorted table of measurements. Attach a measurement to each log row.\nJo: Use the last reading at or before that time, and give up when it's outside the tolerance."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "merge_asof"
+      ]
+    },
+    {
+      "id": "asof-revision",
+      "queries": [
+        "Dana: Our first idea was to carry the old reading forward.\nJo: We changed that. Use the next reading, reject readings at the exact timestamp, and keep a maximum tolerance."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "merge_asof"
+      ]
+    },
+    {
+      "id": "union-forward-fill",
+      "queries": [
+        "Noa: I want the union of the time keys in these ordered datasets.\nLee: Fill an intermediate row from the last available value as part of the merge. Keep one call."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "merge_ordered"
+      ]
+    },
+    {
+      "id": "left-exclusive",
+      "queries": [
+        "Lee: These tables are from pandas 3.0.\nAri: Keep records in the first table whose key is absent from the second. Use the join mode's built-in exclusion, without a post-filter."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "merge",
+        "DataFrame.join"
+      ]
+    },
+    {
+      "id": "keep-left",
+      "queries": [
+        "Dana: A matching table supplies metadata.\nAmir: Keep every original row, and fail if either side repeats a key. We can join by key columns or their indexes."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "merge",
+        "DataFrame.join"
+      ]
+    },
+    {
+      "id": "index-integrity",
+      "queries": [
+        "Noa: Append the two blocks of rows without renumbering their indexes.\nLee: The same call should raise an error when the two indexes overlap."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "concat"
+      ]
+    },
+    {
+      "id": "mutate-existing",
+      "queries": [
+        "Jo: Another component holds a reference to the left data frame.\nDana: Fill its missing cells from the right. Update the object in place and leave already-populated cells alone."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": [
+        "DataFrame.update"
+      ]
+    },
+    {
+      "id": "no-single-api",
+      "queries": [
+        "Jo: A caller holds a reference to the left data frame, so update that object in place.\nDana: Also enforce a one-to-one relational merge through a built-in validate option on that same method. We cannot use two calls."
+      ],
+      "candidate_ids": [
+        "merge",
+        "merge_asof",
+        "merge_ordered",
+        "concat",
+        "DataFrame.join",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "positive_ids": []
+    }
+  ],
+  "pandas": "3.0.3",
+  "verified_contracts": [
+    "as-of direction, tolerance and exact-match exclusion",
+    "ordered forward fill",
+    "left anti-join",
+    "one-to-one validation",
+    "overlapping-index rejection",
+    "in-place fill"
+  ],
+  "status": "Author-constructed challenge with executable checks; blind source adjudication pending."
+}

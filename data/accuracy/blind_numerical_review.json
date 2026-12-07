@@ -1,0 +1,122 @@
+{
+  "cases": [
+    {
+      "id": "numeric-scipy.integrate-epsabs-full_output",
+      "conversation": "Noa: We need a numerical integration routine for an analysis tool.\nMaya: For my part, this is essential. Expose an option for detailed solver output.\nAmir: We need this capability. Accept an explicit absolute error tolerance.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.quad.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.dblquad.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.tplquad.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.nquad.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.fixed_quad.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.quad_vec.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.simpson.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.romb.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.trapezoid.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.cumulative_trapezoid.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.integrate.cumulative_simpson.html"
+      ]
+    },
+    {
+      "id": "numeric-scipy.interpolate-axis-check_finite",
+      "conversation": "Noa: We need a callable interpolator for sampled numeric data.\nMaya: For my part, this is essential. Let the caller select the operating axis.\nLior: We need this capability. Expose a switch for checking that array values are finite.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.interp1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.CubicSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.PchipInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.Akima1DInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.UnivariateSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.BSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.KroghInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.BarycentricInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.make_interp_spline.html"
+      ]
+    },
+    {
+      "id": "numeric-scipy.interpolate-extrapolate-bc_type",
+      "conversation": "Lior: We need a callable interpolator for sampled numeric data.\nNoa: We need this capability. Expose an explicit extrapolation option.\nDana: For my part, this is essential. Allow choosing a boundary condition type.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.interp1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.CubicSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.PchipInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.Akima1DInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.UnivariateSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.BSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.KroghInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.BarycentricInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.make_interp_spline.html"
+      ]
+    },
+    {
+      "id": "numeric-scipy.interpolate-bc_type-check_finite",
+      "conversation": "Maya: We need a callable interpolator for sampled numeric data.\nDana: We need this capability. Allow choosing a boundary condition type.\nAmir: We need this capability. Expose a switch for checking that array values are finite.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.interp1d.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.CubicSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.PchipInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.Akima1DInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.UnivariateSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.BSpline.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.KroghInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.BarycentricInterpolator.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.interpolate.make_interp_spline.html"
+      ]
+    },
+    {
+      "id": "numeric-scipy.stats-alternative-equal_var",
+      "conversation": "Dana: We need a statistical test exposed as a directly callable routine.\nMaya: We need this capability. Accept an explicit alternative hypothesis.\nNoa: For my part, this is essential. Expose the equal-variance assumption as an option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ttest_ind.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ttest_rel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ttest_1samp.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.wilcoxon.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.mannwhitneyu.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kruskal.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.f_oneway.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ranksums.html"
+      ]
+    },
+    {
+      "id": "numeric-scipy.stats-method-equal_var",
+      "conversation": "Dana: We need a statistical test exposed as a directly callable routine.\nAmir: We need this capability. Accept an argument selecting the algorithm.\nNoa: We need this capability. Expose the equal-variance assumption as an option.",
+      "candidate_urls": [
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ttest_ind.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ttest_rel.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ttest_1samp.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.wilcoxon.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.mannwhitneyu.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.kruskal.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.f_oneway.html",
+        "https://docs.scipy.org/doc/scipy-1.17.1/reference/generated/scipy.stats.ranksums.html"
+      ]
+    },
+    {
+      "id": "numeric-numpy-summary-out-weights",
+      "conversation": "Dana: We need to compute an array summary in a preprocessing step.\nNoa: We need this capability. Accept explicit weights.\nMaya: For my part, this is essential. Accept a caller-supplied output array.",
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.quantile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.percentile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.nanquantile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.nanpercentile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.median.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.nanmedian.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.average.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.mean.html"
+      ]
+    },
+    {
+      "id": "numeric-numpy-summary-weights-overwrite_input",
+      "conversation": "Maya: We need to compute an array summary in a preprocessing step.\nAmir: For my part, this is essential. Allow the caller to permit input modification.\nNoa: We need this capability. Accept explicit weights.",
+      "candidate_urls": [
+        "https://numpy.org/doc/2.4/reference/generated/numpy.quantile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.percentile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.nanquantile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.nanpercentile.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.median.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.nanmedian.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.average.html",
+        "https://numpy.org/doc/2.4/reference/generated/numpy.mean.html"
+      ]
+    }
+  ]
+}

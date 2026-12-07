@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "id": "10c21c4b1277",
+      "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nLior: For my part, this is essential. Roll out workload updates gradually.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+      ]
+    },
+    {
+      "id": "14aff233cfdc",
+      "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: For my part, this is essential. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Configure the maximum number of extra pods allowed during updates.\nNoa: Please include this. Roll out workload updates gradually.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+      ]
+    },
+    {
+      "id": "3dc99afdd2ed",
+      "conversation": "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.\nAmir: Please include this. Roll out workload updates gradually.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset"
+      ]
+    },
+    {
+      "id": "47f028997e6a",
+      "conversation": "Noa: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nMaya: Please include this. Keep a specified number of interchangeable service pods running.\nLior: We need this capability. Configure the maximum number of extra pods allowed during updates.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+      ]
+    },
+    {
+      "id": "876082430e81",
+      "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nNoa: We need this capability. Roll out workload updates gradually.\nAmir: For my part, this is essential. Return the workload to a specified earlier revision.\nDana: We need this capability. Configure the maximum number of extra pods allowed during updates.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+      ]
+    },
+    {
+      "id": "a1e47d2d63d0",
+      "conversation": "Amir: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nDana: Please include this. Roll out workload updates gradually.\nLior: We need this capability. Return the workload to a specified earlier revision.\nNoa: Please include this. Keep a specified number of interchangeable service pods running.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+      ]
+    },
+    {
+      "id": "b3eb1e6b80b9",
+      "conversation": "Maya: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nAmir: We need this capability. Keep a specified number of interchangeable service pods running.\nDana: Please include this. Roll out workload updates gradually.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller"
+      ]
+    },
+    {
+      "id": "f589eae8a7ff",
+      "conversation": "Lior: We need a Kubernetes controller for an HTTP service whose releases must stay available.\nMaya: We need this capability. Configure the maximum number of extra pods allowed during updates.\nDana: For my part, this is essential. Return the workload to a specified earlier revision.",
+      "candidate_urls": [
+        "https://kubernetes.io/docs/reference/labels-annotations-taints"
+      ]
+    },
+    {
+      "id": "within-ml-01",
+      "conversation": "Amir: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: For my part, this is essential. Predict discrete labels with a classifier.\nDana: We need this capability. Expose impurity-based feature importance on the fitted estimator.",
+      "candidate_urls": [
+        "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+      ]
+    },
+    {
+      "id": "within-ml-02",
+      "conversation": "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: For my part, this is essential. Expose impurity-based feature importance on the fitted estimator.\nMaya: For my part, this is essential. Predict discrete labels with a classifier.\nLior: We need this capability. Allow setting a random seed for repeatable training.",
+      "candidate_urls": [
+        "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126"
+      ]
+    },
+    {
+      "id": "within-ml-03",
+      "conversation": "Lior: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nMaya: Please include this. Support missing feature values natively.",
+      "candidate_urls": [
+        "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+      ]
+    },
+    {
+      "id": "within-ml-04",
+      "conversation": "Dana: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nNoa: We need this capability. Predict discrete labels with a classifier.\nMaya: Please include this. Specify categorical input features.\nLior: We need this capability. Support missing feature values natively.",
+      "candidate_urls": [
+        "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+      ]
+    },
+    {
+      "id": "within-ml-05",
+      "conversation": "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: For my part, this is essential. Predict discrete labels with a classifier.\nDana: For my part, this is essential. Support missing feature values natively.\nMaya: We need this capability. Permit user-specified weights for classes.",
+      "candidate_urls": [
+        "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174"
+      ]
+    },
+    {
+      "id": "within-ml-06",
+      "conversation": "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: We need this capability. Predict discrete labels with a classifier.\nDana: Please include this. Specify categorical input features.\nMaya: We need this capability. Permit user-specified weights for classes.",
+      "candidate_urls": [
+        "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html"
+      ]
+    }
+  ],
+  "status": "Unjudged open candidates, including version aliases. No model order shown."
+}

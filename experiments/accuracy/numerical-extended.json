@@ -1,0 +1,827 @@
+{
+  "config": {
+    "model": "qwen-reranker",
+    "method": "graded",
+    "source": "technical",
+    "precision": "bf16",
+    "groups": 24,
+    "epochs": 2,
+    "seed": 42,
+    "cohort": 167,
+    "legacy_slice": 0,
+    "open_pool": null,
+    "authored": true,
+    "extended": true,
+    "adapter": null,
+    "tag": "numerical-extended"
+  },
+  "checkpoint": [
+    "Qwen/Qwen3-Reranker-0.6B",
+    "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "checkpoints": [
+    {
+      "summary": {
+        "cases": 8,
+        "answerable": 7,
+        "full_at_one": 7,
+        "hit_at_five": 7,
+        "coverage_at_one": null,
+        "contradictions_at_one": 0,
+        "no_answer_cases": 1,
+        "no_answer_false_accepts": 1,
+        "ndcg_at_10": 0.9885315413068839,
+        "partial_ranking_accuracy": null
+      },
+      "groups": {
+        "pandas": {
+          "cases": 8,
+          "answerable": 7,
+          "full_at_one": 7,
+          "hit_at_five": 7,
+          "coverage_at_one": null,
+          "contradictions_at_one": 0,
+          "no_answer_cases": 1,
+          "no_answer_false_accepts": 1,
+          "ndcg_at_10": 0.9885315413068839,
+          "partial_ranking_accuracy": null
+        }
+      },
+      "predictions": [
+        {
+          "scenario": "asof-earlier",
+          "family": "pandas",
+          "ranking": [
+            "merge_asof",
+            "merge_ordered",
+            "concat",
+            "DataFrame.update",
+            "DataFrame.join",
+            "merge",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": -6.8125,
+            "merge_asof": 2.5,
+            "merge_ordered": -4.0,
+            "concat": -5.5,
+            "DataFrame.join": -6.59375,
+            "DataFrame.update": -6.1875,
+            "DataFrame.combine_first": -7.6875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "asof-revision",
+          "family": "pandas",
+          "ranking": [
+            "merge_asof",
+            "merge_ordered",
+            "concat",
+            "merge",
+            "DataFrame.update",
+            "DataFrame.join",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": -5.5,
+            "merge_asof": -0.875,
+            "merge_ordered": -5.125,
+            "concat": -5.25,
+            "DataFrame.join": -7.96875,
+            "DataFrame.update": -6.46875,
+            "DataFrame.combine_first": -8.96875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": false
+        },
+        {
+          "scenario": "union-forward-fill",
+          "family": "pandas",
+          "ranking": [
+            "merge_ordered",
+            "merge_asof",
+            "DataFrame.combine_first",
+            "DataFrame.join",
+            "concat",
+            "merge",
+            "DataFrame.update"
+          ],
+          "scores": {
+            "merge": -2.0625,
+            "merge_asof": 3.125,
+            "merge_ordered": 4.6875,
+            "concat": -1.9375,
+            "DataFrame.join": -1.25,
+            "DataFrame.update": -4.125,
+            "DataFrame.combine_first": -0.0625
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "left-exclusive",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.join",
+            "merge_ordered",
+            "merge",
+            "concat",
+            "merge_asof",
+            "DataFrame.update",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 2.9375,
+            "merge_asof": -1.8125,
+            "merge_ordered": 3.0,
+            "concat": -1.8125,
+            "DataFrame.join": 4.0,
+            "DataFrame.update": -3.0,
+            "DataFrame.combine_first": -4.0625
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 0.9197207891481876,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "keep-left",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.join",
+            "merge",
+            "merge_asof",
+            "merge_ordered",
+            "DataFrame.update",
+            "concat",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 3.8125,
+            "merge_asof": -1.5,
+            "merge_ordered": -1.6875,
+            "concat": -3.4375,
+            "DataFrame.join": 5.375,
+            "DataFrame.update": -2.0,
+            "DataFrame.combine_first": -6.6875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "index-integrity",
+          "family": "pandas",
+          "ranking": [
+            "concat",
+            "merge",
+            "DataFrame.update",
+            "merge_ordered",
+            "DataFrame.join",
+            "merge_asof",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 4.0,
+            "merge_asof": -3.6875,
+            "merge_ordered": -3.3125,
+            "concat": 4.875,
+            "DataFrame.join": -3.625,
+            "DataFrame.update": -0.5,
+            "DataFrame.combine_first": -5.75
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "mutate-existing",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.update",
+            "DataFrame.combine_first",
+            "merge_ordered",
+            "DataFrame.join",
+            "merge_asof",
+            "merge",
+            "concat"
+          ],
+          "scores": {
+            "merge": -3.125,
+            "merge_asof": -1.1875,
+            "merge_ordered": 0.875,
+            "concat": -5.0625,
+            "DataFrame.join": -0.9375,
+            "DataFrame.update": 7.0625,
+            "DataFrame.combine_first": 4.6875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "no-single-api",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.update",
+            "DataFrame.join",
+            "merge_asof",
+            "merge",
+            "merge_ordered",
+            "concat",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": -0.5,
+            "merge_asof": -0.375,
+            "merge_ordered": -1.1875,
+            "concat": -3.375,
+            "DataFrame.join": 0.375,
+            "DataFrame.update": 5.75,
+            "DataFrame.combine_first": -5.125
+          },
+          "answerable": false,
+          "full_at_one": false,
+          "hit_at_five": false,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": null,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        }
+      ],
+      "epoch": 1,
+      "loss": 1.331027361700156,
+      "gradient_norm": 24.40970230102539,
+      "training_seconds": 16.463689024094492,
+      "monitor_before": [
+        3.0,
+        -3.1875,
+        -3.8125
+      ],
+      "monitor_after": [
+        3.6875,
+        -3.0625,
+        -3.6875
+      ],
+      "weights": "data/raw/accuracy_adapters/numerical-extended/1",
+      "sha256": "0345cd69b4b8d12f5d87e056d000128ed52149ba197cfbd59318a9d2e7148d6d"
+    },
+    {
+      "summary": {
+        "cases": 8,
+        "answerable": 7,
+        "full_at_one": 7,
+        "hit_at_five": 7,
+        "coverage_at_one": null,
+        "contradictions_at_one": 0,
+        "no_answer_cases": 1,
+        "no_answer_false_accepts": 1,
+        "ndcg_at_10": 1.0,
+        "partial_ranking_accuracy": null
+      },
+      "groups": {
+        "pandas": {
+          "cases": 8,
+          "answerable": 7,
+          "full_at_one": 7,
+          "hit_at_five": 7,
+          "coverage_at_one": null,
+          "contradictions_at_one": 0,
+          "no_answer_cases": 1,
+          "no_answer_false_accepts": 1,
+          "ndcg_at_10": 1.0,
+          "partial_ranking_accuracy": null
+        }
+      },
+      "predictions": [
+        {
+          "scenario": "asof-earlier",
+          "family": "pandas",
+          "ranking": [
+            "merge_asof",
+            "merge_ordered",
+            "concat",
+            "DataFrame.update",
+            "DataFrame.join",
+            "merge",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": -6.3125,
+            "merge_asof": 3.0,
+            "merge_ordered": -3.25,
+            "concat": -5.125,
+            "DataFrame.join": -6.0625,
+            "DataFrame.update": -5.6875,
+            "DataFrame.combine_first": -7.03125
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "asof-revision",
+          "family": "pandas",
+          "ranking": [
+            "merge_asof",
+            "merge_ordered",
+            "concat",
+            "merge",
+            "DataFrame.update",
+            "DataFrame.join",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": -5.1875,
+            "merge_asof": 0.5,
+            "merge_ordered": -4.75,
+            "concat": -4.875,
+            "DataFrame.join": -7.3125,
+            "DataFrame.update": -5.96875,
+            "DataFrame.combine_first": -8.1875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "union-forward-fill",
+          "family": "pandas",
+          "ranking": [
+            "merge_ordered",
+            "merge_asof",
+            "DataFrame.combine_first",
+            "DataFrame.join",
+            "concat",
+            "merge",
+            "DataFrame.update"
+          ],
+          "scores": {
+            "merge": -1.3125,
+            "merge_asof": 3.4375,
+            "merge_ordered": 4.75,
+            "concat": -0.75,
+            "DataFrame.join": -0.5,
+            "DataFrame.update": -3.375,
+            "DataFrame.combine_first": 0.75
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "left-exclusive",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.join",
+            "merge",
+            "merge_ordered",
+            "concat",
+            "merge_asof",
+            "DataFrame.update",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 3.4375,
+            "merge_asof": -0.9375,
+            "merge_ordered": 3.375,
+            "concat": -0.625,
+            "DataFrame.join": 4.125,
+            "DataFrame.update": -2.0625,
+            "DataFrame.combine_first": -3.0625
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "keep-left",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.join",
+            "merge",
+            "merge_asof",
+            "merge_ordered",
+            "DataFrame.update",
+            "concat",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 4.1875,
+            "merge_asof": -0.6875,
+            "merge_ordered": -0.875,
+            "concat": -2.5,
+            "DataFrame.join": 5.375,
+            "DataFrame.update": -1.1875,
+            "DataFrame.combine_first": -5.9375
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "index-integrity",
+          "family": "pandas",
+          "ranking": [
+            "concat",
+            "merge",
+            "DataFrame.update",
+            "merge_ordered",
+            "DataFrame.join",
+            "merge_asof",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 4.5625,
+            "merge_asof": -2.75,
+            "merge_ordered": -2.25,
+            "concat": 5.0,
+            "DataFrame.join": -2.75,
+            "DataFrame.update": 0.875,
+            "DataFrame.combine_first": -5.1875
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "mutate-existing",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.update",
+            "DataFrame.combine_first",
+            "merge_ordered",
+            "DataFrame.join",
+            "merge_asof",
+            "merge",
+            "concat"
+          ],
+          "scores": {
+            "merge": -2.1875,
+            "merge_asof": 0.0,
+            "merge_ordered": 2.0,
+            "concat": -4.625,
+            "DataFrame.join": 0.375,
+            "DataFrame.update": 6.875,
+            "DataFrame.combine_first": 5.125
+          },
+          "answerable": true,
+          "full_at_one": true,
+          "hit_at_five": true,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": 1.0,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        },
+        {
+          "scenario": "no-single-api",
+          "family": "pandas",
+          "ranking": [
+            "DataFrame.update",
+            "DataFrame.join",
+            "merge",
+            "merge_asof",
+            "merge_ordered",
+            "concat",
+            "DataFrame.combine_first"
+          ],
+          "scores": {
+            "merge": 0.625,
+            "merge_asof": 0.625,
+            "merge_ordered": -0.3125,
+            "concat": -2.5,
+            "DataFrame.join": 1.375,
+            "DataFrame.update": 5.75,
+            "DataFrame.combine_first": -4.4375
+          },
+          "answerable": false,
+          "full_at_one": false,
+          "hit_at_five": false,
+          "coverage_at_one": null,
+          "contradiction_at_one": false,
+          "ndcg_at_10": null,
+          "partial_accuracy": null,
+          "accept_at_zero": true
+        }
+      ],
+      "epoch": 2,
+      "loss": 1.148040268701152,
+      "gradient_norm": 24.792856216430664,
+      "training_seconds": 16.39315909333527,
+      "monitor_before": [
+        3.0,
+        -3.1875,
+        -3.8125
+      ],
+      "monitor_after": [
+        4.125,
+        -2.6875,
+        -3.0
+      ],
+      "weights": "data/raw/accuracy_adapters/numerical-extended/2",
+      "sha256": "98b120437a86a24f0a9eadcfbcbdfdf66601893d399712ce269598a116d47eda"
+    }
+  ],
+  "schedule": [
+    [
+      "numeric-scipy.stats-method-equal_var",
+      [
+        "numeric:scipy.stats.ttest_ind",
+        "numeric:scipy.stats.wilcoxon",
+        "numeric:scipy.stats.kruskal"
+      ],
+      false
+    ],
+    [
+      "api19-decomposition-inverse-score_samples",
+      [
+        "api19:PCA",
+        "api19:FactorAnalysis",
+        "api19:KernelPCA"
+      ],
+      false
+    ],
+    [
+      "92c5db7695a9",
+      [
+        "pg-filtering",
+        "pg-iterative-index-scans",
+        "pg-ivfflat"
+      ],
+      false
+    ],
+    [
+      "api19-neighbors-predict-jobs",
+      [
+        "api19:KNeighborsRegressor",
+        "api19:RadiusNeighborsClassifier",
+        "api19:LocalOutlierFactor",
+        "api19:NearestNeighbors"
+      ],
+      false
+    ],
+    [
+      "numpy-split:axis+numpy-split:split+numpy-split:views",
+      [
+        "numpy-split:split",
+        "numpy-split:compress",
+        "numpy-split:take"
+      ],
+      false
+    ],
+    [
+      "python-future-control:timeout+python-future-control:many+python-future-control:finished_order",
+      [
+        "python-future-control:as_completed",
+        "python-future-control:wait",
+        "python-future-control:Executor.map"
+      ],
+      false
+    ],
+    [
+      "api19-preprocessing-encoding-inverse-names",
+      [
+        "api19:OneHotEncoder",
+        "api19:OrdinalEncoder",
+        "api19:TargetEncoder",
+        "api19:LabelBinarizer"
+      ],
+      false
+    ],
+    [
+      "557f87b8db3d",
+      [
+        "DecisionTreeClassifier",
+        "ExtraTreeClassifier",
+        "GradientBoostingClassifier",
+        "RandomForestRegressor"
+      ],
+      false
+    ],
+    [
+      "numpy-join:dtype+numpy-join:flatten",
+      [
+        "numpy-join:concatenate",
+        "numpy-join:append",
+        "numpy-join:stack"
+      ],
+      false
+    ],
+    [
+      "postgresql-03f19a87e0",
+      [
+        "pg17-btree",
+        "pg17-brin",
+        "pg17-hash"
+      ],
+      false
+    ],
+    [
+      "api19-manifold-transform-seed",
+      [
+        "api19:LocallyLinearEmbedding",
+        "api19:TSNE",
+        "api19:Isomap"
+      ],
+      false
+    ],
+    [
+      "numeric-scipy.integrate-epsabs-full_output",
+      [
+        "numeric:scipy.integrate.quad",
+        "numeric:scipy.integrate.quad_vec",
+        "numeric:scipy.integrate.dblquad",
+        "numeric:scipy.integrate.nquad"
+      ],
+      false
+    ],
+    [
+      "redis-9eb20910c5",
+      [
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xreadgroup"
+      ],
+      false
+    ],
+    [
+      "numeric-numpy-summary-out-weights",
+      [
+        "numeric:numpy.nanpercentile",
+        "numeric:numpy.nanquantile",
+        "numeric:numpy.nanmedian",
+        "numeric:numpy.median"
+      ],
+      false
+    ],
+    [
+      "cpython-subprocess-apis:python_timeout+python_failure",
+      [
+        "cpython-subprocess-apis:check_output",
+        "cpython-subprocess-apis:run",
+        "cpython-subprocess-apis:check_call",
+        "cpython-subprocess-apis:call"
+      ],
+      false
+    ],
+    [
+      "redis-15196f471b",
+      [
+        "redis-xpending",
+        "redis-xrange",
+        "redis-xautoclaim",
+        "redis-xread"
+      ],
+      false
+    ],
+    [
+      "numeric-scipy.interpolate-extrapolate-bc_type",
+      [
+        "numeric:scipy.interpolate.CubicSpline",
+        "numeric:scipy.interpolate.make_interp_spline",
+        "numeric:scipy.interpolate.UnivariateSpline"
+      ],
+      false
+    ],
+    [
+      "7d2ccbe0eb9e",
+      [
+        "pg-hnsw",
+        "pg-half-precision-indexing",
+        "pg-filtering"
+      ],
+      false
+    ],
+    [
+      "numpy-array-ordering:numpy_stable+numpy_indices",
+      [
+        "numpy-array-ordering:argsort",
+        "numpy-array-ordering:lexsort",
+        "numpy-array-ordering:sort",
+        "numpy-array-ordering:ndarray.sort"
+      ],
+      false
+    ],
+    [
+      "api19-cluster-jobs-weights",
+      [
+        "api19:DBSCAN",
+        "api19:OPTICS",
+        "api19:MeanShift"
+      ],
+      false
+    ],
+    [
+      "api19-svm-decision-seed",
+      [
+        "api19:NuSVC",
+        "api19:OneClassSVM",
+        "api19:LinearSVR"
+      ],
+      false
+    ],
+    [
+      "api19-neighbors-jobs-classifier",
+      [
+        "api19:RadiusNeighborsClassifier",
+        "api19:LocalOutlierFactor",
+        "api19:KNeighborsRegressor"
+      ],
+      false
+    ],
+    [
+      "api19-linear_model-incremental-weights",
+      [
+        "api19:SGDRegressor",
+        "api19:HuberRegressor",
+        "api19:Ridge"
+      ],
+      false
+    ],
+    [
+      "redis-3822c1bb42",
+      [
+        "redis-xread",
+        "redis-xreadgroup",
+        "redis-xautoclaim",
+        "redis-xrange"
+      ],
+      false
+    ]
+  ],
+  "exposures": 81,
+  "seconds": 46.00458130706102,
+  "peak_mib": 1237.57861328125
+}

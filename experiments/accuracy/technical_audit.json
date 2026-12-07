@@ -1,0 +1,516 @@
+{
+  "scikit_learn": "1.9.0",
+  "new_train": 24,
+  "new_development": 7,
+  "admissions": {
+    "linear_model": {
+      "cases": 3,
+      "documents": 11,
+      "split": "train"
+    },
+    "neighbors": {
+      "cases": 3,
+      "documents": 6,
+      "split": "train"
+    },
+    "decomposition": {
+      "cases": 2,
+      "documents": 8,
+      "split": "train"
+    },
+    "cluster": {
+      "cases": 10,
+      "documents": 8,
+      "split": "train"
+    },
+    "manifold": {
+      "cases": 2,
+      "documents": 5,
+      "split": "train"
+    },
+    "svm": {
+      "cases": 2,
+      "documents": 5,
+      "split": "train"
+    },
+    "preprocessing-encoding": {
+      "cases": 2,
+      "documents": 6,
+      "split": "train"
+    },
+    "model_selection": {
+      "cases": 7,
+      "documents": 9,
+      "split": "development"
+    }
+  },
+  "train_scenarios": 159,
+  "train_documents": 125,
+  "train_pools": 16,
+  "sources": [
+    {
+      "id": "api19:ARDRegression",
+      "title": "ARDRegression",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ARDRegression.html"
+    },
+    {
+      "id": "api19:BayesianRidge",
+      "title": "BayesianRidge",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.BayesianRidge.html"
+    },
+    {
+      "id": "api19:ElasticNet",
+      "title": "ElasticNet",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.ElasticNet.html"
+    },
+    {
+      "id": "api19:HuberRegressor",
+      "title": "HuberRegressor",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.HuberRegressor.html"
+    },
+    {
+      "id": "api19:Lasso",
+      "title": "Lasso",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lasso.html"
+    },
+    {
+      "id": "api19:Lars",
+      "title": "Lars",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lars.html"
+    },
+    {
+      "id": "api19:OrthogonalMatchingPursuit",
+      "title": "OrthogonalMatchingPursuit",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.OrthogonalMatchingPursuit.html"
+    },
+    {
+      "id": "api19:PassiveAggressiveRegressor",
+      "title": "PassiveAggressiveRegressor",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.PassiveAggressiveRegressor.html"
+    },
+    {
+      "id": "api19:RANSACRegressor",
+      "title": "RANSACRegressor",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.RANSACRegressor.html"
+    },
+    {
+      "id": "api19:Ridge",
+      "title": "Ridge",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Ridge.html"
+    },
+    {
+      "id": "api19:SGDRegressor",
+      "title": "SGDRegressor",
+      "version": "1.9.0",
+      "family": "sklearn-linear_model",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.SGDRegressor.html"
+    },
+    {
+      "id": "api19:KNeighborsRegressor",
+      "title": "KNeighborsRegressor",
+      "version": "1.9.0",
+      "family": "sklearn-neighbors",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.KNeighborsRegressor.html"
+    },
+    {
+      "id": "api19:RadiusNeighborsClassifier",
+      "title": "RadiusNeighborsClassifier",
+      "version": "1.9.0",
+      "family": "sklearn-neighbors",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsClassifier.html"
+    },
+    {
+      "id": "api19:RadiusNeighborsRegressor",
+      "title": "RadiusNeighborsRegressor",
+      "version": "1.9.0",
+      "family": "sklearn-neighbors",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.RadiusNeighborsRegressor.html"
+    },
+    {
+      "id": "api19:NearestCentroid",
+      "title": "NearestCentroid",
+      "version": "1.9.0",
+      "family": "sklearn-neighbors",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestCentroid.html"
+    },
+    {
+      "id": "api19:NearestNeighbors",
+      "title": "NearestNeighbors",
+      "version": "1.9.0",
+      "family": "sklearn-neighbors",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.NearestNeighbors.html"
+    },
+    {
+      "id": "api19:LocalOutlierFactor",
+      "title": "LocalOutlierFactor",
+      "version": "1.9.0",
+      "family": "sklearn-neighbors",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.neighbors.LocalOutlierFactor.html"
+    },
+    {
+      "id": "api19:PCA",
+      "title": "PCA",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.PCA.html"
+    },
+    {
+      "id": "api19:IncrementalPCA",
+      "title": "IncrementalPCA",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.IncrementalPCA.html"
+    },
+    {
+      "id": "api19:KernelPCA",
+      "title": "KernelPCA",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.KernelPCA.html"
+    },
+    {
+      "id": "api19:FastICA",
+      "title": "FastICA",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.FastICA.html"
+    },
+    {
+      "id": "api19:TruncatedSVD",
+      "title": "TruncatedSVD",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.TruncatedSVD.html"
+    },
+    {
+      "id": "api19:NMF",
+      "title": "NMF",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.NMF.html"
+    },
+    {
+      "id": "api19:SparsePCA",
+      "title": "SparsePCA",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.SparsePCA.html"
+    },
+    {
+      "id": "api19:FactorAnalysis",
+      "title": "FactorAnalysis",
+      "version": "1.9.0",
+      "family": "sklearn-decomposition",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.decomposition.FactorAnalysis.html"
+    },
+    {
+      "id": "api19:KMeans",
+      "title": "KMeans",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.KMeans.html"
+    },
+    {
+      "id": "api19:MiniBatchKMeans",
+      "title": "MiniBatchKMeans",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MiniBatchKMeans.html"
+    },
+    {
+      "id": "api19:Birch",
+      "title": "Birch",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.Birch.html"
+    },
+    {
+      "id": "api19:DBSCAN",
+      "title": "DBSCAN",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.DBSCAN.html"
+    },
+    {
+      "id": "api19:OPTICS",
+      "title": "OPTICS",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.OPTICS.html"
+    },
+    {
+      "id": "api19:AgglomerativeClustering",
+      "title": "AgglomerativeClustering",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.AgglomerativeClustering.html"
+    },
+    {
+      "id": "api19:MeanShift",
+      "title": "MeanShift",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.MeanShift.html"
+    },
+    {
+      "id": "api19:SpectralClustering",
+      "title": "SpectralClustering",
+      "version": "1.9.0",
+      "family": "sklearn-cluster",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.cluster.SpectralClustering.html"
+    },
+    {
+      "id": "api19:Isomap",
+      "title": "Isomap",
+      "version": "1.9.0",
+      "family": "sklearn-manifold",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.Isomap.html"
+    },
+    {
+      "id": "api19:LocallyLinearEmbedding",
+      "title": "LocallyLinearEmbedding",
+      "version": "1.9.0",
+      "family": "sklearn-manifold",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.LocallyLinearEmbedding.html"
+    },
+    {
+      "id": "api19:MDS",
+      "title": "MDS",
+      "version": "1.9.0",
+      "family": "sklearn-manifold",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.MDS.html"
+    },
+    {
+      "id": "api19:SpectralEmbedding",
+      "title": "SpectralEmbedding",
+      "version": "1.9.0",
+      "family": "sklearn-manifold",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.SpectralEmbedding.html"
+    },
+    {
+      "id": "api19:TSNE",
+      "title": "TSNE",
+      "version": "1.9.0",
+      "family": "sklearn-manifold",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.manifold.TSNE.html"
+    },
+    {
+      "id": "api19:NuSVC",
+      "title": "NuSVC",
+      "version": "1.9.0",
+      "family": "sklearn-svm",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.NuSVC.html"
+    },
+    {
+      "id": "api19:SVR",
+      "title": "SVR",
+      "version": "1.9.0",
+      "family": "sklearn-svm",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.SVR.html"
+    },
+    {
+      "id": "api19:NuSVR",
+      "title": "NuSVR",
+      "version": "1.9.0",
+      "family": "sklearn-svm",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.NuSVR.html"
+    },
+    {
+      "id": "api19:LinearSVR",
+      "title": "LinearSVR",
+      "version": "1.9.0",
+      "family": "sklearn-svm",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.LinearSVR.html"
+    },
+    {
+      "id": "api19:OneClassSVM",
+      "title": "OneClassSVM",
+      "version": "1.9.0",
+      "family": "sklearn-svm",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.svm.OneClassSVM.html"
+    },
+    {
+      "id": "api19:OneHotEncoder",
+      "title": "OneHotEncoder",
+      "version": "1.9.0",
+      "family": "sklearn-preprocessing-encoding",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OneHotEncoder.html"
+    },
+    {
+      "id": "api19:OrdinalEncoder",
+      "title": "OrdinalEncoder",
+      "version": "1.9.0",
+      "family": "sklearn-preprocessing-encoding",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.OrdinalEncoder.html"
+    },
+    {
+      "id": "api19:LabelEncoder",
+      "title": "LabelEncoder",
+      "version": "1.9.0",
+      "family": "sklearn-preprocessing-encoding",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelEncoder.html"
+    },
+    {
+      "id": "api19:LabelBinarizer",
+      "title": "LabelBinarizer",
+      "version": "1.9.0",
+      "family": "sklearn-preprocessing-encoding",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.LabelBinarizer.html"
+    },
+    {
+      "id": "api19:MultiLabelBinarizer",
+      "title": "MultiLabelBinarizer",
+      "version": "1.9.0",
+      "family": "sklearn-preprocessing-encoding",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.MultiLabelBinarizer.html"
+    },
+    {
+      "id": "api19:TargetEncoder",
+      "title": "TargetEncoder",
+      "version": "1.9.0",
+      "family": "sklearn-preprocessing-encoding",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.TargetEncoder.html"
+    },
+    {
+      "id": "api19:KFold",
+      "title": "KFold",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html"
+    },
+    {
+      "id": "api19:StratifiedKFold",
+      "title": "StratifiedKFold",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedKFold.html"
+    },
+    {
+      "id": "api19:GroupKFold",
+      "title": "GroupKFold",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html"
+    },
+    {
+      "id": "api19:TimeSeriesSplit",
+      "title": "TimeSeriesSplit",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+    },
+    {
+      "id": "api19:ShuffleSplit",
+      "title": "ShuffleSplit",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.ShuffleSplit.html"
+    },
+    {
+      "id": "api19:GroupShuffleSplit",
+      "title": "GroupShuffleSplit",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupShuffleSplit.html"
+    },
+    {
+      "id": "api19:StratifiedShuffleSplit",
+      "title": "StratifiedShuffleSplit",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html"
+    },
+    {
+      "id": "api19:LeaveOneOut",
+      "title": "LeaveOneOut",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneOut.html"
+    },
+    {
+      "id": "api19:LeaveOneGroupOut",
+      "title": "LeaveOneGroupOut",
+      "version": "1.9.0",
+      "family": "sklearn-model_selection",
+      "domain": "sklearn-api",
+      "url": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html"
+    }
+  ]
+}

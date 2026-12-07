@@ -1,10 +1,37 @@
 # SynapseIR
 
-SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest experiments compare independent dense retrieval, the specialized Qwen 4B reranker, and compact ranking objectives. [Optimization results](reports/optimization_milestone.md) · [Scaling results](reports/scaling_milestone.md) · [First Qwen research results](reports/qwen_research.md)
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The latest experiments expand technical supervision, fine-tune both Qwen rerankers, and index all 52,245 corpus sections. [Accuracy results](reports/accuracy_milestone.md) · [Optimization results](reports/optimization_milestone.md) · [Scaling results](reports/scaling_milestone.md)
 
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.
+
+## Reproduce the accuracy experiments
+
+Build the optimization prerequisites below first. The accuracy builders use scikit-learn 1.9.0, NumPy 2.4.6, SciPy 1.17.1 and pandas 3.0.3. Install Matplotlib for the plots. Use a disposable checkout for reproduction because several commands rebuild the published result filenames.
+
+```text
+python -m scripts.build_accuracy_data
+python -m scripts.extend_accuracy_data
+python -m scripts.build_accuracy_challenge
+python -m scripts.audit_accuracy_labels
+python -m scripts.prepare_accuracy_procis
+```
+
+For each encoder, run each shard from 0 through 7 on a single exposed GPU with a wall-clock limit. LoRA configurations, seeds, candidate exposures, checkpoint paths and hashes are in the [individual runs](experiments/accuracy/). Section indexes and LoRA weights are stored locally under `data/raw/accuracy_section_indexes/` and `data/raw/accuracy_adapters/`.
+
+```text
+python -m src.accuracy_sections build --model bge --shard 0
+python -m src.accuracy_sections build --model qwen-embedding --shard 0
+python -m src.accuracy_sections search --model bge
+python -m src.accuracy_sections search --model qwen-embedding
+python -m src.accuracy_train --model qwen-reranker-4b --method graded --groups 16 --tag reproduced-4b-graded
+python -m src.accuracy_train --method baseline --open-pool sections-qwen-embedding-top-two-hybrid --tag open-reproduced-compact
+python -m scripts.summarize_accuracy
+python -m scripts.plot_accuracy
+```
+
+The plots read the published runs. The development labels remain provisional. Candidate URLs and conversations are in the [blind review packets](data/accuracy/).
 
 ## Reproduce the optimization experiments
 

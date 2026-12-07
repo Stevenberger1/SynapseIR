@@ -1,0 +1,33 @@
+{
+  "corrections": [
+    {
+      "case": "postgresql-2fff5aa8bf",
+      "document": "pg17-brin",
+      "requirement": "pg_sorted",
+      "old": "unknown",
+      "new": "contradicted",
+      "new_positive": false,
+      "source": "https://www.postgresql.org/docs/17/indexes-ordering.html",
+      "reason": "PostgreSQL 17 explicitly restricts ordered index output to B-tree."
+    },
+    {
+      "case": "redis-a5e1c344b0",
+      "document": "redis-xreadgroup",
+      "requirement": "redis_multiple_streams",
+      "old": "unknown",
+      "new": "supported",
+      "new_positive": true,
+      "source": "https://raw.githubusercontent.com/redis/redis/7.2.0/src/commands/xreadgroup.json",
+      "reason": "Both stream keys and IDs repeat in the Redis 7.2.0 command specification."
+    }
+  ],
+  "affected_cases": 2,
+  "new_positive_pairs": 1,
+  "high_ranked_provisional_nonmatches": 104,
+  "high_ranked_with_unknown_after_review": 103,
+  "transitions": {
+    "unknown->contradicted": 1,
+    "unknown->supported": 1
+  },
+  "policy": "Independent source check preview. The training arms use the original common label set and vary the weight on uncertain candidates."
+}

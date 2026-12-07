@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "id": "asof-earlier",
+      "conversation": "Dana: We have a sorted log and a sorted table of measurements. Attach a measurement to each log row.\nJo: Use the last reading at or before that time, and give up when it's outside the tolerance.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "asof-revision",
+      "conversation": "Dana: Our first idea was to carry the old reading forward.\nJo: We changed that. Use the next reading, reject readings at the exact timestamp, and keep a maximum tolerance.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "union-forward-fill",
+      "conversation": "Noa: I want the union of the time keys in these ordered datasets.\nLee: Fill an intermediate row from the last available value as part of the merge. Keep one call.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "left-exclusive",
+      "conversation": "Lee: These tables are from pandas 3.0.\nAri: Keep records in the first table whose key is absent from the second. Use the join mode's built-in exclusion, without a post-filter.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "keep-left",
+      "conversation": "Dana: A matching table supplies metadata.\nAmir: Keep every original row, and fail if either side repeats a key. We can join by key columns or their indexes.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "index-integrity",
+      "conversation": "Noa: Append the two blocks of rows without renumbering their indexes.\nLee: The same call should raise an error when the two indexes overlap.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "mutate-existing",
+      "conversation": "Jo: Another component holds a reference to the left data frame.\nDana: Fill its missing cells from the right. Update the object in place and leave already-populated cells alone.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    },
+    {
+      "id": "no-single-api",
+      "conversation": "Jo: A caller holds a reference to the left data frame, so update that object in place.\nDana: Also enforce a one-to-one relational merge through a built-in validate option on that same method. We cannot use two calls.",
+      "candidate_urls": [
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_asof.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.merge_ordered.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.concat.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.update.html",
+        "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html"
+      ]
+    }
+  ]
+}

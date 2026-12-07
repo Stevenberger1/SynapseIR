@@ -1,0 +1,293 @@
+{
+  "config": {
+    "model": "qwen-reranker-4b",
+    "method": "baseline",
+    "source": "technical",
+    "precision": "bf16",
+    "groups": 20,
+    "epochs": 1,
+    "seed": 42,
+    "cohort": 159,
+    "legacy_slice": 0,
+    "open_pool": null,
+    "authored": true,
+    "extended": false,
+    "adapter": null,
+    "tag": "authored-specialized"
+  },
+  "checkpoint": [
+    "Qwen/Qwen3-Reranker-4B",
+    "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "summary": {
+    "cases": 8,
+    "answerable": 7,
+    "full_at_one": 7,
+    "hit_at_five": 7,
+    "coverage_at_one": null,
+    "contradictions_at_one": 0,
+    "no_answer_cases": 1,
+    "no_answer_false_accepts": 1,
+    "ndcg_at_10": 1.0,
+    "partial_ranking_accuracy": null
+  },
+  "groups": {
+    "pandas": {
+      "cases": 8,
+      "answerable": 7,
+      "full_at_one": 7,
+      "hit_at_five": 7,
+      "coverage_at_one": null,
+      "contradictions_at_one": 0,
+      "no_answer_cases": 1,
+      "no_answer_false_accepts": 1,
+      "ndcg_at_10": 1.0,
+      "partial_ranking_accuracy": null
+    }
+  },
+  "predictions": [
+    {
+      "scenario": "asof-earlier",
+      "family": "pandas",
+      "ranking": [
+        "merge_asof",
+        "merge_ordered",
+        "DataFrame.join",
+        "merge",
+        "DataFrame.combine_first",
+        "DataFrame.update",
+        "concat"
+      ],
+      "scores": {
+        "merge": -5.75,
+        "merge_asof": 5.25,
+        "merge_ordered": -1.125,
+        "concat": -10.96875,
+        "DataFrame.join": -4.3125,
+        "DataFrame.update": -8.125,
+        "DataFrame.combine_first": -6.5
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "asof-revision",
+      "family": "pandas",
+      "ranking": [
+        "merge_asof",
+        "DataFrame.combine_first",
+        "merge_ordered",
+        "merge",
+        "DataFrame.update",
+        "DataFrame.join",
+        "concat"
+      ],
+      "scores": {
+        "merge": -8.6875,
+        "merge_asof": 2.5,
+        "merge_ordered": -8.40625,
+        "concat": -10.6875,
+        "DataFrame.join": -9.625,
+        "DataFrame.update": -8.8125,
+        "DataFrame.combine_first": -8.09375
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "union-forward-fill",
+      "family": "pandas",
+      "ranking": [
+        "merge_ordered",
+        "merge_asof",
+        "DataFrame.combine_first",
+        "merge",
+        "DataFrame.join",
+        "DataFrame.update",
+        "concat"
+      ],
+      "scores": {
+        "merge": -3.0625,
+        "merge_asof": 0.625,
+        "merge_ordered": 1.5625,
+        "concat": -6.46875,
+        "DataFrame.join": -3.4375,
+        "DataFrame.update": -6.03125,
+        "DataFrame.combine_first": -1.25
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "left-exclusive",
+      "family": "pandas",
+      "ranking": [
+        "merge",
+        "DataFrame.join",
+        "merge_ordered",
+        "DataFrame.update",
+        "concat",
+        "merge_asof",
+        "DataFrame.combine_first"
+      ],
+      "scores": {
+        "merge": 3.6875,
+        "merge_asof": -1.25,
+        "merge_ordered": 2.125,
+        "concat": -1.125,
+        "DataFrame.join": 3.4375,
+        "DataFrame.update": 0.5,
+        "DataFrame.combine_first": -2.875
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "keep-left",
+      "family": "pandas",
+      "ranking": [
+        "DataFrame.join",
+        "merge",
+        "concat",
+        "merge_asof",
+        "merge_ordered",
+        "DataFrame.update",
+        "DataFrame.combine_first"
+      ],
+      "scores": {
+        "merge": 2.875,
+        "merge_asof": -0.9375,
+        "merge_ordered": -1.4375,
+        "concat": -0.75,
+        "DataFrame.join": 4.8125,
+        "DataFrame.update": -1.75,
+        "DataFrame.combine_first": -5.25
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "index-integrity",
+      "family": "pandas",
+      "ranking": [
+        "concat",
+        "merge",
+        "DataFrame.combine_first",
+        "DataFrame.join",
+        "merge_ordered",
+        "DataFrame.update",
+        "merge_asof"
+      ],
+      "scores": {
+        "merge": -0.375,
+        "merge_asof": -7.90625,
+        "merge_ordered": -5.6875,
+        "concat": 5.1875,
+        "DataFrame.join": -4.8125,
+        "DataFrame.update": -6.6875,
+        "DataFrame.combine_first": -3.625
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "mutate-existing",
+      "family": "pandas",
+      "ranking": [
+        "DataFrame.update",
+        "DataFrame.combine_first",
+        "DataFrame.join",
+        "merge_ordered",
+        "merge",
+        "merge_asof",
+        "concat"
+      ],
+      "scores": {
+        "merge": -1.125,
+        "merge_asof": -1.625,
+        "merge_ordered": -0.5,
+        "concat": -5.6875,
+        "DataFrame.join": 0.0,
+        "DataFrame.update": 6.0,
+        "DataFrame.combine_first": 3.5
+      },
+      "answerable": true,
+      "full_at_one": true,
+      "hit_at_five": true,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": 1.0,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    },
+    {
+      "scenario": "no-single-api",
+      "family": "pandas",
+      "ranking": [
+        "DataFrame.update",
+        "merge",
+        "DataFrame.join",
+        "merge_ordered",
+        "concat",
+        "DataFrame.combine_first",
+        "merge_asof"
+      ],
+      "scores": {
+        "merge": 0.375,
+        "merge_asof": -1.5625,
+        "merge_ordered": 0.125,
+        "concat": -0.625,
+        "DataFrame.join": 0.125,
+        "DataFrame.update": 3.5,
+        "DataFrame.combine_first": -0.6875
+      },
+      "answerable": false,
+      "full_at_one": false,
+      "hit_at_five": false,
+      "coverage_at_one": null,
+      "contradiction_at_one": false,
+      "ndcg_at_10": null,
+      "partial_accuracy": null,
+      "accept_at_zero": true
+    }
+  ],
+  "seconds": 25.827008286025375,
+  "peak_mib": 7814.85986328125
+}
