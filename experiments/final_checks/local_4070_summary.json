@@ -1,0 +1,205 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "temperature_cutoff_c": 80,
+  "peak_observed_gpu_c": 56.79,
+  "monitored_processes": 7,
+  "monitored_processes_exited": 7,
+  "training": {
+    "partial": {
+      "completed": true,
+      "updates": 50,
+      "seconds": 130.02,
+      "peak_mib": 8588.6,
+      "counts": {
+        "update_count": 50,
+        "groups": 100,
+        "distinct_scenarios": 100,
+        "documents": 189,
+        "exposures": 300,
+        "positives": 101,
+        "verified_negatives": 199,
+        "weak_external_negatives": 0,
+        "families": {
+          "graph-serialization": 3,
+          "hierarchical-clustering": 1,
+          "We are building a Redis stream consumer for an event pipeline.": 3,
+          "graph-community": 3,
+          "preprocessing-encoding": 2,
+          "decomposition": 2,
+          "scalar-optimization": 3,
+          "fft-transform": 3,
+          "sparse-linear-solve": 3,
+          "graph-shortest-path": 1,
+          "pandas-frame-clean": 3,
+          "manifold": 2,
+          "neighbors": 3,
+          "signal-spectrum": 3,
+          "linear_model": 3,
+          "image-smoothing": 3,
+          "pandas-series-transform": 3,
+          "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+          "signal-window": 3,
+          "feature-selection": 1,
+          "scipy.stats": 2,
+          "svm": 2,
+          "pandas-reader": 2,
+          "stats-interval-testing": 2,
+          "multivariate-optimization": 2,
+          "graph-centrality": 2,
+          "graph-random": 2,
+          "archive-members": 2,
+          "symbolic-rewriting": 2,
+          "numpy-summary": 2,
+          "sparse-construction": 2,
+          "binary-region-morphology": 2,
+          "scipy.interpolate": 2,
+          "stats-variation": 2,
+          "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+          "json-serialization": 2,
+          "pandas-writer": 2,
+          "pandas-frame-shape": 2,
+          "We need a Python API to run a local tool and wait for completion.": 2,
+          "We need to arrange NumPy array data for downstream processing.": 2,
+          "classification-metrics": 2,
+          "cluster": 2,
+          "ensemble-meta-estimation": 2,
+          "stats-count-tests": 2,
+          "Our team is choosing a scikit-learn model for a tabular prediction service.": 2,
+          "scipy.integrate": 1,
+          "We are choosing a PostgreSQL index strategy for the reporting database.": 1
+        }
+      }
+    },
+    "hard": {
+      "completed": true,
+      "updates": 50,
+      "seconds": 129.88,
+      "peak_mib": 8587.3,
+      "counts": {
+        "update_count": 50,
+        "groups": 100,
+        "distinct_scenarios": 100,
+        "documents": 180,
+        "exposures": 300,
+        "positives": 101,
+        "verified_negatives": 199,
+        "weak_external_negatives": 0,
+        "families": {
+          "graph-serialization": 3,
+          "hierarchical-clustering": 1,
+          "We are building a Redis stream consumer for an event pipeline.": 3,
+          "graph-community": 3,
+          "preprocessing-encoding": 2,
+          "decomposition": 2,
+          "scalar-optimization": 3,
+          "fft-transform": 3,
+          "sparse-linear-solve": 3,
+          "graph-shortest-path": 1,
+          "pandas-frame-clean": 3,
+          "manifold": 2,
+          "neighbors": 3,
+          "signal-spectrum": 3,
+          "linear_model": 3,
+          "image-smoothing": 3,
+          "pandas-series-transform": 3,
+          "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+          "signal-window": 3,
+          "feature-selection": 1,
+          "scipy.stats": 2,
+          "svm": 2,
+          "pandas-reader": 2,
+          "stats-interval-testing": 2,
+          "multivariate-optimization": 2,
+          "graph-centrality": 2,
+          "graph-random": 2,
+          "archive-members": 2,
+          "symbolic-rewriting": 2,
+          "numpy-summary": 2,
+          "sparse-construction": 2,
+          "binary-region-morphology": 2,
+          "scipy.interpolate": 2,
+          "stats-variation": 2,
+          "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+          "json-serialization": 2,
+          "pandas-writer": 2,
+          "pandas-frame-shape": 2,
+          "We need a Python API to run a local tool and wait for completion.": 2,
+          "We need to arrange NumPy array data for downstream processing.": 2,
+          "classification-metrics": 2,
+          "cluster": 2,
+          "ensemble-meta-estimation": 2,
+          "stats-count-tests": 2,
+          "Our team is choosing a scikit-learn model for a tabular prediction service.": 2,
+          "scipy.integrate": 1,
+          "We are choosing a PostgreSQL index strategy for the reporting database.": 1
+        }
+      }
+    }
+  },
+  "fixed": {
+    "pretrained": {
+      "expanded": {
+        "rank_one": 54,
+        "answerable": 71,
+        "nDCG_at_10": 0.8981000026342546
+      },
+      "legacy": {
+        "rank_one": 47,
+        "answerable": 50,
+        "nDCG_at_10": 0.9778557852142874
+      }
+    },
+    "partial": {
+      "expanded": {
+        "rank_one": 53,
+        "answerable": 71,
+        "nDCG_at_10": 0.8952337235159408
+      },
+      "legacy": {
+        "rank_one": 48,
+        "answerable": 50,
+        "nDCG_at_10": 0.9852371901428583
+      }
+    },
+    "hard": {
+      "expanded": {
+        "rank_one": 53,
+        "answerable": 71,
+        "nDCG_at_10": 0.8913000267040275
+      },
+      "legacy": {
+        "rank_one": 46,
+        "answerable": 50,
+        "nDCG_at_10": 0.9704743802857166
+      }
+    }
+  },
+  "partial_vs_hard": {
+    "legacy": {
+      "cases": 50,
+      "won": 2,
+      "lost": 0,
+      "family_bootstrap_95": [
+        0.0,
+        0.05263157894736842
+      ],
+      "observed_delta": 0.04
+    },
+    "expanded": {
+      "cases": 71,
+      "won": 0,
+      "lost": 0,
+      "family_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "observed_delta": 0.0
+    }
+  },
+  "cleanup": {
+    "temporary_workspace_removed": true,
+    "remaining_run_processes": 0,
+    "gpu_free_mib_after_cleanup": 11381,
+    "gpu_temperature_c_after_cleanup": 38.3
+  }
+}
