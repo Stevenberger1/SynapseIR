@@ -1,0 +1,871 @@
+{
+  "config": {
+    "scope": "procis",
+    "model": "bge-reranker",
+    "tag": "final-procis-bge",
+    "adapter": null,
+    "context": 512,
+    "batch": 12,
+    "offset": 0,
+    "limit": 0,
+    "depth": 50,
+    "procis_query_limit": 250,
+    "plan": "data/raw/final_procis_natural.json",
+    "output_dir": "experiments/final_checks"
+  },
+  "revision": [
+    "BAAI/bge-reranker-base",
+    "2cfc18c9415c912f9d8155881c133215df768a70"
+  ],
+  "plan_sha256": "96c12d6a38517273aed1885881b6ca0409ef84053ffefbee48afc00388e2176a",
+  "candidates_scored": 130,
+  "truncated": 77,
+  "queries_truncated": 6,
+  "summary": {
+    "10pmlo": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.38685280723454163
+    },
+    "11ksn7": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.6309297535714575
+    },
+    "19smad": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "1c40nv": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.5912352048230277
+    },
+    "1ee401": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.48247555939075504
+    },
+    "1haf5l": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.6934264036172708
+    },
+    "1k76ex": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 1,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.6309297535714575
+    },
+    "1qlroc": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 0,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.3562071871080222
+    },
+    "1qm5ar": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.5
+    },
+    "1shgn8": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 1,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "1vohar": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.5256940434743352
+    },
+    "biqxt": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 1.0
+    },
+    "ec91d": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.5109559939712153
+    },
+    "k1dfz": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.5437713091520254
+    },
+    "n7gs1": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 1,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.6240505200038379
+    },
+    "procis_natural": {
+      "cases": 16,
+      "answerable": 16,
+      "candidate_has_positive": 16,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 15,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 1,
+      "accepted_unjudged": 2,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "positive": 3,
+        "unjudged": 13
+      },
+      "ndcg_at_10_retrievable": 0.620758355344088
+    },
+    "ptzy5": {
+      "cases": 1,
+      "answerable": 1,
+      "candidate_has_positive": 1,
+      "known_full_at_1": 0,
+      "known_hit_at_5": 1,
+      "coverage_at_1_judged_mean": null,
+      "coverage_at_1_judged_count": 0,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 0,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "unjudged": 1
+      },
+      "ndcg_at_10_retrievable": 0.45560514958746035
+    }
+  },
+  "evidence_visible": 0,
+  "evidence_total": 0,
+  "seconds": 0.7850913442671299,
+  "predictions": [
+    {
+      "id": "19smad-2",
+      "split": "procis_natural",
+      "family": "19smad",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "nasa",
+        "learning curve",
+        "graduate school",
+        "impostor syndrome",
+        "work–life balance",
+        "career development",
+        "graviton",
+        "american shot",
+        "articles of confederation"
+      ],
+      "scores": {
+        "graduate school": -5.2890625,
+        "career development": -5.98828125,
+        "work–life balance": -5.890625,
+        "graviton": -7.08203125,
+        "learning curve": -5.09765625,
+        "impostor syndrome": -5.4453125,
+        "american shot": -7.15234375,
+        "articles of confederation": -8.0546875,
+        "nasa": -3.541015625
+      }
+    },
+    {
+      "id": "11ksn7-3",
+      "split": "procis_natural",
+      "family": "11ksn7",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "voluntary childlessness",
+        "birth control",
+        "vasectomy",
+        "oral contraceptive pill",
+        "life expectancy",
+        "fear of needles",
+        "mercury (planet)",
+        "derivative (finance)"
+      ],
+      "scores": {
+        "fear of needles": -7.859375,
+        "oral contraceptive pill": -5.89453125,
+        "voluntary childlessness": -0.11572265625,
+        "birth control": -2.583984375,
+        "derivative (finance)": -9.0234375,
+        "life expectancy": -6.203125,
+        "mercury (planet)": -8.7578125,
+        "vasectomy": -4.21484375
+      }
+    },
+    {
+      "id": "1vohar-2",
+      "split": "procis_natural",
+      "family": "1vohar",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.5256940434743352,
+      "ranking": [
+        "faster-than-light",
+        "life expectancy",
+        "science fiction",
+        "satellite",
+        "virtual particle",
+        "radio wave",
+        "wormhole",
+        "role-playing game",
+        "internet relay chat"
+      ],
+      "scores": {
+        "wormhole": -2.2734375,
+        "internet relay chat": -2.552734375,
+        "faster-than-light": -1.2392578125,
+        "life expectancy": -1.279296875,
+        "radio wave": -1.9990234375,
+        "role-playing game": -2.330078125,
+        "satellite": -1.7275390625,
+        "science fiction": -1.6435546875,
+        "virtual particle": -1.998046875
+      }
+    },
+    {
+      "id": "1haf5l-4",
+      "split": "procis_natural",
+      "family": "1haf5l",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.6934264036172708,
+      "ranking": [
+        "hypertext transfer protocol",
+        "education in the united states",
+        "secondary school",
+        "twelfth grade",
+        "the amazing spider-man",
+        "amphibian",
+        "internet relationship"
+      ],
+      "scores": {
+        "twelfth grade": -4.25,
+        "internet relationship": -9.453125,
+        "secondary school": -4.11328125,
+        "amphibian": -9.3125,
+        "education in the united states": -4.0,
+        "hypertext transfer protocol": -3.857421875,
+        "the amazing spider-man": -6.97265625
+      }
+    },
+    {
+      "id": "1qlroc-2",
+      "split": "procis_natural",
+      "family": "1qlroc",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": false,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.3562071871080222,
+      "ranking": [
+        "irréversible",
+        "mercury (planet)",
+        "the doors",
+        "mystery science theater 3000",
+        "film studies",
+        "pink flamingos"
+      ],
+      "scores": {
+        "film studies": -3.443359375,
+        "irréversible": -2.6796875,
+        "mercury (planet)": -2.740234375,
+        "mystery science theater 3000": -2.923828125,
+        "pink flamingos": -3.5625,
+        "the doors": -2.77734375
+      }
+    },
+    {
+      "id": "biqxt-3",
+      "split": "procis_natural",
+      "family": "biqxt",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "28 days later",
+        "insect bites and stings",
+        "infection",
+        "left 4 dead",
+        "cat",
+        "spider bite",
+        "american shot",
+        "reptile",
+        "graviton"
+      ],
+      "scores": {
+        "insect bites and stings": -1.0966796875,
+        "infection": -1.337890625,
+        "28 days later": -0.83740234375,
+        "american shot": -3.267578125,
+        "cat": -2.294921875,
+        "graviton": -3.673828125,
+        "left 4 dead": -1.837890625,
+        "reptile": -3.58984375,
+        "spider bite": -3.23046875
+      }
+    },
+    {
+      "id": "10pmlo-2",
+      "split": "procis_natural",
+      "family": "10pmlo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.38685280723454163,
+      "ranking": [
+        "new york jets",
+        "san francisco 49ers",
+        "american football positions",
+        "colin kaepernick",
+        "wildcat formation",
+        "mystery science theater 3000",
+        "the doors",
+        "vernon davis"
+      ],
+      "scores": {
+        "american football positions": -5.42578125,
+        "vernon davis": -9.25,
+        "colin kaepernick": -5.8046875,
+        "mystery science theater 3000": -7.02734375,
+        "new york jets": -5.203125,
+        "san francisco 49ers": -5.3125,
+        "the doors": -8.8359375,
+        "wildcat formation": -5.8046875
+      }
+    },
+    {
+      "id": "1c40nv-2",
+      "split": "procis_natural",
+      "family": "1c40nv",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.5912352048230277,
+      "ranking": [
+        "psych",
+        "psych (season 8)",
+        "comedy (drama)",
+        "renewable energy",
+        "acute disseminated encephalomyelitis",
+        "abscess",
+        "list of psych episodes"
+      ],
+      "scores": {
+        "psych (season 8)": -6.00390625,
+        "list of psych episodes": -10.1953125,
+        "abscess": -10.1875,
+        "acute disseminated encephalomyelitis": -10.0859375,
+        "comedy (drama)": -6.90625,
+        "psych": -5.83203125,
+        "renewable energy": -8.453125
+      }
+    },
+    {
+      "id": "ec91d-3",
+      "split": "procis_natural",
+      "family": "ec91d",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.5109559939712153,
+      "ranking": [
+        "microwave oven",
+        "toast",
+        "refrigeration",
+        "the doors",
+        "screw thread",
+        "free software",
+        "butter (disambiguation)",
+        "abscess",
+        "margarine"
+      ],
+      "scores": {
+        "toast": -7.2109375,
+        "butter (disambiguation)": -8.0703125,
+        "screw thread": -7.5859375,
+        "margarine": -8.7109375,
+        "abscess": -8.5,
+        "free software": -7.87890625,
+        "microwave oven": -6.28515625,
+        "refrigeration": -7.22265625,
+        "the doors": -7.4765625
+      }
+    },
+    {
+      "id": "k1dfz-2",
+      "split": "procis_natural",
+      "family": "k1dfz",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.5437713091520254,
+      "ranking": [
+        "pescetarianism",
+        "animal rights",
+        "bycatch",
+        "overfishing",
+        "fish farming",
+        "life expectancy",
+        "livestock",
+        "american shot",
+        "astatine"
+      ],
+      "scores": {
+        "pescetarianism": -1.3564453125,
+        "american shot": -5.66015625,
+        "animal rights": -2.9375,
+        "astatine": -6.01171875,
+        "bycatch": -2.9453125,
+        "fish farming": -4.25390625,
+        "life expectancy": -4.265625,
+        "livestock": -4.87109375,
+        "overfishing": -3.73828125
+      }
+    },
+    {
+      "id": "ptzy5-2",
+      "split": "procis_natural",
+      "family": "ptzy5",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.45560514958746035,
+      "ranking": [
+        "computer cooling",
+        "aristophanes",
+        "computer repair technician",
+        "motherboard",
+        "socket a",
+        "cpu socket",
+        "computer hardware",
+        "albert camus",
+        "the doors"
+      ],
+      "scores": {
+        "computer repair technician": -1.1552734375,
+        "motherboard": -1.412109375,
+        "computer hardware": -1.90625,
+        "socket a": -1.5234375,
+        "albert camus": -2.986328125,
+        "aristophanes": -0.962890625,
+        "computer cooling": -0.235107421875,
+        "cpu socket": -1.5419921875,
+        "the doors": -5.08984375
+      }
+    },
+    {
+      "id": "1shgn8-2",
+      "split": "procis_natural",
+      "family": "1shgn8",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "silk",
+        "textile",
+        "thermal insulation",
+        "synthetic fiber",
+        "fashion design",
+        "combustion",
+        "firearm",
+        "mongolian armour",
+        "american shot"
+      ],
+      "scores": {
+        "fashion design": 0.177978515625,
+        "synthetic fiber": 1.1611328125,
+        "thermal insulation": 1.205078125,
+        "silk": 3.09375,
+        "american shot": -1.06640625,
+        "combustion": 0.0155181884765625,
+        "firearm": -0.271484375,
+        "mongolian armour": -0.525390625,
+        "textile": 1.3857421875
+      }
+    },
+    {
+      "id": "1qm5ar-2",
+      "split": "procis_natural",
+      "family": "1qm5ar",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.5,
+      "ranking": [
+        "media scrum",
+        "aristophanes",
+        "narcissistic personality disorder",
+        "the doors",
+        "cassandra",
+        "politics of toronto",
+        "canadian defamation law"
+      ],
+      "scores": {
+        "canadian defamation law": -8.921875,
+        "media scrum": -5.5390625,
+        "politics of toronto": -8.265625,
+        "cassandra": -8.171875,
+        "aristophanes": -5.6953125,
+        "narcissistic personality disorder": -6.12890625,
+        "the doors": -6.49609375
+      }
+    },
+    {
+      "id": "1ee401-2",
+      "split": "procis_natural",
+      "family": "1ee401",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": false,
+      "ndcg_at_10": 0.48247555939075504,
+      "ranking": [
+        "united states senate",
+        "history of the united states senate",
+        "the west wing",
+        "cloture",
+        "agatha christie",
+        "rand paul",
+        "american shot",
+        "argot"
+      ],
+      "scores": {
+        "argot": -4.48046875,
+        "cloture": -2.439453125,
+        "rand paul": -2.67578125,
+        "agatha christie": -2.671875,
+        "american shot": -2.78515625,
+        "history of the united states senate": -2.2109375,
+        "the west wing": -2.255859375,
+        "united states senate": -1.3037109375
+      }
+    },
+    {
+      "id": "1k76ex-2",
+      "split": "procis_natural",
+      "family": "1k76ex",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "memory effect",
+        "battery charger",
+        "battery storage power station",
+        "alpha decay",
+        "battery terminal",
+        "research in lithium-ion batteries",
+        "battery recycling",
+        "autism",
+        "free software"
+      ],
+      "scores": {
+        "battery terminal": -1.5625,
+        "memory effect": 0.7666015625,
+        "battery recycling": -2.373046875,
+        "research in lithium-ion batteries": -1.673828125,
+        "free software": -6.5625,
+        "alpha decay": -1.28515625,
+        "autism": -2.560546875,
+        "battery charger": -0.1654052734375,
+        "battery storage power station": -0.69482421875
+      }
+    },
+    {
+      "id": "n7gs1-3",
+      "split": "procis_natural",
+      "family": "n7gs1",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "unjudged",
+      "coverage_at_1": null,
+      "accepted": true,
+      "ndcg_at_10": 0.6240505200038379,
+      "ranking": [
+        "alexander graham bell",
+        "car crash",
+        "stabbing",
+        "the doors",
+        "obesity in the united states",
+        "acoustics",
+        "epidemiology of motor vehicle collisions"
+      ],
+      "scores": {
+        "epidemiology of motor vehicle collisions": -4.80859375,
+        "obesity in the united states": -2.74609375,
+        "stabbing": -1.2822265625,
+        "acoustics": -3.70703125,
+        "alexander graham bell": 0.248779296875,
+        "car crash": -0.255126953125,
+        "the doors": -2.4609375
+      }
+    }
+  ],
+  "peak_mib": 649.216796875
+}

@@ -52,12 +52,14 @@ def score(args):
         available = args.context - len(prefix) - len(suffix)
     entries = []
     truncated = 0
+    queries_truncated = 0
     anchor_count = visible_anchors = 0
     start = time.perf_counter()
     for row in rows:
         depth = min(row.get("depth", 50), args.depth) if args.scope == "open" else len(row["ids"])
         is_procis = args.scope == "procis"
-        query = procis_query(tokenizer, row["query"]) if is_procis else row["query"]
+        query = procis_query(tokenizer, row["query"], args.procis_query_limit) if is_procis else row["query"]
+        queries_truncated += query != row["query"]
         instruction = PROCIS_INSTRUCTION if is_procis else RANK_INSTRUCTION
         header = f"<Instruct>: {instruction}\n<Query>: {query}\n<Document>: "
         for index, (doc, text) in enumerate(zip(row["ids"][:depth], row["texts"][:depth], strict=True)):
@@ -99,7 +101,7 @@ def score(args):
     with (ROOT / plan_path).open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     result = {"config": vars(args), "revision": revision, "plan_sha256": digest,
-              "candidates_scored": len(entries), "truncated": truncated, "summary": metrics,
+              "candidates_scored": len(entries), "truncated": truncated, "queries_truncated": queries_truncated, "summary": metrics,
               "evidence_visible": visible_anchors, "evidence_total": anchor_count,
               "seconds": time.perf_counter() - start, "predictions": predictions,
               "peak_mib": torch.cuda.max_memory_allocated() / 2**20}
@@ -121,11 +123,14 @@ def main():
     parser.add_argument("--offset", type=int, default=0)
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--depth", type=int, choices=(20, 50), default=50)
+    parser.add_argument("--procis-query-limit", type=int, default=250, help="ProCIS query cap in tokens, or 0 for the full query")
     parser.add_argument("--plan", help="Read the selected scope from a separate candidate plan")
     parser.add_argument("--output-dir", default=OUT.as_posix())
     args = parser.parse_args()
     if torch.cuda.device_count() != 1 or not args.tag.replace("-", "").isalnum() or args.batch < 1:
         parser.error("Expose one GPU and use a valid tag and batch size")
+    if args.procis_query_limit < 0 or (args.scope != "procis" and args.procis_query_limit != 250):
+        parser.error("A custom query cap requires the ProCIS scope and a nonnegative token limit")
     if args.model == "bge-reranker" and (args.context > 512 or args.adapter or args.scope in {"context", "focused_context"}):
         parser.error("Use BGE at up to 512 tokens without a Qwen adapter or a Qwen evidence probe")
     if (ROOT / args.output_dir / f"{args.tag}-eval.json").exists():

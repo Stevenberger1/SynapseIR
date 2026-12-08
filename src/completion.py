@@ -308,9 +308,11 @@ def exposure_counts(updates):
             "families": dict(Counter(g.family for g in groups))}
 
 
-def procis_query(tokenizer, query):
+def procis_query(tokenizer, query, limit=250):
+    if not limit:
+        return query
     ids = tokenizer.encode(query, add_special_tokens=False)
-    return query if len(ids) <= 250 else tokenizer.decode(ids[-250:], clean_up_tokenization_spaces=False)
+    return query if len(ids) <= limit else tokenizer.decode(ids[-limit:], clean_up_tokenization_spaces=False)
 
 
 def train(args):

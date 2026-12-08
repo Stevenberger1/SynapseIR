@@ -1,0 +1,1653 @@
+{
+  "worker_open": {
+    "systems": {
+      "pretrained-4b": {
+        "20": {
+          "cases": 104,
+          "answerable": 101,
+          "candidate_has_positive": 91,
+          "known_full_at_1": 57,
+          "known_hit_at_5": 90,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 57,
+          "no_answer": 3,
+          "false_accept_no_answer": 3,
+          "accepted_known_positive": 56,
+          "accepted_unjudged": 45,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 37,
+            "positive": 57,
+            "version_alias": 10
+          },
+          "ndcg_at_10_retrievable": 0.8464784241803451,
+          "source_supported_first": 83,
+          "unresolved_first": 5,
+          "independently_reviewed_first": 0
+        },
+        "50": {
+          "cases": 32,
+          "answerable": 32,
+          "candidate_has_positive": 31,
+          "known_full_at_1": 13,
+          "known_hit_at_5": 30,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 13,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 13,
+          "accepted_unjudged": 17,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 19,
+            "positive": 13
+          },
+          "ndcg_at_10_retrievable": 0.732791577136207,
+          "source_supported_first": 24,
+          "unresolved_first": 2,
+          "independently_reviewed_first": 0
+        }
+      },
+      "ordinary-seed42": {
+        "20": {
+          "cases": 104,
+          "answerable": 101,
+          "candidate_has_positive": 91,
+          "known_full_at_1": 59,
+          "known_hit_at_5": 90,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 59,
+          "no_answer": 3,
+          "false_accept_no_answer": 3,
+          "accepted_known_positive": 57,
+          "accepted_unjudged": 44,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 36,
+            "positive": 59,
+            "version_alias": 9
+          },
+          "ndcg_at_10_retrievable": 0.853828062102658,
+          "source_supported_first": 84,
+          "unresolved_first": 4,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 101,
+            "wins": 4,
+            "losses": 2,
+            "delta_cases": 2,
+            "family_bootstrap_95": [
+              0.0,
+              0.043478260869565216
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 1,
+            "possible_delta_cases": [
+              0,
+              1
+            ]
+          }
+        },
+        "50": {
+          "cases": 32,
+          "answerable": 32,
+          "candidate_has_positive": 31,
+          "known_full_at_1": 13,
+          "known_hit_at_5": 30,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 13,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 12,
+          "accepted_unjudged": 18,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 19,
+            "positive": 13
+          },
+          "ndcg_at_10_retrievable": 0.7347788775118475,
+          "source_supported_first": 25,
+          "unresolved_first": 1,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 32,
+            "wins": 1,
+            "losses": 1,
+            "delta_cases": 0,
+            "family_bootstrap_95": [
+              -0.08823529411764706,
+              0.09375
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 1,
+            "possible_delta_cases": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "ordinary-seed7": {
+        "20": {
+          "cases": 104,
+          "answerable": 101,
+          "candidate_has_positive": 91,
+          "known_full_at_1": 60,
+          "known_hit_at_5": 90,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 60,
+          "no_answer": 3,
+          "false_accept_no_answer": 3,
+          "accepted_known_positive": 58,
+          "accepted_unjudged": 42,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 37,
+            "positive": 60,
+            "version_alias": 7
+          },
+          "ndcg_at_10_retrievable": 0.8593225675971636,
+          "source_supported_first": 84,
+          "unresolved_first": 4,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 101,
+            "wins": 4,
+            "losses": 1,
+            "delta_cases": 3,
+            "family_bootstrap_95": [
+              -0.03076923076923077,
+              0.06369426751592357
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 1,
+            "possible_delta_cases": [
+              0,
+              1
+            ]
+          }
+        },
+        "50": {
+          "cases": 32,
+          "answerable": 32,
+          "candidate_has_positive": 31,
+          "known_full_at_1": 13,
+          "known_hit_at_5": 30,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 13,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 12,
+          "accepted_unjudged": 18,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 19,
+            "positive": 13
+          },
+          "ndcg_at_10_retrievable": 0.7347788775118475,
+          "source_supported_first": 25,
+          "unresolved_first": 1,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 32,
+            "wins": 1,
+            "losses": 1,
+            "delta_cases": 0,
+            "family_bootstrap_95": [
+              -0.08823529411764706,
+              0.09375
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 1,
+            "possible_delta_cases": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "ordinary-seed13": {
+        "20": {
+          "cases": 104,
+          "answerable": 101,
+          "candidate_has_positive": 91,
+          "known_full_at_1": 59,
+          "known_hit_at_5": 90,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 59,
+          "no_answer": 3,
+          "false_accept_no_answer": 3,
+          "accepted_known_positive": 57,
+          "accepted_unjudged": 44,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 37,
+            "positive": 59,
+            "version_alias": 8
+          },
+          "ndcg_at_10_retrievable": 0.8552668506034433,
+          "source_supported_first": 84,
+          "unresolved_first": 4,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 101,
+            "wins": 3,
+            "losses": 1,
+            "delta_cases": 2,
+            "family_bootstrap_95": [
+              -0.03076923076923077,
+              0.04950495049504951
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 1,
+            "possible_delta_cases": [
+              0,
+              1
+            ]
+          }
+        },
+        "50": {
+          "cases": 32,
+          "answerable": 32,
+          "candidate_has_positive": 31,
+          "known_full_at_1": 13,
+          "known_hit_at_5": 30,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 13,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 12,
+          "accepted_unjudged": 18,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 19,
+            "positive": 13
+          },
+          "ndcg_at_10_retrievable": 0.7347788775118475,
+          "source_supported_first": 25,
+          "unresolved_first": 1,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 32,
+            "wins": 1,
+            "losses": 1,
+            "delta_cases": 0,
+            "family_bootstrap_95": [
+              -0.08823529411764706,
+              0.09375
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 1,
+            "possible_delta_cases": [
+              0,
+              1
+            ]
+          }
+        }
+      },
+      "graded-partial-4b": {
+        "20": {
+          "cases": 104,
+          "answerable": 101,
+          "candidate_has_positive": 91,
+          "known_full_at_1": 55,
+          "known_hit_at_5": 90,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 55,
+          "no_answer": 3,
+          "false_accept_no_answer": 3,
+          "accepted_known_positive": 55,
+          "accepted_unjudged": 48,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 37,
+            "positive": 55,
+            "version_alias": 12
+          },
+          "ndcg_at_10_retrievable": 0.8395755600446332,
+          "source_supported_first": 83,
+          "unresolved_first": 4,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 101,
+            "wins": 3,
+            "losses": 5,
+            "delta_cases": -2,
+            "family_bootstrap_95": [
+              -0.046296296296296294,
+              0.031746031746031744
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 0,
+            "possible_delta_cases": [
+              -1,
+              0
+            ]
+          }
+        },
+        "50": {
+          "cases": 32,
+          "answerable": 32,
+          "candidate_has_positive": 31,
+          "known_full_at_1": 13,
+          "known_hit_at_5": 30,
+          "coverage_at_1_judged_mean": 1.0,
+          "coverage_at_1_judged_count": 13,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 13,
+          "accepted_unjudged": 18,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "unjudged": 19,
+            "positive": 13
+          },
+          "ndcg_at_10_retrievable": 0.7319543095784249,
+          "source_supported_first": 24,
+          "unresolved_first": 1,
+          "independently_reviewed_first": 0,
+          "paired_vs_pretrained": {
+            "cases": 32,
+            "wins": 1,
+            "losses": 1,
+            "delta_cases": 0,
+            "family_bootstrap_95": [
+              -0.09375,
+              0.09375
+            ]
+          },
+          "provisional_paired_effect": {
+            "supported_delta": 0,
+            "possible_delta_cases": [
+              -1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "replication": {
+      "count": 3,
+      "mean_known_full_at_1": 59.333333333333336,
+      "sample_sd_cases": 0.5773502691896257
+    },
+    "provisional_source_audit": {
+      "fully_satisfies": 38,
+      "verified_partial": 12,
+      "insufficient_evidence": 20,
+      "incompatible": 10,
+      "ambiguous_scope": 3
+    },
+    "followup_top_source_audit": {
+      "fully_satisfies": 3,
+      "verified_partial": 1
+    },
+    "independent_judgments": 0,
+    "blind_worklist": {
+      "cases": 65,
+      "pairs": 87,
+      "original_pairs": 83,
+      "added_pairs": 4
+    }
+  },
+  "trained_context": {
+    "partial-compact": {
+      "512": {
+        "cases": 28,
+        "answerable": 28,
+        "candidate_has_positive": 28,
+        "known_full_at_1": 21,
+        "known_hit_at_5": 28,
+        "coverage_at_1_judged_mean": 0.9545454545454546,
+        "coverage_at_1_judged_count": 22,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 20,
+        "accepted_unjudged": 7,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 21,
+          "unjudged": 7
+        },
+        "ndcg_at_10_retrievable": 0.8896632793400133,
+        "evidence_visible": 14,
+        "evidence_total": 67,
+        "truncated": 215
+      },
+      "1024": {
+        "cases": 28,
+        "answerable": 28,
+        "candidate_has_positive": 28,
+        "known_full_at_1": 20,
+        "known_hit_at_5": 28,
+        "coverage_at_1_judged_mean": 0.9523809523809523,
+        "coverage_at_1_judged_count": 21,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 20,
+        "accepted_unjudged": 8,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 20,
+          "unjudged": 8
+        },
+        "ndcg_at_10_retrievable": 0.8700150359962109,
+        "evidence_visible": 23,
+        "evidence_total": 67,
+        "truncated": 188
+      },
+      "paired_1024_vs_512": {
+        "cases": 28,
+        "wins": 2,
+        "losses": 3,
+        "delta_cases": -1,
+        "family_bootstrap_95": [
+          -0.19230769230769232,
+          0.16666666666666666
+        ]
+      }
+    },
+    "reversal-control-4b": {
+      "512": {
+        "cases": 28,
+        "answerable": 28,
+        "candidate_has_positive": 28,
+        "known_full_at_1": 22,
+        "known_hit_at_5": 28,
+        "coverage_at_1_judged_mean": 1.0,
+        "coverage_at_1_judged_count": 22,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 22,
+        "accepted_unjudged": 5,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 22,
+          "unjudged": 6
+        },
+        "ndcg_at_10_retrievable": 0.9137616187832386,
+        "evidence_visible": 14,
+        "evidence_total": 67,
+        "truncated": 215
+      },
+      "1024": {
+        "cases": 28,
+        "answerable": 28,
+        "candidate_has_positive": 28,
+        "known_full_at_1": 21,
+        "known_hit_at_5": 28,
+        "coverage_at_1_judged_mean": 1.0,
+        "coverage_at_1_judged_count": 21,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 21,
+        "accepted_unjudged": 7,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 21,
+          "unjudged": 7
+        },
+        "ndcg_at_10_retrievable": 0.8983803131377602,
+        "evidence_visible": 23,
+        "evidence_total": 67,
+        "truncated": 188
+      },
+      "paired_1024_vs_512": {
+        "cases": 28,
+        "wins": 2,
+        "losses": 3,
+        "delta_cases": -1,
+        "family_bootstrap_95": [
+          -0.1724137931034483,
+          0.12
+        ]
+      }
+    },
+    "final-partial-4b": {
+      "512": {
+        "cases": 28,
+        "answerable": 28,
+        "candidate_has_positive": 28,
+        "known_full_at_1": 23,
+        "known_hit_at_5": 28,
+        "coverage_at_1_judged_mean": 1.0,
+        "coverage_at_1_judged_count": 23,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 23,
+        "accepted_unjudged": 5,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 23,
+          "unjudged": 5
+        },
+        "ndcg_at_10_retrievable": 0.9222666363852774,
+        "evidence_visible": 14,
+        "evidence_total": 67,
+        "truncated": 215
+      },
+      "1024": {
+        "cases": 28,
+        "answerable": 28,
+        "candidate_has_positive": 28,
+        "known_full_at_1": 21,
+        "known_hit_at_5": 28,
+        "coverage_at_1_judged_mean": 1.0,
+        "coverage_at_1_judged_count": 21,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 21,
+        "accepted_unjudged": 7,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 21,
+          "unjudged": 7
+        },
+        "ndcg_at_10_retrievable": 0.8983803131377602,
+        "evidence_visible": 23,
+        "evidence_total": 67,
+        "truncated": 188
+      },
+      "paired_1024_vs_512": {
+        "cases": 28,
+        "wins": 2,
+        "losses": 4,
+        "delta_cases": -2,
+        "family_bootstrap_95": [
+          -0.2222222222222222,
+          0.10714285714285714
+        ]
+      }
+    }
+  },
+  "fixed_replication": {
+    "pretrained": {
+      "legacy": {
+        "cases": 50,
+        "answerable": 50,
+        "candidate_has_positive": 50,
+        "known_full_at_1": 47,
+        "known_hit_at_5": 50,
+        "coverage_at_1_judged_mean": 0.95,
+        "coverage_at_1_judged_count": 50,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 47,
+        "accepted_unjudged": 3,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 47,
+          "unjudged": 3
+        },
+        "ndcg_at_10_retrievable": 0.9778557852142874
+      },
+      "expanded": {
+        "cases": 77,
+        "answerable": 71,
+        "candidate_has_positive": 71,
+        "known_full_at_1": 53,
+        "known_hit_at_5": 71,
+        "coverage_at_1_judged_mean": 0.9814814814814815,
+        "coverage_at_1_judged_count": 54,
+        "no_answer": 6,
+        "false_accept_no_answer": 6,
+        "accepted_known_positive": 52,
+        "accepted_unjudged": 22,
+        "known_incompatible_accepts": 1,
+        "top_states": {
+          "unjudged": 23,
+          "positive": 53,
+          "incompatible": 1
+        },
+        "ndcg_at_10_retrievable": 0.893878216655354
+      }
+    },
+    "seed42": {
+      "legacy": {
+        "cases": 50,
+        "answerable": 50,
+        "candidate_has_positive": 50,
+        "known_full_at_1": 47,
+        "known_hit_at_5": 50,
+        "coverage_at_1_judged_mean": 0.95,
+        "coverage_at_1_judged_count": 50,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 47,
+        "accepted_unjudged": 3,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 47,
+          "unjudged": 3
+        },
+        "ndcg_at_10_retrievable": 0.9778557852142874
+      },
+      "expanded": {
+        "cases": 77,
+        "answerable": 71,
+        "candidate_has_positive": 71,
+        "known_full_at_1": 55,
+        "known_hit_at_5": 71,
+        "coverage_at_1_judged_mean": 0.9821428571428571,
+        "coverage_at_1_judged_count": 56,
+        "no_answer": 6,
+        "false_accept_no_answer": 6,
+        "accepted_known_positive": 53,
+        "accepted_unjudged": 20,
+        "known_incompatible_accepts": 1,
+        "top_states": {
+          "unjudged": 21,
+          "positive": 55,
+          "incompatible": 1
+        },
+        "ndcg_at_10_retrievable": 0.9004777075769373
+      },
+      "paired_vs_pretrained": {
+        "legacy": {
+          "cases": 50,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "expanded": {
+          "cases": 77,
+          "wins": 2,
+          "losses": 0,
+          "delta_cases": 2,
+          "family_bootstrap_95": [
+            0.0,
+            0.06329113924050633
+          ]
+        }
+      },
+      "checkpoint_sha256": "2d65f51ae98dafc8ec38d429b3b6d5166dee023d87afe4e40287d5a0dc593d63",
+      "training_groups": 100,
+      "training_updates": 50,
+      "nonzero_gradient_updates": 50,
+      "train_seconds": 198.7495945408009,
+      "training_peak_mib": 8184.3857421875
+    },
+    "seed7": {
+      "legacy": {
+        "cases": 50,
+        "answerable": 50,
+        "candidate_has_positive": 50,
+        "known_full_at_1": 47,
+        "known_hit_at_5": 50,
+        "coverage_at_1_judged_mean": 0.95,
+        "coverage_at_1_judged_count": 50,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 47,
+        "accepted_unjudged": 3,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 47,
+          "unjudged": 3
+        },
+        "ndcg_at_10_retrievable": 0.9778557852142874
+      },
+      "expanded": {
+        "cases": 77,
+        "answerable": 71,
+        "candidate_has_positive": 71,
+        "known_full_at_1": 54,
+        "known_hit_at_5": 71,
+        "coverage_at_1_judged_mean": 0.9818181818181818,
+        "coverage_at_1_judged_count": 55,
+        "no_answer": 6,
+        "false_accept_no_answer": 6,
+        "accepted_known_positive": 52,
+        "accepted_unjudged": 21,
+        "known_incompatible_accepts": 1,
+        "top_states": {
+          "unjudged": 22,
+          "positive": 54,
+          "incompatible": 1
+        },
+        "ndcg_at_10_retrievable": 0.8981000026342546
+      },
+      "paired_vs_pretrained": {
+        "legacy": {
+          "cases": 50,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "expanded": {
+          "cases": 77,
+          "wins": 1,
+          "losses": 0,
+          "delta_cases": 1,
+          "family_bootstrap_95": [
+            0.0,
+            0.04
+          ]
+        }
+      },
+      "checkpoint_sha256": "b6ca0c000f3e6180977b8bca7badca812ea6fc6db712c60597d9204d47f2fc83",
+      "training_groups": 100,
+      "training_updates": 50,
+      "nonzero_gradient_updates": 50,
+      "train_seconds": 93.04344281088561,
+      "training_peak_mib": 8385.43701171875
+    },
+    "seed13": {
+      "legacy": {
+        "cases": 50,
+        "answerable": 50,
+        "candidate_has_positive": 50,
+        "known_full_at_1": 47,
+        "known_hit_at_5": 50,
+        "coverage_at_1_judged_mean": 0.95,
+        "coverage_at_1_judged_count": 50,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 47,
+        "accepted_unjudged": 3,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 47,
+          "unjudged": 3
+        },
+        "ndcg_at_10_retrievable": 0.9778557852142874
+      },
+      "expanded": {
+        "cases": 77,
+        "answerable": 71,
+        "candidate_has_positive": 71,
+        "known_full_at_1": 54,
+        "known_hit_at_5": 71,
+        "coverage_at_1_judged_mean": 0.9818181818181818,
+        "coverage_at_1_judged_count": 55,
+        "no_answer": 6,
+        "false_accept_no_answer": 6,
+        "accepted_known_positive": 52,
+        "accepted_unjudged": 21,
+        "known_incompatible_accepts": 1,
+        "top_states": {
+          "unjudged": 22,
+          "positive": 54,
+          "incompatible": 1
+        },
+        "ndcg_at_10_retrievable": 0.8981000026342546
+      },
+      "paired_vs_pretrained": {
+        "legacy": {
+          "cases": 50,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "expanded": {
+          "cases": 77,
+          "wins": 1,
+          "losses": 0,
+          "delta_cases": 1,
+          "family_bootstrap_95": [
+            0.0,
+            0.04
+          ]
+        }
+      },
+      "checkpoint_sha256": "db1e954937d9a1888cd94af0067f2d8a117f2b7cf0cad0eb23a5f18972a48673",
+      "training_groups": 100,
+      "training_updates": 50,
+      "nonzero_gradient_updates": 50,
+      "train_seconds": 93.09940177295357,
+      "training_peak_mib": 8386.43408203125
+    }
+  },
+  "external": {
+    "freshstack": {
+      "bm25": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 8,
+        "known_hit_at_5": 36,
+        "coverage_at_1_judged_mean": 0.37916666666666665,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 8,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "verified_partial": 13,
+          "judged_nonrelevant": 15,
+          "positive": 8
+        },
+        "ndcg_at_10_retrievable": 0.6491680555409526
+      },
+      "base-compact": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 10,
+        "known_hit_at_5": 34,
+        "coverage_at_1_judged_mean": 0.44537037037037036,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 4,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "judged_nonrelevant": 12,
+          "positive": 10,
+          "verified_partial": 14
+        },
+        "ndcg_at_10_retrievable": 0.6425264082181804
+      },
+      "trained-compact": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 13,
+        "known_hit_at_5": 34,
+        "coverage_at_1_judged_mean": 0.48703703703703705,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 5,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "judged_nonrelevant": 12,
+          "positive": 13,
+          "verified_partial": 11
+        },
+        "ndcg_at_10_retrievable": 0.6803237008264991,
+        "paired_vs_base": {
+          "cases": 36,
+          "wins": 3,
+          "losses": 0,
+          "delta_cases": 3,
+          "family_bootstrap_95": [
+            0.0,
+            0.16666666666666666
+          ]
+        }
+      },
+      "base-4b": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 15,
+        "known_hit_at_5": 35,
+        "coverage_at_1_judged_mean": 0.5796296296296296,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 4,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "judged_nonrelevant": 8,
+          "positive": 15,
+          "verified_partial": 13
+        },
+        "ndcg_at_10_retrievable": 0.7155581897446939
+      },
+      "ordinary-4b": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 15,
+        "known_hit_at_5": 35,
+        "coverage_at_1_judged_mean": 0.5796296296296296,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 4,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "judged_nonrelevant": 8,
+          "positive": 15,
+          "verified_partial": 13
+        },
+        "ndcg_at_10_retrievable": 0.7171294123278273,
+        "paired_vs_base": {
+          "cases": 36,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "partial-4b": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 15,
+        "known_hit_at_5": 35,
+        "coverage_at_1_judged_mean": 0.5796296296296296,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 5,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "judged_nonrelevant": 8,
+          "positive": 15,
+          "verified_partial": 13
+        },
+        "ndcg_at_10_retrievable": 0.7193274950306081,
+        "paired_vs_base": {
+          "cases": 36,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hard-4b": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 15,
+        "known_hit_at_5": 35,
+        "coverage_at_1_judged_mean": 0.5796296296296296,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 6,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "judged_nonrelevant": 8,
+          "positive": 15,
+          "verified_partial": 13
+        },
+        "ndcg_at_10_retrievable": 0.7197170794536547,
+        "paired_vs_base": {
+          "cases": 36,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "bge": {
+        "cases": 36,
+        "answerable": 36,
+        "candidate_has_positive": 36,
+        "known_full_at_1": 8,
+        "known_hit_at_5": 34,
+        "coverage_at_1_judged_mean": 0.4662037037037037,
+        "coverage_at_1_judged_count": 36,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 6,
+        "accepted_unjudged": 0,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "verified_partial": 18,
+          "judged_nonrelevant": 10,
+          "positive": 8
+        },
+        "ndcg_at_10_retrievable": 0.5981916985129135
+      }
+    },
+    "procis": {
+      "bm25": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 2,
+        "known_hit_at_5": 12,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 14,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "unjudged": 14,
+          "positive": 2
+        },
+        "ndcg_at_10_retrievable": 0.5393236539825895,
+        "graded_target_ndcg_at_10": 0.5585045356100655
+      },
+      "base-compact": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 5,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 3,
+        "accepted_unjudged": 5,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 5,
+          "unjudged": 11
+        },
+        "ndcg_at_10_retrievable": 0.6525254121222006,
+        "graded_target_ndcg_at_10": 0.6704848634285588
+      },
+      "trained-compact": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 5,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 3,
+        "accepted_unjudged": 6,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 5,
+          "unjudged": 11
+        },
+        "ndcg_at_10_retrievable": 0.6580325194895593,
+        "graded_target_ndcg_at_10": 0.6741745977382946,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "base-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 3,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 11,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 3,
+          "unjudged": 13
+        },
+        "ndcg_at_10_retrievable": 0.6386314207563955,
+        "graded_target_ndcg_at_10": 0.6590922781950375
+      },
+      "ordinary-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 3,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 11,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 3,
+          "unjudged": 13
+        },
+        "ndcg_at_10_retrievable": 0.6386314207563955,
+        "graded_target_ndcg_at_10": 0.6590922781950375,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "partial-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 3,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 11,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 3,
+          "unjudged": 13
+        },
+        "ndcg_at_10_retrievable": 0.6310357358672544,
+        "graded_target_ndcg_at_10": 0.6517090329454942,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hard-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 4,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 3,
+        "accepted_unjudged": 10,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 4,
+          "unjudged": 12
+        },
+        "ndcg_at_10_retrievable": 0.6550014598672351,
+        "graded_target_ndcg_at_10": 0.6756180252829105,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 1,
+          "losses": 0,
+          "delta_cases": 1,
+          "family_bootstrap_95": [
+            0.0,
+            0.1875
+          ]
+        }
+      },
+      "bge": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 3,
+        "known_hit_at_5": 15,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 1,
+        "accepted_unjudged": 2,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 3,
+          "unjudged": 13
+        },
+        "ndcg_at_10_retrievable": 0.620758355344088,
+        "graded_target_ndcg_at_10": 0.6317059364885945
+      }
+    },
+    "procis-opener": {
+      "bm25": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 1,
+        "known_hit_at_5": 13,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 1,
+        "accepted_unjudged": 15,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "unjudged": 15,
+          "positive": 1
+        },
+        "ndcg_at_10_retrievable": 0.5001465380059288,
+        "graded_target_ndcg_at_10": 0.5142459217147228
+      },
+      "base-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 2,
+        "known_hit_at_5": 14,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 12,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 2,
+          "unjudged": 14
+        },
+        "ndcg_at_10_retrievable": 0.5499228418935114,
+        "graded_target_ndcg_at_10": 0.5733449380573009
+      },
+      "ordinary-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 2,
+        "known_hit_at_5": 14,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 12,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 2,
+          "unjudged": 14
+        },
+        "ndcg_at_10_retrievable": 0.5499228418935114,
+        "graded_target_ndcg_at_10": 0.5733449380573009,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "partial-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 2,
+        "known_hit_at_5": 14,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 12,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 2,
+          "unjudged": 14
+        },
+        "ndcg_at_10_retrievable": 0.5631234021699657,
+        "graded_target_ndcg_at_10": 0.5817615008312943,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "hard-4b": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 2,
+        "known_hit_at_5": 14,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 12,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 2,
+          "unjudged": 14
+        },
+        "ndcg_at_10_retrievable": 0.5631234021699657,
+        "graded_target_ndcg_at_10": 0.5817615008312943,
+        "paired_vs_base": {
+          "cases": 16,
+          "wins": 0,
+          "losses": 0,
+          "delta_cases": 0,
+          "family_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "speaker_context": {
+      "bm25": {
+        "cases": 16,
+        "wins": 1,
+        "losses": 0,
+        "delta_cases": 1,
+        "family_bootstrap_95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "base-4b": {
+        "cases": 16,
+        "wins": 1,
+        "losses": 0,
+        "delta_cases": 1,
+        "family_bootstrap_95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "ordinary-4b": {
+        "cases": 16,
+        "wins": 1,
+        "losses": 0,
+        "delta_cases": 1,
+        "family_bootstrap_95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "partial-4b": {
+        "cases": 16,
+        "wins": 1,
+        "losses": 0,
+        "delta_cases": 1,
+        "family_bootstrap_95": [
+          0.0,
+          0.1875
+        ]
+      },
+      "hard-4b": {
+        "cases": 16,
+        "wins": 2,
+        "losses": 0,
+        "delta_cases": 2,
+        "family_bootstrap_95": [
+          0.0,
+          0.3125
+        ]
+      }
+    },
+    "uncapped_speaker_context": {
+      "base-4b": {
+        "full": {
+          "cases": 16,
+          "answerable": 16,
+          "candidate_has_positive": 16,
+          "known_full_at_1": 5,
+          "known_hit_at_5": 15,
+          "coverage_at_1_judged_mean": null,
+          "coverage_at_1_judged_count": 0,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 3,
+          "accepted_unjudged": 10,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "positive": 5,
+            "unjudged": 11
+          },
+          "ndcg_at_10_retrievable": 0.6641893673832694,
+          "graded_target_ndcg_at_10": 0.6821842290602782
+        },
+        "opener": {
+          "cases": 16,
+          "answerable": 16,
+          "candidate_has_positive": 16,
+          "known_full_at_1": 2,
+          "known_hit_at_5": 14,
+          "coverage_at_1_judged_mean": null,
+          "coverage_at_1_judged_count": 0,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 2,
+          "accepted_unjudged": 13,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "positive": 2,
+            "unjudged": 14
+          },
+          "ndcg_at_10_retrievable": 0.5565238757931474,
+          "graded_target_ndcg_at_10": 0.5791544609418839
+        },
+        "paired_full_vs_opener": {
+          "cases": 16,
+          "wins": 3,
+          "losses": 0,
+          "delta_cases": 3,
+          "family_bootstrap_95": [
+            0.0,
+            0.375
+          ]
+        }
+      },
+      "ordinary-4b": {
+        "full": {
+          "cases": 16,
+          "answerable": 16,
+          "candidate_has_positive": 16,
+          "known_full_at_1": 5,
+          "known_hit_at_5": 15,
+          "coverage_at_1_judged_mean": null,
+          "coverage_at_1_judged_count": 0,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 3,
+          "accepted_unjudged": 10,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "positive": 5,
+            "unjudged": 11
+          },
+          "ndcg_at_10_retrievable": 0.6658687679959753,
+          "graded_target_ndcg_at_10": 0.6845113491823493
+        },
+        "opener": {
+          "cases": 16,
+          "answerable": 16,
+          "candidate_has_positive": 16,
+          "known_full_at_1": 2,
+          "known_hit_at_5": 14,
+          "coverage_at_1_judged_mean": null,
+          "coverage_at_1_judged_count": 0,
+          "no_answer": 0,
+          "false_accept_no_answer": 0,
+          "accepted_known_positive": 2,
+          "accepted_unjudged": 13,
+          "known_incompatible_accepts": 0,
+          "top_states": {
+            "positive": 2,
+            "unjudged": 14
+          },
+          "ndcg_at_10_retrievable": 0.5591804679062812,
+          "graded_target_ndcg_at_10": 0.5807613159146812
+        },
+        "paired_full_vs_opener": {
+          "cases": 16,
+          "wins": 3,
+          "losses": 0,
+          "delta_cases": 3,
+          "family_bootstrap_95": [
+            0.0,
+            0.375
+          ]
+        }
+      }
+    },
+    "procis_specialized": {
+      "original": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 4,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 4,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 4,
+          "unjudged": 12
+        },
+        "ndcg_at_10_retrievable": 0.6321118362281237,
+        "graded_target_ndcg_at_10": 0.6539902434479206,
+        "checkpoint_sha256": "e48258d8c5ac4dfa3bd881a40063320501782cda6ef589528b40f22a44b234a8",
+        "training_groups": 180,
+        "distinct_training_titles": 233,
+        "paired": {
+          "pretrained-compact": {
+            "cases": 16,
+            "wins": 0,
+            "losses": 1,
+            "delta_cases": -1,
+            "family_bootstrap_95": [
+              -0.1875,
+              0.0
+            ]
+          }
+        }
+      },
+      "ordinary": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 4,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 4,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 4,
+          "unjudged": 12
+        },
+        "ndcg_at_10_retrievable": 0.6332862284750694,
+        "graded_target_ndcg_at_10": 0.6551646356948664,
+        "checkpoint_sha256": "717a42e39ef99e0b6358c985865ef6ef3d42c12acffc7ecb679971c4739edb90",
+        "training_groups": 180,
+        "distinct_training_titles": 233,
+        "paired": {
+          "pretrained-compact": {
+            "cases": 16,
+            "wins": 0,
+            "losses": 1,
+            "delta_cases": -1,
+            "family_bootstrap_95": [
+              -0.1875,
+              0.0
+            ]
+          },
+          "original": {
+            "cases": 16,
+            "wins": 0,
+            "losses": 0,
+            "delta_cases": 0,
+            "family_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "collective": {
+        "cases": 16,
+        "answerable": 16,
+        "candidate_has_positive": 16,
+        "known_full_at_1": 3,
+        "known_hit_at_5": 16,
+        "coverage_at_1_judged_mean": null,
+        "coverage_at_1_judged_count": 0,
+        "no_answer": 0,
+        "false_accept_no_answer": 0,
+        "accepted_known_positive": 2,
+        "accepted_unjudged": 4,
+        "known_incompatible_accepts": 0,
+        "top_states": {
+          "positive": 3,
+          "unjudged": 13
+        },
+        "ndcg_at_10_retrievable": 0.6090449458263398,
+        "graded_target_ndcg_at_10": 0.6309233530461367,
+        "checkpoint_sha256": "61331e0d34feec58b23932787c1e4c83b7e38d99f4431891d6df77ae064e5601",
+        "training_groups": 180,
+        "distinct_training_titles": 233,
+        "paired": {
+          "pretrained-compact": {
+            "cases": 16,
+            "wins": 0,
+            "losses": 2,
+            "delta_cases": -2,
+            "family_bootstrap_95": [
+              -0.3125,
+              0.0
+            ]
+          },
+          "original": {
+            "cases": 16,
+            "wins": 0,
+            "losses": 1,
+            "delta_cases": -1,
+            "family_bootstrap_95": [
+              -0.1875,
+              0.0
+            ]
+          },
+          "ordinary": {
+            "cases": 16,
+            "wins": 0,
+            "losses": 1,
+            "delta_cases": -1,
+            "family_bootstrap_95": [
+              -0.1875,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

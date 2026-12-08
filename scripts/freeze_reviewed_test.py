@@ -21,7 +21,12 @@ def source_key(url):
 
 def require_case(case, seen_doc_keys, seen_text, seen_queries):
     reviewers = case["reviewers"]
-    if len(set(reviewers)) < 2 or case["author"] in reviewers or not case["adjudicator"].strip():
+    author = case["author"].strip().casefold()
+    if (not isinstance(reviewers, list)
+            or not all(isinstance(reviewer, str) and reviewer.strip() for reviewer in reviewers)
+            or len({reviewer.strip().casefold() for reviewer in reviewers}) < 2
+            or not author or author in {reviewer.strip().casefold() for reviewer in reviewers}
+            or not case["adjudicator"].strip()):
         raise ValueError("Use an independent author, two distinct reviewers and a named adjudicator")
     query = normalized(case["conversation"]).casefold()
     if not query or query in seen_queries:
@@ -34,7 +39,8 @@ def require_case(case, seen_doc_keys, seen_text, seen_queries):
     for row in judgements:
         key = source_key(row["source_url"])
         family = source_key(row["source_family_url"])
-        if not row["source_family_url"].startswith("https://") or not row["source_url"].startswith("https://"):
+        if (not row["source_family_url"].startswith("https://") or not row["source_url"].startswith("https://")
+                or not key[0] or not family[0]):
             raise ValueError("Use HTTPS provenance for document and source family")
         text = row["text"]
         if key in seen_doc_keys or family in seen_doc_keys or normalized(text).casefold() in seen_text:
@@ -49,7 +55,7 @@ def require_case(case, seen_doc_keys, seen_text, seen_queries):
             label, evidence = value["label"], value.get("evidence")
             if label not in {"supported", "contradicted", "unknown"}:
                 raise ValueError(f"Invalid judgment: {label}")
-            if label != "unknown" and (not evidence or normalized(evidence) not in normalized(text)):
+            if label != "unknown" and (not evidence or not normalized(evidence) or normalized(evidence) not in normalized(text)):
                 raise ValueError("Supported/contradicted labels require a verbatim source anchor")
             skipped |= label != "supported"
             if label == "supported" and value.get("scopes"):
@@ -57,6 +63,8 @@ def require_case(case, seen_doc_keys, seen_text, seen_queries):
         if row["joint"] and (skipped or (scopes and not set.intersection(*scopes))):
             raise ValueError("Joint satisfaction conflicts with the per-requirement labels or scopes")
         seen_candidates.add(key)
+    if not any(row["joint"] for row in judgements) and not case.get("no_answer_reason", "").strip():
+        raise ValueError("No-answer cases require an adjudicated explanation for the candidate universe")
     seen_queries.add(query)
 
 
@@ -68,7 +76,7 @@ def main():
     raw = args.adjudicated_json.read_bytes()
     payload = json.loads(raw)
     cases = payload["cases"]
-    if not cases or not payload["annotated_source_families_reviewed"]:
+    if not cases or payload["annotated_source_families_reviewed"] is not True:
         parser.error("Provide a nonempty independently adjudicated set and confirm source-family review")
     available = (("diverse", "data/raw/optimization_dataset.json"), ("expanded", "data/raw/scaling_dataset.json"))
     cohort = next((tag for tag, path in available if (ROOT / path).is_file()), "first")

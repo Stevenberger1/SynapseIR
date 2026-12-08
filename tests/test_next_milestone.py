@@ -61,6 +61,9 @@ class NextMilestoneTests(unittest.TestCase):
         case["judgments"] = [row, {**row, "source_url": "https://example.com/doc2"}]
         with self.assertRaisesRegex(ValueError, "verbatim"):
             require_case(case, set(), set(), set())
+        row["requirements"]["a"]["evidence"] = "evidence"
+        with self.assertRaisesRegex(ValueError, "No-answer cases"):
+            require_case(case, set(), set(), set())
 
 
 if __name__ == "__main__":

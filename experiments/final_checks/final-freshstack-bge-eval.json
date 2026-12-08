@@ -1,0 +1,1120 @@
+{
+  "config": {
+    "scope": "fixed",
+    "model": "bge-reranker",
+    "tag": "final-freshstack-bge",
+    "adapter": null,
+    "context": 512,
+    "batch": 12,
+    "offset": 0,
+    "limit": 0,
+    "depth": 50,
+    "procis_query_limit": 250,
+    "plan": "data/raw/final_freshstack.json",
+    "output_dir": "experiments/final_checks"
+  },
+  "revision": [
+    "BAAI/bge-reranker-base",
+    "2cfc18c9415c912f9d8155881c133215df768a70"
+  ],
+  "plan_sha256": "6fbf8cd903a73c5f4caf55249fd2327dc6bd9bcb7225cc51a8dcb1a37185dafc",
+  "candidates_scored": 208,
+  "truncated": 181,
+  "queries_truncated": 0,
+  "summary": {
+    "godot": {
+      "cases": 12,
+      "answerable": 12,
+      "candidate_has_positive": 12,
+      "known_full_at_1": 1,
+      "known_hit_at_5": 12,
+      "coverage_at_1_judged_mean": 0.3194444444444444,
+      "coverage_at_1_judged_count": 12,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 1,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "verified_partial": 7,
+        "judged_nonrelevant": 4,
+        "positive": 1
+      },
+      "ndcg_at_10_retrievable": 0.5453714473313775
+    },
+    "laravel": {
+      "cases": 12,
+      "answerable": 12,
+      "candidate_has_positive": 12,
+      "known_full_at_1": 3,
+      "known_hit_at_5": 11,
+      "coverage_at_1_judged_mean": 0.5416666666666666,
+      "coverage_at_1_judged_count": 12,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 1,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "verified_partial": 6,
+        "positive": 3,
+        "judged_nonrelevant": 3
+      },
+      "ndcg_at_10_retrievable": 0.5943599354256546
+    },
+    "yolo": {
+      "cases": 12,
+      "answerable": 12,
+      "candidate_has_positive": 12,
+      "known_full_at_1": 4,
+      "known_hit_at_5": 11,
+      "coverage_at_1_judged_mean": 0.5375,
+      "coverage_at_1_judged_count": 12,
+      "no_answer": 0,
+      "false_accept_no_answer": 0,
+      "accepted_known_positive": 4,
+      "accepted_unjudged": 0,
+      "known_incompatible_accepts": 0,
+      "top_states": {
+        "verified_partial": 5,
+        "judged_nonrelevant": 3,
+        "positive": 4
+      },
+      "ndcg_at_10_retrievable": 0.6548437127817085
+    }
+  },
+  "evidence_visible": 0,
+  "evidence_total": 0,
+  "seconds": 2.12372568808496,
+  "predictions": [
+    {
+      "id": "godot:77887331",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.16666666666666666,
+      "accepted": true,
+      "ndcg_at_10": 0.5,
+      "ranking": [
+        "godot/doc/classes/Node.xml_0_4578",
+        "learn-gdscript/course/lesson-2-your-first-error/first-error/ErrorScene.live-editor/scripts/ErrorScene.gd.tres_0_710",
+        "godot-website/collections/_article/rendering-acyclic-graph.md_13608_22443",
+        "csharplang/meetings/2023/LDM-2023-09-18.md_0_6652"
+      ],
+      "scores": {
+        "csharplang/meetings/2023/LDM-2023-09-18.md_0_6652": 2.25390625,
+        "godot-website/collections/_article/rendering-acyclic-graph.md_13608_22443": 3.763671875,
+        "godot/doc/classes/Node.xml_0_4578": 5.1015625,
+        "learn-gdscript/course/lesson-2-your-first-error/first-error/ErrorScene.live-editor/scripts/ErrorScene.gd.tres_0_710": 4.08203125
+      }
+    },
+    {
+      "id": "godot:76378457",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "godot-demo-projects/3d/physics_tests/utils/rigidbody_pick.gd_0_1591",
+        "godot/doc/classes/CollisionObject2D.xml_845_7673",
+        "learn-gdscript/course/lesson-10-the-game-loop/lesson.tres_0_7174",
+        "godot-demo-projects/2d/kinematic_character/level/princess.gd_0_109",
+        "godot/doc/classes/CollisionObject2D.xml_7673_14952"
+      ],
+      "scores": {
+        "godot-demo-projects/2d/kinematic_character/level/princess.gd_0_109": -0.392333984375,
+        "godot-demo-projects/3d/physics_tests/utils/rigidbody_pick.gd_0_1591": 2.357421875,
+        "godot/doc/classes/CollisionObject2D.xml_7673_14952": -3.740234375,
+        "godot/doc/classes/CollisionObject2D.xml_845_7673": 1.44140625,
+        "learn-gdscript/course/lesson-10-the-game-loop/lesson.tres_0_7174": 1.224609375
+      }
+    },
+    {
+      "id": "godot:78360682",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.45560514958746035,
+      "ranking": [
+        "godot/modules/gdscript/tests/scripts/completion/get_node/local_typehint_scene_broad/native_local_typehint_scene_broad.notest.gd_0_91",
+        "godot/modules/gdscript/tests/scripts/analyzer/errors/onready_within_non_node.out_0_82",
+        "godot/doc/classes/PackedScene.xml_0_5243",
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_6503_12705",
+        "godot-website/collections/_article/optional-typing-gdscript.md_5263_11393",
+        "godot/modules/gdscript/doc_classes/GDScript.xml_0_1251"
+      ],
+      "scores": {
+        "godot/modules/gdscript/tests/scripts/completion/get_node/local_typehint_scene_broad/native_local_typehint_scene_broad.notest.gd_0_91": 2.21484375,
+        "godot/modules/gdscript/tests/scripts/analyzer/errors/onready_within_non_node.out_0_82": 1.87109375,
+        "godot-website/collections/_article/optional-typing-gdscript.md_5263_11393": -0.347900390625,
+        "godot/doc/classes/PackedScene.xml_0_5243": 1.478515625,
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_6503_12705": 0.98095703125,
+        "godot/modules/gdscript/doc_classes/GDScript.xml_0_1251": -0.4873046875
+      }
+    },
+    {
+      "id": "godot:76724581",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": false,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "learn-gdscript/ui/components/LockedOverlay.gd_0_217",
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_6503_12705",
+        "godot-website/collections/_article/dlscript-here.md_4075_10262",
+        "godot/modules/gdscript/tests/scripts/parser/warnings/return_value_discarded.gd_0_143",
+        "learn-gdscript/addons/gdscript-course-builder/utils/ResourceUtils.gd_0_1558",
+        "godot-demo-projects/3d/procedural_materials/test.tscn_0_5365"
+      ],
+      "scores": {
+        "godot/modules/gdscript/tests/scripts/parser/warnings/return_value_discarded.gd_0_143": -4.53515625,
+        "learn-gdscript/ui/components/LockedOverlay.gd_0_217": -0.865234375,
+        "godot-demo-projects/3d/procedural_materials/test.tscn_0_5365": -5.9609375,
+        "godot-website/collections/_article/dlscript-here.md_4075_10262": -3.634765625,
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_6503_12705": -2.9921875,
+        "learn-gdscript/addons/gdscript-course-builder/utils/ResourceUtils.gd_0_1558": -5.05078125
+      }
+    },
+    {
+      "id": "godot:78312901",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.43067655807339306,
+      "ranking": [
+        "godot-demo-projects/3d/waypoints/waypoint.gd_0_3954",
+        "godot/doc/classes/Object.xml_12413_20247",
+        "godot-demo-projects/2d/physics_tests/tests/functional/test_character_pixels.gd_0_3980",
+        "godot-website/collections/_article/gdscript-progress-report-new-gdscript-now-merged.md_0_6486",
+        "godot-demo-projects/2d/physics_tests/tests/functional/test_character_tilemap.gd_0_5664"
+      ],
+      "scores": {
+        "godot-demo-projects/2d/physics_tests/tests/functional/test_character_pixels.gd_0_3980": 3.662109375,
+        "godot-demo-projects/2d/physics_tests/tests/functional/test_character_tilemap.gd_0_5664": 3.185546875,
+        "godot-demo-projects/3d/waypoints/waypoint.gd_0_3954": 3.84765625,
+        "godot-website/collections/_article/gdscript-progress-report-new-gdscript-now-merged.md_0_6486": 3.529296875,
+        "godot/doc/classes/Object.xml_12413_20247": 3.78125
+      }
+    },
+    {
+      "id": "godot:77389673",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": true,
+      "ndcg_at_10": 0.5706417189553201,
+      "ranking": [
+        "godot/doc/classes/Area2D.xml_0_4919",
+        "godot-demo-projects/2d/physics_platformer/coin/coin.gd_0_183",
+        "godot/scene/2d/physics/collision_object_2d.h_0_6529",
+        "godot/modules/csg/doc_classes/CSGShape3D.xml_0_7445",
+        "godot-website/collections/_article/godots-new-high-level-networking-preview.md_0_8938",
+        "godot/doc/classes/PhysicsServer2D.xml_28744_35547",
+        "godot-demo-projects/3d/squash_the_creeps/Player.tscn_0_3181"
+      ],
+      "scores": {
+        "godot-demo-projects/2d/physics_platformer/coin/coin.gd_0_183": -0.1435546875,
+        "godot-demo-projects/3d/squash_the_creeps/Player.tscn_0_3181": -7.296875,
+        "godot-website/collections/_article/godots-new-high-level-networking-preview.md_0_8938": -3.4609375,
+        "godot/doc/classes/Area2D.xml_0_4919": 0.368408203125,
+        "godot/doc/classes/PhysicsServer2D.xml_28744_35547": -5.80859375,
+        "godot/modules/csg/doc_classes/CSGShape3D.xml_0_7445": -2.119140625,
+        "godot/scene/2d/physics/collision_object_2d.h_0_6529": -2.00390625
+      }
+    },
+    {
+      "id": "godot:77477280",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.3333333333333333,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "godot/modules/gdscript/tests/scripts/runtime/errors/callable_call_after_free_object.out_0_200",
+        "godot/doc/classes/Node.xml_32735_39544",
+        "godot/modules/gdscript/tests/scripts/analyzer/features/native_typed_assign_null.gd_0_290",
+        "godot/doc/classes/ProjectSettings.xml_91892_99649",
+        "godot-website/collections/_article/godot-showcase-john-watson-gravity-ace.md_0_6886",
+        "godot/doc/classes/NodePath.xml_0_5180"
+      ],
+      "scores": {
+        "godot/modules/gdscript/tests/scripts/runtime/errors/callable_call_after_free_object.out_0_200": 4.05078125,
+        "godot/modules/gdscript/tests/scripts/analyzer/features/native_typed_assign_null.gd_0_290": 1.0185546875,
+        "godot-website/collections/_article/godot-showcase-john-watson-gravity-ace.md_0_6886": -1.7666015625,
+        "godot/doc/classes/Node.xml_32735_39544": 2.142578125,
+        "godot/doc/classes/NodePath.xml_0_5180": -2.01953125,
+        "godot/doc/classes/ProjectSettings.xml_91892_99649": -1.6259765625
+      }
+    },
+    {
+      "id": "godot:77320255",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": false,
+      "ndcg_at_10": 0.5,
+      "ranking": [
+        "godot-demo-projects/misc/2.5d/assets/cube/cube_math.gd_0_1888",
+        "godot-demo-projects/3d/ik/addons/sade/ik_look_at.gd_0_6973",
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_30670_37810",
+        "godot-demo-projects/plugins/addons/material_creator/README.md_0_807",
+        "godot/scene/3d/node_3d.h_8172_12093",
+        "godot/modules/gltf/doc_classes/GLTFNode.xml_0_5537"
+      ],
+      "scores": {
+        "godot-demo-projects/plugins/addons/material_creator/README.md_0_807": -1.4599609375,
+        "godot-demo-projects/3d/ik/addons/sade/ik_look_at.gd_0_6973": -0.492431640625,
+        "godot-demo-projects/misc/2.5d/assets/cube/cube_math.gd_0_1888": -0.047271728515625,
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_30670_37810": -1.228515625,
+        "godot/modules/gltf/doc_classes/GLTFNode.xml_0_5537": -3.341796875,
+        "godot/scene/3d/node_3d.h_8172_12093": -1.60546875
+      }
+    },
+    {
+      "id": "godot:76795302",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.3333333333333333,
+      "accepted": false,
+      "ndcg_at_10": 0.43067655807339306,
+      "ranking": [
+        "godot-demo-projects/2d/finite_state_machine/player/bullet/bullet_spawner.gd_0_391",
+        "godot-demo-projects/2d/platformer/player/bullet.gd_0_262",
+        "learn-gdscript/course/lesson-14-multiplying/reducing_damage/ReducingDamage.live-editor/scene/ReducingDamage.tscn.tres_0_380",
+        "godot/doc/classes/PackedScene.xml_0_5243",
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_6503_12705",
+        "csharplang/meetings/2014/LDM-2014-10-15.md_6438_14211"
+      ],
+      "scores": {
+        "godot-demo-projects/2d/platformer/player/bullet.gd_0_262": -4.81640625,
+        "csharplang/meetings/2014/LDM-2014-10-15.md_6438_14211": -7.0625,
+        "godot-demo-projects/2d/finite_state_machine/player/bullet/bullet_spawner.gd_0_391": -4.59765625,
+        "godot/doc/classes/PackedScene.xml_0_5243": -6.203125,
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_6503_12705": -6.6640625,
+        "learn-gdscript/course/lesson-14-multiplying/reducing_damage/ReducingDamage.live-editor/scene/ReducingDamage.tscn.tres_0_380": -6.140625
+      }
+    },
+    {
+      "id": "godot:76534128",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 0.8772153153380493,
+      "ranking": [
+        "godot/platform/web/doc_classes/EditorExportPlatformWeb.xml_0_6968",
+        "godot/modules/gdscript/tests/scripts/analyzer/errors/export_node_in_non_node_derived_class_3.out_0_120",
+        "csharplang/meetings/2020/LDM-2020-07-20.md_0_6587",
+        "godot/platform/web/serve.py_0_2486",
+        "godot-website/collections/_article/progress-report-web-export-in-4-3.md_2073_8436"
+      ],
+      "scores": {
+        "csharplang/meetings/2020/LDM-2020-07-20.md_0_6587": 2.107421875,
+        "godot-website/collections/_article/progress-report-web-export-in-4-3.md_2073_8436": 1.5302734375,
+        "godot/modules/gdscript/tests/scripts/analyzer/errors/export_node_in_non_node_derived_class_3.out_0_120": 2.50390625,
+        "godot/platform/web/doc_classes/EditorExportPlatformWeb.xml_0_6968": 3.05078125,
+        "godot/platform/web/serve.py_0_2486": 2.033203125
+      }
+    },
+    {
+      "id": "godot:76111264",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.38685280723454163,
+      "ranking": [
+        "learn-gdscript/ui/theme/popupmenu_panel.tres_0_295",
+        "godot-demo-projects/gui/control_gallery/control_gallery.tscn_7112_14761",
+        "learn-gdscript/ui/components/popups/ConfirmPopup.tscn_0_4143",
+        "godot/doc/classes/Window.xml_8072_15048",
+        "godot/doc/classes/PanelContainer.xml_0_1014"
+      ],
+      "scores": {
+        "learn-gdscript/ui/theme/popupmenu_panel.tres_0_295": 5.2890625,
+        "godot-demo-projects/gui/control_gallery/control_gallery.tscn_7112_14761": 5.1875,
+        "godot/doc/classes/PanelContainer.xml_0_1014": 4.19921875,
+        "godot/doc/classes/Window.xml_8072_15048": 4.2109375,
+        "learn-gdscript/ui/components/popups/ConfirmPopup.tscn_0_4143": 5.07421875
+      }
+    },
+    {
+      "id": "godot:76776047",
+      "split": "godot",
+      "family": "godot",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": true,
+      "ndcg_at_10": 0.5,
+      "ranking": [
+        "godot-website/collections/_article/gdscript-progress-report-new-gdscript-now-merged.md_0_6486",
+        "godot/modules/gdscript/tests/scripts/parser/features/property_setter_getter.gd_0_821",
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_17061_24111",
+        "godot-website/collections/_article/progress-report-web-export-in-4-3.md_2073_8436",
+        "godot/modules/gdscript/tests/scripts/parser/features/export_variable.gd_0_2169",
+        "godot/modules/gdscript/tests/scripts/parser/errors/export_enum_wrong_array_type.gd_0_68"
+      ],
+      "scores": {
+        "godot/modules/gdscript/tests/scripts/parser/errors/export_enum_wrong_array_type.gd_0_68": -5.58984375,
+        "godot/modules/gdscript/tests/scripts/parser/features/property_setter_getter.gd_0_821": -1.646484375,
+        "godot-website/collections/_article/gdscript-progress-report-new-gdscript-now-merged.md_0_6486": 1.3935546875,
+        "godot-website/collections/_article/progress-report-web-export-in-4-3.md_2073_8436": -3.935546875,
+        "godot/modules/gdscript/doc_classes/@GDScript.xml_17061_24111": -3.142578125,
+        "godot/modules/gdscript/tests/scripts/parser/features/export_variable.gd_0_2169": -5.21484375
+      }
+    },
+    {
+      "id": "laravel:78593158",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.6666666666666666,
+      "accepted": true,
+      "ndcg_at_10": 0.4415801103577823,
+      "ranking": [
+        "laravel/bootstrap/app.php_0_513",
+        "docs/releases.md_2381_11842",
+        "livewire/src/Mechanisms/PersistentMiddleware/BrowserTest.php_0_498",
+        "breeze/src/Console/InstallCommand.php_650_9475",
+        "docs/middleware.md_12280_19050",
+        "framework/CHANGELOG.md_81462_86780",
+        "docs/passport.md_44161_52841"
+      ],
+      "scores": {
+        "laravel/bootstrap/app.php_0_513": 5.1796875,
+        "livewire/src/Mechanisms/PersistentMiddleware/BrowserTest.php_0_498": 4.84375,
+        "breeze/src/Console/InstallCommand.php_650_9475": 4.34765625,
+        "docs/middleware.md_12280_19050": 3.70703125,
+        "docs/passport.md_44161_52841": 1.38671875,
+        "docs/releases.md_2381_11842": 4.9375,
+        "framework/CHANGELOG.md_81462_86780": 3.13671875
+      }
+    },
+    {
+      "id": "laravel:76172247",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": false,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "docs/authorization.md_21546_30282",
+        "framework/tests/Integration/Routing/ImplicitModelRouteBindingTest.php_8772_11001",
+        "docs/eloquent-relationships.md_72158_80864",
+        "docs/eloquent-relationships.md_56129_63738"
+      ],
+      "scores": {
+        "docs/authorization.md_21546_30282": -0.67041015625,
+        "docs/eloquent-relationships.md_56129_63738": -4.03125,
+        "docs/eloquent-relationships.md_72158_80864": -3.306640625,
+        "framework/tests/Integration/Routing/ImplicitModelRouteBindingTest.php_8772_11001": -2.89453125
+      }
+    },
+    {
+      "id": "laravel:76667403",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": false,
+      "ndcg_at_10": 0.46845052016107697,
+      "ranking": [
+        "docs/collections.md_30356_37199",
+        "framework/src/Illuminate/Foundation/resources/exceptions/renderer/components/header.blade.php_0_1442",
+        "docs/collections.md_22833_30356",
+        "docs/eloquent.md_15155_23729",
+        "docs/collections.md_92673_100119",
+        "framework/src/Illuminate/Pagination/AbstractCursorPaginator.php_0_526",
+        "docs/queries.md_2282_10864"
+      ],
+      "scores": {
+        "docs/collections.md_22833_30356": -3.23828125,
+        "docs/collections.md_30356_37199": -2.35546875,
+        "docs/collections.md_92673_100119": -3.458984375,
+        "docs/eloquent.md_15155_23729": -3.33984375,
+        "docs/queries.md_2282_10864": -4.35546875,
+        "framework/src/Illuminate/Foundation/resources/exceptions/renderer/components/header.blade.php_0_1442": -3.220703125,
+        "framework/src/Illuminate/Pagination/AbstractCursorPaginator.php_0_526": -4.2421875
+      }
+    },
+    {
+      "id": "laravel:78385265",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.6666666666666666,
+      "accepted": true,
+      "ndcg_at_10": 0.43067655807339306,
+      "ranking": [
+        "docs/controllers.md_0_5903",
+        "framework/src/Illuminate/Database/Eloquent/ModelNotFoundException.php_0_1419",
+        "docs/controllers.md_5903_15003",
+        "framework/src/Illuminate/Routing/Route.php_9496_17695",
+        "docs/cashier-paddle.md_5395_14341",
+        "docs/routing.md_21033_27441"
+      ],
+      "scores": {
+        "docs/cashier-paddle.md_5395_14341": -0.67578125,
+        "docs/controllers.md_0_5903": 0.276123046875,
+        "docs/controllers.md_5903_15003": -0.42724609375,
+        "docs/routing.md_21033_27441": -0.85986328125,
+        "framework/src/Illuminate/Database/Eloquent/ModelNotFoundException.php_0_1419": -0.147216796875,
+        "framework/src/Illuminate/Routing/Route.php_9496_17695": -0.44189453125
+      }
+    },
+    {
+      "id": "laravel:77936065",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": false,
+      "ndcg_at_10": 0.8503449055347546,
+      "ranking": [
+        "php-src/Zend/tests/closures/closure_002.phpt_0_300",
+        "php-src/Zend/tests/closures/closure_012.phpt_0_368",
+        "php-src/Zend/tests/bug54367.phpt_0_547",
+        "docs/passport.md_35806_44161",
+        "doc-en/language/functions.xml_29347_36688",
+        "docs/passport.md_0_6808"
+      ],
+      "scores": {
+        "doc-en/language/functions.xml_29347_36688": -6.1328125,
+        "docs/passport.md_0_6808": -6.4453125,
+        "docs/passport.md_35806_44161": -5.21875,
+        "php-src/Zend/tests/bug54367.phpt_0_547": -4.53125,
+        "php-src/Zend/tests/closures/closure_002.phpt_0_300": -1.5888671875,
+        "php-src/Zend/tests/closures/closure_012.phpt_0_368": -2.787109375
+      }
+    },
+    {
+      "id": "laravel:76477155",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.6666666666666666,
+      "accepted": true,
+      "ndcg_at_10": 0.5,
+      "ranking": [
+        "livewire/docs/components.md_0_7807",
+        "livewire/docs/morph.md_0_8000",
+        "livewire/docs/troubleshooting.md_0_5005",
+        "livewire/src/Features/SupportDataBinding/BrowserTest.php_0_4257",
+        "livewire/dist/livewire.min.js_129250_135259",
+        "livewire/docs/upgrading.md_18734_22367"
+      ],
+      "scores": {
+        "livewire/dist/livewire.min.js_129250_135259": 0.71484375,
+        "livewire/docs/components.md_0_7807": 2.869140625,
+        "livewire/docs/morph.md_0_8000": 2.306640625,
+        "livewire/docs/troubleshooting.md_0_5005": 2.23046875,
+        "livewire/docs/upgrading.md_18734_22367": 0.359130859375,
+        "livewire/src/Features/SupportDataBinding/BrowserTest.php_0_4257": 2.123046875
+      }
+    },
+    {
+      "id": "laravel:76907143",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": false,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": true,
+      "ndcg_at_10": 0.4227898344066503,
+      "ranking": [
+        "php-src/php.ini-production_0_8106",
+        "php-src/tests/lang/bug43958.phpt_0_527",
+        "php-src/ext/tokenizer/tests/no_inline_html_split.phpt_0_314",
+        "php-src/Zend/tests/short_echo_as_identifier.phpt_0_240",
+        "php-src/Zend/tests/php_tag_only.phpt_0_98",
+        "doc-en/language/basic-syntax.xml_138_8265",
+        "doc-en/appendices/ini.core.xml_4642_12673"
+      ],
+      "scores": {
+        "php-src/Zend/tests/php_tag_only.phpt_0_98": -0.208984375,
+        "php-src/Zend/tests/short_echo_as_identifier.phpt_0_240": 0.1046142578125,
+        "php-src/ext/tokenizer/tests/no_inline_html_split.phpt_0_314": 0.578125,
+        "php-src/tests/lang/bug43958.phpt_0_527": 0.689453125,
+        "doc-en/appendices/ini.core.xml_4642_12673": -0.8779296875,
+        "doc-en/language/basic-syntax.xml_138_8265": -0.474853515625,
+        "php-src/php.ini-production_0_8106": 1.107421875
+      }
+    },
+    {
+      "id": "laravel:78271525",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.6240505200038379,
+      "ranking": [
+        "framework/tests/Integration/Foundation/Fixtures/EventDiscovery/Listeners/ListenerInterface.php_0_256",
+        "laravel.com/bootstrap/app.php_0_1620",
+        "laravel.com/app/Providers/EventServiceProvider.php_0_710",
+        "framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php_781_9539",
+        "docs/releases.md_2381_11842"
+      ],
+      "scores": {
+        "framework/tests/Integration/Foundation/Fixtures/EventDiscovery/Listeners/ListenerInterface.php_0_256": 5.390625,
+        "laravel.com/app/Providers/EventServiceProvider.php_0_710": 4.79296875,
+        "docs/releases.md_2381_11842": 3.974609375,
+        "framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php_781_9539": 4.41796875,
+        "laravel.com/bootstrap/app.php_0_1620": 4.86328125
+      }
+    },
+    {
+      "id": "laravel:77489927",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 0.8503449055347546,
+      "ranking": [
+        "docs/localization.md_0_6927",
+        "framework/src/Illuminate/Foundation/resources/exceptions/renderer/components/header.blade.php_0_1442",
+        "framework/src/Illuminate/Translation/Translator.php_0_8074",
+        "web-php/git-php.php_5972_13744",
+        "framework/config/app.php_0_6646"
+      ],
+      "scores": {
+        "docs/localization.md_0_6927": 1.171875,
+        "framework/config/app.php_0_6646": -4.15625,
+        "framework/src/Illuminate/Foundation/resources/exceptions/renderer/components/header.blade.php_0_1442": 0.0394287109375,
+        "framework/src/Illuminate/Translation/Translator.php_0_8074": -0.427978515625,
+        "web-php/git-php.php_5972_13744": -2.70703125
+      }
+    },
+    {
+      "id": "laravel:77017789",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "framework/src/Illuminate/Foundation/Console/EnvironmentEncryptCommand.php_0_3935",
+        "framework/src/Illuminate/Encryption/Encrypter.php_293_8372",
+        "framework/tests/Integration/Database/EloquentModelEncryptedCastingTest.php_0_8552",
+        "framework/CHANGELOG.md_90792_95320",
+        "framework/src/Illuminate/Contracts/Encryption/StringEncrypter.php_0_593"
+      ],
+      "scores": {
+        "framework/CHANGELOG.md_90792_95320": 0.79150390625,
+        "framework/src/Illuminate/Contracts/Encryption/StringEncrypter.php_0_593": 0.68359375,
+        "framework/src/Illuminate/Encryption/Encrypter.php_293_8372": 1.361328125,
+        "framework/src/Illuminate/Foundation/Console/EnvironmentEncryptCommand.php_0_3935": 1.4970703125,
+        "framework/tests/Integration/Database/EloquentModelEncryptedCastingTest.php_0_8552": 1.064453125
+      }
+    },
+    {
+      "id": "laravel:78411395",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": false,
+      "ndcg_at_10": 0.48247555939075504,
+      "ranking": [
+        "framework/tests/Integration/Generators/SessionTableCommandTest.php_0_616",
+        "framework/config/session.php_0_7852",
+        "laravel/config/session.php_0_7852",
+        "framework/src/Illuminate/Session/SessionManager.php_0_7270",
+        "framework/src/Illuminate/Database/RecordsNotFoundException.php_0_129",
+        "docs/session.md_0_3341",
+        "php-src/ext/session/tests/user_session_module/error_when_setting_save_handler_ini_setting_in_runtime.phpt_0_255"
+      ],
+      "scores": {
+        "framework/src/Illuminate/Database/RecordsNotFoundException.php_0_129": -3.63671875,
+        "php-src/ext/session/tests/user_session_module/error_when_setting_save_handler_ini_setting_in_runtime.phpt_0_255": -4.7734375,
+        "framework/tests/Integration/Generators/SessionTableCommandTest.php_0_616": -1.892578125,
+        "docs/session.md_0_3341": -3.822265625,
+        "framework/config/session.php_0_7852": -2.326171875,
+        "framework/src/Illuminate/Session/SessionManager.php_0_7270": -3.48046875,
+        "laravel/config/session.php_0_7852": -2.326171875
+      }
+    },
+    {
+      "id": "laravel:77493717",
+      "split": "laravel",
+      "family": "laravel",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.43067655807339306,
+      "ranking": [
+        "framework/src/Illuminate/Validation/UnauthorizedException.php_0_128",
+        "docs/redirects.md_0_4484",
+        "breeze/stubs/api/app/Http/Middleware/EnsureEmailIsVerified.php_0_739",
+        "framework/src/Illuminate/Foundation/Exceptions/Handler.php_19317_27956"
+      ],
+      "scores": {
+        "framework/src/Illuminate/Validation/UnauthorizedException.php_0_128": 4.578125,
+        "breeze/stubs/api/app/Http/Middleware/EnsureEmailIsVerified.php_0_739": 2.7421875,
+        "docs/redirects.md_0_4484": 3.078125,
+        "framework/src/Illuminate/Foundation/Exceptions/Handler.php_19317_27956": 2.509765625
+      }
+    },
+    {
+      "id": "yolo:77835617",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.3333333333333333,
+      "accepted": true,
+      "ndcg_at_10": 0.5912352048230277,
+      "ranking": [
+        "ultralytics/ultralytics/models/yolo/detect/predict.py_0_1471",
+        "ultralytics/docs/en/models/yolo-world.md_6800_14498",
+        "ultralytics/docs/en/guides/security-alarm-system.md_0_6995",
+        "ultralytics/docs/en/macros/predict-args.md_0_6973",
+        "ultralytics/docs/en/modes/predict.md_0_10177",
+        "ultralytics/docs/en/guides/yolo-common-issues.md_10814_18340",
+        "opencv/samples/dnn/object_detection.py_0_4881"
+      ],
+      "scores": {
+        "opencv/samples/dnn/object_detection.py_0_4881": -1.5400390625,
+        "ultralytics/docs/en/guides/security-alarm-system.md_0_6995": -0.06915283203125,
+        "ultralytics/docs/en/guides/yolo-common-issues.md_10814_18340": -1.4755859375,
+        "ultralytics/docs/en/macros/predict-args.md_0_6973": -0.1741943359375,
+        "ultralytics/docs/en/models/yolo-world.md_6800_14498": 0.2427978515625,
+        "ultralytics/docs/en/modes/predict.md_0_10177": -1.412109375,
+        "ultralytics/ultralytics/models/yolo/detect/predict.py_0_1471": 1.3955078125
+      }
+    },
+    {
+      "id": "yolo:77623946",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.75,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "ultralytics/ultralytics/engine/results.py_6709_15244",
+        "ultralytics/docs/en/modes/predict.md_23185_32609",
+        "yolov7/tools/YOLOv7CoreML.ipynb_137635_139307",
+        "ultralytics/ultralytics/engine/model.py_42277_51455"
+      ],
+      "scores": {
+        "ultralytics/docs/en/modes/predict.md_23185_32609": 2.935546875,
+        "ultralytics/ultralytics/engine/model.py_42277_51455": 1.763671875,
+        "ultralytics/ultralytics/engine/results.py_6709_15244": 4.3515625,
+        "yolov7/tools/YOLOv7CoreML.ipynb_137635_139307": 1.779296875
+      }
+    },
+    {
+      "id": "yolo:76551510",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.6666666666666666,
+      "accepted": true,
+      "ndcg_at_10": 0.48247555939075504,
+      "ranking": [
+        "ultralytics/ultralytics/engine/results.py_40766_48145",
+        "ultralytics/ultralytics/engine/results.py_32007_40763",
+        "yolov7/utils/general.py_24758_28668",
+        "ultralytics/docs/en/guides/isolating-segmentation-objects.md_13216_17936",
+        "ultralytics/docs/en/CNAME_0_21",
+        "ultralytics/docs/en/yolov5/tutorials/pytorch_hub_model_loading.md_7180_12630",
+        "ultralytics/docs/en/guides/index.md_8612_11573"
+      ],
+      "scores": {
+        "ultralytics/docs/en/CNAME_0_21": 4.625,
+        "ultralytics/docs/en/guides/index.md_8612_11573": 2.55859375,
+        "ultralytics/docs/en/guides/isolating-segmentation-objects.md_13216_17936": 5.421875,
+        "ultralytics/docs/en/yolov5/tutorials/pytorch_hub_model_loading.md_7180_12630": 3.025390625,
+        "ultralytics/ultralytics/engine/results.py_32007_40763": 5.6796875,
+        "ultralytics/ultralytics/engine/results.py_40766_48145": 6.25,
+        "yolov7/utils/general.py_24758_28668": 5.625
+      }
+    },
+    {
+      "id": "yolo:76739392",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.6309297535714575,
+      "ranking": [
+        "ultralytics/ultralytics/engine/predictor.py_0_9205",
+        "ultralytics/docs/en/macros/predict-args.md_0_6973",
+        "yolov7/detect.py_7185_9326",
+        "ultralytics/docs/en/usage/cli.md_0_6946",
+        "ultralytics/docs/en/guides/model-evaluation-insights.md_0_8568",
+        "ultralytics/docs/en/modes/index.md_4748_9868"
+      ],
+      "scores": {
+        "ultralytics/docs/en/guides/model-evaluation-insights.md_0_8568": -6.15234375,
+        "ultralytics/docs/en/macros/predict-args.md_0_6973": 0.87548828125,
+        "ultralytics/docs/en/modes/index.md_4748_9868": -6.78125,
+        "ultralytics/docs/en/usage/cli.md_0_6946": -3.783203125,
+        "ultralytics/ultralytics/engine/predictor.py_0_9205": 2.595703125,
+        "yolov7/detect.py_7185_9326": -2.587890625
+      }
+    },
+    {
+      "id": "yolo:76777752",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "ultralytics/docs/en/usage/cfg.md_0_10434",
+        "ultralytics/ultralytics/cfg/default.yaml_129_7506",
+        "ultralytics/ultralytics/data/dataset.py_0_992",
+        "ultralytics/docs/en/datasets/pose/coco8-pose.md_0_7349",
+        "yolov7/data/hyp.scratch.p5.yaml_0_1507",
+        "yolov7/data/hyp.scratch.custom.yaml_0_1505"
+      ],
+      "scores": {
+        "ultralytics/ultralytics/data/dataset.py_0_992": -0.45458984375,
+        "ultralytics/docs/en/datasets/pose/coco8-pose.md_0_7349": -1.3134765625,
+        "ultralytics/docs/en/usage/cfg.md_0_10434": 0.29736328125,
+        "ultralytics/ultralytics/cfg/default.yaml_129_7506": -0.1951904296875,
+        "yolov7/data/hyp.scratch.custom.yaml_0_1505": -2.16796875,
+        "yolov7/data/hyp.scratch.p5.yaml_0_1507": -2.072265625
+      }
+    },
+    {
+      "id": "yolo:78328673",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.5,
+      "accepted": true,
+      "ndcg_at_10": 0.5706417189553201,
+      "ranking": [
+        "ultralytics/docs/en/models/yolov8.md_20355_24394",
+        "ultralytics/examples/YOLOv8-LibTorch-CPP-Inference/README.md_3_624",
+        "ultralytics/ultralytics/__init__.py_0_681",
+        "ultralytics/ultralytics/models/yolo/__init__.py_0_247",
+        "ultralytics/ultralytics/cfg/__init__.py_0_5562"
+      ],
+      "scores": {
+        "ultralytics/docs/en/models/yolov8.md_20355_24394": 1.189453125,
+        "ultralytics/examples/YOLOv8-LibTorch-CPP-Inference/README.md_3_624": 0.0909423828125,
+        "ultralytics/ultralytics/__init__.py_0_681": -1.263671875,
+        "ultralytics/ultralytics/cfg/__init__.py_0_5562": -3.20703125,
+        "ultralytics/ultralytics/models/yolo/__init__.py_0_247": -2.099609375
+      }
+    },
+    {
+      "id": "yolo:76069484",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "verified_partial",
+      "coverage_at_1": 0.2,
+      "accepted": true,
+      "ndcg_at_10": 0.4415801103577823,
+      "ranking": [
+        "yolov7/detect.py_0_7182",
+        "yolov7/models/common.py_37021_43602",
+        "ultralytics/examples/YOLOv8-OpenCV-int8-tflite-Python/main.py_10709_11695",
+        "ultralytics/docs/en/modes/predict.md_41728_45937",
+        "ultralytics/docs/en/modes/predict.md_23185_32609",
+        "ultralytics/docs/en/guides/heatmaps.md_1994_9955",
+        "ultralytics/docs/en/modes/track.md_7486_14960"
+      ],
+      "scores": {
+        "ultralytics/docs/en/guides/heatmaps.md_1994_9955": 5.515625,
+        "ultralytics/docs/en/modes/predict.md_23185_32609": 6.046875,
+        "ultralytics/docs/en/modes/predict.md_41728_45937": 6.25,
+        "ultralytics/docs/en/modes/track.md_7486_14960": 5.265625,
+        "ultralytics/examples/YOLOv8-OpenCV-int8-tflite-Python/main.py_10709_11695": 6.57421875,
+        "yolov7/detect.py_0_7182": 7.53125,
+        "yolov7/models/common.py_37021_43602": 6.7421875
+      }
+    },
+    {
+      "id": "yolo:76168470",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": false,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.4227898344066503,
+      "ranking": [
+        "ultralytics/docs/en/guides/ros-quickstart.md_22759_29394",
+        "ultralytics/ultralytics/models/yolo/segment/val.py_0_6786",
+        "ultralytics/docs/en/hub/inference-api.md_12777_17994",
+        "ultralytics/ultralytics/models/yolo/segment/predict.py_0_2468",
+        "ultralytics/docs/en/modes/predict.md_23185_32609",
+        "ultralytics/docs/en/modes/predict.md_0_10177",
+        "ultralytics/docs/en/guides/instance-segmentation-and-tracking.md_0_7028"
+      ],
+      "scores": {
+        "ultralytics/docs/en/guides/instance-segmentation-and-tracking.md_0_7028": 1.8271484375,
+        "ultralytics/docs/en/guides/ros-quickstart.md_22759_29394": 3.96875,
+        "ultralytics/docs/en/hub/inference-api.md_12777_17994": 3.537109375,
+        "ultralytics/docs/en/modes/predict.md_0_10177": 1.9267578125,
+        "ultralytics/docs/en/modes/predict.md_23185_32609": 3.013671875,
+        "ultralytics/ultralytics/models/yolo/segment/predict.py_0_2468": 3.28515625,
+        "ultralytics/ultralytics/models/yolo/segment/val.py_0_6786": 3.734375
+      }
+    },
+    {
+      "id": "yolo:77772544",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 1.0,
+      "ranking": [
+        "ultralytics/docs/en/guides/steps-of-a-cv-project.md_9684_18538",
+        "yolov7/utils/datasets.py_43118_47969",
+        "ultralytics/ultralytics/data/augment.py_100315_105805",
+        "ultralytics/docs/en/datasets/segment/index.md_8393_10826",
+        "ultralytics/docs/en/usage/simple-utilities.md_17865_20842",
+        "ultralytics/docs/en/tasks/segment.md_7413_11036"
+      ],
+      "scores": {
+        "ultralytics/docs/en/datasets/segment/index.md_8393_10826": 2.248046875,
+        "ultralytics/docs/en/guides/steps-of-a-cv-project.md_9684_18538": 3.86328125,
+        "ultralytics/docs/en/tasks/segment.md_7413_11036": 2.09375,
+        "ultralytics/docs/en/usage/simple-utilities.md_17865_20842": 2.197265625,
+        "ultralytics/ultralytics/data/augment.py_100315_105805": 2.830078125,
+        "yolov7/utils/datasets.py_43118_47969": 3.59765625
+      }
+    },
+    {
+      "id": "yolo:75507636",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 0.8503449055347546,
+      "ranking": [
+        "yolov7/export.py_0_5576",
+        "ultralytics/ultralytics/nn/modules/head.py_598_7649",
+        "yolov7/paper/yolov7.pdf_30825_36315",
+        "yolov7/export.py_5581_9161",
+        "yolov7/README.md_6654_12195"
+      ],
+      "scores": {
+        "ultralytics/ultralytics/nn/modules/head.py_598_7649": 1.884765625,
+        "yolov7/README.md_6654_12195": -0.173828125,
+        "yolov7/export.py_0_5576": 2.861328125,
+        "yolov7/export.py_5581_9161": 0.57763671875,
+        "yolov7/paper/yolov7.pdf_30825_36315": 1.248046875
+      }
+    },
+    {
+      "id": "yolo:77723160",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": true,
+      "known_hit_at_5": true,
+      "top_state": "positive",
+      "coverage_at_1": 1.0,
+      "accepted": true,
+      "ndcg_at_10": 0.8503449055347546,
+      "ranking": [
+        "ultralytics/docs/en/modes/predict.md_23185_32609",
+        "ultralytics/ultralytics/engine/results.py_6709_15244",
+        "ultralytics/docs/en/modes/predict.md_32609_41728",
+        "ultralytics/docs/en/guides/yolo-common-issues.md_10814_18340",
+        "ultralytics/ultralytics/engine/results.py_40766_48145",
+        "ultralytics/ultralytics/utils/plotting.py_34686_41662",
+        "ultralytics/docs/en/guides/isolating-segmentation-objects.md_6000_13216"
+      ],
+      "scores": {
+        "ultralytics/docs/en/guides/isolating-segmentation-objects.md_6000_13216": 3.80078125,
+        "ultralytics/docs/en/guides/yolo-common-issues.md_10814_18340": 4.6640625,
+        "ultralytics/docs/en/modes/predict.md_23185_32609": 5.09375,
+        "ultralytics/docs/en/modes/predict.md_32609_41728": 4.671875,
+        "ultralytics/ultralytics/engine/results.py_40766_48145": 4.59375,
+        "ultralytics/ultralytics/engine/results.py_6709_15244": 4.9140625,
+        "ultralytics/ultralytics/utils/plotting.py_34686_41662": 4.50390625
+      }
+    },
+    {
+      "id": "yolo:77891961",
+      "split": "yolo",
+      "family": "yolo",
+      "answerable": true,
+      "candidate_has_positive": true,
+      "known_full_at_1": false,
+      "known_hit_at_5": true,
+      "top_state": "judged_nonrelevant",
+      "coverage_at_1": 0.0,
+      "accepted": true,
+      "ndcg_at_10": 0.38685280723454163,
+      "ranking": [
+        "yolov7/tools/keypoint.ipynb_0_3096",
+        "ultralytics/ultralytics/engine/results.py_40766_48145",
+        "ultralytics/ultralytics/engine/results.py_48151_54370",
+        "ultralytics/ultralytics/engine/results.py_6709_15244",
+        "ultralytics/docs/en/modes/predict.md_23185_32609"
+      ],
+      "scores": {
+        "ultralytics/docs/en/modes/predict.md_23185_32609": 5.15234375,
+        "ultralytics/ultralytics/engine/results.py_40766_48145": 7.77734375,
+        "ultralytics/ultralytics/engine/results.py_48151_54370": 7.453125,
+        "ultralytics/ultralytics/engine/results.py_6709_15244": 7.421875,
+        "yolov7/tools/keypoint.ipynb_0_3096": 8.125
+      }
+    }
+  ],
+  "peak_mib": 649.216796875
+}

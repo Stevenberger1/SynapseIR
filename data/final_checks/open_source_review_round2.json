@@ -1,0 +1,474 @@
+{
+  "status": "Provisional single-pass source audit. Independent review is pending.",
+  "method": "Review the frozen candidate document using its archived full source. Keep the model-selected passage separately. An unresolved verdict marks insufficient evidence or an alternative that needs scope adjudication.",
+  "source_archive_sha256": {
+    "broad_devbase_sections.jsonl": "6a8cb8d361f794d8f8b81e393c1d420297b7cc6c94fad07ca3f69201ef3bbce1",
+    "official_supplement_sections.jsonl": "78a794f5f549a73fa4303fa89da98ead133d1b89b93e09b4046eb188bc8df348"
+  },
+  "judgments": [
+    {
+      "case": "02ddfcfaf92e",
+      "url": "https://kubernetes.io/docs/concepts/architecture/nodes",
+      "label": "insufficient_evidence",
+      "evidence": "The Kubernetes architecture overview explains node membership and agents, without documenting the requested DaemonSet behavior together."
+    },
+    {
+      "case": "02ddfcfaf92e",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The DaemonSet overview describes one Pod per eligible node and creating it as eligible nodes join."
+    },
+    {
+      "case": "02ddfcfaf92e",
+      "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+      "label": "insufficient_evidence",
+      "evidence": "The kubelet reference describes the agent running on a node. Its command options do not specify cluster-wide eligible-node placement, cleanup on departure, or a controller rollout strategy."
+    },
+    {
+      "case": "10c21c4b1277",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "verified_partial",
+      "evidence": "StatefulSets support controlled rolling replacement and ControllerRevision rollback. The documented rolling controls limit unavailability and can partition updates. They do not provide the requested maximum number of extra pods."
+    },
+    {
+      "case": "13ce6b6f61e7",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+      "label": "insufficient_evidence",
+      "evidence": "This overview identifies the controller categories and links to their guides. It does not give enough detail to establish the specific combination of requested guarantees."
+    },
+    {
+      "case": "14aff233cfdc",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+      "label": "verified_partial",
+      "evidence": "The guide describes interchangeable replicas and orchestrated rolling replacement, but does not establish the requested surge or revision rollback configuration."
+    },
+    {
+      "case": "189ceed87dc8",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The overview describes adding and removing DaemonSet Pods as nodes join or leave and the rolling update option for the same workload."
+    },
+    {
+      "case": "1fc67b6609c0",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "fully_satisfies",
+      "evidence": "The StatefulSet guide covers ordered deployment and scaling, and retaining each replica identity and its persistent storage across replacement."
+    },
+    {
+      "case": "1fc67b6609c0",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+      "label": "insufficient_evidence",
+      "evidence": "This overview identifies the controller categories and links to their guides. It does not give enough detail to establish the specific combination of requested guarantees."
+    },
+    {
+      "case": "2ee01b37e287",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The DaemonSet overview covers placement on eligible nodes, cleanup when nodes are removed, and rolling updates."
+    },
+    {
+      "case": "2ee01b37e287",
+      "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+      "label": "insufficient_evidence",
+      "evidence": "The kubelet reference describes the agent running on a node. Its command options do not specify cluster-wide eligible-node placement, cleanup on departure, or a controller rollout strategy."
+    },
+    {
+      "case": "3727e82ee113",
+      "url": "https://kubernetes.io/docs/concepts/workloads",
+      "label": "insufficient_evidence",
+      "evidence": "This overview identifies the controller categories and links to their guides. It does not give enough detail to establish the specific combination of requested guarantees."
+    },
+    {
+      "case": "3b099f1558b9",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The DaemonSet overview describes one Pod per eligible node and its update strategy, including a rolling update mode."
+    },
+    {
+      "case": "3b099f1558b9",
+      "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+      "label": "insufficient_evidence",
+      "evidence": "The kubelet reference describes the agent running on a node. Its command options do not specify cluster-wide eligible-node placement, cleanup on departure, or a controller rollout strategy."
+    },
+    {
+      "case": "3b099f1558b9",
+      "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro",
+      "label": "insufficient_evidence",
+      "evidence": "The Kubernetes architecture overview explains node membership and agents, without documenting the requested DaemonSet behavior together."
+    },
+    {
+      "case": "3dc99afdd2ed",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "fully_satisfies",
+      "evidence": "The archived StatefulSet guide describes RollingUpdate and gives kubectl rollout undo with --to-revision for reverting that workload to a specific revision."
+    },
+    {
+      "case": "416d8df08aa6",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+      "label": "fully_satisfies",
+      "evidence": "The Job guide covers parallel pods, a fixed completion count, and replacement or retry for failed pods within the configured failure budget."
+    },
+    {
+      "case": "43f0b210b689",
+      "url": "https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs",
+      "label": "insufficient_evidence",
+      "evidence": "The archived task page does not contain a concurrency policy or Forbid setting. Evidence from a different CronJob page is not assigned to this archived candidate."
+    },
+    {
+      "case": "50c15f7ef7b4",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+      "label": "fully_satisfies",
+      "evidence": "The CronJob guide describes a recurring schedule, a configurable time zone and Forbid to skip an invocation while a preceding job is active."
+    },
+    {
+      "case": "58e3dd338c3e",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The DaemonSet overview describes adding Pods when nodes join and garbage-collecting them when nodes leave."
+    },
+    {
+      "case": "735aa30b1ad5",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The DaemonSet overview establishes per-eligible-node placement and cleanup when a node leaves."
+    },
+    {
+      "case": "876082430e81",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+      "label": "verified_partial",
+      "evidence": "The guide describes interchangeable replicas and orchestrated rolling replacement, but does not establish the requested surge or revision rollback configuration."
+    },
+    {
+      "case": "876082430e81",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "verified_partial",
+      "evidence": "StatefulSets support controlled rolling replacement and ControllerRevision rollback. The documented rolling controls limit unavailability and can partition updates. They do not provide the requested maximum number of extra pods."
+    },
+    {
+      "case": "90c9e47d54ee",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+      "label": "fully_satisfies",
+      "evidence": "The CronJob guide documents the timeZone field and Forbid concurrency policy together."
+    },
+    {
+      "case": "a1e47d2d63d0",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+      "label": "fully_satisfies",
+      "evidence": "The Deployment guide documents desired replicas, rolling updates and rollback to a specified revision. The controlled Pods are interchangeable."
+    },
+    {
+      "case": "a334aa0770fd",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The DaemonSet overview describes removing Pods on removed nodes and the rolling update option."
+    },
+    {
+      "case": "b3eb1e6b80b9",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+      "label": "ambiguous_scope",
+      "evidence": "The guide documents interchangeable replicas and describes rolling replacement using two ReplicationControllers. Whether an orchestrated two-controller procedure fulfills the request for a controller requires adjudication."
+    },
+    {
+      "case": "bf7f8b900181",
+      "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+      "label": "insufficient_evidence",
+      "evidence": "The kubelet reference describes the agent running on a node. Its command options do not specify cluster-wide eligible-node placement, cleanup on departure, or a controller rollout strategy."
+    },
+    {
+      "case": "bit-read",
+      "url": "https://redis.io/docs/latest/commands/redis-8-2-commands",
+      "label": "verified_partial",
+      "evidence": "The Redis command index identifies BITFIELD_RO as read-only and operating on integer fields, but its index entry provides no offset or field-width syntax."
+    },
+    {
+      "case": "debug-target",
+      "url": "https://docs.docker.com/reference/cli/docker/buildx/build",
+      "label": "fully_satisfies",
+      "evidence": "The Buildx CLI guide documents the --target option and explains that the build uses the specified intermediate stage as its target."
+    },
+    {
+      "case": "dispatch-parameters",
+      "url": "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+      "label": "fully_satisfies",
+      "evidence": "The events guide documents manually triggering workflow_dispatch and shows operator inputs declared under that event."
+    },
+    {
+      "case": "e3254ef43c87",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "fully_satisfies",
+      "evidence": "The StatefulSet guide documents per-replica persistent storage and its RollingUpdate policy in the same controller."
+    },
+    {
+      "case": "e3254ef43c87",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+      "label": "insufficient_evidence",
+      "evidence": "This overview identifies the controller categories and links to their guides. It does not give enough detail to establish the specific combination of requested guarantees."
+    },
+    {
+      "case": "e57463bf206b",
+      "url": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+      "label": "insufficient_evidence",
+      "evidence": "This key reference documents labels, annotations and taints; it does not configure a joint rollout, revision rollback or surge strategy."
+    },
+    {
+      "case": "e57463bf206b",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "incompatible",
+      "evidence": "StatefulSet replicas have stable ordinal identities and associated storage. The update strategy does not provide the requested surge setting for interchangeable service pods."
+    },
+    {
+      "case": "e5c76e70f1b7",
+      "url": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+      "label": "insufficient_evidence",
+      "evidence": "The kubelet reference describes the agent running on a node. Its command options do not specify cluster-wide eligible-node placement, cleanup on departure, or a controller rollout strategy."
+    },
+    {
+      "case": "e986c498d587",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+      "label": "verified_partial",
+      "evidence": "Deployments document rolling updates to replica sets, without the ordered per-replica deployment and scaling guarantees of a StatefulSet."
+    },
+    {
+      "case": "e986c498d587",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+      "label": "verified_partial",
+      "evidence": "The guide describes replacing pods one by one during an update, but does not give ordered creation and scaling of stable database replicas."
+    },
+    {
+      "case": "ea3102ad1add",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+      "label": "fully_satisfies",
+      "evidence": "The CronJob guide describes interpreting a recurring schedule using the timeZone field."
+    },
+    {
+      "case": "f589eae8a7ff",
+      "url": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+      "label": "insufficient_evidence",
+      "evidence": "This key reference documents labels, annotations and taints; it does not configure a joint rollout, revision rollback or surge strategy."
+    },
+    {
+      "case": "f589eae8a7ff",
+      "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+      "label": "verified_partial",
+      "evidence": "StatefulSets support controlled rolling replacement and ControllerRevision rollback. The documented rolling controls limit unavailability and can partition updates. They do not provide the requested maximum number of extra pods."
+    },
+    {
+      "case": "filtered-context",
+      "url": "https://docs.docker.com/reference/cli/docker/image/build",
+      "label": "fully_satisfies",
+      "evidence": "The build reference specifically directs readers to exclude paths from the build context with a .dockerignore file. A named file belongs in the context and can be versioned alongside the build definition."
+    },
+    {
+      "case": "go-tx-atomic-partial",
+      "url": "https://go.dev/doc/database/execute-transactions",
+      "label": "incompatible",
+      "evidence": "The Go transaction guide describes one commit for the transaction and rollback discarding its updates. Committing just the first write and rolling back both cannot be outcomes of the same transaction as requested."
+    },
+    {
+      "case": "host-files",
+      "url": "https://docs.docker.com/storage/volumes",
+      "label": "verified_partial",
+      "evidence": "The Docker volumes guide points to bind mounts for access to an existing host directory. Its read-only volume syntax applies to Docker-managed volumes, not a bind of that exact host directory."
+    },
+    {
+      "case": "host-files",
+      "url": "https://kubernetes.io/docs/concepts/storage/volumes",
+      "label": "ambiguous_scope",
+      "evidence": "The Kubernetes guide demonstrates mounting an existing host path in a Pod with readOnly enabled. The conversation specifies a container but leaves the runtime unstated. This may be an alternative if a Kubernetes Pod is in scope."
+    },
+    {
+      "case": "pop-count",
+      "url": "https://redis.io/docs/latest/commands/rpop",
+      "label": "incompatible",
+      "evidence": "RPOP accepts a count but removes list elements from the tail, opposite the required head."
+    },
+    {
+      "case": "python-argparse",
+      "url": "https://docs.python.org/3/library/optparse.html",
+      "label": "verified_partial",
+      "evidence": "The optparse reference documents independent OptionParser instances and their options. Its documented interface leaves mode selection to user code and has no required subparser dispatch."
+    },
+    {
+      "case": "python-cache",
+      "url": "https://docs.python.org/3/library/collections.html",
+      "label": "ambiguous_scope",
+      "evidence": "The collections guide gives a bounded OrderedDict cache recipe. Directly clearing its internal mapping can remove entries, but the wrapper does not document a cache invalidation method. The acceptable scope of a custom implementation needs adjudication."
+    },
+    {
+      "case": "python-cache",
+      "url": "https://docs.python.org/3/whatsnew/3.2.html",
+      "label": "fully_satisfies",
+      "evidence": "The Python 3.2 release notes show functools.lru_cache with a bounded maxsize and call cache_clear on the same cached function after the source data changes."
+    },
+    {
+      "case": "read-slice",
+      "url": "https://redis.io/docs/latest/develop/data-types/lists",
+      "label": "fully_satisfies",
+      "evidence": "The lists guide identifies LRANGE as read-only. Examples request indices 0 through -1 and return the final element, showing a negative end index and that the element at that index is included."
+    },
+    {
+      "case": "redis-opposed-expiry",
+      "url": "https://redis.io/docs/latest/commands/expire",
+      "label": "incompatible",
+      "evidence": "The command offers conditional greater-than and less-than expiry options. A single new TTL cannot be both strictly greater than and strictly less than the same current TTL."
+    },
+    {
+      "case": "redis-opposed-expiry",
+      "url": "https://redis.io/docs/latest/commands/pexpire",
+      "label": "incompatible",
+      "evidence": "The command offers conditional greater-than and less-than expiry options. A single new TTL cannot be both strictly greater than and strictly less than the same current TTL."
+    },
+    {
+      "case": "remote-context",
+      "url": "https://docs.docker.com/reference/dockerfile",
+      "label": "fully_satisfies",
+      "evidence": "In its COPY section, the archived Dockerfile reference explicitly describes files copied when a Git repository is the build context, including the file mode that results."
+    },
+    {
+      "case": "repeat-parameterized",
+      "url": "https://www.sqlite.org/cintro.html",
+      "label": "fully_satisfies",
+      "evidence": "The C API introduction explains binding new values, resetting the same prepared statement for reuse, and releasing it with sqlite3_finalize."
+    },
+    {
+      "case": "reusable-workflow",
+      "url": "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions",
+      "label": "insufficient_evidence",
+      "evidence": "The Actions overview explains components of a workflow, but does not document the reusable-workflow caller/input configuration together."
+    },
+    {
+      "case": "reusable-workflow",
+      "url": "https://docs.github.com/en/actions/using-workflows/reusing-workflows",
+      "label": "fully_satisfies",
+      "evidence": "The reusable workflows guide documents the workflow_call event, invoking it as a job, and typed inputs supplied by the caller."
+    },
+    {
+      "case": "rows-errors",
+      "url": "https://go.dev/doc/tutorial/database-access",
+      "label": "fully_satisfies",
+      "evidence": "The Go database tutorial defers rows.Close and calls rows.Err after the iteration loop in the same example."
+    },
+    {
+      "case": "sqlite-fk",
+      "url": "https://www.sqlite.org/pragma.html",
+      "label": "fully_satisfies",
+      "evidence": "The SQLite PRAGMA reference documents reading and enabling foreign_keys per connection, and notes the setting cannot be changed within a transaction."
+    },
+    {
+      "case": "sqlite-partial",
+      "url": "https://www.sqlite.org/lang_createindex.html",
+      "label": "fully_satisfies",
+      "evidence": "SQLite CREATE INDEX allows UNIQUE and a WHERE clause in the same statement. The text describes the WHERE restriction and duplicate-key behavior for a unique index, subject to SQLite NULL semantics."
+    },
+    {
+      "case": "sqlite-upsert",
+      "url": "https://www.sqlite.org/session/sqlite3changeset_apply.html",
+      "label": "incompatible",
+      "evidence": "The session changeset apply API replays changes and handles conflicts via a callback. Its documented call is not a single INSERT statement using the rejected row as an update expression."
+    },
+    {
+      "case": "sqlite-windows",
+      "url": "https://redis.io/docs/latest/develop/data-types/timeseries",
+      "label": "insufficient_evidence",
+      "evidence": "The Redis time-series guide describes time-based aggregation, without a row-preserving SQL window expression partitioned by sensor."
+    },
+    {
+      "case": "traffic-backends",
+      "url": "https://kubernetes.io/docs/reference/kubernetes-api/service-resources/endpoint-slice-v1",
+      "label": "fully_satisfies",
+      "evidence": "The EndpointSlice API specifies endpoint lists and addressType, including IPv4 and IPv6, for service backend discovery."
+    },
+    {
+      "case": "ttl-write",
+      "url": "https://redis.io/docs/latest/commands/expire",
+      "label": "incompatible",
+      "evidence": "The EXPIRE command supports GT, but its relative duration argument is measured in seconds. The request requires milliseconds."
+    },
+    {
+      "case": "tx-rollback",
+      "url": "https://www.sqlite.org/lang_transaction.html",
+      "label": "fully_satisfies",
+      "evidence": "The SQLite transaction guide describes grouping statements with BEGIN and completing with COMMIT or ROLLBACK. Both operations can be issued within the same transaction."
+    },
+    {
+      "case": "unready-eviction",
+      "url": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions",
+      "label": "fully_satisfies",
+      "evidence": "The disruptions guide describes normal voluntary disruption limits and using AlwaysAllow for unhealthy pod eviction within the PodDisruptionBudget policy."
+    },
+    {
+      "case": "volatile-scratch",
+      "url": "https://docs.docker.com/storage",
+      "label": "fully_satisfies",
+      "evidence": "The Docker storage overview describes tmpfs as memory-backed, with files lost when the container stops."
+    },
+    {
+      "case": "wal-readers",
+      "url": "https://www.sqlite.org/pragma.html",
+      "label": "verified_partial",
+      "evidence": "The PRAGMA reference documents WAL mode and the configurable automatic checkpoint threshold. Reader and writer concurrency is documented in the linked WAL guide rather than in the cited PRAGMA scope."
+    },
+    {
+      "case": "within-ml-05",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+      "label": "fully_satisfies",
+      "evidence": "The archived RandomForestClassifier reference describes discrete classification, native missing-value handling, and caller-provided class_weight mappings for the same estimator."
+    },
+    {
+      "case": "within-ml-08",
+      "url": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+      "label": "insufficient_evidence",
+      "evidence": "This general scikit-learn reference does not document a specific classifier with an exposed hidden-layer width parameter."
+    },
+    {
+      "case": "within-ml-08",
+      "url": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+      "label": "insufficient_evidence",
+      "evidence": "This general scikit-learn reference does not document a specific classifier with an exposed hidden-layer width parameter."
+    },
+    {
+      "case": "within-ml-10",
+      "url": "https://scikit-learn.org/stable/_sources/getting_started.rst.txt",
+      "label": "insufficient_evidence",
+      "evidence": "The general scikit-learn getting-started page does not establish a classifier that exposes configurable hidden layer widths and warm_start together."
+    },
+    {
+      "case": "within-ml-11",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+      "label": "fully_satisfies",
+      "evidence": "The GradientBoostingClassifier documentation provides validation_fraction and n_iter_no_change for held-out early stopping and warm_start for resuming from the previous solution in the same classifier."
+    },
+    {
+      "case": "within-ml-12",
+      "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+      "label": "fully_satisfies",
+      "evidence": "The GradientBoostingClassifier documentation explains n_iter_no_change and validation_fraction as well as integer random_state, including reproducible validation splits."
+    }
+  ],
+  "new_top_judgments": [
+    {
+      "case": "bf7f8b900181",
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+      "label": "fully_satisfies",
+      "evidence": "The archived overview documents one Pod per eligible node, automatic placement when eligible nodes are added, and rolling updates within the DaemonSet strategy."
+    },
+    {
+      "case": "cancel-query",
+      "url": "https://go.dev/doc/database",
+      "label": "fully_satisfies",
+      "evidence": "The query cancellation section describes attaching a deadline to a context and passing it to a context-aware database/sql operation. It explains how cancellation propagates from the caller to SQL execution."
+    },
+    {
+      "case": "image-preseed",
+      "url": "https://docs.docker.com/reference/dockerfile",
+      "label": "fully_satisfies",
+      "evidence": "The VOLUME reference shows creating a new managed volume at the given image path and copying the contents already at that path during docker run."
+    },
+    {
+      "case": "reusable-workflow",
+      "url": "https://docs.github.com/en/actions/using-workflows/avoiding-duplication",
+      "label": "verified_partial",
+      "evidence": "The archived overview establishes reuse across workflows and a direct job-level call. The overview delegates implementation details to the separate reusable workflows guide and contains no declaration of typed caller inputs."
+    }
+  ]
+}

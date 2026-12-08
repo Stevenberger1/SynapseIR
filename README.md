@@ -1,6 +1,6 @@
 # SynapseIR
 
-SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The completion study evaluates larger verified training schedules, source and sampling interventions, contextual evidence, open recommendation and ProCIS. [Completion results](reports/completion_milestone.md) · [Learning results](reports/learning_milestone.md) · [Accuracy results](reports/accuracy_milestone.md)
+SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The completion study evaluates larger verified training schedules, source and sampling interventions, contextual evidence, open recommendation and ProCIS. [Final-stage checks](reports/final_checks.md) · [Completion results](reports/completion_milestone.md) · [Learning results](reports/learning_milestone.md) · [Accuracy results](reports/accuracy_milestone.md)
 
 ## Local storage
 
