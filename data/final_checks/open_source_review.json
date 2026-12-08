@@ -1,0 +1,16 @@
+{
+  "review_kind": "Targeted assistant source checks of disputed fixed recommendations. Independent human review remains pending.",
+  "date": "2026-12-08",
+  "judgments": [
+    {"case":"6c2f94ef318c","url":"https://kubernetes.io/docs/concepts/workloads/controllers/daemonset","label":"fully_satisfies","evidence":"The overview covers one pod on each eligible node, placement when a node joins, and cleanup when a node leaves. All three behaviors appear together in the archived selected passage."},
+    {"case":"9373db3c3ccb","url":"https://kubernetes.io/docs/concepts/workloads/controllers/job","label":"fully_satisfies","evidence":"The archived overview describes replacing failed pods and completing the job at the specified success count."},
+    {"case":"9e1352403a24","url":"https://kubernetes.io/docs/concepts/workloads/controllers/job","label":"fully_satisfies","evidence":"The archived overview explicitly covers parallel pods and completion at a specified success count. Fixed completion count with parallelism is also described in the source."},
+    {"case":"workflow-runner","url":"https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions","label":"fully_satisfies","evidence":"The jobs.<job_id>.runs-on section explains self-hosted job routing and shows combining the self-hosted label with additional labels."},
+    {"case":"workflow-runner","url":"https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/using-self-hosted-runners-in-a-workflow","label":"fully_satisfies","evidence":"The archived runner guide describes selecting a self-hosted runner for a job and assigning routing labels. The redirect currently leads to the corresponding self-hosted runner guide."},
+    {"case":"python-dataclass","url":"https://docs.python.org/3/tutorial/classes.html","label":"verified_partial","evidence":"The archived classes tutorial demonstrates a separate collection for each instance. The tutorial example does not provide the requested dataclass decorator and field factory combination."},
+    {"case":"python-dataclass","url":"https://docs.python.org/3/whatsnew/3.7.html","label":"insufficient_evidence","evidence":"The release overview introduces dataclasses and links the library reference. The overview does not establish the exact field factory and frozen-decorator configuration together."},
+    {"case":"volatile-host-file","url":"https://docs.docker.com/storage","label":"incompatible","evidence":"The storage overview describes memory-only tmpfs as ephemeral. Bind mounts expose an existing host path. The documented single mount types cannot jointly discard and persist the same writes."},
+    {"case":"volatile-host-file","url":"https://docs.docker.com/storage/volumes","label":"incompatible","evidence":"The managed-volume guide describes persistent volume data. The requested memory mount must lose the same writes when the container stops."},
+    {"case":"volatile-host-file","url":"https://kubernetes.io/docs/concepts/storage/volumes","label":"incompatible","evidence":"The page documents Kubernetes pod-volume configuration. The request requires one Docker mount with mutually incompatible persistence properties."}
+  ]
+}

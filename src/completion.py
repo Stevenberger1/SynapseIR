@@ -272,9 +272,12 @@ def experiment_plan(args):
             updates.sort(key=lambda batch: batch[0].family != "FollowIR")
         return updates
     dataset, docs = technical_assets()
-    groups = technical_rows(dataset, docs, args.seed, args.policy)
+    cohort_seed = getattr(args, "cohort_seed", None)
+    if cohort_seed is None:
+        cohort_seed = args.seed
+    groups = technical_rows(dataset, docs, cohort_seed, args.policy)
     if args.variant in {"ordinary-reversal", "verified-reversal"}:
-        reversals, excluded = choose_reversal_groups(dataset, docs, args.seed, args.variant == "verified-reversal")
+        reversals, excluded = choose_reversal_groups(dataset, docs, cohort_seed, args.variant == "verified-reversal")
         count = args.groups or 100
         regular = [group for group in groups if group.case not in excluded and len(group.ids) == 3]
         updates = chunk(regular[:count - 2 * len(reversals)]) + reversals
@@ -330,6 +333,7 @@ def train(args):
     ).encode()).hexdigest()
     if prior and (scheduled != prior["schedule"] or prior["config"]["model"] != args.model
                   or prior["config"].get("objective", "graded") != args.objective
+                  or prior["config"]["seed"] != args.seed
                   or prior.get("input_sha256", input_digest) != input_digest):
         raise ValueError("The resumed data, model or objective differs from the original schedule")
     first_step = len(prior["steps"]) if prior else 0
@@ -428,6 +432,7 @@ def main():
     parser.add_argument("--epochs", type=int, choices=(1, 2, 3), default=1)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--max-updates", type=int, default=0)
+    parser.add_argument("--cohort-seed", type=int, help="Fix technical training membership independently of the optimization seed")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--tag", default="verified")
     args = parser.parse_args()
@@ -445,6 +450,8 @@ def main():
         parser.error("Uncertainty weights require the graded objective")
     if args.source != "technical" and (args.groups or args.epochs != 1 or args.policy != "verified" or args.variant != "standard"):
         parser.error("External comparisons use the fixed 300-passage matched budget")
+    if args.source != "technical" and args.cohort_seed is not None:
+        parser.error("Cohort seeds apply to technical training")
     if args.variant != "standard" and (args.epochs != 1 or args.policy != "verified" or args.groups not in (0, 100)):
         parser.error("Variant comparisons use a single matched 100-group pass")
     train(args)

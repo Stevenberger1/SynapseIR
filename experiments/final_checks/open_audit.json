@@ -1,0 +1,164 @@
+{
+  "scope": "Top 20, fixed archived predictions, source checks only. Bounds vary unresolved labels while canceling shared top recommendations.",
+  "review_packet_pairs": 83,
+  "new_source_review": {
+    "fully_satisfies": 5,
+    "verified_partial": 1,
+    "insufficient_evidence": 1,
+    "incompatible": 3
+  },
+  "independently_adjudicated_here": 0,
+  "rank_one": {
+    "archived_source_checks": {
+      "pretrained-compact": {
+        "answerable": 101,
+        "source_supported": 50,
+        "unknown": 47,
+        "possible_full": [
+          50,
+          97
+        ]
+      },
+      "adapted-compact": {
+        "answerable": 101,
+        "source_supported": 48,
+        "unknown": 49,
+        "possible_full": [
+          48,
+          97
+        ]
+      },
+      "pretrained-4b": {
+        "answerable": 101,
+        "source_supported": 65,
+        "unknown": 30,
+        "possible_full": [
+          65,
+          95
+        ]
+      },
+      "adapted-4b": {
+        "answerable": 101,
+        "source_supported": 68,
+        "unknown": 27,
+        "possible_full": [
+          68,
+          95
+        ]
+      }
+    },
+    "including_new_source_checks": {
+      "pretrained-compact": {
+        "answerable": 101,
+        "source_supported": 53,
+        "unknown": 43,
+        "possible_full": [
+          53,
+          96
+        ]
+      },
+      "adapted-compact": {
+        "answerable": 101,
+        "source_supported": 50,
+        "unknown": 46,
+        "possible_full": [
+          50,
+          96
+        ]
+      },
+      "pretrained-4b": {
+        "answerable": 101,
+        "source_supported": 68,
+        "unknown": 27,
+        "possible_full": [
+          68,
+          95
+        ]
+      },
+      "adapted-4b": {
+        "answerable": 101,
+        "source_supported": 69,
+        "unknown": 26,
+        "possible_full": [
+          69,
+          95
+        ]
+      }
+    }
+  },
+  "paired": {
+    "archived_source_checks": {
+      "compact": {
+        "rank_one_document_changes": 13,
+        "source_supported_delta": -2,
+        "possible_delta_cases": [
+          -9,
+          7
+        ],
+        "changed_cases_with_unknown_labels": [
+          "876082430e81",
+          "02ddfcfaf92e",
+          "3b099f1558b9",
+          "a334aa0770fd",
+          "416d8df08aa6",
+          "43f0b210b689",
+          "within-ml-10",
+          "reusable-workflow",
+          "workflow-runner",
+          "tx-rollback",
+          "rows-errors",
+          "sqlite-fk"
+        ]
+      },
+      "4b": {
+        "rank_one_document_changes": 6,
+        "source_supported_delta": 3,
+        "possible_delta_cases": [
+          -1,
+          4
+        ],
+        "changed_cases_with_unknown_labels": [
+          "6c2f94ef318c",
+          "9373db3c3ccb",
+          "9e1352403a24",
+          "workflow-runner",
+          "python-dataclass"
+        ]
+      }
+    },
+    "including_new_source_checks": {
+      "compact": {
+        "rank_one_document_changes": 13,
+        "source_supported_delta": -3,
+        "possible_delta_cases": [
+          -9,
+          6
+        ],
+        "changed_cases_with_unknown_labels": [
+          "876082430e81",
+          "02ddfcfaf92e",
+          "3b099f1558b9",
+          "a334aa0770fd",
+          "416d8df08aa6",
+          "43f0b210b689",
+          "within-ml-10",
+          "reusable-workflow",
+          "tx-rollback",
+          "rows-errors",
+          "sqlite-fk"
+        ]
+      },
+      "4b": {
+        "rank_one_document_changes": 6,
+        "source_supported_delta": 1,
+        "possible_delta_cases": [
+          0,
+          1
+        ],
+        "changed_cases_with_unknown_labels": [
+          "python-dataclass"
+        ]
+      }
+    }
+  }
+}
