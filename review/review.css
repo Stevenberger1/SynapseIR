@@ -1,0 +1,16 @@
+:root{color-scheme:light;--ink:#17263a;--muted:#495970;--line:#ccd6e2;--accent:#075360;--page:#f2f6f8}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:2rem 1.25rem 4rem}header{border-bottom:3px solid var(--accent);margin-bottom:1rem}
+h1,h2,h3{line-height:1.2}h1{margin:0;font-size:clamp(1.7rem,4vw,2.6rem)}header p{color:var(--muted)}
+button,select,input,textarea{font:inherit}button,input,select,textarea{border:1px solid #8295aa;border-radius:5px;color:var(--ink);background:white;padding:.4rem .55rem}
+button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #007982;outline-offset:2px}
+.guide,section,fieldset,.identity,footer{border:1px solid var(--line);background:white;border-radius:8px;padding:1rem}
+.identity{display:block;margin:0 0 1rem}.guide summary{font-weight:650;cursor:pointer}
+nav,footer{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;margin:1rem 0}#progress,#status{color:var(--muted)}#status{flex-basis:100%}
+#item{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1rem;align-items:start}section h2{margin-top:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:.75rem 0}a{color:var(--accent);overflow-wrap:anywhere}
+.passage{max-height:32rem;overflow:auto;background:#f2f6f8;padding:.75rem;border-radius:5px}.meta{font-size:.88rem;overflow-wrap:anywhere}
+fieldset{margin:.75rem 0}legend{font-weight:650;max-width:100%;padding:0 .25rem}label.block{display:block;margin:.5rem 0}
+textarea,select.wide{width:100%}textarea{min-height:4.5rem;resize:vertical}#export{background:var(--accent);color:white;border-color:var(--accent);font-weight:650}
+.import input{max-width:16rem}.opinions{background:#e9f3f2;padding:.75rem;margin:.5rem 0;border-radius:6px}
+@media(max-width:760px){#item{grid-template-columns:1fr}main{padding:1rem}section{padding:.75rem}}

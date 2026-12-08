@@ -1,29 +1,45 @@
 # Independent technical final test
 
-Recruit authors to contribute genuine two-or-more-person technical discussions, with consent for any recordings or transcripts. Ask teams to work on an actual decision that needs documentation. Preserve natural turns, uncertainty and revisions. Capture the conversation only up to the point at which a recommendation would be useful. Replace names and project-specific identifiers before sharing. Record whether separate participants contributed distinct requirements. Keep this test separate from public diagnostic benchmarks.
+The final cases are pending collection from independent authors. Use genuine, consented technical discussions with at least two participants. Preserve the observed turns and anonymize personal and project information. Stop the transcript at the point where a recommendation is useful. Keep the candidate source and review packet private.
 
-Have an independent coordinator choose candidate sources from technology and document families absent from technical training and development. Store the source version, stable source URL, document-family URL and exact passage. Include candidates that satisfy different combinations of requirements. A disagreement or impossible request qualifies for the no-answer subset only after adjudication confirms that the agreed candidate universe contains no satisfactory source.
+## Coordinator intake
 
-Use two independent reviewers with no access to model ranks or expected answers. They should record each requirement, the supporting or conflicting source span, and the scope or configuration in which it applies. For a positive recommendation, all essential requirements must hold together. The adjudicator records which verdict survives each disagreement and why.
+Use one JSON file with `source_family_reviewed` and `cases`. Start with `{"source_family_reviewed": false, "cases": []}`. Set the confirmation to true after checking the candidate families against the development and training inventories. Each case has these fields.
 
-Store the adjudicated inputs privately at `data/raw/independent_final.json`. Use a top-level `annotated_source_families_reviewed` boolean and a `cases` list. Each case needs an ID, independently identified author and reviewers, adjudicator, conversation, requirements and at least two candidate judgments. Each judgment needs the candidate and family URLs, passage text, per-requirement evidence and a Boolean joint verdict. Add a `no_answer_reason` when the adjudication finds no satisfactory source in the frozen candidate universe. The freeze validator checks evidence spans, scope agreement, previously used sources and duplicate cases before creating the immutable manifest. [Freeze validator](../../scripts/freeze_reviewed_test.py)
+| Field | Content |
+| --- | --- |
+| `id`, `author` | Opaque conversation ID and independent author ID |
+| `conversation` | The anonymized text with each turn beginning with a speaker label followed by a colon |
+| `real_conversation_and_permission_confirmed` | True when the coordinator has verified authenticity and permission |
+| `requirements` | Two to five distinct individual requirements, phrased from the conversation |
+| `candidates` | Two or more records with `source_url`, `source_family_url`, `version`, and the exact archived passage in `text` |
+| `resampling_cluster` | Optional ID shared by related conversations for the bootstrap |
+| `no_answer_reason` | For cases ultimately adjudicated as having no satisfactory option, give the reason in the frozen candidate universe |
+
+Include plausible partial and conflicting candidates, and cases that have at least two valid alternatives. Include at least one case with three candidates so that multiple valid choices can coexist with a distractor. Check product and document lineage, version aliases and mirrors. The freeze validator checks known URL aliases, matching archived text, overlapping source families and duplicate conversations. Human review covers semantic duplication and equivalences the URL checks cannot detect.
+
+Prepare reviewer files with the same procedure as the open judgments. Give each reviewer just their HTML file. The published protocol locks an existing pretrained 4B model and the ordinary seed-42 adapter as the primary pair, with both Qwen sizes and the declared adapters available as registered sensitivity comparisons. All arms use 512 tokens and the same coordinator-frozen candidate set. This is a fixed-pool evaluation. The existing open retrieval pipeline and depths are recorded separately. [Scoring registration](validation_registration.json)
 
 ```text
-python -m scripts.freeze_reviewed_test data/raw/independent_final.json data/raw/independent_final_freeze.json
+python -m scripts.research_review heldout --folder data/raw/validation/heldout --intake data/raw/independent_intake.json
+python -m scripts.research_review adjudicate --folder data/raw/validation/heldout --a path/to/reviewer-a.json --b path/to/reviewer-b.json
+python -m scripts.research_review finalize --folder data/raw/validation/heldout --a path/to/reviewer-a.json --b path/to/reviewer-b.json --decisions path/to/adjudicator.json
+python -m scripts.freeze_reviewed_test data/raw/validation/heldout/independent_final.json data/raw/validation/heldout/freeze.json
+python -m scripts.score_independent_test prepare data/raw/validation/heldout/independent_final.json data/raw/validation/heldout/freeze.json data/raw/validation/heldout/blind_plan.json
 ```
 
-Use pretrained Qwen3-Reranker-4B and the ordinary seed-42 adapter as the primary pair. Use the pinned model revision in `configs/models.json` and the adapter fingerprint in `experiments/completion/reversal-control-4b-train.json`. Score both with the same 512-token input budget, ordered turns, and frozen candidate passages. Report the paired difference in top-ranked joint satisfaction on answerable cases, alongside both denominators, wins and losses. Use seeds 7 and 13 as sensitivity checks and report the graded-partial 4B arm as a secondary method comparison. Report no-answer behavior separately. Keep ProCIS turn relevance and FreshStack nugget coverage as external checks with their original label meanings. [Review guidelines](../completion/review_guidelines.json)
-
-The coordinator can hand the scoring operator an unlabeled candidate plan. It keeps the ordered conversation and source passages and withholds review notes, answers and per-requirement labels. Run each preselected arm at its registered settings against that same file. The evaluator requires the exact scored plan fingerprint and one finite score per candidate before joining the rankings to the frozen human labels. All inputs and outputs below are local private files. [Independent scorer](../../scripts/score_independent_test.py)
+The coordinator keeps the adjudicated case file and review audit. Give the scoring operator the blinded plan and freeze manifest, with access to the registered checkpoint files. Run the scoring commands only after genuine review and freeze, using one authorized GPU. The launcher verifies the locked registration, the blind-plan digest and adapter file hashes. It uses an exclusive result tag in the plan folder.
 
 ```text
-python -m scripts.score_independent_test prepare data/raw/independent_final.json data/raw/independent_final_freeze.json data/raw/independent_final_blind_plan.json
-python -m src.completion_eval --plan data/raw/independent_final_blind_plan.json --scope fixed --model qwen-reranker-4b --context 512 --tag independent-base-4b --output-dir data/raw
-python -m scripts.score_independent_test evaluate data/raw/independent_final.json data/raw/independent_final_freeze.json data/raw/independent_final_blind_plan.json --predictions data/raw/independent-base-4b-eval.json --output data/raw/independent-base-4b-metrics.json
-python -m src.completion_eval --plan data/raw/independent_final_blind_plan.json --scope fixed --model qwen-reranker-4b --adapter data/raw/completion_adapters/reversal-control-4b/50 --context 512 --tag independent-ordinary-4b --output-dir data/raw
-python -m scripts.score_independent_test evaluate data/raw/independent_final.json data/raw/independent_final_freeze.json data/raw/independent_final_blind_plan.json --predictions data/raw/independent-ordinary-4b-eval.json --baseline data/raw/independent-base-4b-metrics.json --output data/raw/independent-ordinary-4b-metrics.json
+python -m scripts.validation_registration score --arm base-4b --plan data/raw/validation/heldout/blind_plan.json --freeze data/raw/validation/heldout/freeze.json
+python -m scripts.validation_registration score --arm ordinary-4b --plan data/raw/validation/heldout/blind_plan.json --freeze data/raw/validation/heldout/freeze.json
 ```
 
-The rank-one metric evaluates a fixed candidate pool. A corpus-level opportunity-conditioned metric additionally needs a frozen retrieval universe and the actual retrieved pool. The shared Qwen evaluator records accept/reject at a zero logit margin. Register that threshold or a separately calibrated one before reading final labels when reporting no-answer behavior.
+Return the prediction files to the coordinator, who checks them against the registration and joins them to the sealed judgments.
 
-Join an adapted arm to the scored baseline with `--baseline data/raw/independent-base-4b-metrics.json` on the evaluate command. It reports paired wins and losses, a bootstrap interval, and an exact two-sided McNemar test for answerable cases. The coordinator can use the same `resampling_cluster` value for related conversations so the bootstrap keeps them together. Interpret the exact test under independent cases. If case collection has a fixed size, report that size and the resulting uncertainty. With 100 independent cases and 20% discordant model outcomes, a normal-approximation power calculation gives about 12.5 percentage points as the detectable paired difference at 80% power and a two-sided 5% level. Correlated cases give less information. A small observed difference needs a larger independently authored test to support a positive improvement claim.
+```text
+python -m scripts.score_independent_test evaluate data/raw/validation/heldout/independent_final.json data/raw/validation/heldout/freeze.json data/raw/validation/heldout/blind_plan.json --arm base-4b --predictions data/raw/validation/heldout/independent-base-4b-eval.json --output data/raw/validation/heldout/base-metrics.json
+python -m scripts.score_independent_test evaluate data/raw/validation/heldout/independent_final.json data/raw/validation/heldout/freeze.json data/raw/validation/heldout/blind_plan.json --arm ordinary-4b --predictions data/raw/validation/heldout/independent-ordinary-4b-eval.json --baseline data/raw/validation/heldout/base-metrics.json --output data/raw/validation/heldout/ordinary-metrics.json
+```
+
+The primary endpoint is joint satisfaction at rank one on answerable cases. Report supported counts, bounds for unresolved choices, paired wins and losses, and the 95% cluster-bootstrap interval. The exact McNemar test assumes independent cases. Report no-answer false acceptance separately at the registered zero logit-margin threshold. Confirmed no-answer cases require a decisive adjudication of the frozen candidate universe. Keep FreshStack nugget coverage and ProCIS turn relevance as external diagnostics with their own endpoints. [Comparative validation report](../../reports/comparative_validation.md)

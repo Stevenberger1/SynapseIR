@@ -1,0 +1,21 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SynapseIR independent review</title><style>/*STYLE*/</style></head>
+<body><main>
+<header><h1>SynapseIR independent review</h1><p id="role"></p></header>
+<label class="identity">Reviewer ID <input id="reviewer" autocomplete="off"></label>
+<details open class="guide"><summary>Decision guide</summary><ul>
+<li><strong>Full satisfaction</strong> — The source supports every requirement together in one compatible scope.</li>
+<li><strong>Partial satisfaction</strong> — The source supports a concrete subset. Explain the limits of that documented option.</li>
+<li><strong>Contradiction</strong> — Evidence directly conflicts with a requirement, or individually supported requirements cannot hold in the same configuration.</li>
+<li><strong>Insufficient evidence</strong> — The available source leaves the answer unestablished. A missing statement alone does not prove contradiction.</li>
+<li><strong>Ambiguous requirements</strong> — A material ambiguity in the request or its scope could change the verdict. Describe the plausible interpretations.</li>
+</ul><p>Read the whole conversation and use the individual requirements as a checklist. Record a quote or source section for each supported or contradicted requirement and explain the joint verdict. For a held-out passage, use verbatim evidence from the supplied passage. Use the archived version when consulting the source. Complete your review independently.</p></details>
+<nav aria-label="Review items"><button id="prev" type="button">Previous</button><label>Item <select id="pick"></select></label><button id="next" type="button">Next</button><output id="progress" aria-live="polite"></output></nav>
+<div id="item"></div>
+<footer><label id="confirm-label" hidden><input id="confirmed" type="checkbox"> I confirm the agreements and my resolutions of all disagreements.</label>
+<button id="export" type="button">Export completed review</button><button id="draft" type="button">Save draft file</button>
+<label class="import">Resume draft <input id="import" type="file" accept=".json,application/json"></label>
+<output id="status" aria-live="polite"></output></footer>
+</main><script>const packet = /*DATA*/;
+/*APP*/</script></body></html>

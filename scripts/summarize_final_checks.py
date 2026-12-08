@@ -77,7 +77,7 @@ def paired(a, b, *, known=None):
             "family_bootstrap_95": bootstrap(families)}
 
 
-def open_results(require_complete):
+def open_results(require_complete, *, include_compact=False, write_packet=True):
     path = RAW / "completion_evaluation.json"
     cohort = {r["id"]: r for r in load(path)["open"]}
     archived_ledger = {r["id"]: r for r in load("experiments/learning/retrieval.json")["predictions"]}
@@ -100,7 +100,11 @@ def open_results(require_complete):
     expected = {20: set(cohort), 50: {case for case, row in cohort.items() if row["depth"] == 50}}
     fingerprint = plan_hash(path)
     all_results = {}
-    for model, (folder, prefix, adapter) in OPEN_TAGS.items():
+    open_tags = dict(OPEN_TAGS)
+    if include_compact:
+        open_tags.update({"pretrained-0.6b": (PREVIOUS, "open-pretrained-compact-shard", None),
+                          "graded-partial-0.6b": (PREVIOUS, "open-adapted-compact-shard", "partial-compact")})
+    for model, (folder, prefix, adapter) in open_tags.items():
         predictions = {depth: {} for depth in expected}
         files = sorted((ROOT / folder).glob(prefix + "*-eval.json"))
         expected_adapter = (RAW / "completion_adapters" / adapter / "50").as_posix() if adapter else None
@@ -108,8 +112,9 @@ def open_results(require_complete):
             for depth, scores in predictions.items():
                 run, rows = checked_results(file, cohort, fingerprint, depth=depth)
                 config = run["config"]
+                expected_model = "qwen-reranker" if model.endswith("0.6b") else "qwen-reranker-4b"
                 if (config["adapter"] != expected_adapter or config["context"] != 512
-                        or config["scope"] != "open" or config["model"] != "qwen-reranker-4b"):
+                        or config["scope"] != "open" or config["model"] != expected_model):
                     raise ValueError(f"Different open model or context for {file}")
                 if set(rows) & scores.keys():
                     raise ValueError(f"Duplicate open slice for {model} depth {depth}")
@@ -133,19 +138,20 @@ def open_results(require_complete):
         added_audits[key] = row["label"]
     spot = {**old, **audits, **added_audits}
 
-    def verdict(row):
+    def verdict(row, use_provisional=True):
         key = row["id"], row["ranking"][0]
-        label = human.get(key) or spot.get(key) or row["top_state"]
+        label = human.get(key) or (spot.get(key) if use_provisional else None) or row["top_state"]
         if label in {"positive", "verified_positive", "fully_satisfies"}:
             return 1, 1
-        if label in {"verified_partial", "incompatible"}:
+        if label in {"verified_partial", "incompatible", "judged_nonrelevant"}:
             return 0, 0
         return 0, 1
 
     result = {}
-    baseline = all_results.get("pretrained-4b")
     review_needed = defaultdict(set)
     for model, depths in all_results.items():
+        base_name = "pretrained-0.6b" if model.endswith("0.6b") else "pretrained-4b"
+        baseline = all_results.get(base_name)
         result[model] = {}
         for depth, scores in depths.items():
             eligible = {case: row for case, row in scores.items() if row["answerable"]}
@@ -160,19 +166,24 @@ def open_results(require_complete):
             outcome["unresolved_first"] = sum(b - a for a, b in bounds)
             outcome["independently_reviewed_first"] = sum(
                 (case, row["ranking"][0]) in human for case, row in scores.items())
-            if baseline and model != "pretrained-4b":
+            human_bounds = [verdict(row, False) for row in eligible.values()]
+            outcome["original_plus_independent_bounds_at_1"] = [sum(bound[index] for bound in human_bounds)
+                                                                for index in (0, 1)]
+            if baseline and model != base_name:
                 reference = {case: row for case, row in baseline[depth].items() if row["answerable"]}
                 outcome["paired_vs_pretrained"] = paired(reference, eligible)
-                lo = hi = supported = 0
-                for case, old_row in reference.items():
-                    new_row = eligible[case]
-                    if old_row["ranking"][0] != new_row["ranking"][0]:
-                        a, b = verdict(old_row)
-                        c, d = verdict(new_row)
-                        lo += c - b
-                        hi += d - a
-                        supported += c - a
-                outcome["provisional_paired_effect"] = {"supported_delta": supported, "possible_delta_cases": [lo, hi]}
+                for name, use_provisional in (("provisional_paired_effect", True),
+                                               ("original_plus_independent_paired_effect", False)):
+                    lo = hi = supported = 0
+                    for case, old_row in reference.items():
+                        new_row = eligible[case]
+                        if old_row["ranking"][0] != new_row["ranking"][0]:
+                            a, b = verdict(old_row, use_provisional)
+                            c, d = verdict(new_row, use_provisional)
+                            lo += c - b
+                            hi += d - a
+                            supported += c - a
+                    outcome[name] = {"supported_delta": supported, "possible_delta_cases": [lo, hi]}
             result[model][str(depth)] = outcome
     replicates = [result[key]["20"]["known_full_at_1"] for key in ("ordinary-seed42", "ordinary-seed7", "ordinary-seed13")
                   if key in result]
@@ -190,10 +201,11 @@ def open_results(require_complete):
         conversation = conversations.get(case, row["query"])
         packet.append({"case": case, "conversation": conversation, "sources": [
             {"url": url, "archived_selected_passage": texts[url]} for url in sorted(urls)]})
-    write(RAW / "final_augmented_blind_review.json", {
-        "status": "Independent review pending. Model identities, ranks and expected labels are withheld.",
-        "batches": [packet[i:i+8] for i in range(0, len(packet), 8)],
-    })
+    if write_packet:
+        write(RAW / "final_augmented_blind_review.json", {
+            "status": "Independent review pending. Model identities, ranks and expected labels are withheld.",
+            "batches": [packet[i:i+8] for i in range(0, len(packet), 8)],
+        })
     return {"systems": result, "replication": seed_summary, "provisional_source_audit": dict(Counter(audits.values())),
             "followup_top_source_audit": dict(Counter(added_audits.values())),
             "independent_judgments": len(human), "blind_worklist": {

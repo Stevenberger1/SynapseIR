@@ -115,7 +115,10 @@ def check_pool(row, expected):
 
 
 def independent_reviews(expected):
-    path = ROOT / DATA / "open_human_adjudications.json"
+    path = ROOT / "data/raw/validation/open_human_adjudications.json"
+    legacy = ROOT / DATA / "open_human_adjudications.json"
+    if not path.is_file():
+        path = legacy
     if not path.is_file():
         return {}
     reviewed = {}

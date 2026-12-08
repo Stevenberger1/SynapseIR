@@ -60,14 +60,18 @@ def evaluate(cases, plan, prediction, digest):
                 state = "incompatible"
             elif not candidate["joint"] and any(cell["label"] == "unknown" for cell in cells):
                 state = "unjudged"
+            if candidate.get("verdict") in {"insufficient_evidence", "ambiguous_scope"}:
+                state = "unjudged"
             states[candidate["source_url"]] = {"state": state, "coverage": supported / len(cells)}
         raw = scores[case["id"]]
         if raw.keys() != set(row["ids"]) or not all(math.isfinite(value) for value in raw.values()):
             raise ValueError(f"Incomplete or non-finite candidate scores for {case['id']}")
         labeled = {**row, "positives": positives, "states": states, "answerable": bool(positives)}
         results.append(evaluate_ranking(labeled, row["ids"], raw))
+    unknown = sum(row["answerable"] and row["top_state"] == "unjudged" for row in results)
+    known = sum(row["known_full_at_1"] for row in results)
     return {"plan_sha256": digest, "config": prediction["config"], "revision": prediction["revision"],
-            "acceptance_threshold": 0,
+            "acceptance_threshold": 0, "answerable_rank_one_correct_bounds": [known, known + unknown],
             "metrics": summary(results), "predictions": results}
 
 
@@ -83,6 +87,13 @@ def compare_to_baseline(baseline, report):
         return None
     effect = paired({case: row for case, row in left.items() if case in answerable},
                     {case: row for case, row in right.items() if case in answerable})
+    lower = upper = 0
+    for case in answerable:
+        a, b = left[case], right[case]
+        if a["ranking"][0] != b["ranking"][0]:
+            lower += int(b["known_full_at_1"]) - int(a["known_full_at_1"] or a["top_state"] == "unjudged")
+            upper += int(b["known_full_at_1"] or b["top_state"] == "unjudged") - int(a["known_full_at_1"])
+    effect["possible_joint_delta_cases"] = [lower, upper]
     if len({right[case]["family"] for case in answerable}) < 2:
         effect["family_bootstrap_95"] = None
     discordant = effect["wins"] + effect["losses"]
@@ -92,29 +103,43 @@ def compare_to_baseline(baseline, report):
 
 
 def main():
+    from scripts.validation_registration import ARMS, checked_registry, registration_hash, verify_run
+
     parser = argparse.ArgumentParser()
     parser.add_argument("mode", choices=("prepare", "evaluate"))
     parser.add_argument("adjudicated", type=Path)
     parser.add_argument("freeze_manifest", type=Path)
     parser.add_argument("blinded_plan", type=Path)
     parser.add_argument("--predictions", type=Path)
+    parser.add_argument("--arm", choices=ARMS)
     parser.add_argument("--baseline", type=Path, help="A scored report from the pre-registered baseline")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
+    checked_registry()
+    manifest = load(args.freeze_manifest)
+    if manifest.get("registration_sha256") != registration_hash():
+        parser.error("The case freeze is missing the registered evaluation fingerprint")
     cases = frozen_cases(args.adjudicated, args.freeze_manifest)
     plan = blind_plan(cases)
     if args.mode == "prepare":
         output, payload = args.blinded_plan, plan
     else:
-        if args.predictions is None or args.output is None:
-            parser.error("Use --predictions and --output for evaluation")
-        if plan != load(args.blinded_plan):
+        if args.predictions is None or args.output is None or args.arm is None:
+            parser.error("Use --arm, --predictions and --output for evaluation")
+        if plan != load(args.blinded_plan) or fingerprint(args.blinded_plan) != manifest["blind_plan_sha256"]:
             parser.error("The scoring plan differs from the verified blind plan")
         output = args.output
-        payload = evaluate(cases, plan, load(args.predictions), fingerprint(args.blinded_plan))
+        prediction = load(args.predictions)
+        verify_run(prediction, args.arm)
+        payload = evaluate(cases, plan, prediction, fingerprint(args.blinded_plan))
+        payload["registered_arm"] = args.arm
+        payload["source_file_sha256"] = manifest["source_file_sha256"]
         if args.baseline:
-            payload["paired_vs_baseline"] = compare_to_baseline(load(args.baseline), payload)
-    with output.open("x", encoding="utf-8") as stream:
+            baseline = load(args.baseline)
+            if baseline.get("source_file_sha256") != payload["source_file_sha256"]:
+                parser.error("The baseline must use the same sealed labels")
+            payload["paired_vs_baseline"] = compare_to_baseline(baseline, payload)
+    with output.open("x", encoding="utf-8", newline="\n") as stream:
         json.dump(payload, stream, ensure_ascii=False, indent=2)
         stream.write("\n")
 

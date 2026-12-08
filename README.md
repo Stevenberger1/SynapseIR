@@ -2,6 +2,8 @@
 
 SynapseIR studies whether rankers can recommend technical documentation that meets the joint requirements of a group conversation. The completion study evaluates larger verified training schedules, source and sampling interventions, contextual evidence, open recommendation and ProCIS. [Final-stage checks](reports/final_checks.md) · [Completion results](reports/completion_milestone.md) · [Learning results](reports/learning_milestone.md) · [Accuracy results](reports/accuracy_milestone.md)
 
+The independent validation workflow provides offline reviewer handoffs, adjudication, a source-family-disjoint test freeze and registered scoring. [Reviewer and coordinator workflow](reports/independent_validation.md) · [Consolidated comparative results](reports/comparative_validation.md)
+
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.

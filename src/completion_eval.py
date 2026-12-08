@@ -105,6 +105,15 @@ def score(args):
               "evidence_visible": visible_anchors, "evidence_total": anchor_count,
               "seconds": time.perf_counter() - start, "predictions": predictions,
               "peak_mib": torch.cuda.max_memory_allocated() / 2**20}
+    if args.registration:
+        from scripts.research_review import digest as registration_digest
+
+        adapter = ROOT / args.adapter if args.adapter else None
+        result.update(
+            registration_sha256=registration_digest(load(Path(args.registration))),
+            adapter_sha256=hashlib.sha256((adapter / "adapter_model.safetensors").read_bytes()).hexdigest() if adapter else None,
+            adapter_config_sha256=hashlib.sha256((adapter / "adapter_config.json").read_bytes()).hexdigest() if adapter else None,
+        )
     write(Path(args.output_dir) / f"{args.tag}-eval.json", result)
     print(args.tag, len(rows), len(entries), round(result["seconds"], 2), flush=True)
 
@@ -125,6 +134,7 @@ def main():
     parser.add_argument("--depth", type=int, choices=(20, 50), default=50)
     parser.add_argument("--procis-query-limit", type=int, default=250, help="ProCIS query cap in tokens, or 0 for the full query")
     parser.add_argument("--plan", help="Read the selected scope from a separate candidate plan")
+    parser.add_argument("--registration", help="Fingerprint the independent scoring registration")
     parser.add_argument("--output-dir", default=OUT.as_posix())
     args = parser.parse_args()
     if torch.cuda.device_count() != 1 or not args.tag.replace("-", "").isalnum() or args.batch < 1:

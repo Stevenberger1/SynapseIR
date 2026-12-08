@@ -3,12 +3,15 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from src.accuracy_train import inputs
 from src.evidence_context import normalized
 from src.pilot import ROOT, load
-from src.qwen_research import data_sources
+from scripts.research_review import heldout_items
+from scripts.score_independent_test import blind_plan
 
 
 def source_key(url):
@@ -16,7 +19,14 @@ def source_key(url):
     host = (parsed.hostname or "").removeprefix("www.")
     if host.endswith(".docs.kubernetes.io"):
         host = "kubernetes.io"
-    return host, parsed.path.rstrip("/")
+    path = parsed.path.rstrip("/")
+    if host == "github.com":
+        path = re.sub(r"^(/[^/]+/[^/]+)/(?:blob|tree)/[^/]+", r"\1", path)
+    if host == "docs.python.org":
+        path = re.sub(r"^/(?:\d+\.\d+|\d+)(?=/)", "/major-version", path)
+    if host == "scikit-learn.org":
+        path = re.sub(r"^/(?:stable|dev|\d+(?:\.\d+)+)(?=/)", "/release", path)
+    return host, path
 
 
 def require_case(case, seen_doc_keys, seen_text, seen_queries):
@@ -45,6 +55,9 @@ def require_case(case, seen_doc_keys, seen_text, seen_queries):
         text = row["text"]
         if key in seen_doc_keys or family in seen_doc_keys or normalized(text).casefold() in seen_text:
             raise ValueError("A development or training source appears in the final candidates")
+        if family[1] and any(host == family[0] and path.startswith(family[1] + "/")
+                             for host, path in seen_doc_keys):
+            raise ValueError("A held-out family contains development or training documents")
         if key in seen_candidates:
             raise ValueError("Duplicate candidate in the same case")
         if set(row["requirements"]) != requirements or not isinstance(row["joint"], bool):
@@ -69,6 +82,9 @@ def require_case(case, seen_doc_keys, seen_text, seen_queries):
 
 
 def main():
+    from scripts.research_review import LABELS, digest
+    from scripts.validation_registration import checked_registry, registration_hash
+
     parser = argparse.ArgumentParser()
     parser.add_argument("adjudicated_json", type=Path)
     parser.add_argument("output_manifest", type=Path)
@@ -78,11 +94,25 @@ def main():
     cases = payload["cases"]
     if not cases or payload["annotated_source_families_reviewed"] is not True:
         parser.error("Provide a nonempty independently adjudicated set and confirm source-family review")
-    available = (("diverse", "data/raw/optimization_dataset.json"), ("expanded", "data/raw/scaling_dataset.json"))
-    cohort = next((tag for tag, path in available if (ROOT / path).is_file()), "first")
-    dataset, source_documents = data_sources(cohort)
-    old = list(source_documents.values())
-    text = {normalized(row["text"]).casefold() for row in old}
+    checked_registry()
+    # Recheck collection provenance even when a coordinator prepared the JSON outside the browser.
+    list(heldout_items({"source_family_reviewed": True, "cases": [
+        {**case, "candidates": case["judgments"]} for case in cases]}))
+    if not any(sum(row["joint"] for row in case["judgments"]) > 1 for case in cases):
+        parser.error("Include adjudicated cases with multiple jointly valid alternative documents")
+    for case in cases:
+        if any(row.get("verdict") not in LABELS or not row.get("adjudication", "").strip()
+               or row["joint"] != (row["verdict"] == "fully_satisfies") for row in case["judgments"]):
+            parser.error("Each held-out candidate needs a recorded adjudication consistent with its joint verdict")
+        if not any(row["joint"] for row in case["judgments"]) and any(
+            row.get("verdict") in {"ambiguous_scope", "insufficient_evidence"} for row in case["judgments"]
+        ):
+            parser.error("Resolve ambiguous or insufficient candidates before freezing a no-answer case")
+    try:
+        dataset, source_documents, _ = inputs(True)
+        old = [*source_documents.values(), *load("data/raw/accuracy_authored_documents.json")]
+    except FileNotFoundError as exc:
+        parser.error(f"The complete archived training and development inventory is needed for a disjoint freeze: {exc.filename}")
     if (ROOT / "experiments/scaling/training_expansion.json").is_file():
         old.extend(load("experiments/scaling/training_expansion.json")["documents"])
     if (ROOT / "experiments/scaling/official_source_manifest.json").is_file():
@@ -97,7 +127,8 @@ def main():
         old.append({"url": "https://www.sqlite.org/json1.html"})
     if (ROOT / "experiments/learning/expansion.json").is_file():
         old.extend(load("experiments/learning/expansion.json")["sources"])
-    docs = {source_key(row[k]) for row in old for k in ("url", "source_url") if k in row}
+    text = {normalized(row["text"]).casefold() for row in old if row.get("text")}
+    docs = {source_key(row[k]) for row in old for k in ("url", "source_url", "source_family_url") if row.get(k)}
     cohorts = [*dataset["train"], *(row for rows in dataset["evaluation"].values() for row in rows)]
     queries = {normalized(q).casefold() for row in cohorts for q in row["queries"]}
     for packet in ("data/scaling/blind_api_review.json", "data/scaling/blind_task_first_development.json",
@@ -139,9 +170,13 @@ def main():
             raise ValueError("Empty or duplicate case identifier")
         require_case(case, docs, text, queries)
         ids.add(case["id"])
+    blind = blind_plan(sorted(cases, key=lambda case: case["id"]))
+    plan_hash = hashlib.sha256((json.dumps(blind, ensure_ascii=False, indent=2) + "\n").encode()).hexdigest()
     with args.output_manifest.open("x", encoding="utf-8") as result:
         json.dump({"status": "frozen", "case_ids": sorted(ids), "independent_cases": len(ids),
-                   "source_file_sha256": hashlib.sha256(raw).hexdigest()}, result, indent=2)
+                   "source_file_sha256": hashlib.sha256(raw).hexdigest(),
+                   "registration_sha256": registration_hash(), "blind_plan_sha256": plan_hash,
+                   "excluded_source_keys": len(docs), "excluded_source_keys_sha256": digest(sorted(docs))}, result, indent=2)
         result.write("\n")
 
 

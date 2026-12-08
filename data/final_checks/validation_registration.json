@@ -1,0 +1,122 @@
+{
+  "registered_before_independent_labels": true,
+  "development_commit": "f666990",
+  "primary_comparison": [
+    "base-4b",
+    "ordinary-4b"
+  ],
+  "arms": {
+    "base-0.6b": {
+      "model": "qwen-reranker",
+      "revision": [
+        "Qwen/Qwen3-Reranker-0.6B",
+        "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+      ],
+      "adapter": null,
+      "weight_sha256": null,
+      "adapter_config_sha256": null
+    },
+    "partial-0.6b": {
+      "model": "qwen-reranker",
+      "revision": [
+        "Qwen/Qwen3-Reranker-0.6B",
+        "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+      ],
+      "adapter": "data/raw/completion_adapters/partial-compact/50",
+      "weight_sha256": "c4fad800606cbe9218808652df8751fce40bfd6b6f5c216581fbd6f22c53fdc3",
+      "adapter_config_sha256": "8f81791ac7b26e5b401b28ddb40c4aa2a731bf5049af64d75c702890a593d2ef"
+    },
+    "base-4b": {
+      "model": "qwen-reranker-4b",
+      "revision": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": null,
+      "weight_sha256": null,
+      "adapter_config_sha256": null
+    },
+    "ordinary-4b": {
+      "model": "qwen-reranker-4b",
+      "revision": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/reversal-control-4b/50",
+      "weight_sha256": "2d65f51ae98dafc8ec38d429b3b6d5166dee023d87afe4e40287d5a0dc593d63",
+      "adapter_config_sha256": "387edaae18ca9e9058fd7aec26c13a1766634d816d784b1566c6d8b149251a81"
+    },
+    "ordinary-4b-seed7": {
+      "model": "qwen-reranker-4b",
+      "revision": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/final-ordinary-4b-seed7/50",
+      "weight_sha256": "b6ca0c000f3e6180977b8bca7badca812ea6fc6db712c60597d9204d47f2fc83",
+      "adapter_config_sha256": "387edaae18ca9e9058fd7aec26c13a1766634d816d784b1566c6d8b149251a81"
+    },
+    "ordinary-4b-seed13": {
+      "model": "qwen-reranker-4b",
+      "revision": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/final-ordinary-4b-seed13/50",
+      "weight_sha256": "db1e954937d9a1888cd94af0067f2d8a117f2b7cf0cad0eb23a5f18972a48673",
+      "adapter_config_sha256": "b4fa2937297b02a6deae43ce970603576a2969d8316e7f2d9a64d0e47beb3240"
+    },
+    "partial-4b": {
+      "model": "qwen-reranker-4b",
+      "revision": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/local-4070-partial-4b/50",
+      "weight_sha256": "a2bf430f966d65dfaa519b379187616d35d2b64ab0e0d558071eeac66b8937bc",
+      "adapter_config_sha256": "bd6f67314696261c441b0503f0e64dfce137cef82cf6c02bb70c0c3d126b4698"
+    }
+  },
+  "inference": {
+    "scope": "fixed",
+    "context": 512,
+    "batch": 4,
+    "offset": 0,
+    "limit": 0,
+    "query": "Complete ordered conversation",
+    "accept_if_margin_above": 0
+  },
+  "retrieval": {
+    "independent_primary": "Coordinator-frozen judged candidate pool. No first-stage retrieval.",
+    "heldout_candidate_order": "Lexicographic source URL before reranking",
+    "tie_rule": "Descending score then lexicographic source URL",
+    "historical_open_pool": "Frozen Qwen embedding and section BM25 reciprocal rank fusion pool",
+    "historical_open_depths": [
+      20,
+      50
+    ],
+    "historical_pool_sha256": "6c5cc35c7d34cbb3ae97b277fb9c3ab8e0cf31cc436ab00baff030c746bad50a",
+    "historical_retrieval_config_sha256": "17a5798936d3cc8cd09b61b68067e74430e65f716f2e791c3c2e59d732696ef8"
+  },
+  "endpoints": {
+    "primary": "Joint satisfaction at rank 1 on answerable cases",
+    "secondary": [
+      "Known hit at 5",
+      "Binary nDCG at 10",
+      "Coverage at rank 1",
+      "No-answer false acceptance"
+    ],
+    "paired": "Wins, losses, paired percentage-point effect, 95% cluster bootstrap and exact two-sided McNemar",
+    "unresolved": "Report lower and upper bounds. Shared unresolved choices cancel in paired bounds."
+  },
+  "runtime_sha256": {
+    "configs/models.json": "83164095a901ae6767ca62959db5812c8a6e38c51a5afa450432ac96f445cbc1",
+    "src/completion_eval.py": "5a29a7bcdd9bff64649244a1c483e53376ed4cccb62d7924c8569d680aaba6ad",
+    "src/learning.py": "704061a80c94fe62cf91d594d90f7c6cd42a3272d4e45f0de84653ce8e153a3f",
+    "src/learning_evaluation.py": "d37d3928d3599556a3c4ed3001761b9c8789f07288df703f05c79b08b6754d80",
+    "src/pretrained.py": "2934018ac48fc4d34577abf603993f4c9e3f1c3b1646cc6bb78c4fab9a36b7cd",
+    "src/completion.py": "2e3e62b58392b9605c3831040d3002f48f4bc9840f77effa9444287b40814264",
+    "src/pilot.py": "382d8712b2947cfab3418fcbc9363a3502241a2633fe12a09d174dbf10d0f99e",
+    "src/qwen_research.py": "b32df8c9c9bca9f0f47448816fa228ca824f96fadaf8c26311292ba4fcdb8bbb"
+  }
+}
