@@ -51,20 +51,23 @@ def open_items():
             if not clauses:
                 raise ValueError(f"Missing requirements for {case['case']}")
             for source in case["sources"]:
-                url = source["url"]
-                row = archive_match(archive, url)
-                snapshot_fields = ("url", "source_revision", "parent_sha256", "revision", "version")
-                document = "\n\n".join(part["text"] for part in archive[page_key(url)]
-                                       if all(part.get(field) == row.get(field) for field in snapshot_fields))
-                passage = source["archived_selected_passage"]
-                yield {"case": case["case"], "conversation": case["conversation"], "requirements": clauses,
-                       "url": url, "passage": passage, "document": document,
-                       "provenance": {
-                           "version": row.get("version") or None, "source_revision": row.get("revision"),
-                           "archive_revision": row.get("source_revision"), "capture_time": row.get("crawl_timestamp"),
-                           "archived_url": row["url"] if row["url"] != url else None,
-                           "passage_sha256": hashlib.sha256(passage.encode()).hexdigest(),
-                       }}
+                yield archived_item(archive, case["case"], case["conversation"], clauses, source["url"],
+                                    source["archived_selected_passage"])
+
+
+def archived_item(archive, case, conversation, requirements, url, passage):
+    row = archive_match(archive, url)
+    snapshot_fields = ("url", "source_revision", "parent_sha256", "revision", "version")
+    document = "\n\n".join(part["text"] for part in archive[page_key(url)]
+                           if all(part.get(field) == row.get(field) for field in snapshot_fields))
+    return {"case": case, "conversation": conversation, "requirements": requirements,
+            "url": url, "passage": passage, "document": document,
+            "provenance": {
+                "version": row.get("version") or None, "source_revision": row.get("revision"),
+                "archive_revision": row.get("source_revision"), "capture_time": row.get("crawl_timestamp"),
+                "archived_url": row["url"] if row["url"] != url else None,
+                "passage_sha256": hashlib.sha256(passage.encode()).hexdigest(),
+            }}
 
 
 def heldout_items(intake):
@@ -102,7 +105,11 @@ def html(path, payload):
 
 def build(folder, scope, intake_path=None):
     intake = load(intake_path) if intake_path else None
-    source = list(open_items() if scope == "open" else heldout_items(intake))
+    if scope == "open-supplement":
+        from scripts.open_review_coverage import supplementary_items
+        source = supplementary_items()
+    else:
+        source = open_items() if scope == "open" else heldout_items(intake)
     items = {}
     mapping = {}
     documents = {}
@@ -249,7 +256,7 @@ def join(folder, a_path, b_path, decisions_path):
         rows.append({**coordinator["mapping"][key], "label": vote["label"], "evidence": vote["evidence"],
                      "requirements": vote["requirements"], "reviewers": stats["reviewers"], "adjudicator": adjudicator,
                      "disagreed": key in disputed, "reviewer_votes": [av[key], bv[key]]})
-    if coordinator["scope"] == "open":
+    if coordinator["scope"] != "heldout":
         save(folder / "open_human_adjudications.json", {"packet": coordinator["packet"], "agreement": stats, "judgments": rows})
     else:
         export_heldout(folder, coordinator["intake"], rows, stats)
@@ -276,21 +283,22 @@ def export_heldout(folder, intake, rows, stats):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=("open", "heldout", "adjudicate", "finalize"))
-    parser.add_argument("--folder", type=Path, default=PRIVATE)
+    parser.add_argument("mode", choices=("open", "open-supplement", "heldout", "adjudicate", "finalize"))
+    parser.add_argument("--folder", type=Path)
     parser.add_argument("--intake", type=Path)
     parser.add_argument("--a", type=Path)
     parser.add_argument("--b", type=Path)
     parser.add_argument("--decisions", type=Path)
     args = parser.parse_args()
-    if args.mode in {"open", "heldout"}:
+    folder = args.folder or (PRIVATE / "supplement" if args.mode == "open-supplement" else PRIVATE)
+    if args.mode in {"open", "open-supplement", "heldout"}:
         if args.mode == "heldout" and not args.intake:
             parser.error("Supply the coordinator intake file")
-        build(args.folder, args.mode, args.intake)
+        build(folder, args.mode, args.intake)
     else:
         if not (args.a and args.b) or (args.mode == "finalize" and not args.decisions):
             parser.error("Supply --a and --b and, for finalization, --decisions")
-        join(args.folder, args.a, args.b, args.decisions if args.mode == "finalize" else None)
+        join(folder, args.a, args.b, args.decisions if args.mode == "finalize" else None)
 
 
 if __name__ == "__main__":

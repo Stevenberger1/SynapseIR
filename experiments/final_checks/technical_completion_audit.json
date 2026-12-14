@@ -1,0 +1,434 @@
+{
+  "registered_scoring_sha256": "39e07519ad43fc5b650355a67b907abbc2361866bc2d7c58edd8cfc4c5bfab74",
+  "registered_arms": {
+    "base-0.6b": {
+      "model": [
+        "Qwen/Qwen3-Reranker-0.6B",
+        "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+      ],
+      "adapter": null
+    },
+    "partial-0.6b": {
+      "model": [
+        "Qwen/Qwen3-Reranker-0.6B",
+        "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+      ],
+      "adapter": "data/raw/completion_adapters/partial-compact/50",
+      "adapter_hashes_verified": true
+    },
+    "base-4b": {
+      "model": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": null
+    },
+    "ordinary-4b": {
+      "model": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/reversal-control-4b/50",
+      "adapter_hashes_verified": true
+    },
+    "ordinary-4b-seed7": {
+      "model": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/final-ordinary-4b-seed7/50",
+      "adapter_hashes_verified": true
+    },
+    "ordinary-4b-seed13": {
+      "model": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/final-ordinary-4b-seed13/50",
+      "adapter_hashes_verified": true
+    },
+    "partial-4b": {
+      "model": [
+        "Qwen/Qwen3-Reranker-4B",
+        "22e683669bc0f0bd69640a1354a6d0aebcfeede5"
+      ],
+      "adapter": "data/raw/completion_adapters/local-4070-partial-4b/50",
+      "adapter_hashes_verified": true
+    }
+  },
+  "corpus_parents": 3250,
+  "corpus_sections": 52245,
+  "index_shards_verified": 8,
+  "technical_training_cases_available": 300,
+  "technical_document_registry_entries_available": 465,
+  "review_handoffs": {
+    "validation": {
+      "items": 87,
+      "reviewer_files_present": 2,
+      "adjudicated_return_present": false
+    },
+    "supplement": {
+      "items": 276,
+      "reviewer_files_present": 2,
+      "adjudicated_return_present": false
+    }
+  },
+  "experiment_examples_sha256": {
+    "nine_baselines": {
+      "experiments/final_checks/presentation_baselines.json": "c8184f6677587553900d567d1687dcd12117783d0bb006522fc6f5ca28268096",
+      "experiments/final_checks/open_review_coverage.json": "aff70d3a60e55fef30bb46f5376c14252be082073c997418449a4c3fee4b2c8b"
+    },
+    "both_sizes": {
+      "experiments/completion/fixed-pretrained-compact-eval.json": "223eddbdda0957a917e226a5c5259229cb49797ff8dc0540ab7855395482ea18",
+      "experiments/completion/fixed-pretrained-4b-eval.json": "9b10c9e0156ef9eedf951b02b73b1098f85422dc0205f133e4cbf9522b9d2ef5"
+    },
+    "conventional_vs_graded": {
+      "experiments/completion/fixed-reversal-control-4b-eval.json": "0b9168ea3dc499e160516fc2350c09b84a555ee3060db3f3644e1191db8535d7",
+      "experiments/completion/fixed-reversal-conventional-4b-eval.json": "424886a1cf4b56d4fe86791a0a66048ea11ad20874d29a411d90836304208f03",
+      "experiments/completion/fixed-reversal-4b-eval.json": "432ad9ea018b5f2012c6f0ef9c73e19a97bd8d2bac95d9bafd8e8225965fb5ab"
+    },
+    "graded_hard_vs_partial": {
+      "experiments/final_checks/local_4070_summary.json": "5be1f3721f5d63cfb337f063764a765ffc64cbbb77c0bc3f8a81e4b6ef098246",
+      "experiments/final_checks/local-4070-hard-4b-eval.json": "6cc64494a92437c9599bc1dbb75a1544ace3555c7a4918857f5331c98570e822",
+      "experiments/final_checks/local-4070-partial-4b-eval.json": "0bcd346a295875d1e0ca3c85959c654dcc1dd46b5e6518640fdf4471c24a64cb"
+    },
+    "requirement_balancing": {
+      "experiments/completion/sampling_interventions.json": "b944e991e4317e451346b2ba519c6461fca4a9238eb9be0fae09a8e1a74efdb6",
+      "experiments/completion/fixed-balanced-compact-eval.json": "f722ebd031aadfb6367e48876682b2eeb4c42fbacf8b598052a26a1f6056c463",
+      "experiments/completion/fixed-partial-compact-eval.json": "59a082694a10416ebf91f7717d7696b43e9237c9add9963649f5c648f2f4e048"
+    },
+    "training_sources_and_order": {
+      "experiments/completion/fixed-scale-4b-50-eval.json": "73debee0636cb0a66d138429e453227ef873b327a659418316cb47568e30a303",
+      "experiments/completion/fixed-followir-4b-eval.json": "570e4f082e35294997c2fc3e2dd390625bf1232579adec32b86d17735ba591d9",
+      "experiments/completion/fixed-mixed-4b-eval.json": "9aba24315a657260314d2d296e8a8715a2f67b96a91e84fd9b81a0a7a31b4104",
+      "experiments/completion/fixed-sequential-4b-eval.json": "1c31ee77e071859cc6c4cac5190ea27c9086ea918c938638a3bec79a76433480"
+    },
+    "procis_training": {
+      "experiments/completion/procis-original-eval.json": "100536c386161bd175189f64813c377730f69689048be4a99345c75d3a604cba",
+      "experiments/completion/procis-ordinary-eval.json": "4cac39effbbd9dab162473a2aa0682eb70e52270311c98669078e38cb7a590ed",
+      "experiments/completion/procis-collective-eval.json": "7dad05a4ea722bf8735bdc33018b251b92d12039d820c04326ab5be0af84ef20"
+    },
+    "counterfactual": {
+      "experiments/completion/contrast-reversal-4b-eval.json": "2610102ad71973d9f98430e2da943cc59def946d6c26ac875318eae62df7768a",
+      "experiments/completion/contrast-reversal-control-4b-eval.json": "9802251e702843f3ade4da39795a9f803ac8777ee627cad6535c42a127501ac8"
+    },
+    "behavior_and_artificial": {
+      "experiments/completion/behavior-compact-train.json": "590ea791769d60944e346ca30c8f2e640b01af35e5045adb81c7b903a9e9848b",
+      "experiments/completion/artificial-compact-train.json": "174290c5c75cd53a166c5c92b09bad4ced5d57e6ad45e515f2a6b22464d9da25",
+      "experiments/completion/fixed-behavior-compact-eval.json": "41b208f763a0637a666dc66bfaf097aedae8fee167df1d7e72b38f0850d407a5",
+      "experiments/completion/fixed-artificial-compact-eval.json": "e44c93e9c2049d2db590e4a3d05a819d77d1599656ea08e93d2d48498b2c0224"
+    },
+    "curves_and_exposure": {
+      "reports/figures/completion_learning.png": "4e7cb3bcc960a171e4927cfa4567ca57e5d9cb4d5f5c70aff7de9bdd6d145b50",
+      "experiments/completion/scale-partial-compact-train.json": "cba7a1a340374cd3565e7d6a9ab6e2aa87ea05aab5c6d8943b6adfd8256cefc5",
+      "experiments/completion/scale-compact-train.json": "6eb63b286c8a1709bbc73e45dcd15de70c56186ce7ffd9e9a151402bb3412c1e",
+      "experiments/completion/summary.json": "90ba7ac5beb70c055dc1920015554db8d2afe52119d47c2346856b7b8d27d29e"
+    },
+    "three_seeds": {
+      "experiments/completion/reversal-control-4b-train.json": "8a2fedc3da495091930cc664adb6c4dfd3cd0434cb00108ded4eaba68d5f178d",
+      "experiments/completion/final-ordinary-4b-seed7-train.json": "74e0ca13823647c451f52f962231569a6c7882d19ebf0a603c1d34632fb1cec4",
+      "experiments/completion/final-ordinary-4b-seed13-train.json": "13964ea6046f00c3146ea6c8160063c0946175600a678f7bf4e9270226a144cd"
+    },
+    "context": {
+      "experiments/completion/context_visibility.json": "00c80883425e136fb715a5c0fde468c9d3bf4cf55af607b875427719f35a8746",
+      "experiments/final_checks/final-context-reversal-control-4b-512-eval.json": "d866b04a2a87e9a4512b4dc0ba5ac7d985b1910a2e8c9d0dffaf69582f9013f8",
+      "experiments/final_checks/final-context-reversal-control-4b-1024-eval.json": "36cebb81c0ed4e71cdcea47dfc9f9ec401442f231fd51c3566d1b0879d3c34c9"
+    },
+    "external": {
+      "experiments/final_checks/freshstack_reservation.json": "5bf96fd1f6d5c04e4bfb930049cafcbe228d656716210b621bff511a328c553c",
+      "experiments/final_checks/procis_natural.json": "8e585d089233bba55849a91eeec54cbe7e1af0fba85826d331b90b4c4e5f51d5",
+      "experiments/final_checks/final_comparisons.json": "35a86b7b0f19bf9297dc7442d20b5c0d2953484853c8c38a108788a81d50537e"
+    },
+    "no_answer_and_rejection": {
+      "experiments/completion/compatibility-pretrained-compact-eval.json": "c25930f695093e58e5e04cee95f528053630631d797b120907482fdcfcf5360a",
+      "experiments/completion/compatibility-pretrained-4b-eval.json": "52e10ac73a5906af2fcfeb396a0e83504d8e26eae50676b27bd37ceca027e34e",
+      "experiments/final_checks/final_comparisons.json": "35a86b7b0f19bf9297dc7442d20b5c0d2953484853c8c38a108788a81d50537e"
+    },
+    "eda_and_error_examples": {
+      "experiments/final_checks/presentation_eda.json": "46dcaf4a577a54015ac51b0e4b8a3a9911d3431e3dc8c965c2e7b29856a5a65c",
+      "reports/presentation_evidence.md": "bef80a8bdeeb14d7bfb87c105e3c0d880e050c0697cb6f77b859ae318da9be4a",
+      "reports/figures/presentation_eda_structure.png": "44c8020ce42019ca04708688783fe90b6063434c03907d886b637b4d14cc25ff"
+    }
+  },
+  "demo_smokes_biu_rtx_3080": {
+    "queue-observability": {
+      "conversation": "Maya: Our team is adding observability to a Laravel service and wants traces from queued jobs.\nEli: Keep the solution able to record failed jobs and retries.\nNoa: We also need to disable recording in local development through configuration.\n",
+      "query": "Our team is adding observability to a Laravel service and wants traces from queued jobs. Keep the solution able to record failed jobs and retries. We also need to disable recording in local development through configuration.",
+      "first": {
+        "bm25": {
+          "url": "https://pytorch.org/docs/stable/community/contribution_guide.html",
+          "title": "contribution_guide",
+          "score": 32.23558057453007
+        },
+        "semantic": {
+          "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+          "title": "CronJob",
+          "score": 0.5471344590187073
+        },
+        "rrf": {
+          "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+          "title": "Jobs",
+          "score": 0.031009615384615385
+        },
+        "pretrained": {
+          "url": "https://redis.io/docs/latest/develop/clients/error-handling",
+          "title": "error handling",
+          "score": 0.4375
+        },
+        "adapted": {
+          "url": "https://redis.io/docs/latest/develop/clients/error-handling",
+          "title": "error handling",
+          "score": 1.0
+        }
+      },
+      "seconds": 22.188477717805654,
+      "candidates": 20,
+      "reranker_truncated_candidates": 0,
+      "models": {
+        "embedding": [
+          "Qwen/Qwen3-Embedding-0.6B",
+          "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+        ],
+        "reranker": [
+          "Qwen/Qwen3-Reranker-0.6B",
+          "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+        ],
+        "adapter": "partial-0.6b"
+      },
+      "pc_artifact_sha256": "9158e8dfbfa8737cdbc9c5caa44bf4c6331a529df2cef8bf94daab52466deb06",
+      "exact_conversation_match_in_prior_technical_rows": false,
+      "inspected_candidate_urls": [
+        "https://docs.docker.com/guides/frameworks/laravel",
+        "https://docs.docker.com/guides/opentelemetry",
+        "https://docs.docker.com/reference/cli/docker/buildx/history/trace",
+        "https://docs.docker.com/reference/compose-file/services",
+        "https://docs.github.com/en/actions/concepts/runners/actions-runner-controller",
+        "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller",
+        "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/deploying-runner-scale-sets-with-actions-runner-controller",
+        "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/monitoring-and-troubleshooting-self-hosted-runners",
+        "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/monitor-and-troubleshoot",
+        "https://docs.github.com/en/actions/learn-github-actions/contexts",
+        "https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/enabling-debug-logging",
+        "https://docs.github.com/en/actions/reference/limits",
+        "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "https://go.dev/doc/articles/go_command.html",
+        "https://go.dev/doc/telemetry",
+        "https://kubernetes.io/docs/concepts/cluster-administration/system-traces",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "https://kubernetes.io/docs/reference/instrumentation/metrics",
+        "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1",
+        "https://kubernetes.io/docs/tutorials/stateful-application/basic-stateful-set",
+        "https://pytorch.org/docs/stable/community/contribution_guide.html",
+        "https://pytorch.org/docs/stable/profiler.html",
+        "https://pytorch.org/docs/stable/torch_cuda_memory.html",
+        "https://qdrant.tech/documentation/cloud",
+        "https://qdrant.tech/documentation/examples/cohere-rag-connector",
+        "https://qdrant.tech/documentation/examples/llama-index-multitenancy",
+        "https://qdrant.tech/documentation/examples/rag-chatbot-red-hat-openshift-haystack",
+        "https://qdrant.tech/documentation/hybrid-cloud/operator-configuration",
+        "https://qdrant.tech/documentation/support",
+        "https://redis.io/docs/latest/commands/client-tracking",
+        "https://redis.io/docs/latest/develop/clients/error-handling",
+        "https://scikit-learn.org/stable/testimonials/testimonials.html",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "https://www.postgresql.org/docs/release/6.5.0",
+        "https://www.sqlite.org/prosupport.html"
+      ],
+      "laravel_domains_in_rrf_top20": 0
+    },
+    "multi-platform-build": {
+      "conversation": "Amit: Our build runner needs container images for both linux amd64 and linux arm64.\nDana: We need to publish a single multi-platform image reference to our registry.\nJo: We also want builds to reuse a registry-exported cache between CI runs.\n",
+      "query": "Our build runner needs container images for both linux amd64 and linux arm64. We need to publish a single multi-platform image reference to our registry. We also want builds to reuse a registry-exported cache between CI runs.",
+      "first": {
+        "bm25": {
+          "url": "https://docs.docker.com/build/building/multi-platform",
+          "title": "multi platform",
+          "score": 68.24176778072683
+        },
+        "semantic": {
+          "url": "https://docs.docker.com/build/building/multi-platform",
+          "title": "multi platform",
+          "score": 0.6551962494850159
+        },
+        "rrf": {
+          "url": "https://docs.docker.com/build/building/multi-platform",
+          "title": "multi platform",
+          "score": 0.03278688524590164
+        },
+        "pretrained": {
+          "url": "https://docs.docker.com/build/building/multi-platform",
+          "title": "multi platform",
+          "score": 5.8125
+        },
+        "adapted": {
+          "url": "https://docs.docker.com/build/building/multi-platform",
+          "title": "multi platform",
+          "score": 3.3125
+        }
+      },
+      "seconds": 22.147561679128557,
+      "candidates": 20,
+      "reranker_truncated_candidates": 0,
+      "models": {
+        "embedding": [
+          "Qwen/Qwen3-Embedding-0.6B",
+          "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+        ],
+        "reranker": [
+          "Qwen/Qwen3-Reranker-0.6B",
+          "e61197ed45024b0ed8a2d74b80b4d909f1255473"
+        ],
+        "adapter": "partial-0.6b"
+      },
+      "pc_artifact_sha256": "dda8e1bb422038012e240d7555d52701f7721cdce9334a623ec5ff45d904c960",
+      "exact_conversation_match_in_prior_technical_rows": false,
+      "inspected_candidate_urls": [
+        "https://docs.docker.com/ai/model-runner",
+        "https://docs.docker.com/build-cloud",
+        "https://docs.docker.com/build/builders/drivers",
+        "https://docs.docker.com/build/building/multi-platform",
+        "https://docs.docker.com/build/buildkit",
+        "https://docs.docker.com/build/ci/github-actions",
+        "https://docs.docker.com/build/exporters",
+        "https://docs.docker.com/dhi/core-concepts/digests",
+        "https://docs.docker.com/dhi/get-started",
+        "https://docs.docker.com/dhi/how-to/customize",
+        "https://docs.docker.com/dhi/how-to/mirror",
+        "https://docs.docker.com/dhi/how-to/use",
+        "https://docs.docker.com/engine/deprecated",
+        "https://docs.docker.com/guides/azure-pipelines",
+        "https://docs.docker.com/guides/bake",
+        "https://docs.docker.com/guides/compose-bake",
+        "https://docs.docker.com/guides/docker-build-cloud",
+        "https://docs.docker.com/guides/gha",
+        "https://docs.docker.com/reference/api/registry/latest.yaml",
+        "https://docs.docker.com/reference/cli/docker/buildx",
+        "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "https://docs.docker.com/reference/cli/docker/buildx/history/export",
+        "https://docs.docker.com/reference/cli/docker/image/build",
+        "https://docs.docker.com/reference/cli/docker/manifest",
+        "https://docs.docker.com/reference/dockerfile",
+        "https://docs.github.com/en/actions/how-tos/manage-runners/larger-runners/manage-larger-runners",
+        "https://docs.github.com/en/actions/how-tos/manage-runners/larger-runners/use-custom-images",
+        "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/customize-containers",
+        "https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images",
+        "https://docs.github.com/en/actions/using-github-hosted-runners/managing-larger-runners",
+        "https://kubernetes.io/docs/concepts/containers/images",
+        "https://redis.io/docs/latest/operate/kubernetes/reference/api/redis_enterprise_cluster_api"
+      ],
+      "laravel_domains_in_rrf_top20": 0
+    }
+  },
+  "retrieved_negative_analysis": {
+    "partition": {
+      "known_reference_absent_and_top_not_established_full": 9,
+      "supported_alternative_first": 26,
+      "partial_top_with_known_reference_available": 7,
+      "known_reference_first": 44,
+      "top_unresolved_with_known_reference_available": 11,
+      "incompatible_top_with_known_reference_available": 4
+    },
+    "different_first_choice_transitions": {
+      "resolved_nonfull_to_resolved_nonfull": 1,
+      "unresolved_to_unresolved": 2,
+      "supported_to_supported": 7,
+      "supported_to_unresolved": 3
+    },
+    "resolved_errors_with_reference_in_pool": {
+      "10c21c4b1277": {
+        "ranked_first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": true
+      },
+      "876082430e81": {
+        "ranked_first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": false
+      },
+      "e986c498d587": {
+        "ranked_first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": true
+      },
+      "within-ml-04": {
+        "ranked_first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1470",
+        "source_verdict": "incompatible",
+        "same_first_as_pretrained": true
+      },
+      "host-files": {
+        "ranked_first": "https://docs.docker.com/storage/volumes",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": true
+      },
+      "upload-build": {
+        "ranked_first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": true
+      },
+      "ttl-write": {
+        "ranked_first": "https://redis.io/docs/latest/commands/expire",
+        "source_verdict": "incompatible",
+        "same_first_as_pretrained": true
+      },
+      "pop-count": {
+        "ranked_first": "https://redis.io/docs/latest/commands/rpop",
+        "source_verdict": "incompatible",
+        "same_first_as_pretrained": true
+      },
+      "wal-readers": {
+        "ranked_first": "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": true
+      },
+      "sqlite-upsert": {
+        "ranked_first": "https://www.sqlite.org/session/sqlite3changeset_apply.html",
+        "source_verdict": "incompatible",
+        "same_first_as_pretrained": true
+      },
+      "python-dataclass": {
+        "ranked_first": "https://docs.python.org/3/tutorial/classes.html",
+        "source_verdict": "verified_partial",
+        "same_first_as_pretrained": true
+      }
+    },
+    "literal_passage_probes": [
+      {
+        "case": "python-dataclass",
+        "reference_url": "https://docs.python.org/3/library/dataclasses.html",
+        "markers": [
+          {
+            "marker": "default_factory",
+            "in_full_source": true,
+            "in_selected_reference_passage": true
+          },
+          {
+            "marker": "frozen=True",
+            "in_full_source": true,
+            "in_selected_reference_passage": false
+          }
+        ]
+      },
+      {
+        "case": "wal-readers",
+        "reference_url": "https://www.sqlite.org/wal.html",
+        "markers": [
+          {
+            "marker": "concurrently",
+            "in_full_source": true,
+            "in_selected_reference_passage": true
+          },
+          {
+            "marker": "checkpointing",
+            "in_full_source": true,
+            "in_selected_reference_passage": false
+          }
+        ]
+      }
+    ],
+    "scope": "Source-audited development judgments are provisional. An absent known reference does not prove no valid retrieval.",
+    "decision": "Defer additional training. The changed first choices contain no resolved regression from full to a partial or incompatible result."
+  }
+}

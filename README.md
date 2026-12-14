@@ -4,6 +4,8 @@ SynapseIR studies whether rankers can recommend technical documentation that mee
 
 The independent validation workflow provides offline reviewer handoffs, adjudication, a source-family-disjoint test freeze and registered scoring. [Reviewer and coordinator workflow](reports/independent_validation.md) · [Consolidated comparative results](reports/comparative_validation.md)
 
+The technical completion report covers the live comparison, supplementary blind review, validation readiness, and archived evidence. [Technical completion and run instructions](reports/technical_completion.md)
+
 The presentation packet includes slide-by-slide speaker notes, exploratory data analysis, matched baselines, archived examples, and the course checklist. [Midterm outline](reports/midterm_outline.md) · [Final outline](reports/final_outline.md) · [Presentation evidence](reports/presentation_evidence.md) · [Course checklist](reports/presentation_course_checklist.md)
 
 ## Local storage

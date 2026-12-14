@@ -2,6 +2,8 @@
 
 The coordinator uses the PC with the frozen archive and model outputs. The two reviewers each receive one self-contained HTML file. The reviewer files work locally in a browser and include the conversation, individual requirements, archived passage, source URL and recorded provenance. Open **Read the archived source** for additional sections from the captured source. The handoff withholds previous judgments, model identities, scores and ranks. Keep the public result tables and coordinator files outside the reviewer handoff.
 
+The original packet has 87 items. The nine-method follow-up adds a separate 276-item packet under `data/raw/validation/supplement/`. It uses the same reviewer and adjudication procedure and preserves the original handoff. The technical report carries the exact supplementary commands and relevance bounds. [Supplementary review and technical completion](technical_completion.md)
+
 ## Open review handoff
 
 Run this once in the repository to build the 87-item handoff under `data/raw/validation`. The generator refuses to overwrite an existing handoff. To create a clean copy, use a fresh folder through `--folder`.

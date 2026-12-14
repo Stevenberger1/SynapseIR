@@ -1,0 +1,782 @@
+{
+  "unique_first_ranked_pairs": 443,
+  "in_original_packet": 84,
+  "outside_original_packet": 359,
+  "outside_packet_with_decisive_original_label": 83,
+  "new_unique_judgments_required": 276,
+  "supplement_pending": 276,
+  "supplement_no_answer_pairs": 8,
+  "new_pending_pairs_material_to_focus": 50,
+  "new_pending_pairs_in_sign_reversible_comparisons": 249,
+  "by_method": {
+    "bm25": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 13,
+      "supplement_first": 68,
+      "new_pending_first": 68,
+      "original_decisive_first": 23,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 23,
+      "source_supported_first": 34,
+      "source_unresolved_first": 65,
+      "source_bounds": [
+        34,
+        99
+      ],
+      "source_label_counts": {
+        "unjudged": 54,
+        "positive": 23,
+        "fully_satisfies": 9,
+        "incompatible": 1,
+        "verified_positive": 2,
+        "insufficient_evidence": 3,
+        "version_alias": 8,
+        "verified_partial": 1
+      },
+      "original_plus_human_bounds": [
+        23,
+        101
+      ]
+    },
+    "embedding": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 9,
+      "supplement_first": 64,
+      "new_pending_first": 64,
+      "original_decisive_first": 31,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 31,
+      "source_supported_first": 37,
+      "source_unresolved_first": 60,
+      "source_bounds": [
+        37,
+        97
+      ],
+      "source_label_counts": {
+        "unjudged": 56,
+        "positive": 31,
+        "verified_positive": 1,
+        "fully_satisfies": 5,
+        "verified_partial": 2,
+        "version_alias": 2,
+        "ambiguous_scope": 1,
+        "incompatible": 2,
+        "insufficient_evidence": 1
+      },
+      "original_plus_human_bounds": [
+        31,
+        101
+      ]
+    },
+    "rrf": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 10,
+      "supplement_first": 56,
+      "new_pending_first": 56,
+      "original_decisive_first": 38,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 38,
+      "source_supported_first": 49,
+      "source_unresolved_first": 50,
+      "source_bounds": [
+        49,
+        99
+      ],
+      "source_label_counts": {
+        "positive": 38,
+        "unjudged": 48,
+        "fully_satisfies": 10,
+        "verified_partial": 1,
+        "version_alias": 2,
+        "incompatible": 1,
+        "verified_positive": 1
+      },
+      "original_plus_human_bounds": [
+        38,
+        101
+      ]
+    },
+    "bge": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 20,
+      "supplement_first": 51,
+      "new_pending_first": 51,
+      "original_decisive_first": 33,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 33,
+      "source_supported_first": 49,
+      "source_unresolved_first": 46,
+      "source_bounds": [
+        49,
+        95
+      ],
+      "source_label_counts": {
+        "fully_satisfies": 12,
+        "positive": 33,
+        "unjudged": 42,
+        "incompatible": 1,
+        "verified_positive": 4,
+        "verified_partial": 5,
+        "version_alias": 2,
+        "ambiguous_scope": 1,
+        "insufficient_evidence": 1
+      },
+      "original_plus_human_bounds": [
+        33,
+        101
+      ]
+    },
+    "prompted": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 3,
+      "supplement_first": 83,
+      "new_pending_first": 83,
+      "original_decisive_first": 18,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 18,
+      "source_supported_first": 20,
+      "source_unresolved_first": 81,
+      "source_bounds": [
+        20,
+        101
+      ],
+      "source_label_counts": {
+        "unjudged": 80,
+        "positive": 18,
+        "fully_satisfies": 2,
+        "version_alias": 1
+      },
+      "original_plus_human_bounds": [
+        18,
+        101
+      ]
+    },
+    "pretrained-0.6b": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 50,
+      "supplement_first": 8,
+      "new_pending_first": 8,
+      "original_decisive_first": 46,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 45,
+      "source_supported_first": 73,
+      "source_unresolved_first": 14,
+      "source_bounds": [
+        73,
+        87
+      ],
+      "source_label_counts": {
+        "fully_satisfies": 23,
+        "verified_partial": 10,
+        "insufficient_evidence": 13,
+        "positive": 45,
+        "verified_positive": 5,
+        "incompatible": 4,
+        "ambiguous_scope": 1
+      },
+      "original_plus_human_bounds": [
+        45,
+        100
+      ]
+    },
+    "graded-partial-0.6b": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 52,
+      "supplement_first": 7,
+      "new_pending_first": 7,
+      "original_decisive_first": 45,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 44,
+      "source_supported_first": 70,
+      "source_unresolved_first": 17,
+      "source_bounds": [
+        70,
+        87
+      ],
+      "source_label_counts": {
+        "fully_satisfies": 22,
+        "insufficient_evidence": 16,
+        "verified_partial": 10,
+        "positive": 44,
+        "verified_positive": 4,
+        "incompatible": 4,
+        "ambiguous_scope": 1
+      },
+      "original_plus_human_bounds": [
+        44,
+        100
+      ]
+    },
+    "pretrained-4b": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 33,
+      "supplement_first": 14,
+      "new_pending_first": 14,
+      "original_decisive_first": 57,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 57,
+      "source_supported_first": 83,
+      "source_unresolved_first": 5,
+      "source_bounds": [
+        83,
+        88
+      ],
+      "source_label_counts": {
+        "verified_partial": 9,
+        "positive": 57,
+        "insufficient_evidence": 2,
+        "incompatible": 4,
+        "fully_satisfies": 18,
+        "verified_positive": 8,
+        "ambiguous_scope": 3
+      },
+      "original_plus_human_bounds": [
+        57,
+        101
+      ]
+    },
+    "ordinary-4b": {
+      "cases": 104,
+      "answerable": 101,
+      "original_packet_first": 30,
+      "supplement_first": 15,
+      "new_pending_first": 15,
+      "original_decisive_first": 59,
+      "human_adjudicated_first": 0,
+      "original_known_full_at_1": 59,
+      "source_supported_first": 84,
+      "source_unresolved_first": 4,
+      "source_bounds": [
+        84,
+        88
+      ],
+      "source_label_counts": {
+        "verified_partial": 9,
+        "positive": 59,
+        "fully_satisfies": 16,
+        "incompatible": 4,
+        "verified_positive": 9,
+        "insufficient_evidence": 1,
+        "ambiguous_scope": 3
+      },
+      "original_plus_human_bounds": [
+        59,
+        101
+      ]
+    }
+  },
+  "paired": [
+    {
+      "left": "bm25",
+      "right": "embedding",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -61,
+        62
+      ],
+      "original_plus_human_bounds": [
+        -67,
+        75
+      ],
+      "pending_supplement_unresolved_pairs": 118
+    },
+    {
+      "left": "bm25",
+      "right": "rrf",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -40,
+        55
+      ],
+      "original_plus_human_bounds": [
+        -49,
+        64
+      ],
+      "pending_supplement_unresolved_pairs": 92
+    },
+    {
+      "left": "bm25",
+      "right": "bge",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -44,
+        55
+      ],
+      "original_plus_human_bounds": [
+        -58,
+        68
+      ],
+      "pending_supplement_unresolved_pairs": 94
+    },
+    {
+      "left": "bm25",
+      "right": "prompted",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -78,
+        66
+      ],
+      "original_plus_human_bounds": [
+        -82,
+        77
+      ],
+      "pending_supplement_unresolved_pairs": 141
+    },
+    {
+      "left": "bm25",
+      "right": "pretrained-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -24,
+        51
+      ],
+      "original_plus_human_bounds": [
+        -49,
+        70
+      ],
+      "pending_supplement_unresolved_pairs": 62
+    },
+    {
+      "left": "bm25",
+      "right": "graded-partial-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -26,
+        50
+      ],
+      "original_plus_human_bounds": [
+        -48,
+        68
+      ],
+      "pending_supplement_unresolved_pairs": 62
+    },
+    {
+      "left": "bm25",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -16,
+        54
+      ],
+      "original_plus_human_bounds": [
+        -36,
+        70
+      ],
+      "pending_supplement_unresolved_pairs": 62
+    },
+    {
+      "left": "bm25",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -15,
+        54
+      ],
+      "original_plus_human_bounds": [
+        -36,
+        72
+      ],
+      "pending_supplement_unresolved_pairs": 62
+    },
+    {
+      "left": "embedding",
+      "right": "rrf",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -30,
+        44
+      ],
+      "original_plus_human_bounds": [
+        -39,
+        46
+      ],
+      "pending_supplement_unresolved_pairs": 72
+    },
+    {
+      "left": "embedding",
+      "right": "bge",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -45,
+        55
+      ],
+      "original_plus_human_bounds": [
+        -61,
+        63
+      ],
+      "pending_supplement_unresolved_pairs": 100
+    },
+    {
+      "left": "embedding",
+      "right": "prompted",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -74,
+        61
+      ],
+      "original_plus_human_bounds": [
+        -80,
+        67
+      ],
+      "pending_supplement_unresolved_pairs": 133
+    },
+    {
+      "left": "embedding",
+      "right": "pretrained-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -23,
+        49
+      ],
+      "original_plus_human_bounds": [
+        -48,
+        61
+      ],
+      "pending_supplement_unresolved_pairs": 58
+    },
+    {
+      "left": "embedding",
+      "right": "graded-partial-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -26,
+        49
+      ],
+      "original_plus_human_bounds": [
+        -52,
+        64
+      ],
+      "pending_supplement_unresolved_pairs": 58
+    },
+    {
+      "left": "embedding",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -13,
+        50
+      ],
+      "original_plus_human_bounds": [
+        -39,
+        65
+      ],
+      "pending_supplement_unresolved_pairs": 58
+    },
+    {
+      "left": "embedding",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -12,
+        50
+      ],
+      "original_plus_human_bounds": [
+        -38,
+        66
+      ],
+      "pending_supplement_unresolved_pairs": 58
+    },
+    {
+      "left": "rrf",
+      "right": "bge",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -46,
+        42
+      ],
+      "original_plus_human_bounds": [
+        -59,
+        54
+      ],
+      "pending_supplement_unresolved_pairs": 86
+    },
+    {
+      "left": "rrf",
+      "right": "prompted",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -73,
+        46
+      ],
+      "original_plus_human_bounds": [
+        -77,
+        57
+      ],
+      "pending_supplement_unresolved_pairs": 119
+    },
+    {
+      "left": "rrf",
+      "right": "pretrained-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -26,
+        38
+      ],
+      "original_plus_human_bounds": [
+        -47,
+        53
+      ],
+      "pending_supplement_unresolved_pairs": 50
+    },
+    {
+      "left": "rrf",
+      "right": "graded-partial-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -29,
+        38
+      ],
+      "original_plus_human_bounds": [
+        -50,
+        55
+      ],
+      "pending_supplement_unresolved_pairs": 50
+    },
+    {
+      "left": "rrf",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -16,
+        39
+      ],
+      "original_plus_human_bounds": [
+        -39,
+        58
+      ],
+      "pending_supplement_unresolved_pairs": 50
+    },
+    {
+      "left": "rrf",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -15,
+        39
+      ],
+      "original_plus_human_bounds": [
+        -37,
+        58
+      ],
+      "pending_supplement_unresolved_pairs": 50
+    },
+    {
+      "left": "bge",
+      "right": "prompted",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -72,
+        49
+      ],
+      "original_plus_human_bounds": [
+        -80,
+        65
+      ],
+      "pending_supplement_unresolved_pairs": 119
+    },
+    {
+      "left": "bge",
+      "right": "pretrained-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -21,
+        37
+      ],
+      "original_plus_human_bounds": [
+        -42,
+        53
+      ],
+      "pending_supplement_unresolved_pairs": 44
+    },
+    {
+      "left": "bge",
+      "right": "graded-partial-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -24,
+        37
+      ],
+      "original_plus_human_bounds": [
+        -46,
+        56
+      ],
+      "pending_supplement_unresolved_pairs": 44
+    },
+    {
+      "left": "bge",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -11,
+        38
+      ],
+      "original_plus_human_bounds": [
+        -30,
+        54
+      ],
+      "pending_supplement_unresolved_pairs": 44
+    },
+    {
+      "left": "bge",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -10,
+        38
+      ],
+      "original_plus_human_bounds": [
+        -27,
+        53
+      ],
+      "pending_supplement_unresolved_pairs": 44
+    },
+    {
+      "left": "prompted",
+      "right": "pretrained-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -28,
+        67
+      ],
+      "original_plus_human_bounds": [
+        -56,
+        82
+      ],
+      "pending_supplement_unresolved_pairs": 81
+    },
+    {
+      "left": "prompted",
+      "right": "graded-partial-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -31,
+        67
+      ],
+      "original_plus_human_bounds": [
+        -57,
+        82
+      ],
+      "pending_supplement_unresolved_pairs": 81
+    },
+    {
+      "left": "prompted",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -18,
+        68
+      ],
+      "original_plus_human_bounds": [
+        -43,
+        82
+      ],
+      "pending_supplement_unresolved_pairs": 81
+    },
+    {
+      "left": "prompted",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -17,
+        68
+      ],
+      "original_plus_human_bounds": [
+        -41,
+        82
+      ],
+      "pending_supplement_unresolved_pairs": 81
+    },
+    {
+      "left": "pretrained-0.6b",
+      "right": "graded-partial-0.6b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -5,
+        2
+      ],
+      "original_plus_human_bounds": [
+        -9,
+        8
+      ],
+      "pending_supplement_unresolved_pairs": 0
+    },
+    {
+      "left": "pretrained-0.6b",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -3,
+        14
+      ],
+      "original_plus_human_bounds": [
+        -26,
+        39
+      ],
+      "pending_supplement_unresolved_pairs": 0
+    },
+    {
+      "left": "pretrained-0.6b",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -2,
+        14
+      ],
+      "original_plus_human_bounds": [
+        -26,
+        41
+      ],
+      "pending_supplement_unresolved_pairs": 0
+    },
+    {
+      "left": "graded-partial-0.6b",
+      "right": "pretrained-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -3,
+        17
+      ],
+      "original_plus_human_bounds": [
+        -26,
+        40
+      ],
+      "pending_supplement_unresolved_pairs": 0
+    },
+    {
+      "left": "graded-partial-0.6b",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        -2,
+        17
+      ],
+      "original_plus_human_bounds": [
+        -26,
+        42
+      ],
+      "pending_supplement_unresolved_pairs": 0
+    },
+    {
+      "left": "pretrained-4b",
+      "right": "ordinary-4b",
+      "effect": "right minus left, cases",
+      "source_bounds": [
+        0,
+        1
+      ],
+      "original_plus_human_bounds": [
+        -2,
+        4
+      ],
+      "pending_supplement_unresolved_pairs": 0
+    }
+  ]
+}

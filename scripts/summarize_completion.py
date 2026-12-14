@@ -119,21 +119,29 @@ def independent_reviews(expected):
     legacy = ROOT / DATA / "open_human_adjudications.json"
     if not path.is_file():
         path = legacy
-    if not path.is_file():
-        return {}
     reviewed = {}
-    for row in load(path)["judgments"]:
-        case, url, label = (row[k] for k in ("case", "source_url", "label"))
-        key = case, url
-        reviewers = row["reviewers"]
-        if (case not in expected or url not in expected[case]["urls"] or key in reviewed
-                or not isinstance(reviewers, list) or not all(isinstance(p, str) and p.strip() for p in reviewers)
-                or len(set(reviewers)) < 2 or not row["adjudicator"].strip()
-                or label not in {"fully_satisfies", "verified_partial", "incompatible", "insufficient_evidence", "ambiguous_scope"}
-                or not row["evidence"].strip()):
-            raise ValueError(f"Incomplete or duplicated independent open judgment: {key}")
-        reviewed[key] = label
-    return reviewed
+    supplement = ROOT / "data/raw/validation/supplement/open_human_adjudications.json"
+    sources = [(path, expected)]
+    if supplement.is_file():
+        from scripts.open_review_coverage import pair_inventory
+        sources.append((supplement, {"pairs": pair_inventory()}))
+    for source, allowed in sources:
+        if not source.is_file():
+            continue
+        for row in load(source)["judgments"]:
+            case, url, label = (row[k] for k in ("case", "source_url", "label"))
+            key = case, url
+            reviewers = row["reviewers"]
+            eligible = key in allowed["pairs"] if source == supplement else url in allowed.get(case, {}).get("urls", ())
+            if (not eligible or key in reviewed
+                    or not isinstance(reviewers, list) or not all(isinstance(p, str) and p.strip() for p in reviewers)
+                    or len({p.strip().casefold() for p in reviewers}) < 2 or not row["adjudicator"].strip()
+                    or row["adjudicator"].strip().casefold() in {p.strip().casefold() for p in reviewers}
+                    or label not in {"fully_satisfies", "verified_partial", "incompatible", "insufficient_evidence", "ambiguous_scope"}
+                    or not row["evidence"].strip()):
+                raise ValueError(f"Incomplete or duplicated independent open judgment: {key}")
+            reviewed[key] = label
+    return {key: label for key, label in reviewed.items() if key[1] in expected.get(key[0], {}).get("urls", ())}
 
 
 def open_scores(runs):

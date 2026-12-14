@@ -159,6 +159,15 @@ def main():
     if open_predictions.is_file():
         for row in load(open_predictions)["predictions"]:
             docs.update(source_key(url) for url in row["urls"][:50])
+    recent_baselines = ROOT / "experiments/final_checks/presentation_baselines.json"
+    if recent_baselines.is_file():
+        for arms in load(recent_baselines)["case_ranks"].values():
+            docs.update(source_key(run["first"]) for run in arms.values())
+    technical_audit = ROOT / "experiments/final_checks/technical_completion_audit.json"
+    if technical_audit.is_file():
+        for demo in load(technical_audit)["demo_smokes_biu_rtx_3080"].values():
+            queries.add(normalized(demo["conversation"]).casefold())
+            docs.update(source_key(url) for url in demo["inspected_candidate_urls"])
     task_first = ROOT / "data/completion/task_first_non_python.json"
     if task_first.is_file():
         for row in load(task_first)["cases"]:
