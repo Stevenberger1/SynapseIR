@@ -4,6 +4,8 @@ SynapseIR studies whether rankers can recommend technical documentation that mee
 
 The independent validation workflow provides offline reviewer handoffs, adjudication, a source-family-disjoint test freeze and registered scoring. [Reviewer and coordinator workflow](reports/independent_validation.md) · [Consolidated comparative results](reports/comparative_validation.md)
 
+The presentation packet includes slide-by-slide speaker notes, exploratory data analysis, matched baselines, archived examples, and the course checklist. [Midterm outline](reports/midterm_outline.md) · [Final outline](reports/final_outline.md) · [Presentation evidence](reports/presentation_evidence.md) · [Course checklist](reports/presentation_course_checklist.md)
+
 ## Local storage
 
 Keep the PC workspace as the primary copy. Experiment outputs belong in `experiments/`, reports in `reports/`, and larger local artifacts in the Git-ignored `data/raw/` directory. The complete Dev Knowledge Base snapshot is in `data/raw/devbase/` and the expanded section index is `data/raw/next_devbase_sections.jsonl`. Adapter directories are `data/raw/qwen_adapters/`, `data/raw/procis_qwen_adapters/`, `data/raw/bge_qwen_comparison/`, and `data/raw/milestone_adapters/`. For a university worker run, stage any needed inputs, then copy new results and adapters back into these local paths.

@@ -1,0 +1,4126 @@
+{
+  "scope": "Frozen open development, answerable cases, known references",
+  "pool_sha256": "6c5cc35c7d34cbb3ae97b277fb9c3ab8e0cf31cc436ab00baff030c746bad50a",
+  "recreated_top20_order_mismatches": [],
+  "methods": {
+    "bm25": {
+      "answerable": 101,
+      "known_hit_at_20": 76,
+      "known_full_at_1": 23,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 2,
+        "losses": 17,
+        "delta_cases": -15,
+        "family_bootstrap_95": [
+          -0.28378378378378377,
+          -0.044444444444444446
+        ]
+      }
+    },
+    "embedding": {
+      "answerable": 101,
+      "known_hit_at_20": 89,
+      "known_full_at_1": 31,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 8,
+        "losses": 15,
+        "delta_cases": -7,
+        "family_bootstrap_95": [
+          -0.18269230769230768,
+          0.052083333333333336
+        ]
+      }
+    },
+    "rrf": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 38
+    },
+    "bge": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 33,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 15,
+        "losses": 20,
+        "delta_cases": -5,
+        "family_bootstrap_95": [
+          -0.3076923076923077,
+          0.0784313725490196
+        ]
+      }
+    },
+    "prompted": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 18,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 9,
+        "losses": 29,
+        "delta_cases": -20,
+        "family_bootstrap_95": [
+          -0.3787878787878788,
+          -0.09210526315789473
+        ]
+      }
+    },
+    "pretrained-0.6b": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 45,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 24,
+        "losses": 17,
+        "delta_cases": 7,
+        "family_bootstrap_95": [
+          -0.14,
+          0.21359223300970873
+        ]
+      }
+    },
+    "graded-partial-0.6b": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 44,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 22,
+        "losses": 16,
+        "delta_cases": 6,
+        "family_bootstrap_95": [
+          -0.10144927536231885,
+          0.20588235294117646
+        ]
+      }
+    },
+    "pretrained-4b": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 57,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 31,
+        "losses": 12,
+        "delta_cases": 19,
+        "family_bootstrap_95": [
+          -0.0625,
+          0.3283582089552239
+        ]
+      }
+    },
+    "ordinary-4b": {
+      "answerable": 101,
+      "known_hit_at_20": 91,
+      "known_full_at_1": 59,
+      "paired_vs_rrf": {
+        "cases": 101,
+        "wins": 33,
+        "losses": 12,
+        "delta_cases": 21,
+        "family_bootstrap_95": [
+          -0.045454545454545456,
+          0.35074626865671643
+        ]
+      }
+    }
+  },
+  "extra_rerankers": {
+    "bge": {
+      "revision": [
+        "BAAI/bge-reranker-base",
+        "2cfc18c9415c912f9d8155881c133215df768a70"
+      ],
+      "config": {
+        "model": "bge-reranker",
+        "context": 512
+      }
+    },
+    "prompted": {
+      "revision": [
+        "Qwen/Qwen3-0.6B",
+        "c1899de289a04d12100db370d81485cdf75e47ca"
+      ],
+      "config": {
+        "context": 512,
+        "prompt": "Does the passage establish that one technical option can satisfy every requirement in the request together? Reply with Yes or No only. Treat unsupported capabilities as unestablished.",
+        "yes_no_ids": {
+          "yes": [
+            7414,
+            9454,
+            9693,
+            9834,
+            14004,
+            14080
+          ],
+          "no": [
+            902,
+            2152,
+            2308,
+            2753,
+            5664,
+            8996
+          ]
+        }
+      }
+    }
+  },
+  "case_ranks": {
+    "b3eb1e6b80b9": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/service",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/management",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      }
+    },
+    "3727e82ee113": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/service",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/controller-revision-v1",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/access-application-cluster/service-access-application-cluster",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      }
+    },
+    "47f028997e6a": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager",
+        "first_known_reference_rank": 10
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      }
+    },
+    "3dc99afdd2ed": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 8
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set",
+        "first_known_reference_rank": 10
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 4
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      }
+    },
+    "10c21c4b1277": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/management",
+        "first_known_reference_rank": 5
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": 15
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/stateful-application/basic-stateful-set",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 5
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      }
+    },
+    "f589eae8a7ff": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      }
+    },
+    "a1e47d2d63d0": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/service",
+        "first_known_reference_rank": 5
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 14
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/management",
+        "first_known_reference_rank": 10
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/manage-daemon/rollback-daemon-set",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 6
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      }
+    },
+    "14aff233cfdc": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/service",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager",
+        "first_known_reference_rank": 9
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": null
+      }
+    },
+    "e57463bf206b": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      }
+    },
+    "876082430e81": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/reference/labels-annotations-taints",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/management",
+        "first_known_reference_rank": 18
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro",
+        "first_known_reference_rank": 5
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 4
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 13
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 6
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 1
+      }
+    },
+    "856000aa22c1": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 8
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/operate/kubernetes",
+        "first_known_reference_rank": 15
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "694434f21d19": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/autoscaling",
+        "first_known_reference_rank": 7
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 5
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/run-application/run-replicated-stateful-application",
+        "first_known_reference_rank": 7
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "cb880982c2b1": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 4
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 8
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 14
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "1fc67b6609c0": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/operate/kubernetes",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": null
+      }
+    },
+    "e3254ef43c87": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 8
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 5
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/operate/kubernetes",
+        "first_known_reference_rank": 19
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 2
+      }
+    },
+    "e986c498d587": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/autoscaling",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/management",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/autoscaling",
+        "first_known_reference_rank": 9
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 18
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 19
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": 4
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 3
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 3
+      }
+    },
+    "8f6133f5cf74": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 4
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 15
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/operate/kubernetes",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "02ac1df61709": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 16
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/stateful-set-v1",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": 20
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "c9ada4052baa": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 8
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": 13
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/management",
+        "first_known_reference_rank": 8
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "13ce6b6f61e7": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 16
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicaset",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 13
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/operate/kubernetes",
+        "first_known_reference_rank": 15
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 5
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/statefulset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "02ddfcfaf92e": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 5
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 9
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/deploy-app/deploy-intro",
+        "first_known_reference_rank": 16
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/architecture/nodes",
+        "first_known_reference_rank": 4
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      }
+    },
+    "735aa30b1ad5": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node",
+        "first_known_reference_rank": 15
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 15
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/configure-pod-container/static-pod",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      }
+    },
+    "3b099f1558b9": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation",
+        "first_known_reference_rank": 7
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 4
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/services/source-ip",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      }
+    },
+    "58e3dd338c3e": {
+      "bm25": {
+        "first": "https://qdrant.tech/documentation/cloud/cluster-monitoring",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 14
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://qdrant.tech/documentation/cloud/cluster-monitoring",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/architecture",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": null
+      }
+    },
+    "e5c76e70f1b7": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 18
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/autoscaling/vertical-pod-autoscale",
+        "first_known_reference_rank": 13
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 4
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "a334aa0770fd": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/tasks/run-application/force-delete-stateful-set-pod",
+        "first_known_reference_rank": 14
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      }
+    },
+    "6c2f94ef318c": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 10
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 14
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/configure-pod-container/static-pod",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "bf7f8b900181": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation",
+        "first_known_reference_rank": 8
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 10
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 4
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 11
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "2ee01b37e287": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation",
+        "first_known_reference_rank": 9
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager",
+        "first_known_reference_rank": 12
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 11
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kubelet",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      }
+    },
+    "189ceed87dc8": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation",
+        "first_known_reference_rank": 14
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node",
+        "first_known_reference_rank": 15
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/cluster-administration/node-autoscaling",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/daemonset",
+        "first_known_reference_rank": 1
+      }
+    },
+    "9373db3c3ccb": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 5
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      }
+    },
+    "9e1352403a24": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-controller-manager",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      }
+    },
+    "010be13ef7f2": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 17
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      }
+    },
+    "416d8df08aa6": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_wait",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      }
+    },
+    "ea3102ad1add": {
+      "bm25": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/library/asyncio-task.html",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "43f0b210b689": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs",
+        "first_known_reference_rank": 13
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 4
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-0.6b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "90c9e47d54ee": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "50c15f7ef7b4": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/cron-job-v1",
+        "first_known_reference_rank": 4
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/library/asyncio-task.html",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "within-ml-01": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/testimonials/testimonials.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1571",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://scikit-learn.org/stable/whats_new/v1.3.html",
+        "first_known_reference_rank": 16
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 6
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 4
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 4
+      }
+    },
+    "within-ml-02": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 6
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 4
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 4
+      }
+    },
+    "within-ml-03": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://scikit-learn.org/stable/whats_new/v1.6.html",
+        "first_known_reference_rank": 6
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://scikit-learn.org/stable/modules/preprocessing.html",
+        "first_known_reference_rank": 15
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 2
+      }
+    },
+    "within-ml-04": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/faq.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://scikit-learn.org/stable/whats_new/v0.24.html",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://scikit-learn.org/stable/whats_new/v1.4.html",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://scikit-learn.org/stable/modules/preprocessing.html",
+        "first_known_reference_rank": 13
+      },
+      "prompted": {
+        "first": "https://scikit-learn.org/1.8/modules/generated/sklearn.pipeline.Pipeline.html",
+        "first_known_reference_rank": 19
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1470",
+        "first_known_reference_rank": 5
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1470",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 3
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 3
+      }
+    },
+    "within-ml-05": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/grid_search.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 9
+      },
+      "rrf": {
+        "first": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "first_known_reference_rank": 15
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://scikit-learn.org/stable/getting_started.html",
+        "first_known_reference_rank": 20
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 2
+      }
+    },
+    "within-ml-06": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/faq.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 13
+      },
+      "rrf": {
+        "first": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "first_known_reference_rank": 13
+      },
+      "bge": {
+        "first": "https://scikit-learn.org/stable/getting_started.html",
+        "first_known_reference_rank": 7
+      },
+      "prompted": {
+        "first": "https://scikit-learn.org/stable/whats_new/v1.7.html",
+        "first_known_reference_rank": 20
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      }
+    },
+    "within-ml-07": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "first_known_reference_rank": 17
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942",
+        "first_known_reference_rank": 6
+      },
+      "rrf": {
+        "first": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://scikit-learn.org/stable/getting_started.html",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 17
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      }
+    },
+    "within-ml-08": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://scikit-learn.org/stable/getting_started.html",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+        "first_known_reference_rank": null
+      }
+    },
+    "within-ml-09": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "first_known_reference_rank": 9
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 14
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      }
+    },
+    "within-ml-10": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/testimonials/testimonials.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "first_known_reference_rank": 10
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+        "first_known_reference_rank": 12
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://scikit-learn.org/stable/_sources/getting_started.rst.txt",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/neural_network/_multilayer_perceptron.py#L875",
+        "first_known_reference_rank": 1
+      }
+    },
+    "within-ml-11": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "first_known_reference_rank": 12
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_voting.py#L194",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 2
+      }
+    },
+    "within-ml-12": {
+      "bm25": {
+        "first": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "first_known_reference_rank": 19
+      },
+      "embedding": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "first_known_reference_rank": 7
+      },
+      "rrf": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "first_known_reference_rank": 17
+      },
+      "prompted": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "first_known_reference_rank": 19
+      },
+      "pretrained-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 5
+      },
+      "graded-partial-0.6b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "first_known_reference_rank": 2
+      }
+    },
+    "release-image": {
+      "bm25": {
+        "first": "https://go.dev/doc/go1.13",
+        "first_known_reference_rank": 5
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/build/building/multi-stage",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/build/building/multi-stage",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/dhi/how-to/use",
+        "first_known_reference_rank": 10
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/build/building/best-practices",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/dhi/how-to/use",
+        "first_known_reference_rank": 6
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/dhi/how-to/use",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/dhi/how-to/use",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/dhi/how-to/use",
+        "first_known_reference_rank": 2
+      }
+    },
+    "debug-target": {
+      "bm25": {
+        "first": "https://docs.docker.com/build/building/multi-stage",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/build/building/multi-stage",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/build/building/multi-stage",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/reference/compose-file/services",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "first_known_reference_rank": 4
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/reference/cli/docker/buildx/build",
+        "first_known_reference_rank": 2
+      }
+    },
+    "remote-context": {
+      "bm25": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/reference/dockerfile",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/reference/dockerfile",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/reference/dockerfile",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      }
+    },
+    "filtered-context": {
+      "bm25": {
+        "first": "https://go.dev/doc/install/source",
+        "first_known_reference_rank": 4
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/reference/cli/docker/image/build",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/build/concepts/context",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/reference/cli/docker/image/build",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/reference/cli/docker/image/build",
+        "first_known_reference_rank": 2
+      }
+    },
+    "volatile-scratch": {
+      "bm25": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/reference/compose-file/services",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/storage",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/storage",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "host-files": {
+      "bm25": {
+        "first": "https://docs.docker.com/engine/storage/bind-mounts",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/reference/dockerfile",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/engine/storage/bind-mounts",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/reference/cli/docker/container/run",
+        "first_known_reference_rank": 13
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/volumes",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/volumes",
+        "first_known_reference_rank": 2
+      }
+    },
+    "image-preseed": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/integrate/redisom-for-node-js",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 5
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/storage/volumes",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": 1
+      }
+    },
+    "mount-ownership": {
+      "bm25": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/reference/cli/docker/compose/volumes",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.docker.com/reference/compose-file/volumes",
+        "first_known_reference_rank": 1
+      }
+    },
+    "matrix-limit": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/automating-builds-and-tests",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://docs.github.com/en/actions/using-workflows/reusing-workflows",
+        "first_known_reference_rank": 7
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+        "first_known_reference_rank": 2
+      }
+    },
+    "matrix-experiment": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/command-line-tools-reference/kube-apiserver",
+        "first_known_reference_rank": 7
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 2
+      }
+    },
+    "job-output": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows",
+        "first_known_reference_rank": 10
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows",
+        "first_known_reference_rank": 5
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 11
+      },
+      "prompted": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "reusable-workflow": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/using-workflows/avoiding-duplication",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/using-workflows/reusing-workflows",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/using-workflows/reusing-workflows",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/learn-github-actions/contexts",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs",
+        "first_known_reference_rank": 16
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/reusing-workflows",
+        "first_known_reference_rank": 4
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/learn-github-actions/understanding-github-actions",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 4
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 4
+      }
+    },
+    "upload-build": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/java-with-ant",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/learn-github-actions/contexts",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/learn-github-actions/contexts",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "first_known_reference_rank": 5
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+        "first_known_reference_rank": 2
+      }
+    },
+    "dispatch-parameters": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/using-workflows/about-workflows",
+        "first_known_reference_rank": 11
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/using-workflows/about-workflows",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/notifications-for-workflow-runs",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow",
+        "first_known_reference_rank": 1
+      }
+    },
+    "workflow-runner": {
+      "bm25": {
+        "first": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/using-self-hosted-runners-in-a-workflow",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/using-self-hosted-runners-in-a-workflow",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/using-self-hosted-runners-in-a-workflow",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.github.com/en/actions/how-tos/managing-self-hosted-runners",
+        "first_known_reference_rank": 14
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners/using-self-hosted-runners-in-a-workflow",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow",
+        "first_known_reference_rank": 1
+      }
+    },
+    "per-iteration-var": {
+      "bm25": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/faq",
+        "first_known_reference_rank": 4
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      }
+    },
+    "range-integer": {
+      "bm25": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/go_spec.html",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/go1.22",
+        "first_known_reference_rank": 1
+      }
+    },
+    "range-iterator": {
+      "bm25": {
+        "first": "https://go.dev/doc/go1.23",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/go_spec.html",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/go_spec.html",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://go.dev/doc/go1.23",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/go_spec.html",
+        "first_known_reference_rank": 9
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/go1.23",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/go1.23",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/go1.23",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/go1.23",
+        "first_known_reference_rank": 1
+      }
+    },
+    "builtin-minmax": {
+      "bm25": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/toolchain",
+        "first_known_reference_rank": 7
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/go1.21",
+        "first_known_reference_rank": 1
+      }
+    },
+    "cancel-query": {
+      "bm25": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/whatsnew/3.4.html",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/database/cancel-operations",
+        "first_known_reference_rank": 1
+      }
+    },
+    "tx-rollback": {
+      "bm25": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/lang_transaction.html",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": 1
+      }
+    },
+    "idle-connections": {
+      "bm25": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://www.sqlite.org/cintro.html",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/database/manage-connections",
+        "first_known_reference_rank": 1
+      }
+    },
+    "repeat-parameterized": {
+      "bm25": {
+        "first": "https://www.sqlite.org/cintro.html",
+        "first_known_reference_rank": 4
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/database/prepared-statements",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/capi3ref.html",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/cintro.html",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/database/prepared-statements",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/database/prepared-statements",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/database/prepared-statements",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/cintro.html",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/cintro.html",
+        "first_known_reference_rank": 2
+      }
+    },
+    "rows-errors": {
+      "bm25": {
+        "first": "https://go.dev/doc/tutorial/database-access",
+        "first_known_reference_rank": 4
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/tutorial/database-access",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      }
+    },
+    "zero-or-one": {
+      "bm25": {
+        "first": "https://www.sqlite.org/profile.html",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/profile.html",
+        "first_known_reference_rank": 11
+      },
+      "prompted": {
+        "first": "https://www.sqlite.org/fts3.html",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/database/querying",
+        "first_known_reference_rank": 1
+      }
+    },
+    "ttl-read": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/commands/ttl",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/commands/expire",
+        "first_known_reference_rank": 8
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/commands/expire",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/develop/reference/modules",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/commands/pexpireat",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/pttl",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/pttl",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/commands/pexpiretime",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/commands/pexpiretime",
+        "first_known_reference_rank": 2
+      }
+    },
+    "ttl-write": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/commands/redis-8-2-commands",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/commands/hpexpire",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/commands/hpexpire",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/commands/hexpire",
+        "first_known_reference_rank": 16
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/commands/hpexpire",
+        "first_known_reference_rank": 12
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/expire",
+        "first_known_reference_rank": 17
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/expire",
+        "first_known_reference_rank": 17
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/commands/pexpireat",
+        "first_known_reference_rank": 3
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/commands/pexpireat",
+        "first_known_reference_rank": 4
+      }
+    },
+    "read-slice": {
+      "bm25": {
+        "first": "https://docs.python.org/3/whatsnew/3.3.html",
+        "first_known_reference_rank": 4
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/commands/rpop",
+        "first_known_reference_rank": 4
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/develop/data-types/lists",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/develop/data-types/lists",
+        "first_known_reference_rank": 3
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/whatsnew/2.3.html",
+        "first_known_reference_rank": 11
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/lrange",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/lrange",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/develop/data-types/lists",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/develop/data-types/lists",
+        "first_known_reference_rank": 2
+      }
+    },
+    "pop-count": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/commands/lrem",
+        "first_known_reference_rank": 13
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/commands/rpop",
+        "first_known_reference_rank": 5
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/commands/lrem",
+        "first_known_reference_rank": 8
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/commands/lrem",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/commands/lpop",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/rpop",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/rpop",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/commands/lpop",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/commands/lpop",
+        "first_known_reference_rank": 1
+      }
+    },
+    "keys-at-once": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/commands/json.mget",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/develop/data-types/bitmaps",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/commands/json.mget",
+        "first_known_reference_rank": 14
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/commands/mget",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/develop/data-types/sets",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/mget",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/mget",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/commands/mget",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/commands/mget",
+        "first_known_reference_rank": 1
+      }
+    },
+    "bit-read": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/commands/slaveof",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/commands/getbit",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/commands/getbit",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/commands/readonly",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/develop/data-types/bitmaps",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/redis-8-2-commands",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/redis-8-2-commands",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/commands/redis-8-2-commands",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/commands/redis-8-2-commands",
+        "first_known_reference_rank": null
+      }
+    },
+    "wal-readers": {
+      "bm25": {
+        "first": "https://www.sqlite.org/capi3ref.html",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/wal.html",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://www.postgresql.org/docs/release/6.5.0",
+        "first_known_reference_rank": 19
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://www.sqlite.org/c3ref/wal_checkpoint_v2.html",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 3
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 3
+      }
+    },
+    "sqlite-timeout": {
+      "bm25": {
+        "first": "https://www.sqlite.org/tclsqlite.html",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/c3ref/busy_timeout.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/tclsqlite.html",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/tclsqlite.html",
+        "first_known_reference_rank": 4
+      },
+      "prompted": {
+        "first": "https://www.sqlite.org/changes.html",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/c3ref/busy_timeout.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://www.sqlite.org/c3ref/busy_timeout.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/c3ref/busy_timeout.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/c3ref/busy_timeout.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "sqlite-fk": {
+      "bm25": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 5
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 2
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 5
+      },
+      "prompted": {
+        "first": "https://www.postgresql.org/docs/release/9.2.0",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/pragma.html",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "sqlite-upsert": {
+      "bm25": {
+        "first": "https://www.sqlite.org/lang_upsert.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/lang_upsert.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/lang_upsert.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/lang_upsert.html",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/commands/scan",
+        "first_known_reference_rank": 8
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/session/sqlite3changeset_apply.html",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://www.sqlite.org/session/sqlite3changeset_apply.html",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/lang_upsert.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/lang_upsert.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "sqlite-partial": {
+      "bm25": {
+        "first": "https://www.sqlite.org/lang_delete.html",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/c3ref/index_info.html",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/fileformat2.html",
+        "first_known_reference_rank": 14
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/fileformat2.html",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://www.sqlite.org/queryplanner.html",
+        "first_known_reference_rank": 6
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/lang_createindex.html",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://www.sqlite.org/lang_createindex.html",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/partialindex.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/partialindex.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "sqlite-windows": {
+      "bm25": {
+        "first": "https://www.sqlite.org/windowfunctions.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/develop/data-types/timeseries",
+        "first_known_reference_rank": 8
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/windowfunctions.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/develop/data-types/timeseries",
+        "first_known_reference_rank": 6
+      },
+      "prompted": {
+        "first": "https://www.sqlite.org/windowfunctions.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/develop/data-types/timeseries",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/develop/data-types/timeseries",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/windowfunctions.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/windowfunctions.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "foreign-key-deferred": {
+      "bm25": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://www.postgresql.org/docs/release/11.17",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-0.6b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://www.sqlite.org/foreignkeys.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "job-deadline": {
+      "bm25": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 8
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/job",
+        "first_known_reference_rank": 1
+      }
+    },
+    "cron-overlap": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/tasks/administer-cluster/configure-upgrade-etcd",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/concepts/scheduling-eviction/pod-priority-preemption",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs",
+        "first_known_reference_rank": 1
+      }
+    },
+    "config-file-updates": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/tasks/inject-data-application/environment-variable-expose-pod-information",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/pod-v1",
+        "first_known_reference_rank": 5
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/tasks/access-application-cluster/web-ui-dashboard",
+        "first_known_reference_rank": 11
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/configuration/configmap",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/configuration/configmap",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/configuration/configmap",
+        "first_known_reference_rank": 2
+      }
+    },
+    "traffic-backends": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/cluster-administration/networking",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.35",
+        "first_known_reference_rank": 10
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/service-resources/endpoint-slice-v1",
+        "first_known_reference_rank": 6
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": 18
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/service-resources/endpoint-slice-v1",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/reference/kubernetes-api/service-resources/endpoint-slice-v1",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices",
+        "first_known_reference_rank": 1
+      }
+    },
+    "unready-eviction": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node",
+        "first_known_reference_rank": 2
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/tasks/run-application/configure-pdb",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/glossary",
+        "first_known_reference_rank": 20
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions",
+        "first_known_reference_rank": 2
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/pods/disruptions",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/tasks/administer-cluster/safely-drain-node",
+        "first_known_reference_rank": 2
+      }
+    },
+    "volume-reclaim": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/tasks/run-application/run-single-instance-stateful-application",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/persistent-volumes",
+        "first_known_reference_rank": 1
+      }
+    },
+    "separate-egress": {
+      "bm25": {
+        "first": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment",
+        "first_known_reference_rank": 3
+      },
+      "embedding": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/services-networking/network-policies",
+        "first_known_reference_rank": 1
+      }
+    },
+    "python-argparse": {
+      "bm25": {
+        "first": "https://docs.python.org/3/library/argparse.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.python.org/3/c-api/init_config.html",
+        "first_known_reference_rank": 3
+      },
+      "rrf": {
+        "first": "https://docs.python.org/3/library/argparse.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.python.org/3/library/optparse.html",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/whatsnew/2.7.html",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.python.org/3/library/argparse.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.python.org/3/library/argparse.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.python.org/3/library/optparse.html",
+        "first_known_reference_rank": 7
+      },
+      "ordinary-4b": {
+        "first": "https://docs.python.org/3/library/optparse.html",
+        "first_known_reference_rank": 7
+      }
+    },
+    "python-dataclass": {
+      "bm25": {
+        "first": "https://docs.python.org/3/library/dataclasses.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.python.org/3/library/dataclasses.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.python.org/3/library/dataclasses.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.python.org/3/library/collections.html",
+        "first_known_reference_rank": 8
+      },
+      "prompted": {
+        "first": "https://numpy.org/doc/stable/reference/generated/numpy.recarray.html",
+        "first_known_reference_rank": 2
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.python.org/3/tutorial/classes.html",
+        "first_known_reference_rank": 3
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.python.org/3/tutorial/classes.html",
+        "first_known_reference_rank": 3
+      },
+      "pretrained-4b": {
+        "first": "https://docs.python.org/3/whatsnew/3.7.html",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.python.org/3/library/dataclasses.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "python-cache": {
+      "bm25": {
+        "first": "https://docs.python.org/3/library/functools.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.python.org/3/library/collections.html",
+        "first_known_reference_rank": 2
+      },
+      "rrf": {
+        "first": "https://docs.python.org/3/library/functools.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.python.org/3/library/collections.html",
+        "first_known_reference_rank": 2
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/integrate/spring-framework-cache",
+        "first_known_reference_rank": 5
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.python.org/3/library/functools.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.python.org/3/library/functools.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.python.org/3/library/collections.html",
+        "first_known_reference_rank": 2
+      },
+      "ordinary-4b": {
+        "first": "https://docs.python.org/3/library/collections.html",
+        "first_known_reference_rank": 2
+      }
+    },
+    "python-path": {
+      "bm25": {
+        "first": "https://docs.python.org/3/library/os.html",
+        "first_known_reference_rank": 6
+      },
+      "embedding": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.python.org/3/library/os.html",
+        "first_known_reference_rank": 3
+      },
+      "bge": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.python.org/3/library/pathlib.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "python-logging": {
+      "bm25": {
+        "first": "https://qdrant.tech/documentation/cloud/backups",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://kubernetes.io/docs/concepts/cluster-administration/logging",
+        "first_known_reference_rank": 4
+      },
+      "bge": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.python.org/3/library/logging.handlers.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "python-itertools": {
+      "bm25": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "embedding": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "rrf": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "bge": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/library/stdtypes.html",
+        "first_known_reference_rank": 4
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "pretrained-4b": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      },
+      "ordinary-4b": {
+        "first": "https://docs.python.org/3/library/itertools.html",
+        "first_known_reference_rank": 1
+      }
+    },
+    "volatile-host-file": {
+      "bm25": {
+        "first": "https://docs.docker.com/engine/storage/bind-mounts",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://docs.docker.com/storage",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://docs.docker.com/engine/storage/bind-mounts",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://docs.docker.com/engine/storage/tmpfs",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://docs.docker.com/storage",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://docs.docker.com/storage",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://docs.docker.com/storage/volumes",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://kubernetes.io/docs/concepts/storage/volumes",
+        "first_known_reference_rank": null
+      }
+    },
+    "redis-opposed-expiry": {
+      "bm25": {
+        "first": "https://redis.io/docs/latest/commands/hexpireat",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://redis.io/docs/latest/commands/pexpireat",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://redis.io/docs/latest/commands/pexpireat",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://redis.io/docs/latest/commands/hpexpire",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://redis.io/docs/latest/commands/pexpire",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/expire",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://redis.io/docs/latest/commands/expire",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://redis.io/docs/latest/commands/pexpire",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://redis.io/docs/latest/commands/pexpire",
+        "first_known_reference_rank": null
+      }
+    },
+    "go-tx-atomic-partial": {
+      "bm25": {
+        "first": "https://www.sqlite.org/lang_transaction.html",
+        "first_known_reference_rank": null
+      },
+      "embedding": {
+        "first": "https://www.sqlite.org/lang_transaction.html",
+        "first_known_reference_rank": null
+      },
+      "rrf": {
+        "first": "https://www.sqlite.org/lang_transaction.html",
+        "first_known_reference_rank": null
+      },
+      "bge": {
+        "first": "https://www.sqlite.org/lang_savepoint.html",
+        "first_known_reference_rank": null
+      },
+      "prompted": {
+        "first": "https://docs.python.org/3/whatsnew/2.6.html",
+        "first_known_reference_rank": null
+      },
+      "pretrained-0.6b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": null
+      },
+      "graded-partial-0.6b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": null
+      },
+      "pretrained-4b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": null
+      },
+      "ordinary-4b": {
+        "first": "https://go.dev/doc/database/execute-transactions",
+        "first_known_reference_rank": null
+      }
+    }
+  }
+}

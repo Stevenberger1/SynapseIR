@@ -1,0 +1,173 @@
+{
+  "tokenizer": {
+    "model": [
+      "Qwen/Qwen3-0.6B",
+      "c1899de289a04d12100db370d81485cdf75e47ca"
+    ],
+    "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "training": {
+    "cases": 300,
+    "unique_document_ids": 437,
+    "unique_canonical_source_urls": 437,
+    "speakers": {
+      "4": 86,
+      "5": 18,
+      "3": 196
+    },
+    "requirements": {
+      "3": 109,
+      "4": 18,
+      "2": 173
+    },
+    "labels": {
+      "supported": 3359,
+      "contradicted": 2279,
+      "unknown": 1661
+    },
+    "candidate_exposures_by_label": {
+      "full": 593,
+      "partial_with_contradiction": 1084,
+      "unresolved": 722,
+      "contradiction_without_support": 502
+    },
+    "families": {
+      "Our team is choosing a scikit-learn model for a tabular prediction service.": 35,
+      "We are choosing how to index embeddings in pgvector.": 14,
+      "We need reliable SQL for a pgvector nearest-neighbor service.": 8,
+      "A stream worker should sleep during idle periods but avoid taking more work than it can process.": 1,
+      "The troubleshooting UI needs to bound an inspection to an interval and limit its size.": 1,
+      "We are choosing a PostgreSQL index strategy for the reporting database.": 4,
+      "We are building a Redis stream consumer for an event pipeline.": 20,
+      "We need to arrange NumPy array data for downstream processing.": 26,
+      "We need a Python API to run a local tool and wait for completion.": 13,
+      "We need to join arrays in a NumPy preprocessing pipeline.": 10,
+      "We need to split or select slices from a NumPy array.": 2,
+      "We need to handle concurrent jobs in a Python batch worker.": 1,
+      "linear_model": 3,
+      "neighbors": 3,
+      "decomposition": 2,
+      "cluster": 10,
+      "manifold": 2,
+      "svm": 2,
+      "preprocessing-encoding": 2,
+      "scipy.integrate": 1,
+      "scipy.interpolate": 3,
+      "scipy.stats": 2,
+      "numpy-summary": 2,
+      "pandas-frame-shape": 6,
+      "pandas-frame-clean": 6,
+      "pandas-series-transform": 3,
+      "pandas-reader": 6,
+      "pandas-writer": 6,
+      "signal-spectrum": 6,
+      "signal-window": 3,
+      "scalar-optimization": 6,
+      "image-smoothing": 6,
+      "sparse-construction": 6,
+      "sparse-linear-solve": 6,
+      "hierarchical-clustering": 1,
+      "stats-interval-testing": 6,
+      "stats-variation": 6,
+      "stats-count-tests": 5,
+      "multivariate-optimization": 6,
+      "binary-region-morphology": 6,
+      "symbolic-rewriting": 4,
+      "fft-transform": 6,
+      "classification-metrics": 6,
+      "ensemble-meta-estimation": 2,
+      "feature-selection": 1,
+      "graph-shortest-path": 1,
+      "graph-centrality": 2,
+      "graph-community": 4,
+      "graph-random": 6,
+      "graph-serialization": 6,
+      "json-serialization": 2,
+      "archive-members": 3
+    },
+    "domains": {
+      "ml": 35,
+      "vector": 22,
+      "redis": 22,
+      "postgresql": 4,
+      "numpy": 40,
+      "python": 14,
+      "sklearn-api": 24,
+      "scipy": 75,
+      "pandas": 27,
+      "sympy": 4,
+      "sklearn": 9,
+      "networkx": 19,
+      "json": 2,
+      "tarfile": 3
+    }
+  },
+  "open_development": {
+    "cases": 104,
+    "known_answerable": 101,
+    "families": {
+      "unseen_kubernetes": 38,
+      "within_scikit_learn": 12,
+      "docker": 9,
+      "github-actions": 7,
+      "go-versions": 4,
+      "go-database": 7,
+      "redis-stream-free": 7,
+      "sqlite-transactions": 7,
+      "kubernetes-specialized": 7,
+      "python-runtime": 6
+    },
+    "speakers": {
+      "3": 78,
+      "4": 23,
+      "2": 3
+    },
+    "requirements": {
+      "2": 78,
+      "3": 23,
+      "0": 3
+    },
+    "unique_known_reference_urls": 54,
+    "corpus_parent_urls": 3250,
+    "corpus_sections": 52245
+  },
+  "overlap": {
+    "train_repeated_primary_queries": 0,
+    "open_repeated_primary_queries": 0,
+    "train_open_identical_normalized_queries": 0,
+    "train_duplicate_normalized_document_text_extra_ids": 1,
+    "train_open_shared_canonical_reference_urls": 0,
+    "train_open_exact_string_family_overlap": []
+  },
+  "token_lengths": {
+    "Training conversations": {
+      "count": 300,
+      "p50": 53.0,
+      "p90": 77.0,
+      "max": 102,
+      "above_512_raw_tokens": 0
+    },
+    "Open development conversations": {
+      "count": 104,
+      "p50": 49.0,
+      "p90": 69.0,
+      "max": 79,
+      "above_512_raw_tokens": 0
+    },
+    "Unique training document IDs": {
+      "count": 437,
+      "p50": 1140.0,
+      "p90": 2472.400000000002,
+      "max": 6901,
+      "above_512_raw_tokens": 336
+    },
+    "Top-20 selected passage exposures": {
+      "count": 2080,
+      "p50": 328.0,
+      "p90": 375.0,
+      "max": 622,
+      "above_512_raw_tokens": 4
+    }
+  },
+  "sealed_independent_test": "Pending authentic collection and adjudication"
+}
