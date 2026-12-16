@@ -1,0 +1,456 @@
+{
+  "case": "within-ml-06",
+  "origin": "Archived constructed development conversation. The speakers are not real people.",
+  "conversation": "Noa: We need a documented scikit-learn estimator for a new tabular prediction workflow.\nAmir: We need this capability. Predict discrete labels with a classifier.\nDana: Please include this. Specify categorical input features.\nMaya: We need this capability. Permit user-specified weights for classes.",
+  "requirements": {
+    "classifier": "Predict discrete class labels with a classifier.",
+    "weights": "Permit user-specified weights for classes.",
+    "categories": "Specify categorical input features."
+  },
+  "consolidated_query": "We need a documented scikit-learn estimator for a new tabular prediction workflow. Predict discrete labels with a classifier. Specify categorical input features. Permit user-specified weights for classes.",
+  "known_full_reference": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+  "reference_rank": {
+    "bm25": 24,
+    "dense": 13,
+    "rrf": 13,
+    "pretrained_0.6b": 1,
+    "coverage_graded_0.6b": 1,
+    "pretrained_4b": 1,
+    "ordinary_4b": 1
+  },
+  "bm25_list_depth": 100,
+  "bm25_top10": [
+    "https://scikit-learn.org/stable/faq.html",
+    "https://scikit-learn.org/stable/getting_started.html",
+    "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+    "https://scikit-learn.org/stable/modules/classification_threshold.html",
+    "https://scikit-learn.org/stable/modules/cross_validation.html",
+    "https://scikit-learn.org/stable/testimonials/testimonials.html",
+    "https://scikit-learn.org/stable/whats_new/v1.3.html",
+    "https://scikit-learn.org/stable/modules/grid_search.html",
+    "https://scikit-learn.org/stable/modules/preprocessing.html",
+    "https://scikit-learn.org/stable/_sources/related_projects.rst.txt"
+  ],
+  "dense_top10": [
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1174",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_forest.py#L1942",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_voting.py#L194",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+    "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+    "https://scikit-learn.org/stable/whats_new/v0.16.html",
+    "https://scikit-learn.org/stable/auto_examples/classification/index.html"
+  ],
+  "rrf_top20": [
+    "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+    "https://scikit-learn.org/stable/getting_started.html",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+    "https://scikit-learn.org/stable/whats_new/v1.3.html",
+    "https://scikit-learn.org/stable/modules/classification_threshold.html",
+    "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+    "https://scikit-learn.org/stable/whats_new/v1.1.html",
+    "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_8_0.html",
+    "https://scikit-learn.org/stable/faq.html",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+    "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+    "https://scikit-learn.org/stable/related_projects.html",
+    "https://scikit-learn.org/1.8/modules/generated/sklearn.pipeline.Pipeline.html",
+    "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+    "https://scikit-learn.org/stable/whats_new/v1.7.html",
+    "https://scikit-learn.org/stable/modules/grid_search.html",
+    "https://scikit-learn.org/stable/modules/cross_validation.html"
+  ],
+  "reranked": {
+    "pretrained_0.6b": [
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "score": 5.8125
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "score": 4.9375
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "score": 3.1875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/getting_started.html",
+        "score": 2.4375
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "score": 1.5
+      },
+      {
+        "url": "https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_8_0.html",
+        "score": 0.375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+        "score": 0.0
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.7.html",
+        "score": -0.625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.1.html",
+        "score": -1.0
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+        "score": -1.0625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+        "score": -1.125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "score": -1.4375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+        "score": -1.5
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.3.html",
+        "score": -2.6875
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "score": -2.75
+      },
+      {
+        "url": "https://scikit-learn.org/stable/related_projects.html",
+        "score": -3.0
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "score": -3.625
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.pipeline.Pipeline.html",
+        "score": -4.5
+      },
+      {
+        "url": "https://scikit-learn.org/stable/faq.html",
+        "score": -5.3125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+        "score": -5.5
+      }
+    ],
+    "coverage_graded_0.6b": [
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "score": 3.375
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "score": 2.6875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/getting_started.html",
+        "score": 2.5
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "score": 2.25
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "score": 1.875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_8_0.html",
+        "score": 1.4375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+        "score": 1.25
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+        "score": 0.75
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "score": 0.625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+        "score": 0.5625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+        "score": 0.5
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.7.html",
+        "score": 0.5
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.1.html",
+        "score": 0.375
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "score": -0.125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/related_projects.html",
+        "score": -0.25
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.3.html",
+        "score": -0.3125
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "score": -0.4375
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.pipeline.Pipeline.html",
+        "score": -1.5625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/faq.html",
+        "score": -2.3125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+        "score": -2.5625
+      }
+    ],
+    "pretrained_4b": [
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "score": 2.5
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "score": 2.125
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "score": 1.875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/getting_started.html",
+        "score": 1.375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+        "score": 0.0
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.7.html",
+        "score": 0.0
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "score": -0.625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.1.html",
+        "score": -1.4375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+        "score": -1.625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/faq.html",
+        "score": -1.875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_8_0.html",
+        "score": -2.0
+      },
+      {
+        "url": "https://scikit-learn.org/stable/related_projects.html",
+        "score": -2.625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.3.html",
+        "score": -2.6875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+        "score": -3.0
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.pipeline.Pipeline.html",
+        "score": -3.375
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "score": -3.75
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "score": -4.25
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "score": -4.8125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+        "score": -5.3125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+        "score": -6.5
+      }
+    ],
+    "ordinary_4b": [
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_hist_gradient_boosting/gradient_boosting.py#L1873",
+        "score": 2.75
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "score": 2.375
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_gb.py#L1126",
+        "score": 1.75
+      },
+      {
+        "url": "https://scikit-learn.org/stable/getting_started.html",
+        "score": 1.375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.7.html",
+        "score": 0.125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/faq.rst.txt",
+        "score": -0.125
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_weight_boosting.py#L342",
+        "score": -0.625
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.1.html",
+        "score": -1.5
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/classification_threshold.html",
+        "score": -1.6875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_8_0.html",
+        "score": -1.9375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/faq.html",
+        "score": -1.9375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/whats_new/v1.3.html",
+        "score": -2.6875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/related_projects.html",
+        "score": -2.75
+      },
+      {
+        "url": "https://scikit-learn.org/stable/_sources/related_projects.rst.txt",
+        "score": -3.0625
+      },
+      {
+        "url": "https://scikit-learn.org/1.8/modules/generated/sklearn.pipeline.Pipeline.html",
+        "score": -3.5
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_bagging.py#L687",
+        "score": -3.8125
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+        "score": -4.25
+      },
+      {
+        "url": "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/sklearn/ensemble/_stacking.py#L422",
+        "score": -4.875
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/grid_search.html",
+        "score": -5.4375
+      },
+      {
+        "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+        "score": -6.59375
+      }
+    ]
+  },
+  "closed_pool_labels": {
+    "AdaBoostClassifier": {
+      "Predict discrete class labels with a classifier.": "supported",
+      "Permit user-specified weights for classes.": "unknown",
+      "Specify categorical input features.": "unknown"
+    },
+    "AdaBoostRegressor": {
+      "Predict discrete class labels with a classifier.": "contradicted",
+      "Permit user-specified weights for classes.": "unknown",
+      "Specify categorical input features.": "unknown"
+    },
+    "HistGradientBoostingClassifier": {
+      "Predict discrete class labels with a classifier.": "supported",
+      "Permit user-specified weights for classes.": "supported",
+      "Specify categorical input features.": "supported"
+    },
+    "HistGradientBoostingRegressor": {
+      "Predict discrete class labels with a classifier.": "contradicted",
+      "Permit user-specified weights for classes.": "unknown",
+      "Specify categorical input features.": "supported"
+    },
+    "MLPClassifier": {
+      "Predict discrete class labels with a classifier.": "supported",
+      "Permit user-specified weights for classes.": "unknown",
+      "Specify categorical input features.": "unknown"
+    },
+    "MLPRegressor": {
+      "Predict discrete class labels with a classifier.": "contradicted",
+      "Permit user-specified weights for classes.": "unknown",
+      "Specify categorical input features.": "unknown"
+    }
+  },
+  "evidence_for_reference": {
+    "Predict discrete class labels with a classifier.": {
+      "start": 0,
+      "end": 54,
+      "text": "Histogram-based Gradient Boosting Classification Tree."
+    },
+    "Permit user-specified weights for classes.": {
+      "start": 9327,
+      "end": 9360,
+      "text": "class_weight : dict or 'balanced'"
+    },
+    "Specify categorical input features.": {
+      "start": 3645,
+      "end": 3678,
+      "text": "categorical_features : array-like"
+    }
+  },
+  "passage_shown_to_reranker": "HistGradientBoostingClassifier\n\nSee Also\n--------\nGradientBoostingClassifier : Exact gradient boosting method that does not\n    scale as good on datasets with a large number of samples.\nsklearn.tree.DecisionTreeClassifier : A decision tree classifier.\nRandomForestClassifier : A meta-estimator that fits a number of decision\n    tree classifiers on various sub-samples of the dataset and uses\n    averaging to improve the predictive accuracy and control over-fitting.\nAdaBoostClassifier : A meta-estimator that begins by fitting a classifier\n    on the original dataset and then fits additional copies of the\n    classifier on the same dataset where the weights of incorrectly\n    classified instances are adjusted such that subsequent classifiers\n    focus more on difficult cases.\n\n- None : no feature will be considered categorical.\n    - boolean array-like : boolean mask indicating categorical features.\n    - integer array-like : integer indices indicating categorical\n      features.\n    - str array-like: names of categorical features (assuming the training\n      data has feature names).\n    - `\"from_dtype\"`: dataframe columns with dtype \"category\" are\n      considered to be categorical features. The input must be an object\n      exposing a ``__dataframe__`` method such as pandas or polars\n      DataFrames to use this feature.\n\nIf a dict with str keys, map feature to monotonic constraints by name.\n    If an array, the features are mapped to constraints by position. See\n    :ref:`monotonic_cst_features_names` for a usage example.\n\nfit method) if `sample_weight` is specified.",
+  "sources": {
+    "bm25": "experiments/optimization/lexical.json",
+    "dense": "experiments/accuracy/sections-qwen-embedding-top-two.json",
+    "pretrained_0.6b": "experiments/completion/open-pretrained-compact-shard0-eval.json",
+    "coverage_graded_0.6b": "experiments/completion/open-adapted-compact-shard0-eval.json",
+    "pretrained_4b": "experiments/completion/open-pretrained-4b-shard26-eval.json",
+    "ordinary_4b": "experiments/completion/open-adapted-4b-shard26-eval.json"
+  }
+}

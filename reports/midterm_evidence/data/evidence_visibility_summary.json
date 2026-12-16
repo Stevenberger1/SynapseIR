@@ -1,0 +1,48 @@
+{
+  "population": "Known references inside the top 20, corpus-authored answerable open cases, 512-token input",
+  "references_checked": 52,
+  "references_outside_top20": 1,
+  "reference_inputs_truncated": 3,
+  "requirement_evidence_pairs": 104,
+  "pairs_under_20pct_visible": 43,
+  "pairs_20_to_80pct_visible": 43,
+  "pairs_at_least_80pct_visible": 18,
+  "all_top20_inputs": 2080,
+  "all_top20_inputs_truncated": 74,
+  "archived_28_case_anchor_probe": [
+    {
+      "tokens": 512,
+      "visible_anchors": 14,
+      "total_anchors": 67,
+      "truncations": 215
+    },
+    {
+      "tokens": 1024,
+      "visible_anchors": 23,
+      "total_anchors": 67,
+      "truncations": 188
+    },
+    {
+      "tokens": 2048,
+      "visible_anchors": 25,
+      "total_anchors": 67,
+      "truncations": 0
+    }
+  ],
+  "a_requirement_under_20pct_visible": {
+    "references": 29,
+    "ranked_first_by_pretrained_4b": 19,
+    "other_references": 23,
+    "others_ranked_first": 15
+  },
+  "a_requirement_under_50pct_visible": {
+    "references": 41,
+    "ranked_first_by_pretrained_4b": 24,
+    "other_references": 11,
+    "others_ranked_first": 10
+  },
+  "consolidation": {
+    "conversations_checked": 104,
+    "with_request_text_dropped": []
+  }
+}

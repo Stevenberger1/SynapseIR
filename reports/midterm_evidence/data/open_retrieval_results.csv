@@ -1,0 +1,10 @@
+method,answerable,known_full_at_1,known_hit_at_5,known_hit_at_20,source_checked_full_at_1,unresolved_at_1,source_checked_upper_bound,vs_rrf_wins,vs_rrf_losses,vs_rrf_ci_low_pp,vs_rrf_ci_high_pp,vs_rrf_mcnemar_p
+BM25,101,23,53,76,34,65,99,2,17,-28.4,-4.4,0.001
+Qwen Embedding 0.6B,101,31,63,89,37,60,97,8,15,-18.3,5.2,0.21
+Hybrid RRF,101,38,74,91,49,50,99,,,,,
+RRF + BGE reranker,101,33,72,91,49,46,95,15,20,-30.8,7.8,0.5
+RRF + zero-shot Qwen3 0.6B,101,18,45,91,20,81,101,9,29,-37.9,-9.2,0.002
+RRF + pretrained Qwen 0.6B,101,45,86,91,73,14,87,24,17,-14.0,21.4,0.349
+RRF + coverage-graded Qwen 0.6B,101,44,86,91,70,17,87,22,16,-10.1,20.6,0.418
+RRF + pretrained Qwen 4B,101,57,90,91,83,5,88,31,12,-6.2,32.8,0.005
+RRF + ordinary LoRA Qwen 4B,101,59,90,91,84,4,88,33,12,-4.5,35.1,0.002

@@ -1,0 +1,19 @@
+method,requirements,cases,known_full_at_1,known_hit_at_5,known_hit_at_20,source_checked_full_at_1,unresolved_at_1,source_checked_upper_bound
+BM25,2,78,23,49,62,32,44,76
+BM25,3,23,0,4,14,2,21,23
+Qwen Embedding 0.6B,2,78,30,58,69,35,39,74
+Qwen Embedding 0.6B,3,23,1,5,20,2,21,23
+Hybrid RRF,2,78,35,61,70,45,31,76
+Hybrid RRF,3,23,3,13,21,4,19,23
+RRF + BGE reranker,2,78,26,57,70,40,34,74
+RRF + BGE reranker,3,23,7,15,21,9,12,21
+RRF + zero-shot Qwen3 0.6B,2,78,17,37,70,17,61,78
+RRF + zero-shot Qwen3 0.6B,3,23,1,8,21,3,20,23
+RRF + pretrained Qwen 0.6B,2,78,36,67,70,57,10,67
+RRF + pretrained Qwen 0.6B,3,23,9,19,21,16,4,20
+RRF + coverage-graded Qwen 0.6B,2,78,37,66,70,55,12,67
+RRF + coverage-graded Qwen 0.6B,3,23,7,20,21,15,5,20
+RRF + pretrained Qwen 4B,2,78,43,69,70,63,5,68
+RRF + pretrained Qwen 4B,3,23,14,21,21,20,0,20
+RRF + ordinary LoRA Qwen 4B,2,78,44,69,70,64,4,68
+RRF + ordinary LoRA Qwen 4B,3,23,15,21,21,20,0,20

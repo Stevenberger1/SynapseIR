@@ -1,0 +1,31 @@
+protocol,model,method,cases_full_above_every_partial,cases_n,pairs_full_above_partial,pairs_n,pair_accuracy,coverage_at_1_unknown_as_unmet,coverage_at_1_unknown_as_met,coverage_cases,eval_file
+A learning study,0.6B,Pretrained,18,18,56,61,0.918,0.9375,1,56,experiments/learning/pretrained-compact-eval.json
+A learning study,0.6B,Conventional pairwise LoRA,17,18,57,61,0.9344,0.9315,0.994,56,experiments/learning/conventional-compact-eval.json
+A learning study,0.6B,"Listwise LoRA, near-binary targets",17,18,57,61,0.9344,0.9315,0.994,56,experiments/learning/graded-compact-eval.json
+A learning study,0.6B,"FollowIR only, seed 42",18,18,56,61,0.918,0.9375,1,56,experiments/learning/followir-compact-eval.json
+A learning study,0.6B,"FollowIR only, seed 7",17,18,54,61,0.8852,0.9375,1,56,experiments/learning/followir-seed7-compact-eval.json
+A learning study,0.6B,Mixed technical and FollowIR,16,18,55,61,0.9016,0.9226,0.994,56,experiments/learning/mixed-compact-eval.json
+A learning study,4B,Pretrained,18,18,54,61,0.8852,0.9554,1,56,experiments/learning/pretrained-4b-eval.json
+A learning study,4B,Conventional pairwise LoRA,17,18,53,61,0.8689,0.9554,1,56,experiments/learning/conventional-4b-eval.json
+A learning study,4B,"Listwise LoRA, near-binary targets",18,18,54,61,0.8852,0.9554,1,56,experiments/learning/graded-4b-eval.json
+B completion study,0.6B,Pretrained,17,18,55,61,0.9016,0.9286,0.9911,56,experiments/completion/fixed-pretrained-compact-eval.json
+B completion study,0.6B,"Listwise, binary targets, hard negatives",15,18,54,61,0.8852,0.9077,0.9792,56,experiments/completion/fixed-scale-compact-50-eval.json
+B completion study,0.6B,"Listwise, coverage targets, same hard negatives",18,18,56,61,0.918,0.9375,1,56,experiments/completion/fixed-hard-compact-eval.json
+B completion study,0.6B,"Listwise, coverage targets, partial negatives, seed 42",18,18,56,61,0.918,0.9375,1,56,experiments/completion/fixed-partial-compact-eval.json
+B completion study,0.6B,"Listwise, coverage targets, partial negatives, seed 7",16,18,55,61,0.9016,0.9375,1,56,experiments/completion/fixed-partial-compact-seed7-eval.json
+B completion study,0.6B,"Listwise, coverage targets, partial negatives, seed 13",16,18,55,61,0.9016,0.9315,0.994,56,experiments/completion/fixed-partial-compact-seed13-eval.json
+B completion study,0.6B,"Listwise, coverage targets, requirement-balanced negatives",17,18,55,61,0.9016,0.9315,0.994,56,experiments/completion/fixed-balanced-compact-eval.json
+B completion study,0.6B,"FollowIR only, seed 13",18,18,57,61,0.9344,0.9375,1,56,experiments/completion/fixed-followir-compact-seed13-eval.json
+B completion study,0.6B,FollowIR then technical,17,18,57,61,0.9344,0.9315,0.994,56,experiments/completion/fixed-sequential-compact-eval.json
+B completion study,0.6B,"Reversal data, listwise binary",15,18,54,61,0.8852,0.9226,0.9851,56,experiments/completion/fixed-reversal-compact-eval.json
+B completion study,0.6B,"Reversal data, conventional pairwise",16,18,56,61,0.918,0.9256,0.9881,56,experiments/completion/fixed-reversal-conventional-compact-eval.json
+B completion study,4B,Pretrained,17,18,53,61,0.8689,0.9554,1,56,experiments/completion/fixed-pretrained-4b-eval.json
+B completion study,4B,"Listwise, binary targets, hard negatives",18,18,54,61,0.8852,0.9554,1,56,experiments/completion/fixed-scale-4b-50-eval.json
+B completion study,4B,"Ordinary 4B (reversal control), seed 42",18,18,54,61,0.8852,0.9554,1,56,experiments/completion/fixed-reversal-control-4b-eval.json
+B completion study,4B,"Reversal data, listwise binary",17,18,53,61,0.8689,0.9464,0.9911,56,experiments/completion/fixed-reversal-4b-eval.json
+B completion study,4B,"Reversal data, conventional pairwise",17,18,53,61,0.8689,0.9464,0.9911,56,experiments/completion/fixed-reversal-conventional-4b-eval.json
+B completion study,4B,"FollowIR only, seed 42",17,18,53,61,0.8689,0.9464,0.9911,56,experiments/completion/fixed-followir-4b-eval.json
+B completion study,4B,Mixed technical and FollowIR,18,18,54,61,0.8852,0.9554,1,56,experiments/completion/fixed-mixed-4b-eval.json
+C local RTX 4070 study,4B,Pretrained,18,18,54,61,0.8852,0.9554,1,56,experiments/final_checks/local-4070-pretrained-4b-eval.json
+C local RTX 4070 study,4B,"Listwise, coverage targets, hard negatives",17,18,53,61,0.8689,0.9464,0.9911,56,experiments/final_checks/local-4070-hard-4b-eval.json
+C local RTX 4070 study,4B,"Listwise, coverage targets, partial negatives",16,18,53,61,0.8689,0.9732,1,56,experiments/final_checks/local-4070-partial-4b-eval.json

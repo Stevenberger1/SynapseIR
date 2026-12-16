@@ -1,0 +1,105 @@
+case,requirement,reference,evidence_section,share_of_evidence_visible,outcome_pretrained_4b
+release-image,Keep compilation in a separate build stage.,https://docs.docker.com/build/building/multi-stage,341ad40b8cb54ae9:0,0.749,Valid alternative first
+release-image,Ship only the compiled binary in a different final stage.,https://docs.docker.com/build/building/multi-stage,341ad40b8cb54ae9:0,0.749,Valid alternative first
+debug-target,Let me build up to a named intermediate stage.,https://docs.docker.com/build/building/multi-stage,341ad40b8cb54ae9:2,0.219,Valid alternative first
+debug-target,Leave the later production stage out of this local build.,https://docs.docker.com/build/building/multi-stage,341ad40b8cb54ae9:2,0.219,Valid alternative first
+remote-context,Use a remote Git source as the build context.,https://docs.docker.com/build/concepts/context,d087eef4ae8a3b87:0,0.222,Known reference first
+remote-context,Make the repository files available to COPY during the build.,https://docs.docker.com/build/concepts/context,d087eef4ae8a3b87:0,0.222,Known reference first
+filtered-context,Exclude the fixture directory when transmitting the build context.,https://docs.docker.com/build/concepts/context,d087eef4ae8a3b87:11,0.234,Valid alternative first
+filtered-context,Keep that exclusion under version control next to the build definition.,https://docs.docker.com/build/concepts/context,d087eef4ae8a3b87:11,0.234,Valid alternative first
+volatile-scratch,Mount the writable working directory in host memory.,https://docs.docker.com/engine/storage/tmpfs,1e363cba113ace16:0,1,Known reference first
+volatile-scratch,Drop the files when the container stops.,https://docs.docker.com/engine/storage/tmpfs,1e363cba113ace16:0,1,Known reference first
+host-files,Mount that exact directory inside the container.,https://docs.docker.com/engine/storage/bind-mounts,3db617b7717cd5ef:0,0,Unresolved above known full
+host-files,Prevent writes back to my host checkout.,https://docs.docker.com/engine/storage/bind-mounts,3db617b7717cd5ef:4,0,Unresolved above known full
+image-preseed,Connect an initially empty managed volume there.,https://docs.docker.com/storage/volumes,d1637e3b90f0389d:0,0.218,Known reference first
+image-preseed,Keep the starter contents present on the first run of the service.,https://docs.docker.com/storage/volumes,d1637e3b90f0389d:1,0,Known reference first
+mount-ownership,Reference that pre-existing volume without asking Compose to create it.,https://docs.docker.com/reference/compose-file/volumes,bcf787314f92e73c:2,0.767,Known reference first
+mount-ownership,Set the actual lookup name independently of our local service name.,https://docs.docker.com/reference/compose-file/volumes,bcf787314f92e73c:0,0,Known reference first
+matrix-limit,Use the workflow configuration to expand the combinations.,https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations,809c4c50a8c1a765:0,0.183,Known reference first
+matrix-limit,Cap how many variants can run at once because they share a test service.,https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations,809c4c50a8c1a765:6,0.115,Known reference first
+matrix-experiment,Mark only experimental matrix entries as allowed to fail.,https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs,8a7d574647ef72eb:5,0.307,Valid alternative first
+matrix-experiment,Retain early cancellation when a required matrix entry fails.,https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs,8a7d574647ef72eb:5,0.307,Valid alternative first
+job-output,Pass the value through job-level outputs.,https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs,ba45bd579f02d6d5:0,1,Known reference first
+job-output,Make the consuming job wait for the producer and read its output.,https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/pass-job-outputs,ba45bd579f02d6d5:0,1,Known reference first
+reusable-workflow,Move the jobs into a workflow another workflow can call.,https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows,1b44cf462238d1ce:0,0.006,Valid alternative first
+reusable-workflow,Make the release target a declared input that the caller supplies.,https://docs.github.com/en/actions/how-tos/reuse-automations/reuse-workflows,1b44cf462238d1ce:0,0.006,Valid alternative first
+upload-build,Upload the log as an artifact from the workflow run.,https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts,8b8092ddd8fbb86e:0,0,Verified partial above known full
+upload-build,Specify how long the artifact is retained for inspection.,https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts,8b8092ddd8fbb86e:2,0.037,Verified partial above known full
+dispatch-parameters,Enable the manual workflow event.,https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow,2822f7dae321bf35:0,1,Known reference first
+dispatch-parameters,Let the operator provide a parameter when launching the run.,https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow,2822f7dae321bf35:1,0.297,Known reference first
+workflow-runner,Use a workflow job to select a self-hosted runner.,https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow,000b20416d134ba4:1,0.208,Valid alternative first
+workflow-runner,Filter that runner by its assigned labels.,https://docs.github.com/en/actions/how-tos/manage-runners/self-hosted-runners/use-in-a-workflow,000b20416d134ba4:0,0.76,Valid alternative first
+per-iteration-var,Identify the Go release that gave each loop iteration its own variable.,https://go.dev/doc/go1.22,886db7e9791e0b68:0,0.215,Known reference first
+per-iteration-var,We need the version-specific semantics for our language upgrade.,https://go.dev/doc/go1.22,886db7e9791e0b68:3,0.77,Known reference first
+range-integer,Use the new range form over an integer.,https://go.dev/doc/go1.22,886db7e9791e0b68:0,0.974,Known reference first
+range-integer,Find the versioned language notes for that iteration feature.,https://go.dev/doc/go1.22,886db7e9791e0b68:0,0.974,Known reference first
+range-iterator,Explain the Go 1.23 syntax for a range loop over an iterator function.,https://go.dev/doc/go1.23,d1636851cf594da7:0,0.795,Known reference first
+range-iterator,Use the release-specific reference because the older worker image cannot compile it.,https://go.dev/doc/go1.23,d1636851cf594da7:0,0.795,Known reference first
+builtin-minmax,Find the release that added the built-in minimum and maximum.,https://go.dev/doc/go1.21,be4a479bdf090082:0,0.202,Known reference first
+builtin-minmax,Use the language built-ins on ordered inputs.,https://go.dev/doc/go1.21,be4a479bdf090082:1,0,Known reference first
+cancel-query,Give the database operation a deadline derived from its context.,https://go.dev/doc/database/cancel-operations,4c4d1d90f67cea3f:1,0.744,Known reference first
+cancel-query,Use a database query method that accepts that context.,https://go.dev/doc/database/cancel-operations,4c4d1d90f67cea3f:1,0.744,Known reference first
+tx-rollback,Run both statements using the same transaction handle.,https://go.dev/doc/database/execute-transactions,434f464279905eb8:0,0,Known reference first
+tx-rollback,Roll it back on errors and commit only after both statements succeed.,https://go.dev/doc/database/execute-transactions,434f464279905eb8:0,0,Known reference first
+idle-connections,Put a hard cap on open database connections.,https://go.dev/doc/database/manage-connections,a72d8169520c946f:1,1,Known reference first
+idle-connections,Set a separate limit on how many idle connections are retained.,https://go.dev/doc/database/manage-connections,a72d8169520c946f:1,1,Known reference first
+repeat-parameterized,Prepare it once and reuse it with bound parameters.,https://go.dev/doc/database/prepared-statements,68e28be44b6b76ee:0,0.2,Valid alternative first
+repeat-parameterized,Give us the cleanup call for the prepared statement.,https://go.dev/doc/database/prepared-statements,68e28be44b6b76ee:1,0.76,Valid alternative first
+rows-errors,Close the rows resource when the function finishes.,https://go.dev/doc/database/querying,f6f79ec7403b928c:3,0.225,Known reference first
+rows-errors,Check for an error from iteration even after the loop ends.,https://go.dev/doc/database/querying,f6f79ec7403b928c:3,0.225,Known reference first
+zero-or-one,Use a single-row query API.,https://go.dev/doc/database/querying,f6f79ec7403b928c:0,0.785,Known reference first
+zero-or-one,Ensure a missing row is distinguished from a successful scan.,https://go.dev/doc/database/querying,f6f79ec7403b928c:1,0.006,Known reference first
+ttl-read,Read the remaining time in milliseconds without changing it.,https://redis.io/docs/latest/commands/pttl,bf3b52c39f6338d8:1,0.131,Incompatible above known full
+ttl-read,Distinguish a missing key from a key without an expiry.,https://redis.io/docs/latest/commands/pttl,bf3b52c39f6338d8:2,0.819,Incompatible above known full
+ttl-write,Set a relative expiration in milliseconds.,https://redis.io/docs/latest/commands/pexpire,eab34d0b14ff5e18:1,0.217,Incompatible above known full
+ttl-write,Only extend the existing expiry when the new time is greater.,https://redis.io/docs/latest/commands/pexpire,eab34d0b14ff5e18:1,0.217,Incompatible above known full
+read-slice,Allow negative indexes relative to the end of the list.,https://redis.io/docs/latest/commands/lrange,549cbabe8c95db4b:6,0.171,Valid alternative first
+read-slice,Use an inclusive end index while reading without removing items.,https://redis.io/docs/latest/commands/lrange,549cbabe8c95db4b:7,0.769,Valid alternative first
+pop-count,Remove entries starting from the head of a Redis list.,https://redis.io/docs/latest/commands/lpop,dfc8e4771796102c:2,0,Known reference first
+pop-count,Allow a count so a single invocation can return several removed entries.,https://redis.io/docs/latest/commands/lpop,dfc8e4771796102c:3,0,Known reference first
+keys-at-once,Read multiple keys in the same command.,https://redis.io/docs/latest/commands/mget,1d78db12de5562a0:3,1,Known reference first
+keys-at-once,Preserve a missing-value slot in the reply for a nonexistent key.,https://redis.io/docs/latest/commands/mget,1d78db12de5562a0:0,0.667,Known reference first
+wal-readers,Use a mode that lets readers and a writer proceed concurrently.,https://www.sqlite.org/wal.html,d6f43ae05df1743e:1,0.729,Verified partial above known full
+wal-readers,Explain when the accumulated log gets checkpointed.,https://www.sqlite.org/wal.html,d6f43ae05df1743e:0,0.213,Verified partial above known full
+sqlite-timeout,Install SQLite's built-in busy timeout in milliseconds.,https://www.sqlite.org/c3ref/busy_timeout.html,ed42eff738449349:0,1,Known reference first
+sqlite-timeout,Show what result occurs when the wait expires.,https://www.sqlite.org/c3ref/busy_timeout.html,ed42eff738449349:0,1,Known reference first
+sqlite-fk,Enable foreign key enforcement for each fresh connection.,https://www.sqlite.org/foreignkeys.html,321f3b718e6b2df0:8,0.184,Known reference first
+sqlite-fk,Check it using SQLite's own pragma.,https://www.sqlite.org/foreignkeys.html,321f3b718e6b2df0:8,0.184,Known reference first
+sqlite-upsert,Update the existing row in the same insert statement on a uniqueness conflict.,https://www.sqlite.org/lang_upsert.html,dfce29f34a4ef2ae:0,0,Known reference first
+sqlite-upsert,Use the rejected candidate row's score as the replacement value.,https://www.sqlite.org/lang_upsert.html,dfce29f34a4ef2ae:4,1,Known reference first
+sqlite-partial,Build the index over only rows that meet a predicate.,https://www.sqlite.org/partialindex.html,6b2631611e722b0e:0,0.754,Known reference first
+sqlite-partial,Enforce uniqueness among the indexed rows.,https://www.sqlite.org/partialindex.html,6b2631611e722b0e:0,0.754,Known reference first
+sqlite-windows,Avoid collapsing the lines into grouped results.,https://www.sqlite.org/windowfunctions.html,466569f669560254:0,0,Known reference first
+sqlite-windows,Restart the row numbering within each sensor partition.,https://www.sqlite.org/windowfunctions.html,466569f669560254:4,0,Known reference first
+foreign-key-deferred,Declare the foreign key as deferred.,https://www.sqlite.org/foreignkeys.html,321f3b718e6b2df0:17,0.755,Known reference first
+foreign-key-deferred,Check its validity when the transaction commits.,https://www.sqlite.org/foreignkeys.html,321f3b718e6b2df0:9,0.205,Known reference first
+job-deadline,Set a deadline on the whole Job.,https://kubernetes.io/docs/concepts/workloads/controllers/job,bc994bade3e5e8be:26,0.22,Known reference first
+job-deadline,Document its relationship to the retry limit.,https://kubernetes.io/docs/concepts/workloads/controllers/job,bc994bade3e5e8be:1,0.006,Known reference first
+job-deadline,Set a deadline on the whole Job.,https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job,official-b178dfb2a79b0a1a:106,0,Known reference first
+job-deadline,Document its relationship to the retry limit.,https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/job,official-b178dfb2a79b0a1a:12,0,Known reference first
+cron-overlap,Configure overlap handling for one CronJob.,https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs,790a0b0111db088f:4,0,Known reference first
+cron-overlap,Also set how late a scheduled execution may start.,https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs,790a0b0111db088f:3,0.234,Known reference first
+cron-overlap,Configure overlap handling for one CronJob.,https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs,official-11745eb5e06006ea:22,1,Known reference first
+cron-overlap,Also set how late a scheduled execution may start.,https://v1-35.docs.kubernetes.io/docs/concepts/workloads/controllers/cron-jobs,official-11745eb5e06006ea:17,0.067,Known reference first
+config-file-updates,Expose the configuration values through a Kubernetes-mounted file.,https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap,50888623df6e5d34:0,0,Valid alternative first
+config-file-updates,Use the mechanism that can refresh the file after the configuration object changes.,https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap,50888623df6e5d34:1,0.788,Valid alternative first
+traffic-backends,Watch the Kubernetes object that groups backend endpoints.,https://kubernetes.io/docs/concepts/services-networking/endpoint-slices,778be919fd5c684c:0,1,Known reference first
+traffic-backends,Use its address type to distinguish IP address families.,https://kubernetes.io/docs/concepts/services-networking/endpoint-slices,778be919fd5c684c:0,1,Known reference first
+unready-eviction,Configure the budget to evict unhealthy pods during maintenance.,https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions,official-7d9ad950beeb8b78:24,1,Valid alternative first
+unready-eviction,Keep the availability budget for ordinary voluntary disruptions.,https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/disruptions,official-7d9ad950beeb8b78:3,0,Valid alternative first
+volume-reclaim,Preserve the stored data after the claim is removed.,https://kubernetes.io/docs/concepts/storage/persistent-volumes,9fac40336c92827b:5,0,Known reference first
+volume-reclaim,Specify that decision on the persistent volume reclamation policy.,https://kubernetes.io/docs/concepts/storage/persistent-volumes,9fac40336c92827b:6,0.774,Known reference first
+separate-egress,Select only those pods with a label-based selector.,https://kubernetes.io/docs/concepts/services-networking/network-policies,953450b4076f7de4:1,0,Known reference first
+separate-egress,Limit outbound connections without relying on an incoming rule.,https://kubernetes.io/docs/concepts/services-networking/network-policies,953450b4076f7de4:4,0,Known reference first
+python-argparse,Give each mode a separate argument parser.,https://docs.python.org/3/library/argparse.html,49b35a1823d1a50c:6,0,Verified partial above known full
+python-argparse,Make the user select a mode explicitly.,https://docs.python.org/3/library/argparse.html,49b35a1823d1a50c:20,0,Verified partial above known full
+python-dataclass,Use a separate factory per instance for the collection.,https://docs.python.org/3/library/dataclasses.html,2836dae1aec892b1:7,0,Unresolved above known full
+python-dataclass,Ask the data class decorator to reject field reassignment.,https://docs.python.org/3/library/dataclasses.html,2836dae1aec892b1:1,0,Unresolved above known full
+python-cache,Cache recent results with a configurable capacity.,https://docs.python.org/3/library/functools.html,1cd9df78eedaf8db:0,0.237,Unresolved above known full
+python-cache,Provide a way to clear the cached entries after a refresh.,https://docs.python.org/3/library/functools.html,1cd9df78eedaf8db:7,0,Unresolved above known full
+python-path,Resolve the path to a canonical absolute location.,https://docs.python.org/3/library/pathlib.html,e66b1645818199a8:8,0.214,Known reference first
+python-path,Walk the ancestors of that resolved path.,https://docs.python.org/3/library/pathlib.html,e66b1645818199a8:1,0,Known reference first
+python-logging,Rotate the log when it reaches a configured size.,https://docs.python.org/3/library/logging.handlers.html,41e6f1c21a75f15e:5,0.031,Known reference first
+python-logging,Limit the number of retained backup files.,https://docs.python.org/3/library/logging.handlers.html,41e6f1c21a75f15e:6,0,Known reference first
+python-itertools,Take a slice-like subsequence from the iterator.,https://docs.python.org/3/library/itertools.html,4a9248d3444ebce9:1,0,Known reference first
+python-itertools,"Let us specify start, stop and optionally a step without collecting all inputs.",https://docs.python.org/3/library/itertools.html,4a9248d3444ebce9:0,0,Known reference first

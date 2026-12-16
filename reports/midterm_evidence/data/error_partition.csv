@@ -1,0 +1,55 @@
+method,outcome,cases,answerable
+BM25,Known reference first,23,101
+BM25,Valid alternative first,11,101
+BM25,Verified partial above known full,1,101
+BM25,Incompatible above known full,1,101
+BM25,Unresolved above known full,43,101
+BM25,Known reference not retrieved,22,101
+Qwen Embedding 0.6B,Known reference first,31,101
+Qwen Embedding 0.6B,Valid alternative first,6,101
+Qwen Embedding 0.6B,Verified partial above known full,2,101
+Qwen Embedding 0.6B,Incompatible above known full,1,101
+Qwen Embedding 0.6B,Unresolved above known full,49,101
+Qwen Embedding 0.6B,Known reference not retrieved,12,101
+Hybrid RRF,Known reference first,38,101
+Hybrid RRF,Valid alternative first,11,101
+Hybrid RRF,Verified partial above known full,1,101
+Hybrid RRF,Incompatible above known full,0,101
+Hybrid RRF,Unresolved above known full,41,101
+Hybrid RRF,Known reference not retrieved,10,101
+RRF + BGE reranker,Known reference first,33,101
+RRF + BGE reranker,Valid alternative first,16,101
+RRF + BGE reranker,Verified partial above known full,4,101
+RRF + BGE reranker,Incompatible above known full,0,101
+RRF + BGE reranker,Unresolved above known full,38,101
+RRF + BGE reranker,Known reference not retrieved,10,101
+RRF + zero-shot Qwen3 0.6B,Known reference first,18,101
+RRF + zero-shot Qwen3 0.6B,Valid alternative first,2,101
+RRF + zero-shot Qwen3 0.6B,Verified partial above known full,0,101
+RRF + zero-shot Qwen3 0.6B,Incompatible above known full,0,101
+RRF + zero-shot Qwen3 0.6B,Unresolved above known full,71,101
+RRF + zero-shot Qwen3 0.6B,Known reference not retrieved,10,101
+RRF + pretrained Qwen 0.6B,Known reference first,45,101
+RRF + pretrained Qwen 0.6B,Valid alternative first,28,101
+RRF + pretrained Qwen 0.6B,Verified partial above known full,7,101
+RRF + pretrained Qwen 0.6B,Incompatible above known full,4,101
+RRF + pretrained Qwen 0.6B,Unresolved above known full,8,101
+RRF + pretrained Qwen 0.6B,Known reference not retrieved,9,101
+RRF + coverage-graded Qwen 0.6B,Known reference first,44,101
+RRF + coverage-graded Qwen 0.6B,Valid alternative first,26,101
+RRF + coverage-graded Qwen 0.6B,Verified partial above known full,7,101
+RRF + coverage-graded Qwen 0.6B,Incompatible above known full,4,101
+RRF + coverage-graded Qwen 0.6B,Unresolved above known full,11,101
+RRF + coverage-graded Qwen 0.6B,Known reference not retrieved,9,101
+RRF + pretrained Qwen 4B,Known reference first,57,101
+RRF + pretrained Qwen 4B,Valid alternative first,26,101
+RRF + pretrained Qwen 4B,Verified partial above known full,5,101
+RRF + pretrained Qwen 4B,Incompatible above known full,2,101
+RRF + pretrained Qwen 4B,Unresolved above known full,3,101
+RRF + pretrained Qwen 4B,Known reference not retrieved,8,101
+RRF + ordinary LoRA Qwen 4B,Known reference first,59,101
+RRF + ordinary LoRA Qwen 4B,Valid alternative first,25,101
+RRF + ordinary LoRA Qwen 4B,Verified partial above known full,5,101
+RRF + ordinary LoRA Qwen 4B,Incompatible above known full,2,101
+RRF + ordinary LoRA Qwen 4B,Unresolved above known full,2,101
+RRF + ordinary LoRA Qwen 4B,Known reference not retrieved,8,101
